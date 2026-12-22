@@ -1,4 +1,4 @@
-name: TOEIC 800 - Tao MP3 V6 va cap nhat web
+name: TOEIC 800 - Nghe chep Reading Tu loai V8
 on:
   workflow_dispatch:
 
@@ -198,6 +198,456 @@ jobs:
           print(f"Prepared {len(questions)} listening questions, {len(clips)} unique clips; {len(data['questions'])} total questions.")
           TOEIC_PREPARE_PY_END
           python prepare.py index.html plan
+          cat > dictation.css <<'COMPASS_DICTATION_CSS_END'
+          :root{--v7-green:#176a60;--v7-pale:#e7f1eb;--v7-line:#dce5df}
+          .v7-overview{display:flex;gap:24px;flex-wrap:wrap;align-items:center;background:linear-gradient(120deg,#173f35,#225f50);color:#fff;padding:24px 26px;border-radius:18px;margin:0 0 18px}
+          .v7-overview>div{flex:1;min-width:135px}.v7-overview span{font-size:13px;color:#d7eae0;display:block;margin-bottom:5px}.v7-overview strong{font-size:30px;line-height:1.1;letter-spacing:-.02em}.v7-overview .btn{background:#f3d38e;color:#173f35;border-color:#f3d38e}
+          .v7-tabs{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.v7-chip{cursor:pointer;display:inline-flex;align-items:center;padding:8px 15px;border:1px solid var(--v7-line);border-radius:999px;color:#24453b;background:#fff;font:inherit;font-size:13px;font-weight:650}.v7-chip.active{background:var(--v7-green);border-color:var(--v7-green);color:#fff}.v7-mode{margin:14px 0 18px}
+          .v7-group{margin:22px 0 28px}.v7-group>h3{margin-bottom:4px;font-size:18px;color:#173f35}.v7-group>p{margin:0 0 12px}.v7-cardgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:12px}.v7-coursecard{display:flex;flex-direction:column;padding:18px;background:#fff;border:1px solid var(--v7-line);border-left:4px solid #80ad99;border-radius:13px;min-width:0;box-shadow:0 2px 8px #24453b06}.v7-coursecard h3{font-size:16px;margin:8px 0}.v7-coursecard p{margin:0 0 12px;line-height:1.5;min-height:38px}.v7-count{font-weight:800;font-size:23px;margin-top:auto;padding-top:10px;color:#173f35}.v7-count small{font-weight:400;font-size:12px;color:#63766e}.v7-progress{height:6px;margin:12px 0;border-radius:20px;background:#e7ede9;overflow:hidden}.v7-progress i{display:block;background:#308d71;height:100%;border-radius:20px}.v7-coursecard .btn{white-space:normal}
+          .v7-head{display:flex;justify-content:space-between;gap:12px;align-items:center}.v7-head h1{margin:12px 0 4px;font-size:24px}.v7-head p{margin:0}.v7-study{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px;align-items:start}.v7-study>div{min-width:0}.v7-study .card{margin-bottom:14px}.v7-player{background:#f9fcfa}.v7-meta{font-size:12px;color:#60786b;font-variant-numeric:tabular-nums}.v7-audio-row{display:flex;gap:12px;align-items:center;margin:18px 0}.v7-audio-track{min-width:0;flex:1;position:relative}.v7-wave{display:flex;gap:2px;align-items:center;height:44px;overflow:hidden}.v7-wave i{flex:1;min-width:1px;border-radius:5px;background:#b7cdc3}.v7-slider{height:44px;width:100%;position:absolute;inset:0;opacity:.001;cursor:pointer;margin:0}.v7-slider:focus-visible{opacity:1;height:auto;outline:2px solid #176a60}.v7-audio-row>.btn{flex:none;min-width:78px}.v7-player .btn.sm{padding:7px 10px}.v7-player p{margin:12px 0 0}.v7-photo{display:block;width:min(100%,480px);height:auto;max-height:320px;object-fit:contain;border-radius:12px;margin:0 auto 16px}.v7-words{line-height:2.8;padding:20px 12px;margin:14px 0;background:#f3f7f4;border-radius:12px;font-size:17px;overflow-wrap:anywhere}.v7-fixed{white-space:pre-wrap}.v7-blankwrap{display:inline-flex;vertical-align:middle;align-items:center;flex-direction:column;line-height:1.3;margin:3px 2px}.v7-blank{box-sizing:border-box;border:1px solid #b3cbbf;background:#fff;border-radius:7px;color:#173f35;font:inherit;text-align:center;height:38px;padding:3px 5px}.v7-blank:focus{outline:2px solid #28907b;outline-offset:1px}.v7-blank.correct{background:#e4f5ea;border-color:#45966b;color:#14633a}.v7-blank.incorrect{background:#fff0ee;border-color:#c87571;color:#9b2b28}.v7-blank.hinted{background:#fff4d5;border-color:#d6b26b}.v7-fix{font-size:12px;color:#14633a;padding-top:3px}.v7-reveal{font:inherit;background:#cfdfd5;border:1px solid #adccba;color:#376557;min-width:62px;border-radius:7px;line-height:1.4;cursor:pointer;padding:7px 10px;margin:2px}.v7-reveal.revealed{background:#e5f3e9;border-color:#70b08e;color:#17623d}.v7-hints{margin:10px 0 16px}.v7-result{padding:15px;background:#e7f3e9;border:1px solid #cae1d1;border-radius:12px;margin:14px 0}.v7-result p{line-height:1.7;margin:8px 0;font-size:16px}.v7-actions{margin-top:18px}.v7-gloss{min-height:210px}.v7-lock{display:grid;justify-items:center;gap:12px;padding:36px 10px;text-align:center}.v7-lock span{font-size:26px}.v7-lock p{font-size:13px;line-height:1.5;margin:0}.v7-wordlist{max-height:600px;overflow:auto;margin-top:10px}.v7-translation{background:#f0f6ef;padding:12px;border-radius:9px;margin:10px 0}.v7-translation p{margin:7px 0 0;line-height:1.6}.v7-study textarea{width:100%;box-sizing:border-box;min-height:150px;font:inherit;line-height:1.6;border:1px solid #b3cbbf;border-radius:10px;padding:12px;resize:vertical}
+          @media(max-width:1200px){.v7-cardgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:950px){.v7-cardgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.v7-study{grid-template-columns:minmax(0,1fr)}.v7-overview{padding:18px}}@media(max-width:480px){.v7-cardgrid{grid-template-columns:minmax(0,1fr)}.v7-audio-row{gap:6px;flex-wrap:wrap}.v7-audio-track{min-width:120px}.v7-head{align-items:start;flex-direction:column}.v7-overview strong{font-size:24px}}
+          .v7-diff{margin:10px 0;padding:12px;background:#fff;border-radius:8px}.v7-diff span{display:inline-block;padding:0 3px;border-radius:4px;margin:2px 0}.v7-diff-good{color:#17623d;background:#e5f3e9}.v7-diff-bad{color:#9b2b28;background:#fff0ee}.v7-diff-missing{color:#815815;background:#fff1c8}
+          COMPASS_DICTATION_CSS_END
+          cat > dictation.js <<'COMPASS_DICTATION_JS_END'
+          /* English Compass: sentence dictation and reading study libraries. */
+          (()=>{
+          'use strict';
+          const BASE_STOP=stopAudio, BASE_RENDER=render, BASE_NAV=nav;
+          let ds=null, dp=0, dg=-1, rate=Number(st.rate)||.9, loop=false, media=null, readTab='g', readCat='all', readLevel=0, readSize=24, readSet=-1, readTopic=-1;
+          const btn=(label,fn,kind='out',extra='')=>'<button type="button" class="btn '+kind+' sm" onclick="'+fn+'" '+extra+'>'+label+'</button>';
+          const selected=(label,fn,on)=>'<button type="button" class="v7-chip '+(on?'active':'')+'" onclick="'+fn+'">'+label+'</button>';
+          const h=esc, fmt=n=>Number(n).toLocaleString('vi-VN');
+          const titleParts=['Mô tả tranh','Hỏi – đáp','Hội thoại','Bài nói ngắn'];
+          const modeNames={write:'Nghe chép',check:'Nghe check',full:'Nghe full'};
+          const getProgress=()=>st.dict7Progress??(st.dict7Progress={});
+          const keyFor=(c,i)=>c+':'+i;
+          const sentencesFor=(g,p)=>DICT7.groups[g].parts[p-1].flatMap(c=>DICT7.clips[c][1].map((s,i)=>({c,i,s})));
+          const refsFor=()=>ds?sentencesFor(ds.g,ds.p):[];
+          const curr=()=>refsFor()[ds?.at];
+          const refText=()=>ds.mode==='full'?DICT7.clips[curr().c][1].map(s=>DICT7.sentences[s][0]).join(' '):DICT7.sentences[curr().s][0];
+          const doneFor=(g,p)=>sentencesFor(g,p).filter(r=>getProgress()[keyFor(r.c,r.i)]?.done).length;
+          const currentKey=()=>keyFor(curr().c,ds.mode==='full'?'full':curr().i);
+          function tokenise(s){return s.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*|[^A-Za-z0-9]+/g)||[]}
+          const isWord=t=>/^[A-Za-z0-9]/.test(t);
+          const norm=t=>String(t??'').toLowerCase().replace(/[’]/g,"'").trim();
+          function masked(text,percent){
+           const t=tokenise(text), ids=t.map((x,i)=>isWord(x)?i:-1).filter(i=>i>=0);
+           const score=i=>(/^(the|a|an|is|are|was|were|of|to|in|on|and|or|for|it|he|she|we|they|you)$/i.test(t[i])?0:100)+((i*17+t[i].length*13)%97);
+           return ids.sort((a,b)=>score(b)-score(a)||a-b).slice(0,Math.max(1,Math.round(ids.length*percent/100))).sort((a,b)=>a-b);
+          }
+          function resetInput(){ds.values={};ds.hints=new Set();ds.checked=false;ds.reveal=false;ds.fullText='';ds.score=null;ds.assisted=false;ds.tries=0}
+          function dispose(){if(!media)return;let m=media;media=null;try{m.a.pause();m.a.onended=m.a.onpause=m.a.onplay=m.a.onloadedmetadata=m.a.onerror=m.a.ontimeupdate=null;m.a.removeAttribute('src');m.a.load()}catch(e){}}
+          stopAudio=function(...args){if(media){try{media.a.pause()}catch(e){}}return BASE_STOP(...args)};
+          function currentMedia(){
+           const r=curr();if(!r)return null;const path=ds.mode==='full'?'./audio-v6/'+r.c:'./audio-dict-v7/'+r.s;
+           if(media?.path===path)return media;
+           dispose();let a=new Audio(),m={a,path,peaks:null,plays:0,status:'Đang tải MP3…',ready:false};media=m;
+           a.preload='metadata';a.playbackRate=rate;a.volume=1;
+           a.onloadedmetadata=()=>{if(media!==m)return;m.ready=Number.isFinite(a.duration)&&a.duration>0;m.status='MP3 neural · sẵn sàng';sync()};
+           a.onplay=()=>{if(media!==m)return;m.plays++;m.status='Đang phát';sync()};
+           a.onpause=()=>{if(media!==m)return;m.status='Tạm dừng';sync()};
+           a.ontimeupdate=()=>{if(media===m)sync()};
+           a.onended=()=>{if(media!==m)return;if(loop){a.currentTime=0;play()}else{m.status='Đã nghe xong';sync()}};
+           a.onerror=()=>{if(media!==m)return;m.ready=false;m.status='Không tải được MP3. Nhấn Phát để thử lại.';sync()};
+           try{fetch(path+'.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(p=>{if(media===m&&Array.isArray(p)&&p.length===64){m.peaks=p;sync()}}).catch(()=>{})}catch(e){}
+           a.src=path+'.mp3';try{a.load()}catch(e){m.status='Không tải được tệp MP3'}
+           return m
+          }
+          function sync(){
+           if(page!=='dictation'||!ds||!media)return;
+           const m=media,a=m.a,t=$('#v7-time'),r=$('#v7-seek'),p=$('#v7-play'),s=$('#v7-status'),c=$('#v7-plays'),w=$('#v7-wave');
+           const duration=Number.isFinite(a.duration)?a.duration:0, fraction=duration?Math.min(1,a.currentTime/duration):0;
+           if(t)t.textContent=studioFmt(a.currentTime||0)+' / '+(duration?studioFmt(duration):'--:--');
+           if(r){r.value=Math.round(fraction*1000);r.disabled=!m.ready}
+           if(p){p.textContent=a.paused?'▶ Phát':'Ⅱ Dừng';p.setAttribute('aria-label',a.paused?'Phát audio':'Tạm dừng audio')}
+           if(s)s.textContent=m.status;if(c)c.textContent='Lượt phát: '+m.plays;
+           if(w){w.innerHTML=(m.peaks||Array(64).fill(8)).map((v,i)=>'<i style="height:'+Math.max(5,Math.min(100,Number(v)||8))+'%;background:'+(i/64<fraction?'#087d70':'#b7cdc3')+'"></i>').join('')}
+          }
+          function play(replay=false){
+           let m=currentMedia();if(!m)return;
+           BASE_STOP(true);
+           if(replay||m.a.ended)m.a.currentTime=0;
+           if(!m.ready&&m.a.error){try{m.a.load()}catch(e){}}
+           m.a.playbackRate=rate;
+           try{Promise.resolve(m.a.play()).catch(()=>{if(media!==m)return;m.status='Không phát được MP3. Kiểm tra mạng hoặc tải lại trang.';sync()})}catch(e){m.status='Không phát được MP3';sync()}
+          }
+          function toggle(){let m=currentMedia();if(!m)return;if(!m.a.paused)m.a.pause();else play();sync()}
+          function seek(x){if(media?.ready){media.a.currentTime=Math.max(0,Math.min(media.a.duration,Number(x)*media.a.duration/1000));sync()}}
+          function skip(x){if(media?.ready){media.a.currentTime=Math.max(0,Math.min(media.a.duration,media.a.currentTime+Number(x)));sync()}}
+          function setRate(x){rate=Number(x);if(media)media.a.playbackRate=rate;st.rate=rate;save()}
+          function player(){return '<section class="card v7-player"><div class="row between wrap"><b>Nghe audio</b><span class="v7-meta" id="v7-plays">Lượt phát: 0</span></div><div class="v7-audio-row"><button id="v7-play" class="btn" onclick="d7Toggle()">▶ Phát</button><div class="v7-audio-track"><div id="v7-wave" class="v7-wave"></div><input id="v7-seek" class="v7-slider" aria-label="Tua audio" type="range" min="0" max="1000" value="0" oninput="d7Seek(this.value)"></div><small id="v7-time" class="v7-meta">00:00 / --:--</small></div><div class="row between wrap"><div class="row wrap">'+btn('↶ 3s','d7Skip(-3)')+btn('↶ 5s','d7Skip(-5)')+btn('↻ Nghe lại','d7Play(true)')+btn('5s ↷','d7Skip(5)')+'</div><div class="row wrap"><label class="small">Tốc độ <select aria-label="Tốc độ audio" onchange="d7Rate(this.value)">'+[.65,.75,.9,1,1.1,1.25].map(n=>'<option '+(n===rate?'selected':'')+' value="'+n+'">'+n+'×</option>').join('')+'</select></label>'+btn(loop?'✓ Tự lặp':'Tự lặp','d7Loop()',loop?'':'out')+'</div></div><p class="v7-meta" id="v7-status">Đang tải MP3…</p></section>'}
+          function start(g,p,at=null){BASE_STOP();const refs=sentencesFor(g,p);if(!refs.length)return toast('Không có câu trong nhóm này.');dispose();let i=at===null?refs.findIndex(r=>!getProgress()[keyFor(r.c,r.i)]?.done):at;ds={g,p,at:Math.max(0,Math.min(refs.length-1,i<0?0:i)),mode:'write',level:50};resetInput();page='dictation';activeTask=null;remember();render();window.scrollTo(0,0)}
+          function remember(){if(ds){st.dict7Last={g:ds.g,p:ds.p,at:ds.at};save()}}
+          function library(){BASE_STOP();dispose();ds=null;page='dictation';activeTask=null;render();window.scrollTo(0,0)}
+          function setMode(m){if(!ds||m===ds.mode)return;dispose();ds.mode=m;if(m==='full'){let a=refsFor();while(ds.at>0&&a[ds.at-1].c===a[ds.at].c)ds.at--;remember()}resetInput();render()}
+          function setLevel(n){if(!ds||ds.level===n)return;ds.level=n;resetInput();render()}
+          function step(d){if(!ds)return;let a=refsFor(),j=ds.at+d;if(ds.mode==='full'){const c=curr().c;while(j>=0&&j<a.length&&a[j].c===c)j+=d;if(d<0&&j>=0){while(j>0&&a[j-1].c===a[j].c)j--}}
+           if(j<0||j>=a.length){toast(d>0?'Đã đến cuối nhóm.':'Đây là câu đầu tiên.');return}
+           dispose();ds.at=j;resetInput();remember();render()}
+          function record(score,mode){let p=getProgress(),k=currentKey(),prev=p[k]||{};p[k]={...prev,done:true,score,mode,assisted:ds.assisted,tries:(prev.tries||0)+1,date:today()};save()}
+          function check(){
+           if(!ds||ds.checked)return;
+           let text=refText();
+           if(ds.mode==='check'){ds.checked=true;ds.reveal=true;record(null,'check');render();return}
+           if(ds.mode==='full'){if(!ds.fullText.trim())return toast('Anh hãy nhập phần nghe được trước.');ds.score=wordAccuracy(ds.fullText,text)}
+           else {const t=tokenise(text),indices=masked(text,ds.level);if(!indices.some(i=>String(ds.values[i]||'').trim())&&!ds.hints.size)return toast('Anh hãy điền từ nghe được trước.');ds.score=Math.round(100*indices.filter(i=>!ds.hints.has(i)&&norm(ds.values[i])===norm(t[i])).length/Math.max(1,indices.length))}
+           ds.checked=true;ds.reveal=true;record(ds.score,ds.mode);render()
+          }
+          function hint(n,i=null){if(!ds||ds.checked||ds.mode==='full')return;const ids=masked(refText(),ds.level),pending=ids.filter(x=>!ds.hints.has(x));if(i!==null&&!pending.includes(i))return;for(const j of i===null?pending.slice(0,n):[i])ds.hints.add(j);ds.assisted=true;if(ds.mode==='check'&&ids.every(x=>ds.hints.has(x)))ds.reveal=true;render()}
+          function reveal(){if(!ds)return;if(ds.mode==='check'){hint(999);ds.reveal=true;render();return}ds.assisted=true;ds.reveal=true;ds.checked=true;ds.score=null;record(null,'reveal');render()}
+          function fullDiff(text,typed){
+           const target=text.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g)||[], actual=typed.match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g)||[];
+           const n=target.length,m=actual.length;if(n*m>1200000)return '';
+           const d=Array.from({length:n+1},()=>new Uint16Array(m+1));for(let i=0;i<=n;i++)d[i][0]=i;for(let j=0;j<=m;j++)d[0][j]=j;
+           for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(norm(target[i-1])!==norm(actual[j-1])?1:0));
+           let out=[],i=n,j=m;while(i||j){if(i&&j&&d[i][j]===d[i-1][j-1]+(norm(target[i-1])!==norm(actual[j-1])?1:0)){const ok=norm(target[i-1])===norm(actual[j-1]);out.push(ok?'<span class="v7-diff-good">'+h(actual[j-1])+'</span>':'<span class="v7-diff-bad"><s>'+h(actual[j-1])+'</s> → '+h(target[i-1])+'</span>');i--;j--}else if(i&&d[i][j]===d[i-1][j]+1){out.push('<span class="v7-diff-missing">+ '+h(target[i-1])+'</span>');i--}else{out.push('<span class="v7-diff-bad"><s>'+h(actual[j-1])+'</s></span>');j--}}
+           return '<div class="v7-diff"><b>Đối chiếu từng từ</b><p>'+out.reverse().join(' ')+'</p><small>Đỏ: sai/thừa · Vàng: thiếu · Xanh: đúng.</small></div>'
+          }
+          function retry(){if(!ds)return;resetInput();render()}
+          function gloss(text){
+           const words=glossWords(text),items=new Map();
+           for(let i=0;i<words.length;i++)for(let n=Math.min(GLOSS_MAX,words.length-i);n>=1;n--){
+            let key=words.slice(i,i+n).join(' '),found=GLOSS_INDEX.get(key);if(!found)continue;
+            for(let {idx,exact} of found){let base=glossKey(VM[idx][0]);if(n===1&&(GLOSS_COMMON.has(base)||GLOSS_GRAMMAR.has(base)))continue;
+             let score=n*12+(exact?3:0)+Math.min(6,base.length/3);
+             if(!items.has(idx)||items.get(idx).score<score)items.set(idx,{idx,form:key,source:'Trong câu nghe',score})}
+           }
+           return [...items.values()].sort((a,b)=>b.score-a.score).slice(0,8)
+          }
+          function glossPanel(){
+           if(!ds.reveal)return '<section class="card v7-gloss"><h3>Từ vựng theo câu</h3><div class="v7-lock"><span aria-hidden="true">🔒</span><b>Hoàn thành câu trước khi xem từ vựng</b><p class="muted">Ẩn nghĩa và cụm từ để không lộ đáp án.</p></div></section>';
+           const list=gloss(refText()),r=curr(),q=QMAP[DICT7.clips[r.c][0]],vi=ds.mode==='full'?'':DICT7.sentences[r.s][1];return '<section class="card v7-gloss"><div class="row between wrap"><h3>Từ vựng theo câu</h3>'+btn('Giỏ từ ('+(st.savedWords||[]).length+')','studySavedWords()')+'</div>'+(vi?'<div class="v7-translation"><b>Dịch nghĩa</b><p>'+h(vi)+'</p></div>':'<p class="muted small">Chưa có bản dịch riêng cho '+(ds.mode==='full'?'đoạn':'câu')+' này; tham khảo nghĩa các từ bên dưới.</p>')+(q.translation?'<details class="v7-translation"><summary><b>Diễn giải cả đoạn nghe</b></summary><p>'+h(q.translation)+'</p></details>':'')+(list.length?'<div class="row between"><span class="small">'+list.length+' từ / cụm từ</span>'+btn('+ Lưu tất cả','d7SaveWords()')+'</div><div class="v7-wordlist">'+list.map(studioVocabCard).join('')+'</div>':'<p class="muted">Không tìm thấy mục từ phù hợp trong ngân hàng.</p>')+'</section>'
+          }
+          function saveWords(){let ids=gloss(refText()).map(o=>o.idx);st.savedWords=[...new Set([...(st.savedWords||[]),...ids])];save();studioGlossRefresh();toast('Đã lưu từ vựng vào giỏ.');render()}
+          function dictLibrary(){
+           const total=Object.values(DICT7.clips).reduce((n,c)=>n+c[1].length,0),unique=Object.keys(DICT7.sentences).length;
+           let last=st.dict7Last;
+           layout(header('Nghe chép chính tả','Luyện từng câu, từ nghe có gợi ý đến chép toàn bộ.')+
+           '<div class="v7-overview"><div><span>Câu luyện trong ngân hàng</span><strong>'+fmt(total)+'</strong></div><div><span>Audio câu riêng</span><strong>'+fmt(unique)+'</strong></div><div><span>Đã luyện theo câu</span><strong>'+fmt(Object.entries(getProgress()).filter(([k,v])=>!k.endsWith(':full')&&v.done).length)+'</strong></div>'+(last?btn('Tiếp tục bài gần nhất','d7Start('+last.g+','+last.p+','+last.at+')',''):'')+'</div>'+
+           '<section class="card"><div class="row between wrap"><div class="v7-tabs">'+[0,1,2,3,4].map(p=>selected(p?'Part '+p:'Tất cả','d7Filter('+p+')',dp===p)).join('')+'</div><select aria-label="Chọn đề nghe chép" onchange="d7Group(Number(this.value))"><option value="-1">Tất cả đề</option>'+DICT7.groups.map((g,i)=>'<option value="'+i+'" '+(i===dg?'selected':'')+'>'+h(g.title)+'</option>').join('')+'</select></div></section>'+
+           DICT7.groups.map((g,i)=>{if(dg!==-1&&dg!==i)return '';return '<section class="v7-group"><h3>'+h(g.title)+'</h3><div class="v7-cardgrid">'+g.parts.map((arr,j)=>{let p=j+1,n=sentencesFor(i,p).length,d=doneFor(i,p);if(!n||(dp&&p!==dp))return '';return '<article class="v7-coursecard"><span class="pill">Part '+p+'</span><h3>'+titleParts[j]+'</h3><div class="v7-count">'+fmt(n)+' <small>câu nghe chép</small></div><div class="v7-progress"><i style="width:'+pct(d,n)+'%"></i></div><div class="row between wrap"><span class="muted small">'+d+'/'+n+' đã luyện</span>'+btn(d?'Tiếp tục →':'Luyện tập →','d7Start('+i+','+p+')','')+'</div></article>'}).join('')+'</div></section>'}).join(''))
+          }
+          function dictSession(){
+           let a=refsFor(),r=curr(),q=QMAP[DICT7.clips[r.c][0]],text=refText(),tokens=tokenise(text),ids=masked(text,ds.level), done=doneFor(ds.g,ds.p);
+           let line=ds.mode==='full'?'<textarea aria-label="Chép toàn bộ đoạn nghe" rows="6" maxlength="12000" '+(ds.checked?'disabled':'')+' oninput="d7Full(this.value)" placeholder="Gõ toàn bộ nội dung tiếng Anh. Không cần gõ A, B, C, D hoặc vai người nói.">'+h(ds.fullText)+'</textarea>': '<div class="v7-words" lang="en">'+tokens.map((t,i)=>{
+            if(!ids.includes(i))return '<span class="v7-fixed">'+h(t)+'</span>';
+            const shown=ds.hints.has(i),v=ds.values[i]||'';
+            if(ds.mode==='check')return '<button type="button" class="v7-reveal '+(shown?'revealed':'')+'" onclick="d7Hint(1,'+i+')" aria-label="'+(shown?'Từ đã lật':'Lật từ')+'">'+(shown?h(t):'• • •')+'</button>';
+            const state=ds.checked?(shown?'hinted':norm(v)===norm(t)?'correct':'incorrect'):shown?'hinted':'';
+            return '<span class="v7-blankwrap"><input maxlength="100" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Từ cần điền '+(ids.indexOf(i)+1)+'" class="v7-blank '+state+'" style="width:'+Math.max(68,Math.min(160,t.length*10+24))+'px" value="'+h(shown?t:v)+'" '+(ds.checked||shown?'disabled':'')+' oninput="d7Value('+i+',this.value)">'+(ds.checked&&!shown&&norm(v)!==norm(t)?'<small class="v7-fix">'+h(t)+'</small>':'')+'</span>'
+           }).join('')+'</div>';
+           layout('<div class="v7-head"><div>'+btn('← Thư viện nghe chép','d7Library()')+'<h1>'+h(DICT7.groups[ds.g].title)+' · Part '+ds.p+'</h1><p class="muted">'+titleParts[ds.p-1]+' · Câu '+(ds.at+1)+'/'+a.length+'</p></div><div class="v7-meta">Đã luyện '+done+'/'+a.length+'</div></div><div class="v7-tabs v7-mode">'+Object.entries(modeNames).map(([k,v])=>selected(v,"d7Mode(\'"+k+"\')",ds.mode===k)).join('')+'</div>'+
+           '<div class="v7-study"><div>'+player()+(q.img&&ds.p===1?'<img class="v7-photo" src="'+h(DATA.images[q.img])+'" alt="Ảnh tình huống nghe">':'')+
+           '<section class="card"><div class="row between wrap"><h3>'+modeNames[ds.mode]+'</h3>'+(ds.mode!=='full'?'<div class="v7-tabs">'+[30,50,100].map(n=>selected(n+'%','d7Level('+n+')',ds.level===n)).join('')+'</div>':'')+'</div><p class="muted small">'+(ds.mode==='check'?'Nghe rồi tự lật từ để đối chiếu.':ds.mode==='full'?'Nghe cả đoạn. Chép lại toàn bộ và kiểm tra độ chính xác.':'Nghe và gõ những từ còn thiếu. Khi kiểm tra, từ sai sẽ hiện màu đỏ và đáp án đúng bên dưới.')+'</p>'+line+
+           (ds.mode!=='full'&&!ds.checked?'<div class="row wrap v7-hints"><span class="v7-meta">Gợi ý</span>'+[1,2,3].map(n=>btn(n+' từ','d7Hint('+n+')')).join('')+btn('Tất cả','d7Reveal()')+'</div>':'')+
+           (ds.checked||ds.reveal?'<div class="v7-result"><b>'+(ds.mode==='check'?'Bản nghe đối chiếu':ds.score===null?'Đã xem đáp án':'Độ chính xác: '+ds.score+'%')+'</b><p lang="en">'+h(text)+'</p>'+(ds.mode==='full'&&ds.score!==null?fullDiff(text,ds.fullText):'')+(ds.assisted?'<small>Đã sử dụng gợi ý. Từ được gợi ý không tính đúng tự làm.</small>':'')+(ds.checked&&ds.mode!=='check'?'<div>'+btn('Chép lại câu này','d7Retry()')+'</div>':'')+'</div>':'')+
+           '<div class="row between wrap v7-actions">'+btn('← Câu trước','d7Step(-1)','out',ds.at===0?'disabled':'')+'<div class="row wrap">'+(!ds.checked?btn(ds.mode==='check'?'Đã đối chiếu':'Kiểm tra','d7Check()',''):'')+btn('Câu tiếp →','d7Step(1)','',(ds.mode==='full'?a.slice(ds.at+1).every(x=>x.c===r.c):ds.at===a.length-1)?'disabled':'')+'</div></div></section><p class="muted small">Space: phát/dừng khi không nhập chữ · Enter: kiểm tra · ←/→: chuyển câu khi không nhập chữ.</p></div>'+glossPanel()+'</div>');
+           currentMedia();sync()
+          }
+          dictation=function(){return ds?dictSession():dictLibrary()};
+          openDictation=function(id=''){if(id){let c=Object.keys(DICT7.clips).find(k=>DICT7.clips[k][0]===id);if(!c){const q=QMAP[id];const loc=q&&listeningLocV4(q);c=loc&&String(loc[1])}if(c){for(let g=0;g<DICT7.groups.length;g++)for(let p=1;p<=4;p++){let a=sentencesFor(g,p),i=a.findIndex(r=>r.c===c);if(i>=0)return start(g,p,i)}}}library()};
+          chooseDictPart=function(p){dp=Number(p);library()};
+          nextDictation=function(){if(ds)step(1);else library()};
+          const keys=e=>{if(page!=='dictation'||!ds||e.defaultPrevented||e.ctrlKey||e.altKey||e.metaKey)return;let tag=document.activeElement?.tagName,editing=['INPUT','TEXTAREA','SELECT'].includes(tag);if(e.key==='Enter'&&!ds.checked&&ds.mode!=='full'&&tag==='INPUT'&&document.activeElement?.classList?.contains('v7-blank')){e.preventDefault();check()}else if(!editing&&tag!=='BUTTON'){if(e.key===' '){e.preventDefault();toggle()}else if(e.key==='ArrowRight'){e.preventDefault();step(1)}else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}else if(e.key==='Enter'){e.preventDefault();ds.checked?step(1):check()}}};
+          document.addEventListener('keydown',keys);
+
+          /* Reading library: existing 889 Part 5 / 425 Part 6 / 1361 Part 7 questions.
+             Classify by the actual question's grammar topic and explanation, not by random assignment. */
+          const imperatives=[{"id":"r7-imperative-01","part":5,"q":"Please _____ the attached inspection checklist before Friday.","a":["review","reviews","reviewing","reviewed"],"k":0,"exp":"Sau Please dùng động từ nguyên mẫu để đưa ra yêu cầu lịch sự.","why":["Sau Please dùng động từ nguyên mẫu để đưa ra yêu cầu lịch sự.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần review.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần review.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần review."],"trans":"Vui lòng xem lại danh sách kiểm tra đính kèm trước thứ Sáu.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Hãy xem lại danh sách kiểm tra đính kèm trước thứ Sáu."},{"id":"r7-imperative-02","part":5,"q":"_____ not remove the safety cover while the machine is running.","a":["Does","Did","Doing","Do"],"k":3,"exp":"Mệnh lệnh phủ định: Do not + V nguyên mẫu.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Do.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Do.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Do.","Mệnh lệnh phủ định: Do not + V nguyên mẫu."],"trans":"Không tháo tấm chắn an toàn khi máy đang chạy.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Không tháo tấm chắn an toàn khi máy đang chạy."},{"id":"r7-imperative-03","part":5,"q":"Please _____ sure that the delivery address is correct.","a":["made","making","make","makes"],"k":2,"exp":"Please + V nguyên mẫu; make sure that = bảo đảm rằng.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần make.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần make.","Please + V nguyên mẫu; make sure that = bảo đảm rằng.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần make."],"trans":"Vui lòng bảo đảm địa chỉ giao hàng là chính xác.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Hãy bảo đảm địa chỉ giao hàng là chính xác."},{"id":"r7-imperative-04","part":5,"q":"_____ the documents to the accounting department by noon.","a":["Sending","Send","Sends","Sent"],"k":1,"exp":"Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu Send.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Send.","Câu mệnh lệnh bắt đầu bằng động từ nguyên mẫu Send.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Send.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Send."],"trans":"Gửi tài liệu đến phòng kế toán trước buổi trưa.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Gửi tài liệu đến phòng kế toán trước buổi trưa."},{"id":"r7-imperative-05","part":5,"q":"Before leaving the workshop, _____ off all the lights.","a":["turn","turns","turned","turning"],"k":0,"exp":"Cụm Before leaving đứng đầu câu; mệnh lệnh chính dùng turn nguyên mẫu.","why":["Cụm Before leaving đứng đầu câu; mệnh lệnh chính dùng turn nguyên mẫu.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần turn.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần turn.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần turn."],"trans":"Trước khi rời xưởng, hãy tắt tất cả đèn.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Trước khi rời xưởng, hãy tắt tất cả đèn."},{"id":"r7-imperative-06","part":5,"q":"Please _____ your supervisor if you need additional materials.","a":["contacts","contacted","contacting","contact"],"k":3,"exp":"Mệnh lệnh lịch sự: Please + động từ nguyên mẫu.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần contact.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần contact.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần contact.","Mệnh lệnh lịch sự: Please + động từ nguyên mẫu."],"trans":"Vui lòng liên hệ người giám sát nếu anh cần thêm vật tư.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Hãy liên hệ người giám sát nếu anh cần thêm vật tư."},{"id":"r7-imperative-07","part":5,"q":"_____ to include the order number in your reply.","a":["Remembered","Remembering","Remember","Remembers"],"k":2,"exp":"Remember + to V diễn tả việc cần nhớ làm; đầu câu mệnh lệnh dùng Remember.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Remember.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Remember.","Remember + to V diễn tả việc cần nhớ làm; đầu câu mệnh lệnh dùng Remember.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Remember."],"trans":"Hãy nhớ ghi số đơn hàng trong thư phản hồi.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Hãy nhớ ghi số đơn hàng trong thư phản hồi."},{"id":"r7-imperative-08","part":5,"q":"_____ the package until the quality inspector arrives.","a":["Did not open","Do not open","Does not open","Not opening"],"k":1,"exp":"Do not + V nguyên mẫu tạo mệnh lệnh phủ định.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Do not open.","Do not + V nguyên mẫu tạo mệnh lệnh phủ định.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Do not open.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Do not open."],"trans":"Không mở kiện hàng cho đến khi nhân viên kiểm tra chất lượng đến.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Không mở kiện hàng cho đến khi nhân viên kiểm tra chất lượng đến."},{"id":"r7-imperative-09","part":5,"q":"Please _____ a copy of the signed agreement for your records.","a":["keep","keeps","kept","keeping"],"k":0,"exp":"Sau Please dùng keep nguyên mẫu; keep a copy = giữ một bản sao.","why":["Sau Please dùng keep nguyên mẫu; keep a copy = giữ một bản sao.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần keep.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần keep.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần keep."],"trans":"Vui lòng giữ một bản sao thỏa thuận đã ký để lưu hồ sơ.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Hãy giữ một bản sao thỏa thuận đã ký để lưu hồ sơ."},{"id":"r7-imperative-10","part":5,"q":"_____ the emergency exit clear at all times.","a":["Keeps","Keeping","Kept","Keep"],"k":3,"exp":"Keep + tân ngữ + tính từ: giữ lối thoát hiểm thông thoáng.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Keep.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Keep.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần Keep.","Keep + tân ngữ + tính từ: giữ lối thoát hiểm thông thoáng."],"trans":"Luôn giữ lối thoát hiểm thông thoáng.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Luôn giữ lối thoát hiểm thông thoáng."},{"id":"r7-imperative-11","part":5,"q":"If the alarm sounds, _____ the building immediately.","a":["leaving","left","leave","leaves"],"k":2,"exp":"If dẫn mệnh đề điều kiện; mệnh đề chính là mệnh lệnh dùng leave nguyên mẫu.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần leave.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần leave.","If dẫn mệnh đề điều kiện; mệnh đề chính là mệnh lệnh dùng leave nguyên mẫu.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần leave."],"trans":"Nếu chuông báo động kêu, hãy rời khỏi tòa nhà ngay lập tức.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Nếu chuông báo động kêu, hãy rời khỏi tòa nhà ngay lập tức."},{"id":"r7-imperative-12","part":5,"q":"Please _____ in touch with our service team during installation.","a":["stayed","stay","stays","staying"],"k":1,"exp":"Please + V nguyên mẫu; stay in touch with = giữ liên lạc với.","why":["Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần stay.","Please + V nguyên mẫu; stay in touch with = giữ liên lạc với.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần stay.","Dạng này không phù hợp cấu trúc câu mệnh lệnh ở vị trí trống; cần stay."],"trans":"Vui lòng giữ liên lạc với đội dịch vụ trong quá trình lắp đặt.","audio":"","passage":"","topic":"Câu mệnh lệnh","level":1,"questionVi":"Hãy giữ liên lạc với đội dịch vụ trong quá trình lắp đặt."}];
+          for(const q of imperatives){if(!QMAP[q.id]){QS.push(q);QMAP[q.id]=q}}
+          const TOPICS=[
+           ['Từ loại','Danh từ',1,'Danh từ sau mạo từ, tính từ sở hữu; danh từ đếm được và không đếm được.'],
+           ['Từ loại','Tính từ',11,'Tính từ đứng trước danh từ hoặc sau linking verb.'],
+           ['Từ loại','Trạng từ',11,'Trạng từ bổ nghĩa động từ, tính từ, trạng từ khác.'],
+           ['Từ loại','Đại từ & định từ',2,'Đại từ chủ ngữ, tân ngữ, sở hữu và định từ.'],
+           ['Động từ','Các thì',3,'Dấu hiệu thời gian, quan hệ giữa các mốc và cách chia thì.'],
+           ['Động từ','Hòa hợp chủ ngữ – động từ',7,'Xác định chủ ngữ chính, tránh danh từ chen giữa.'],
+           ['Động từ','Chủ động – bị động',9,'Chủ ngữ thực hiện hay nhận hành động; be + V3.'],
+           ['Động từ','Danh động từ (V-ing)',20,'Cấu trúc theo sau động từ và giới từ.'],
+           ['Động từ','Dạng động từ & to-infinitive',10,'Chọn V, V-ing, to V hoặc V3 đúng cấu trúc.'],
+           ['Động từ','Động từ khuyết thiếu',8,'Modal + động từ nguyên mẫu.'],
+           ['Động từ','Giả định thức',23,'Sau yêu cầu/đề xuất, that + chủ ngữ + động từ nguyên mẫu.'],
+           ['Ngữ pháp khác','Giới từ',13,'Thời gian, địa điểm và giới từ đi kèm từ.'],
+           ['Ngữ pháp khác','Liên từ & từ nối',15,'Nối mệnh đề và xác định quan hệ ý nghĩa.'],
+           ['Ngữ pháp khác','Mệnh đề quan hệ & phân từ',16,'Who, which, that và rút gọn mệnh đề.'],
+           ['Ngữ pháp khác','So sánh & mức độ',12,'So sánh hơn, nhất, bằng; enough và mức độ.'],
+           ['Ngữ pháp khác','Câu điều kiện',18,'Mệnh đề if và kết quả tương ứng.'],
+           ['Ngữ pháp khác','Lượng từ & số lượng',19,'Much, many, few, little, each và other.'],
+           ['Ngữ pháp khác','Cụm cố định & từ vựng',21,'Collocations và chọn từ theo ngữ cảnh.'],
+           ['Ngữ pháp khác','Cấu trúc nâng cao',23,'Mục đích, câu gián tiếp, đảo ngữ và cấu trúc câu.'],
+           ['Động từ','Câu mệnh lệnh',-1,'(Please) + V nguyên mẫu; Do not + V nguyên mẫu.']
+          ];
+          function classify(q){
+           const t=q.topic||'',e=(q.exp||'').toLowerCase(),a=q.a[q.k].toLowerCase();
+           if(/^(Từ loại|Họ từ|Tính từ & trạng từ|Cấu trúc câu & từ loại)$/.test(t)){
+            if(/trạng từ|\badv\b/.test(e)&&!/cần tính từ|adjective|cần danh từ|\bdanh từ [^;]*;/.test(e)&&(/ly$|^late$/.test(a)||/bổ nghĩa.*động từ|cần trạng từ|^trạng từ|^adv/.test(e)))return 2;
+            if(/(?:cần|\+|là)\s*(?:một\s*)?danh từ|^danh từ|\bnoun\b/.test(e))return 0;
+            if(/tính từ|\badj\b|adjective|responsible|linking verb/.test(e))return 1;
+            if(/trạng từ|\badv\b|arrive late/.test(e))return 2;
+            return 8
+           }
+           if(/Câu mệnh lệnh/.test(t))return 19;
+           if(/Danh từ/.test(t))return 0;
+           if(/Đại từ|Định từ/.test(t))return 3;
+           if(/Thì|Hiện tại|Quá khứ|Tương lai/.test(t))return 4;
+           if(/Hòa hợp/.test(t))return 5;
+           if(/Bị động|bị động/.test(t))return 6;
+           if(/Gerund|Danh động từ|^V-ing$/.test(t))return 7;
+           if(/To-infinitive|to-infinitive/.test(t))return 8;
+           if(/khuyết thiếu/.test(t))return 9;
+           if(/Giả định/.test(t))return 10;
+           if(/Liên từ|nhượng bộ/.test(t))return 12;
+           if(/Giới từ/.test(t))return 11;
+           if(/quan hệ|phân từ/.test(t))return 13;
+           if(/So sánh|enough/.test(t))return 14;
+           if(/Điều kiện|điều kiện/.test(t))return 15;
+           if(/Lượng từ/.test(t))return 16;
+           if(/Cụm|Collocation|đồng nghĩa/.test(t))return 17;
+           return 18
+          }
+          const RP=QS.filter(q=>q.part>=5);
+          const TP=TOPICS.map((_,i)=>RP.filter(q=>q.part===5&&classify(q)===i));
+          const LEVEL_LABEL={0:'Mọi cấp độ',1:'Nền tảng',2:'Trung cấp',3:'Nâng cao'};
+          function latestAttempts(){return new Map(st.attempts.map(a=>[a.id,a]))}
+          function readingStat(qs){const m=latestAttempts(),n=qs.filter(q=>m.has(q.id)).length,ok=qs.filter(q=>m.get(q.id)?.ok).length;return {n,ok,all:qs.length}}
+          function rCard(title,subtitle,qs,fn,lesson=-1,knowledge=-1){let {n,ok,all}=readingStat(qs);return '<article class="v7-coursecard"><h3>'+h(title)+'</h3><p class="small muted">'+h(subtitle)+'</p><div class="v7-count">'+fmt(all)+' <small>câu hỏi</small></div><div class="v7-progress"><i style="width:'+pct(n,all)+'%"></i></div><div class="small muted">'+n+'/'+all+' đã luyện'+(n?' · đúng '+pct(ok,n)+'%':'')+'</div><div class="row between wrap" style="margin-top:13px">'+(knowledge>=0?btn('Kiến thức','r7Knowledge('+knowledge+')'):lesson>=0?btn('Kiến thức','openLesson('+lesson+')'):'<span></span>')+btn(n?'Luyện tiếp →':'Học ngay →',fn,'',all?'':'disabled')+'</div></article>'}
+          const TOPIC_LESSONS=[[0,1],[0,11],[0,11],[2,19],[3,4,5,6],[7],[9],[10,20],[8,10,17],[8],[23],[13,14],[15],[16,17],[12],[18],[19],[21,22],[17,23],[]];
+          function readingKnowledge(){
+           const t=TOPICS[readTopic],list=TOPIC_LESSONS[readTopic].map(i=>LESSONS[i]);
+           const extra=readTopic===19?'<section class="card"><h3>Khẳng định và phủ định</h3><div class="passage">V nguyên mẫu + tân ngữ / bổ ngữ. Please + V: yêu cầu lịch sự. Do not / Don’t + V: yêu cầu không thực hiện.</div><p lang="en"><b>Please submit the report by Friday.</b></p><p>Vui lòng nộp báo cáo trước thứ Sáu.</p><p lang="en"><b>Do not leave the documents unattended.</b></p><p>Không để tài liệu ở nơi không có người trông coi.</p><p class="notice">Không thêm -s, -ed hoặc -ing vào động từ chính của mệnh lệnh.</p></section>':readTopic===4?'<section class="card"><h3>Quá khứ hoàn thành</h3><p>Had + V3 diễn tả hành động kết thúc trước một mốc hoặc hành động khác trong quá khứ.</p><p><b lang="en">The shipment had arrived before the office closed.</b> — Lô hàng đã đến trước khi văn phòng đóng cửa.</p></section>':readTopic===10?'<section class="card"><h3>Giả định thức</h3><p>Suggest / recommend / require / insist that + S + động từ nguyên mẫu; thể bị động dùng be + V3.</p><p><b lang="en">The manager requested that the report be revised.</b> — Quản lý yêu cầu sửa lại báo cáo.</p><p class="notice">Không chia động từ theo ngôi thứ ba trong cấu trúc giả định này.</p></section>':'';
+           layout(btn('← Thư viện Reading','r7Back()')+header(t[1],t[3])+extra+list.map(l=>'<section class="card"><h3>'+h(l.title)+'</h3><div class="passage">'+h(l.rule)+'</div>'+l.examples.map(e=>'<div class="listrow">'+h(e)+'</div>').join('')+'<div class="notice"><b>Lỗi cần tránh: </b>'+h(l.pitfall)+'</div></section>').join('')+'<section class="card"><div class="row between wrap"><b>'+TP[readTopic].length+' câu luyện theo chủ điểm</b>'+btn('Luyện ngay →','r7Topic('+readTopic+')','')+'</div></section>')
+          }
+          function reading(){
+           if(readTopic>=0)return readingKnowledge();
+           const readingStats=readingStat(RP), byLevel=qs=>qs.filter(q=>!readLevel||q.level===readLevel);
+           let html=header('TOEIC Reading','Ngữ pháp theo chủ điểm và luyện Part 5–7. Chấm ngay, giải thích song ngữ và từ vựng theo câu.')+
+           '<div class="v7-overview"><div><span>Ngân hàng Reading</span><strong>'+fmt(RP.length)+'</strong></div><div><span>Đã luyện</span><strong>'+fmt(readingStats.n)+'</strong></div><div><span>Đúng lần gần nhất</span><strong>'+pct(readingStats.ok,readingStats.n)+'%</strong></div>'+btn('Ôn câu sai','r7Start(0,-1,true)','out')+'</div>'+
+           '<section class="card"><div class="row between wrap"><div class="v7-tabs">'+[['g','Ngữ pháp'],['5','Part 5'],['6','Part 6'],['7','Part 7']].map(([k,s])=>selected(s,"r7Tab(\'"+k+"\')",readTab===k)).join('')+'</div><div class="row wrap"><label class="small">Cấp độ <select onchange="r7Level(this.value)">'+Object.entries(LEVEL_LABEL).map(([k,s])=>'<option value="'+k+'" '+(Number(k)===readLevel?'selected':'')+'>'+s+'</option>').join('')+'</select></label><label class="small">Mỗi phiên <select onchange="r7Size(this.value)">'+[12,24,40,60].map(n=>'<option value="'+n+'" '+(n===readSize?'selected':'')+'>'+n+' câu</option>').join('')+'</select></label>'+btn('⤨ Luyện ngẫu nhiên','r7Random()','')+'</div></div></section>';
+           if(readTab==='g'){
+            html+='<div class="v7-tabs v7-mode">'+[['all','Tất cả'],['Từ loại','Từ loại'],['Động từ','Động từ'],['Ngữ pháp khác','Ngữ pháp khác']].map(([k,s])=>selected(s,"r7Cat(\'"+k+"\')",readCat===k)).join('')+'</div>';
+            for(const cat of ['Từ loại','Động từ','Ngữ pháp khác']){if(readCat!=='all'&&readCat!==cat)continue;const list=TOPICS.map((t,i)=>({t,i,qs:byLevel(TP[i])})).filter(x=>x.t[0]===cat&&x.qs.length);
+             html+='<section class="v7-group"><h3>'+cat+'</h3><p class="muted small">'+list.length+' chủ điểm · '+fmt(list.reduce((n,x)=>n+x.qs.length,0))+' câu</p><div class="v7-cardgrid">'+list.map(({t,i,qs})=>rCard(t[1],t[3],qs,'r7Topic('+i+')',t[2],i)).join('')+'</div></section>'
+            }
+           } else {
+            let p=Number(readTab),pool=byLevel(RP.filter(q=>q.part===p)), desc={5:'Hoàn thành câu',6:'Hoàn thành đoạn văn',7:'Đọc hiểu một hoặc nhiều văn bản'};
+            html+='<section class="v7-group"><h3>Part '+p+' · '+desc[p]+'</h3><div class="v7-cardgrid">'+rCard('Tất cả câu hỏi Part '+p,'Ưu tiên câu chưa làm; sau đó ôn những câu sai.',pool,'r7Start('+p+')',p===5?28:p===6?29:30)+[1,2,3].filter(l=>!readLevel||readLevel===l).map(l=>rCard(LEVEL_LABEL[l],l===3?'Câu khó và cấu trúc nâng cao.':'Rèn kỹ năng theo cấp độ.',pool.filter(q=>q.level===l),'r7Start('+p+',-1,false,'+l+')')).join('')+'</div></section>';
+            if(p>=6){const types=p===6?[['Ngữ pháp / từ vựng',q=>!q.topic.includes('Câu chèn')],['Chèn câu',q=>q.topic.includes('Câu chèn')]]:[['Văn bản đơn',q=>!q.topic.includes('nhiều')],['Nhiều văn bản',q=>q.topic.includes('nhiều')]];html+='<section class="v7-group"><h3>Luyện theo dạng bài</h3><div class="v7-cardgrid">'+types.map(([name,predicate],i)=>rCard(name,'Giữ trọn nhóm câu hỏi cùng bài đọc, có thể vượt số câu mỗi phiên.',pool.filter(predicate),'r7Type('+p+','+i+')')).join('')+'</div></section>'}
+            html+='<section class="v7-group"><div class="row between wrap"><h3>Luyện theo đề</h3><select aria-label="Chọn đề đọc" onchange="r7Set(this.value)"><option value="-1">Tất cả 25 đề</option>'+DATA.forms.map((_,i)=>'<option value="'+i+'" '+(i===readSet?'selected':'')+'>Đề '+(i+1)+'</option>').join('')+'</select></div><div class="v7-cardgrid">'+DATA.forms.map((ids,i)=>{if(readSet>=0&&readSet!==i)return '';let qs=byLevel(ids.map(id=>QMAP[id]).filter(q=>q?.part===p));return rCard('Đề luyện '+(i+1),'Part '+p+' · '+desc[p],qs,'r7Start('+p+','+i+')')}).join('')+'</div></section>'
+           }
+           layout(html)
+          }
+          function launch(qs,title,random=false,keep=true,level=readLevel){
+           const m=latestAttempts(),pool=[...qs].filter(q=>!level||q.level===level);
+           if(random){for(let i=pool.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}}
+           else pool.sort((a,b)=>(m.has(a.id)?m.get(a.id).ok?2:1:0)-(m.has(b.id)?m.get(b.id).ok?2:1:0));
+           let picked=[],seen=new Set();
+           for(const q of pool){if(seen.has(q.id))continue;if(keep&&q.part>=6){const group=RP.filter(x=>x.part===q.part&&x.passage===q.passage);for(const x of group){if(!seen.has(x.id)){picked.push(x);seen.add(x.id)}}}else{picked.push(q);seen.add(q.id)}if(picked.length>=readSize)break}
+           if(!picked.length)return toast('Không có câu phù hợp với bộ lọc này.');
+           return startQuiz(picked.map(q=>q.id),'practice',title)
+          }
+          function rStart(p,set=-1,wrong=false,lv=readLevel){let qs=(set>=0?DATA.forms[set].map(id=>QMAP[id]).filter(Boolean):RP).filter(q=>!p||q.part===p);if(wrong){let m=latestAttempts();qs=qs.filter(q=>m.get(q.id)?.ok===false)}launch(qs,wrong?'Reading · Ôn câu sai':('Reading · Part '+p+(set>=0?' · Đề '+(set+1):'')),false,!wrong,lv)}
+          function rType(p,i){let qs=RP.filter(q=>q.part===p&&(p===6?q.topic.includes('Câu chèn')===!!i:q.topic.includes('nhiều')===!!i));launch(qs,'Reading · Part '+p)}
+          render=function(){if(page==='reading')return reading();return BASE_RENDER()};
+          nav=function(p){if(p!=='dictation')dispose();if(p==='dictation'){ds=null;dispose()}if(p==='reading')readTopic=-1;return BASE_NAV(p)};
+          Object.assign(window,{
+           d7Library:library,d7Start:start,d7Filter:p=>{dp=p;render()},d7Group:g=>{dg=g;render()},d7Mode:setMode,d7Level:setLevel,d7Step:step,d7Check:check,d7Hint:hint,d7Reveal:reveal,d7Retry:retry,d7Value:(i,v)=>{ds.values[i]=v},d7Full:v=>{ds.fullText=v},d7Play:play,d7Toggle:toggle,d7Seek:seek,d7Skip:skip,d7Rate:setRate,d7Loop:()=>{loop=!loop;render()},d7SaveWords:saveWords,
+           r7Tab:k=>{readTab=k;readSet=-1;readTopic=-1;render()},r7Knowledge:i=>{readTopic=i;render();window.scrollTo(0,0)},r7Back:()=>{readTopic=-1;render();window.scrollTo(0,0)},r7Cat:k=>{readCat=k;render()},r7Level:v=>{readLevel=Number(v);render()},r7Size:v=>{readSize=Number(v)},r7Set:v=>{readSet=Number(v);render()},r7Topic:i=>launch(TP[i],'Ngữ pháp · '+TOPICS[i][1]),r7Start:rStart,r7Type:rType,r7Random:()=>launch(readTab==='g'?RP.filter(q=>q.part===5&&(readCat==='all'||TOPICS[classify(q)][0]===readCat)):RP.filter(q=>q.part===Number(readTab)),'Reading · Luyện ngẫu nhiên',true)
+          });
+          /* Rerender home only after the new menu entries have loaded. */
+          render();
+          })();
+          COMPASS_DICTATION_JS_END
+          cat > prepare_dictation.py <<'COMPASS_PREPARE_DICTATION_PY_END'
+          from pathlib import Path
+          import sys, re, json, hashlib
+          source=Path(sys.argv[1] if len(sys.argv)>1 else 'index.html')
+          plan=Path(sys.argv[2] if len(sys.argv)>2 else 'plan')
+          html=source.read_text(encoding='utf-8')
+          def obj(marker):return json.JSONDecoder().raw_decode(html.split(marker,1)[1])[0]
+          d=obj('const DATA=');locs=obj('const PACKED_LISTENING_V4=')
+          qmap={q['id']:q for q in d['questions']}
+          rep={}
+          for q in d['questions']:
+              if q['part']<=4:rep.setdefault(str(locs[q['id']][1]),q)
+          roles=re.compile(r'(?:^|\s)(Woman\s*2|Man\s*2|Woman|Man|Speaker\s*[123]|[AB]):\s*',re.I)
+          # Preserve abbreviations, initials and decimal numbers.
+          def sentence_split(text):
+              t=re.sub(r'\s+',' ',text).strip()
+              safe=re.sub(r'\b(?:Mr|Mrs|Ms|Dr|Prof|St|No|Jr|Sr|Inc|Ltd|vs|etc)\.',lambda m:m.group().replace('.','\u2024'),t,flags=re.I)
+              safe=re.sub(r'\b(?:[A-Za-z]\.){2,}',lambda m:m.group().replace('.','\u2024'),safe)
+              safe=re.sub(r'(?<=\d)\.(?=\d)','\u2024',safe)
+              parts=re.split(r'(?<=[.!?])\s+(?=[A-Z0-9"“])',safe)
+              out=[p.replace('\u2024','.').strip() for p in parts if p.strip()]
+              return out
+          def clean(t):return re.sub(r'\s+',' ',t.replace('’',"'").replace('‘',"'").replace('“','"').replace('”','"')).strip()
+          def rows(q):
+              h=int(hashlib.sha256(q['audio'].encode()).hexdigest()[:8],16)
+              uk=h%3==0;female='bf_emma' if uk else 'af_heart';male='bm_fable' if uk else 'am_michael';narrator=female if h%2 else male
+              result=[]
+              def add(t,v,split=True):
+                  for s in (sentence_split(t) if split else [t]):
+                      s=clean(s)
+                      if s:result.append((s,v))
+              p=q['part'];raw=q['audio']
+              if p==1:
+                  for a in q['a']:add(a,narrator,False)
+              elif p==2:
+                  m=re.search(r'(?:^|\s)A\.\s+',raw);assert m,q['id']
+                  add(raw[:m.start()],male,False)
+                  for a in q['a']:add(a,female,False)
+              elif p==3:
+                  ms=list(roles.finditer(raw))
+                  if not ms:add(raw,narrator)
+                  else:
+                      if ms[0].start()>0:add(raw[:ms[0].start()],narrator)
+                      for i,m in enumerate(ms):
+                          role=m.group(1).lower().replace(' ','')
+                          v=female if role in ('woman','b','speaker2') else ('af_bella' if role.endswith(('2','3')) else male)
+                          add(raw[m.end():ms[i+1].start() if i+1<len(ms) else len(raw)],v)
+              else:add(raw,narrator)
+              return result
+          sentences={};clips={};audio=[]
+          # Vietnamese from existing original bank, only when it matches the exact sentence.
+          translations={}
+          for table in [d.get('questionVi',{}),d.get('answerVi',{})]:
+              for t,v in table.items():
+                  if isinstance(v,str) and v.strip():translations[clean(t)]=v
+          for q in rep.values():
+              if q['part']==1:translations.setdefault(clean(q['a'][q['k']]),q.get('trans',''))
+              elif q['part']==2 and ' — ' in q.get('trans',''):
+                  first,second=q['trans'].split(' — ',1)
+                  m=re.search(r'(?:^|\s)A\.\s+',q['audio'])
+                  if m:translations.setdefault(clean(q['audio'][:m.start()]),first)
+                  translations.setdefault(clean(q['a'][q['k']]),second)
+          for cid,q in rep.items():
+              ids=[]
+              for t,voice in rows(q):
+                  sid=hashlib.sha256((voice+'|'+t).encode()).hexdigest()[:20]
+                  if sid not in sentences:
+                      sentences[sid]=[t,translations.get(t,''),voice]
+                      audio.append({'id':sid,'part':q['part'],'segments':[{'text':t,'voice':voice,'pause':200}]})
+                  ids.append(sid)
+              assert ids
+              clips[cid]=[q['id'],ids,q['part']]
+          groups=[];used=set()
+          for i,form in enumerate(d['forms'],1):
+              by=[[],[],[],[]]
+              for qid in form:
+                  q=qmap[qid]
+                  if q['part']>4:continue
+                  cid=str(locs[qid][1]);p=q['part']-1
+                  if cid not in by[p]:by[p].append(cid)
+                  used.add(cid)
+              groups.append({'title':'Đề luyện '+str(i),'parts':by})
+          extra=[[],[],[],[]]
+          for cid,q in rep.items():
+              if cid not in used:extra[q['part']-1].append(cid)
+          if any(extra):groups.append({'title':'Bài luyện bổ sung','parts':extra})
+          assert set(clips)=={c for g in groups for a in g['parts'] for c in a}
+          assert all(len(c[1]) for c in clips.values())
+          audio.sort(key=lambda x:x['id'])
+          plan.joinpath('dictation-manifest.json').write_text(json.dumps(audio,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+          bank={'sentences':sentences,'clips':clips,'groups':groups}
+          site=plan/'site';p=site/'index.html'
+          s=p.read_text(encoding='utf-8')
+          # Preserve prior nav and add a dedicated entry directly after Luyện TOEIC.
+          s=s.replace("['practice','Luyện TOEIC'],['exam'", "['practice','Luyện TOEIC'],['dictation','Nghe chép'],['reading','Reading'],['exam'",1)
+          s=s.replace("const ICONS=['⌂','▦','▤','◫','◎'","const ICONS=['⌂','▦','▤','◫','◉','▧','◎'",1)
+          assert "['dictation','Nghe chép'],['reading','Reading']" in s
+          s=s.replace('🎧 Nghe chép chính tả</button>', '🎧 Nghe chép chính tả</button><button class="btn out" onclick="nav(&#39;reading&#39;)">▧ Reading</button>',1)
+          s=re.sub(r'<script\s+id="dictation-studio-v7">[\s\S]*?</script>\s*','',s,count=1)
+          s=re.sub(r'<style\s+id="dictation-style-v7">[\s\S]*?</style>\s*','',s,count=1)
+          css=Path('dictation.css').read_text(encoding='utf-8')
+          s=s.replace('</head>','<style id="dictation-style-v7">\n'+css+'\n</style>\n</head>',1)
+          js=Path('dictation.js').read_text(encoding='utf-8')
+          payload=json.dumps(bank,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+          assert '</script>' not in js.lower()
+          s,n=re.subn(r'</body>\s*</html>\s*$',lambda _:'<script id="dictation-studio-v7">\nconst DICT7='+payload+';\n'+js+'\n</script>\n</body></html>\n',s,count=1,flags=re.I)
+          assert n==1
+          p.write_text(s,encoding='utf-8')
+          print(f"Dictation bank: {len(groups)} sets, {len(clips)} passages, {len(sentences)} unique audio sentences, {sum(len(x[1]) for x in clips.values())} sentence occurrences.")
+          print('Translations available:',sum(bool(x[1]) for x in sentences.values()),'of',len(sentences))
+          COMPASS_PREPARE_DICTATION_PY_END
+          python prepare_dictation.py index.html plan
+          cat > pos_bank.json <<'POS_POS_BANK_JSON_END'
+          {"hash":"cc68686565a1340e497dc53bd62cbda7af3ccb29d8605f065d39834427bfaa33","phraseHash":"6b4a24e0bceab8799f6140baa97a6c475eb4d6138b0b19d9780d40d19aa4ac76","pos":["v","n","n","n","n/v","n","n","adj","n","v","n","adj","n","v","n","n/v","adj","n","v","n/v","v","v","n","n/v","n","n","n","n","n","n","n","n","n","n","v","v","adj","n","n","n","n","v","v","n/v","n/v","n","n","v","n","np","np","n","np","np","np","np","np","np","np","n","n","v","n","n","np","np","adj","n","n","n","n","n","np","np","np","n","np","np","n/v","v","n","n","n","n/v","n","n","np","n/v","n/v","n/v","n","n","n","n","n","v","np","np","np","n","n","np","np","np","np","pp","pp","np","n","n","v","np","n","n","n/v","n","n","v","np","v","adj","adj","adj","adj","adj","n","n","n/v","n/v","v","n","np","np","n","n/v","n","n","n","n","n","adj","n","n/v","v","v","n","n","n","n","n","n","np","np","np","np","np","np","np","n","n","n","n","n","n","n","n","n","np","np","n","np","n","n","n","n","np","n","n","n","np","n","n","n","n","n","np","np","n","n","n","n","np","n","n","np","v","v","v","v","v","n","v","v","np","v","n/v","np","n","n","n","v","v","v","v","n","adj/n","v","v","v","adj","n","adj","adj","n/v","v","v","n","n","n","v","n","n","n","n","n","n","n","n","n","n","np","n","n","n","n","n","n","n","n","n","n","n","np","n","n/v","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n/v","n","n","n","n","n","n","n","v","v","v","np","np","np","np","n","adj","adj","adj","v","v","n","n","n","adj","adj","adj","n/v","n","n","adj","adj","np","np","n","n","n","n","n","np","n","n","n","n","v","n","n","n","n","np","np","n","n","n","n","np","np","pv","pv","np","np","np","adj","adjp","n","n","n","v","n","n","n","n","n","np","n","np","n","n","np","n","n","n","n","n","np","adj","n/v","n","n","n","np","n","np","v","v","np","n","n","adj","n","n","n","n","n/v","n","n","n","n","n","n","n","n","n","n","adj","adj","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","conj","conj","conjp","pp","pp","pp","pp","pp","pp","pp","pp","advp","advp","advp","advp","advp","advp","advp","pv","pv","pv","pv","pv","pv","pv","pv","pv","pv","pv","pv","pv","pv","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","adjp","adjp","adjp","adjp","pp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","v","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","adv","part","part","v","part","n","n","n","v","n","part","n","adj","n","part","v","adj","n","adj","n","part","v","n","adj","n","n","n","n","n","n","v","n","adj","v","n","part","v","part","n","v","n","adj","v","n","n","part","v","n","adj","v","n","v","part","v","n","n","v","n","n","v","n","v","n","adj","v","adj","n","n","n","part","v","n","part","n","n","n","adj","v","n","part","v","n","adj","adj","v","n","adj","v","n","part","n","part","part","n","part","n","adj","n","adj","v","adj","n","part","n","n","part","n","n","part","n","n","n","adj","n","adj","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","adj","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","n","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","n","n","n","np","np","np","np","np","np","np","n","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","n","np","n","n","np","np","np","np","n","n","np","np","np","np","np","np","np","n","np","n","np","np","np","np","n","np","np","np","np","n","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","n","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","n","n","np","np","np","np","np","np","np","np","n","np","np","np","n","np","np","n","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","np","n","np","np","np","np","np","np","np","np","np","np","np","np","n","np","np","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","n/v","n","n","n","n","adv","adj","v","n","v","n","n","n","n","v","v","v","v","n/v","v","n/v","n","n","n/v","n","n","n","v","v","n","n","n","n","v","n","v","n","n/v","n","n","n","n","v","n/v","n","n/v","adv","adj","prep","prep","prep","det","n","n","v","v","v","n","n","n","n/v","n","n/v","n/v","n/v","v","n","v","n","n","n","n","n/v","n","v","n","v","n","adv","adv","n","n","n","n/v","n","n","n","n/adj","n","n","n/v","n","n","v","v","n/v","v","n/v","n","n","n","n","n","n","n","n","v","v","n","adj","v","adj/adv","n/v","n","n","n","n","n","n","n","n","n","n","adj","adj","n/v","n","n","adv","adj/adv","n","v","v","v","n/v","adj","n/v","v","n","v","v","vp","n","np","n","adj","pv","vp","vp","pp","advp","conjp","advp","pp","struct","prep","np","np","np","pp","np","np","np","vp","vp","vp","v","n","n","v","n","np","v","n","n","v","n","adj","n","n","n/v","n","n","v","adj/adv","n","n","np","struct","advp","partp","n","np","v","n","v","n/v","n/v","n","v","np","prep","prep/conj","prep","prep/conj","prep/conj","prep/conj","prep","prep","conj","prep","conj","reladv","reladv","pron","det/pron","pron","prep/conj","conj/prep/adv","det","det","det","det","pron","pron","pron","det","det","det","det","prep","prep","prep","prep","prep","prep"],"phrases":["struct","struct","pp","pp","pp","struct","pp","struct","struct","struct","vp","pv","vp","vp","vp","pp","pp","pp","pp","struct","vp","vp","pp","pp","pp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","pp","vp","vp","vp","vp","pp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","pp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","struct","struct","struct","struct","struct","struct","struct","struct","struct","struct","struct","pp","struct","struct","struct","struct","struct","struct","struct","struct","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","pp","vp","vp","vp","vp","struct","vp","vp","vp","vp","vp","vp","vp","pv","vp","vp","vp","pp","vp","vp","vp","vp","vp","vp","vp","vp","vp","vp","pp","pp","pp","pp","conjp","conjp","conjp","conjp","struct","conjp","pp","vp","vp","vp","vp","vp","vp","vp","vp","vp"]}
+          POS_POS_BANK_JSON_END
+          cat > pos.js <<'POS_POS_JS_END'
+          /* English Compass word class labels, keyed to the validated original vocabulary bank. */
+          const POS_NAMES={
+           n:['n.','Danh từ','noun'],v:['v.','Động từ','verb'],adj:['adj.','Tính từ','adjective'],adv:['adv.','Trạng từ','adverb'],
+           prep:['prep.','Giới từ','function'],conj:['conj.','Liên từ','function'],pron:['pron.','Đại từ','function'],det:['det.','Từ hạn định / lượng từ','function'],
+           np:['NP','Cụm danh từ','noun'],vp:['VP','Cụm động từ','verb'],pv:['phrasal v.','Cụm động từ (phrasal verb)','verb'],
+           adjp:['AdjP','Cụm tính từ','adjective'],advp:['AdvP','Cụm trạng từ','adverb'],pp:['PP','Cụm giới từ','function'],conjp:['conj. phr.','Cụm liên từ','function'],
+           reladv:['rel. adv.','Trạng từ quan hệ','adverb'],part:['V-ed/V3','Phân từ quá khứ','verb'],partp:['part. phr.','Cụm phân từ','verb'],struct:['structure','Mẫu câu / cấu trúc','function']
+          };
+          const POS_FILTERS=[['','Tất cả từ loại'],['noun','Danh từ & cụm danh từ'],['verb','Động từ & cụm động từ'],['adjective','Tính từ & cụm tính từ'],['adverb','Trạng từ & cụm trạng từ'],['prep','Giới từ & cụm giới từ'],['conj','Liên từ & cụm liên từ'],['pron','Đại từ'],['det','Từ hạn định / lượng từ'],['part','Phân từ V-ed/V3'],['struct','Mẫu câu / cấu trúc']];
+          let vPosFilter='';
+          function posCodes(i,long=false){return (long?POS_BANK.phrases[i]:POS_BANK.pos[i])?.split('/')||[]}
+          function posTag(i,long=false){
+           return '<span class="pos-tags" aria-label="Từ loại">'+posCodes(i,long).map(k=>{const p=POS_NAMES[k];return p?'<span class="pos-badge pos-'+p[2]+'"><b>'+p[0]+'</b><span>'+p[1]+'</span></span>':''}).join('')+'</span>'
+          }
+          function posMatch(i,k){
+           if(!k)return true;
+           const codes=posCodes(i);
+           if(['noun','verb','adjective','adverb'].includes(k))return codes.some(c=>POS_NAMES[c]?.[2]===k);
+           if(k==='part')return codes.some(c=>['part','partp'].includes(c));
+           if(k==='prep')return codes.some(c=>['prep','pp'].includes(c));
+           if(k==='conj')return codes.some(c=>['conj','conjp'].includes(c));
+           return codes.includes(k)
+          }
+          function posFilterMenu(){return '<select aria-label="Lọc theo từ loại" onchange="vPosFilter=this.value;vPage=0;render()">'+POS_FILTERS.map(([k,v])=>'<option value="'+k+'" '+(vPosFilter===k?'selected':'')+'>'+v+'</option>').join('')+'</select>'}
+          function posStudy(){
+           const ids=new Set(filteredVocab().map(x=>x.i));
+           if(!ids.size){toast('Không có từ phù hợp với bộ lọc.');return}
+           stopAudio();activeTask=null;vList=orderedVocab().filter(i=>ids.has(i));vIndex=0;vReveal=false;vAnswer=null;typedWord='';typedChecked=false;render();window.scrollTo(0,0)
+          }
+          function posClear(){vPosFilter='';vCategory='';vFilter='';vPage=0;render()}
+          POS_POS_JS_END
+          cat > pos.css <<'POS_POS_CSS_END'
+          .pos-tags{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center;vertical-align:middle;margin:3px 0}.pos-badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;line-height:1.25;padding:5px 8px;border-radius:7px;font-weight:500;white-space:normal;border:1px solid transparent}.pos-badge b{font-weight:800;font-size:11px}.pos-noun{background:#e9effb;color:#234989;border-color:#cfddf4}.pos-verb{background:#e3f3e9;color:#1c6543;border-color:#c6e3d2}.pos-adjective{background:#fff1cb;color:#8c5915;border-color:#eddaa5}.pos-adverb{background:#f1e9fc;color:#644197;border-color:#e3d4f1}.pos-function{background:#eef0f2;color:#4c5965;border-color:#dce2e5}.flash .pos-tags{justify-content:center;margin:8px 0}.studio-word .pos-tags{display:flex;margin:5px 0}.pos-help{font-size:12px;line-height:1.6;color:#60786b;margin:12px 0}.pos-count{font-size:12px;color:#60786b}.phrase-list-row .pos-tags{display:flex;margin-top:3px}
+          POS_POS_CSS_END
+          cat > patch_pos.py <<'POS_PATCH_POS_PY_END'
+          from pathlib import Path
+          import re, json, hashlib, sys
+          p=Path(sys.argv[1])/'site'/'index.html';s=p.read_text(encoding='utf-8')
+          d=json.JSONDecoder().raw_decode(s.split('const DATA=',1)[1])[0]
+          b=json.loads(Path('pos_bank.json').read_text(encoding='utf-8'))
+          def hash_items(a):return hashlib.sha256(json.dumps(a,ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
+          assert hash_items([x[0] for x in d['vocab']+d['contextVocab']])==b['hash'],'Vocabulary entries changed; refresh POS bank before publishing'
+          assert hash_items([x[1] for x in d['longPhrases']])==b['phraseHash'],'Long phrase entries changed'
+          assert len(b['pos'])==len(d['vocab'])+len(d['contextVocab'])
+          assert len(b['phrases'])==len(d['longPhrases'])
+          def replace(a,c):
+           global s
+           assert s.count(a)==1,(a[:180],s.count(a))
+           s=s.replace(a,c,1)
+          # Add to the word card reused in every quiz explanation and the dictation panel.
+          replace("+'</strong><span class=\"studio-source\">'+x.source+'</span></div><div class=\"studio-pron\">", "+'</strong><span class=\"studio-source\">'+x.source+'</span></div>'+posTag(x.idx)+'<div class=\"studio-pron\">")
+          # Flashcards, word meaning quiz, typing exercise.
+          replace("'<div class=\"word\">'+esc(v[0])+'</div><div class=\"muted\">'+esc(v[1])+'</div>'", "'<div class=\"word\">'+esc(v[0])+'</div>'+posTag(idx)+'<div class=\"muted\">'+esc(v[1])+'</div>'")
+          replace("'<div style=\"width:100%;max-width:560px\"><div class=\"word\" style=\"font-size:36px\">'+esc(v[0])+'</div><div class=\"muted\">'", "'<div style=\"width:100%;max-width:560px\"><div class=\"word\" style=\"font-size:36px\">'+esc(v[0])+'</div>'+posTag(idx)+'<div class=\"muted\">'")
+          replace("'<div style=\"max-width:560px;width:100%\"><div class=\"meaning\">'+esc(v[2])+'</div><p class=\"muted\">", "'<div style=\"max-width:560px;width:100%\"><div class=\"meaning\">'+esc(v[2])+'</div>'+posTag(idx)+'<p class=\"muted\">")
+          # Table filters and word class column.
+          replace(".filter(z=>(!vCategory||z.v[4]===vCategory)&&(!vOnlySaved", ".filter(z=>posMatch(z.i,vPosFilter)&&(!vCategory||z.v[4]===vCategory)&&(!vOnlySaved")
+          replace("vFilter='';vCategory='';vOnlySaved=false", "vFilter='';vCategory='';vPosFilter='';vOnlySaved=false")
+          replace("<h2>Danh sách từ vựng</h2><div class=\"row wrap\"><select aria-label=\"Chủ đề từ vựng\"", "<h2>Danh sách từ vựng</h2><div class=\"row wrap\">'+posFilterMenu()+'<select aria-label=\"Chủ đề từ vựng\"")
+          replace('<button class="btn out sm" onclick="vFilter=\\\'\\\';vPage=0;render()">Xóa lọc</button></div></div><div class="tablewrap"><table><thead><tr><th>Từ</th><th>Nghĩa</th>',
+                  '<button class="btn out sm" onclick="posClear()">Xóa lọc</button><button class="btn sm" onclick="posStudy()">Học nhóm đang lọc</button></div></div><p class="pos-help">Nhãn theo nghĩa và ngữ cảnh trong ngân hàng. Một từ có thể có nhiều từ loại. Phân biệt tính từ với phân từ V-ed/V3.</p><p class="pos-count">'+ "'+filteredVocab().length+'" +' mục phù hợp</p><div class="tablewrap"><table><thead><tr><th>Từ</th><th>Từ loại</th><th>Nghĩa</th>')
+          replace("+'</small></td><td>'+esc(v[2])+'</td><td>'+(st.vocab[i]?.known", "+'</small></td><td>'+posTag(i)+'</td><td>'+esc(v[2])+'</td><td>'+(st.vocab[i]?.known")
+          # Label longer collocations and complete conversation patterns separately.
+          replace("'<h2 class=\"phrase-en\" lang=\"en\">'+esc(v[1])+'</h2><button", "'<h2 class=\"phrase-en\" lang=\"en\">'+esc(v[1])+'</h2>'+posTag(i,true)+'<button")
+          replace("<b lang=\"en\">'+esc(x[1])+'</b><small>'+esc(x[0])+'</small>", "<b lang=\"en\">'+esc(x[1])+'</b>'+posTag(j,true)+'<small>'+esc(x[0])+'</small>")
+          # Insert before application's first script so global function bindings exist by the time
+          # nav executes; function bodies rely on the existing application only when invoked.
+          code='const POS_BANK='+json.dumps({'pos':b['pos'],'phrases':b['phrases']},separators=(',',':'))+';\n'+Path('pos.js').read_text(encoding='utf-8')
+          css=Path('pos.css').read_text(encoding='utf-8')
+          assert '</script>' not in code.lower()
+          s=s.replace('</head>','<style id="pos-v8-style">\n'+css+'\n</style>\n<script id="pos-v8">\n'+code+'\n</script>\n</head>',1)
+          p.write_text(s,encoding='utf-8')
+          print('Validated word class labels:',len(b['pos']),'; long phrases:',len(b['phrases']))
+          POS_PATCH_POS_PY_END
+          python patch_pos.py plan
 
       - uses: actions/upload-artifact@v4
         with:
@@ -318,9 +768,121 @@ jobs:
           compression-level: 0
           if-no-files-found: error
 
+  dictation_audio:
+    name: Tao MP3 nghe chep nhom ${{ matrix.shard }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    env:
+      SHARD: ${{ matrix.shard }}
+      ONNX_PROVIDER: CPUExecutionProvider
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: toeic-plan
+          path: plan
+      - name: Tai lai MP3 da tao neu co
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: audio-dict-v7
+          key: toeic-dict-kokoro-061-v7-48k-${{ matrix.shard }}-${{ hashFiles('plan/dictation-manifest.json') }}
+      - uses: actions/setup-python@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.12'
+      - name: Cai bo tao giong neural
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+          python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+          curl --fail --location --retry 4 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
+          curl --fail --location --retry 4 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+      - name: Tao file MP3 giong My Anh
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          cat > generate.py <<'TOEIC_GENERATE_PY_END'
+          import os, sys, json, math, subprocess, functools
+          from pathlib import Path
+          import numpy as np
+          from kokoro_onnx import Kokoro
+          shard=int(sys.argv[1]);total=int(sys.argv[2])
+          clips=json.loads(Path('plan/dictation-manifest.json').read_text(encoding='utf-8'))[shard::total]
+          out=Path('audio-dict-v7');out.mkdir(exist_ok=True)
+          kokoro=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
+          rate=24000
+          @functools.lru_cache(maxsize=128)
+          def speak(text,voice,phonemes):
+              lang='en-gb' if voice.startswith('b') else 'en-us'
+              kw=dict(voice=voice,speed=1.0,lang=lang)
+              if phonemes:
+                  kw['is_phonemes']=True
+                  text=phonemes
+              pcm,sr=kokoro.create(text,**kw)
+              pcm=np.asarray(pcm,dtype=np.float32).reshape(-1)
+              if sr!=rate or len(pcm)<100 or not np.isfinite(pcm).all() or np.max(np.abs(pcm))<.001:
+                  raise RuntimeError(f'Invalid generated PCM: {text!r}')
+              # Keep consonants, but remove excessive padding at the start/end of standalone utterances.
+              nz=np.flatnonzero(np.abs(pcm)>0.006)
+              if len(nz):
+                  pcm=pcm[max(0,nz[0]-int(.045*sr)):min(len(pcm),nz[-1]+int(.085*sr)+1)]
+              peak=float(np.max(np.abs(pcm)))
+              rms=float(np.sqrt(np.mean(pcm**2)))
+              gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
+              return pcm*gain
+          for i,c in enumerate(clips):
+              target=out/(c['id']+'.mp3');peakpath=out/(c['id']+'.json')
+              if target.exists() and peakpath.exists() and target.stat().st_size>500:continue
+              pieces=[np.zeros(int(.12*rate),np.float32)]
+              for j,s in enumerate(c['segments']):
+                  pieces.append(speak(s['text'],s['voice'],s.get('phonemes','')))
+                  pause=200 if j==len(c['segments'])-1 else s['pause']
+                  pieces.append(np.zeros(int(rate*pause/1000),np.float32))
+              pcm=np.concatenate(pieces)
+              if len(pcm)<int(.20*rate):raise RuntimeError('Clip too short')
+              temporary=out/(c['id']+'.tmp.mp3')
+              subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','f32le','-ar',str(rate),'-ac','1','-i','-','-c:a','libmp3lame','-b:a','48k','-write_xing','1',str(temporary)],input=pcm.astype('<f4').tobytes(),check=True)
+              split=np.array_split(pcm,64);peaks=[float(np.sqrt(np.mean(x*x))) for x in split];mx=max(.001,max(peaks))
+              peakpath.write_text(json.dumps([max(7,round(93*(x/mx)**.65)) for x in peaks],separators=(',',':')))
+              temporary.replace(target)
+              print(f"Shard {shard}: {i+1}/{len(clips)} · {c['id']} · {len(pcm)/rate:.1f}s",flush=True)
+          TOEIC_GENERATE_PY_END
+          python generate.py "$SHARD" 16
+
+      - name: Kiem tra MP3
+        run: |
+          python - <<'PY_VERIFY'
+          import json, subprocess, os
+          from pathlib import Path
+          shard=int(os.environ['SHARD'])
+          clips=json.loads(Path('plan/dictation-manifest.json').read_text())[shard::16]
+          for clip in clips:
+              key=clip['id'];mp3=Path('audio-dict-v7',key+'.mp3');peak=Path('audio-dict-v7',key+'.json')
+              assert mp3.stat().st_size>500 and len(json.loads(peak.read_text()))==64,key
+              dur=subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(mp3)],text=True).strip()
+              assert float(dur)>.25,key
+          print('Verified',len(clips),'MP3 files')
+          PY_VERIFY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toeic-dict-${{ matrix.shard }}
+          path: audio-dict-v7/
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
   build:
     name: Kiem tra toan bo thu vien MP3
-    needs: [prepare, audio]
+    needs: [prepare, audio, dictation_audio]
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -335,6 +897,11 @@ jobs:
           pattern: toeic-mp3-*
           path: plan/site/audio-v6
           merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: toeic-dict-*
+          path: plan/site/audio-dict-v7
+          merge-multiple: true
       - name: Kiem tra du tat ca file
         run: |
           python - <<'PY_VERIFY_SITE'
@@ -347,6 +914,15 @@ jobs:
           for c in clips:
               p=audio/(c['id']+'.mp3');assert p.stat().st_size>1000,p
           assert (site/'index.html').is_file()
+          dict_clips=json.loads(Path('plan/dictation-manifest.json').read_text())
+          dict_audio=site/'audio-dict-v7'
+          dict_ids={c['id'] for c in dict_clips}
+          assert {p.stem for p in dict_audio.glob('*.mp3')}==dict_ids,'Missing or extra dictation MP3'
+          assert {p.stem for p in dict_audio.glob('*.json')}==dict_ids,'Missing or extra dictation peaks'
+          assert all((dict_audio/(key+'.mp3')).stat().st_size>500 for key in dict_ids)
+          html=(site/'index.html').read_text(encoding='utf-8')
+          assert 'dictation-studio-v7' in html and "'reading','Reading'" in html
+          print('Validated',len(dict_ids),'separate dictation sentence MP3s')
           size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
           assert size<900_000_000,'Site too large'
           print(f'All {len(clips)} neural MP3 files validated. Site size: {size/1e6:.1f} MB')
