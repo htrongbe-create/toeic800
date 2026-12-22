@@ -1,0 +1,374 @@
+name: TOEIC 800 - Tao MP3 V6 va cap nhat web
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: toeic-mp3-pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    name: Chuan bi du lieu va giao dien
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tach noi dung nghe va sua A B C D
+        run: |
+          cat > patch.js <<'TOEIC_PATCH_JS_END'
+          // English Compass • Audio MP3 v6. No speech model or audio CDN is required in the browser.
+          (function(){
+          'use strict';
+          function mp3URL(q){const loc=listeningLocV4(q);return loc?'./audio-v6/'+String(loc[1])+'.mp3':null}
+          function peakURL(q){const loc=listeningLocV4(q);return loc?'./audio-v6/'+String(loc[1])+'.json':null}
+          function failPlayer(x){
+           if(studioAudioState!==x)return;
+           x.loading=false;x.ready=false;x.intent=false;
+           studioSetStatus(x,'Không mở được MP3. Bấm ▶ để thử lại hoặc tải lại trang.');
+          }
+          function openMP3(x){
+           const src=mp3URL(x.q);
+           if(!src){failPlayer(x);return}
+           const a=new Audio();x.media=a;x.loading=true;x.ready=false;
+           a.preload='metadata';a.playbackRate=Number(st.rate)||.9;a.volume=1;
+           a.onloadedmetadata=()=>{if(studioAudioState!==x||x.media!==a)return;
+            x.ready=Number.isFinite(a.duration)&&a.duration>0;x.loading=false;
+            studioSetStatus(x,'MP3 Neural · sẵn sàng phát');
+            if(x.intent){x.intent=false;studioPlay(x)}
+           };
+           a.ontimeupdate=()=>{if(studioAudioState===x&&x.media===a)studioSync()};
+           a.onplay=()=>studioSetStatus(x,'Đang phát MP3 · '+a.playbackRate+'×');
+           a.onpause=()=>{if(studioAudioState===x&&x.media===a&&!a.ended)studioSetStatus(x,'Tạm dừng · có thể tua hoặc tiếp tục')};
+           a.onended=()=>studioSetStatus(x,'Đã nghe xong · có thể tua hoặc nghe lại');
+           a.onerror=()=>{if(x.media===a)failPlayer(x)};
+           a.src=src;
+           try{a.load()}catch(e){failPlayer(x)}
+           try{fetch(peakURL(x.q),{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(p=>{
+            if(studioAudioState===x&&Array.isArray(p)&&p.length===64){x.peaks=p;studioSync()}
+           }).catch(()=>{})}catch(e){}
+           studioSync();
+          }
+          studioPrepare=function(q,s){
+           const key=groupKey(s,q);if(studioAudioState?.key===key)return studioAudioState;
+           studioDispose();
+           const x={key,id:q.id,q,media:null,source:'mp3-v6',ready:false,loading:true,fallback:false,peaks:null,intent:false,status:'Đang tải MP3…'};
+           studioAudioState=x;openMP3(x);return x;
+          };
+          const originalToggle=studioToggle;
+          studioToggle=function(){
+           const x=studioCurrent();if(!x)return;
+           if(!x.ready&&!x.loading){x.intent=true;openMP3(x);return}
+           originalToggle()
+          };
+          preloadListeningV4=function(){};
+          // Full tests, dictation, replay after checking answers use the same pre-generated files.
+          // A/B/C/D are standalone letter clips; "Option" is not spoken.
+          function playMP3(job){
+           const src=mp3URL(job.q);
+           if(!src){finishAudio(job,false,'Không tìm thấy MP3.');return}
+           const a=new Audio();activeAudio=a;job.mode='packed';
+           a.preload='auto';a.playbackRate=job.rate;a.volume=1;
+           job.status='Đang tải file MP3 Neural…';audioStatus(job,job.status);syncAudioControls();
+           a.onplay=()=>{if(audioJob===job){job.status='Đang phát MP3 Neural · '+job.rate+'×';audioStatus(job,job.status);syncAudioControls()}};
+           a.onended=()=>{if(audioJob===job)finishAudio(job,true)};
+           a.onerror=()=>{if(audioJob===job)finishAudio(job,false,'Không tải được MP3. Kiểm tra mạng rồi bấm phát lại.')};
+           a.src=src;
+           try{Promise.resolve(a.play()).catch(()=>{if(audioJob===job)finishAudio(job,false,'Bấm phát lại để nghe MP3.')})}catch(e){if(audioJob===job)finishAudio(job,false,'Không phát được MP3.')}
+          }
+          playPreparedListeningV4=function(job){playMP3(job)};
+          const originalSpeech=playSpeechOrFile;
+          playSpeechOrFile=function(src,text,onEnd=()=>{},options={}){
+           const q=options.q;
+           if(!q||q.part<1||q.part>4)return originalSpeech(src,text,onEnd,options);
+           stopAudio(true);
+           const job={token:++activeSpeechToken,src:null,text,onEnd,q,group:options.group||null,rate:audioRateFor(q),status:'Đang tải file MP3…',mode:'loading'};
+           audioJob=job;audioStatus(job,job.status);syncAudioControls();playMP3(job);return true;
+          };
+          const originalQuizAudio=quizAudio;
+          quizAudio=function(q,s){return originalQuizAudio(q,s).replace('Có bản thu tổng hợp English đi kèm, không cần cài giọng.','MP3 neural tạo sẵn · không cần cài giọng.').replace('Dùng giọng English của thiết bị.','MP3 neural tạo sẵn.')};
+          sampleVoice=function(){const q=QMAP['p3-01']||QS.find(q=>q.part===3);if(q)playSpeechOrFile(null,q.audio,()=>{},{q,group:'v6-demo'})};
+          const prevRender=render;
+          render=function(...args){
+           const ret=prevRender.apply(this,args);
+           const footer=document.querySelector('.sidefoot');if(footer)footer.innerHTML=footer.innerHTML.replace(/Audio v4/g,'MP3 Neural v6');
+           if(page==='settings'){
+            const panel=$('#audioSettings');
+            if(panel){
+             const intro=panel.querySelector('h3 + p');if(intro)intro.textContent='Part 1–4 phát MP3 Neural tạo sẵn (Mỹ/Anh, giọng AI); không sử dụng mô hình trên máy. Các lựa chọn giọng thiết bị bên dưới chỉ áp dụng từ vựng và giao tiếp.';
+             const note=$('#voiceSampleStatus');if(note&&!audioJob)note.textContent='Bấm Nghe thử giọng để nghe MP3 của Part 3.';
+            }
+           }
+           return ret;
+          };
+          document.title='English Compass · MP3 Neural v6 · TOEIC 800+';
+          render();
+          })();
+          TOEIC_PATCH_JS_END
+          cat > prepare.py <<'TOEIC_PREPARE_PY_END'
+          from pathlib import Path
+          import hashlib, json, re, sys
+          source=Path(sys.argv[1] if len(sys.argv)>1 else 'index.html')
+          out=Path(sys.argv[2] if len(sys.argv)>2 else 'plan')
+          out.mkdir(parents=True,exist_ok=True)
+          html=source.read_text(encoding='utf-8')
+          if 'const DATA=' not in html or 'function studioPrepare(' not in html or 'const PACKED_LISTENING_V4=' not in html:
+              raise SystemExit('index.html must be Study Studio v4 or Neural v5')
+          def obj(marker):
+              return json.JSONDecoder().raw_decode(html.split(marker,1)[1])[0]
+          data=obj('const DATA='); locs=obj('const PACKED_LISTENING_V4=')
+          questions=[q for q in data['questions'] if 1<=q['part']<=4]
+          assert questions
+          ipa={'A':'eɪ','B':'biː','C':'siː','D':'diː'}
+          roles=re.compile(r'(?:^|\s)(Woman\s*2|Man\s*2|Woman|Man|Speaker\s*[123]|[AB]):\s*',re.I)
+          def clean(s):
+              return re.sub(r'\s+',' ',s.replace('’',"'").replace('‘',"'").replace('“','"').replace('”','"')).strip()
+          def chunks(s, maxlen=190):
+              s=clean(s)
+              while len(s)>maxlen:
+                  head=s[:maxlen+1]
+                  cuts=[m.end() for m in re.finditer(r'[.!?;](?=\s)',head) if m.end()>45]
+                  cut=cuts[-1] if cuts else head.rfind(' ')
+                  if cut<20: cut=maxlen
+                  yield s[:cut].strip()
+                  s=s[cut:].strip()
+              if s: yield s
+          def segments(q):
+              h=int(hashlib.sha256(q['audio'].encode()).hexdigest()[:8],16)
+              uk=h%3==0
+              female='bf_emma' if uk else 'af_heart'
+              male='bm_fable' if uk else 'am_michael'
+              narrator=female if h%2 else male
+              result=[]
+              def add(s,voice,pause=350,label=None):
+                  if label:
+                      result.append(dict(text=label,phonemes=ipa[label],voice=voice,pause=160))
+                  parts=list(chunks(s))
+                  for i,t in enumerate(parts):
+                      result.append(dict(text=t,voice=voice,pause=pause if i==len(parts)-1 else 120))
+              p=q['part'];raw=q['audio']
+              if p==1:
+                  for i,a in enumerate(q['a']): add(a,narrator,580,chr(65+i))
+              elif p==2:
+                  match=re.search(r'(?:^|\s)A\.\s+',raw)
+                  if not match:raise ValueError(f"Part 2 missing A label: {q['id']}")
+                  add(raw[:match.start()],male,680)
+                  for i,a in enumerate(q['a']):add(a,female,570,chr(65+i))
+              elif p==3:
+                  ms=list(roles.finditer(raw))
+                  if not ms: add(raw,narrator,350)
+                  else:
+                      if ms[0].start()>0:add(raw[:ms[0].start()],narrator)
+                      for i,m in enumerate(ms):
+                          role=m.group(1).lower().replace(' ','')
+                          voice=female if role in ('woman','b','speaker2') else ('af_bella' if role.endswith(('2','3')) else male)
+                          add(raw[m.end():ms[i+1].start() if i+1<len(ms) else len(raw)],voice,350)
+              else: add(raw,narrator,300)
+              assert result and all(s['text'] for s in result)
+              assert not any(s['text'].startswith('Option ') for s in result)
+              return result
+          by_id={}
+          for q in questions:
+              if q['id'] not in locs:raise ValueError(f"No audio mapping for {q['id']}")
+              key=str(locs[q['id']][1]); new=segments(q)
+              if key in by_id:
+                  if by_id[key]['segments']!=new:raise ValueError(f"Conflicting audio content for {key}")
+              else:by_id[key]={'id':key,'part':q['part'],'segments':new}
+          clips=sorted(by_id.values(),key=lambda x:int(x['id']))
+          for c in clips:
+              labels=[s['text'] for s in c['segments'] if 'phonemes' in s]
+              if c['part'] in (1,2):assert labels==list('ABCD' if c['part']==1 else 'ABC'),(c['id'],labels)
+              else:assert not labels
+          (out/'manifest.json').write_text(json.dumps(clips,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+          # Remove the failed in-browser neural engine. Keep every question and the original app data.
+          html,n=re.subn(r'<script\s+id="neural-audio-v5">[\s\S]*?</script>\s*','',html,count=1)
+          html,n2=re.subn(r'<script\s+id="mp3-audio-v6">[\s\S]*?</script>\s*','',html,count=1)
+          html=html.replace("'Option '+mark(i)+'.'","mark(i)+'.'").replace("'Option '+m[1]+'.'","m[1]+'.'")
+          patch=Path('patch.js').read_text(encoding='utf-8')
+          assert '</script>' not in patch.lower()
+          html,n3=re.subn(r'</body>\s*</html>\s*$',lambda _:'<script id="mp3-audio-v6">\n'+patch+'\n</script>\n</body></html>\n',html,count=1,flags=re.I)
+          assert n3==1
+          site=out/'site';site.mkdir(exist_ok=True);(site/'index.html').write_text(html,encoding='utf-8');(site/'.nojekyll').touch()
+          print(f"Prepared {len(questions)} listening questions, {len(clips)} unique clips; {len(data['questions'])} total questions.")
+          TOEIC_PREPARE_PY_END
+          python prepare.py index.html plan
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toeic-plan
+          path: plan/
+          include-hidden-files: true
+          retention-days: 1
+
+  audio:
+    name: Tao MP3 nhom ${{ matrix.shard }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    env:
+      SHARD: ${{ matrix.shard }}
+      ONNX_PROVIDER: CPUExecutionProvider
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: toeic-plan
+          path: plan
+      - name: Tai lai MP3 da tao neu co
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: audio-v6
+          key: toeic-kokoro-061-v6-64k-${{ matrix.shard }}-${{ hashFiles('plan/manifest.json') }}
+      - uses: actions/setup-python@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.12'
+      - name: Cai bo tao giong neural
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+          python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+          curl --fail --location --retry 4 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
+          curl --fail --location --retry 4 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+      - name: Tao file MP3 giong My Anh
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          cat > generate.py <<'TOEIC_GENERATE_PY_END'
+          import os, sys, json, math, subprocess, functools
+          from pathlib import Path
+          import numpy as np
+          from kokoro_onnx import Kokoro
+          shard=int(sys.argv[1]);total=int(sys.argv[2])
+          clips=json.loads(Path('plan/manifest.json').read_text(encoding='utf-8'))[shard::total]
+          out=Path('audio-v6');out.mkdir(exist_ok=True)
+          kokoro=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
+          rate=24000
+          @functools.lru_cache(maxsize=128)
+          def speak(text,voice,phonemes):
+              lang='en-gb' if voice.startswith('b') else 'en-us'
+              kw=dict(voice=voice,speed=1.0,lang=lang)
+              if phonemes:
+                  kw['is_phonemes']=True
+                  text=phonemes
+              pcm,sr=kokoro.create(text,**kw)
+              pcm=np.asarray(pcm,dtype=np.float32).reshape(-1)
+              if sr!=rate or len(pcm)<100 or not np.isfinite(pcm).all() or np.max(np.abs(pcm))<.001:
+                  raise RuntimeError(f'Invalid generated PCM: {text!r}')
+              # Keep consonants, but remove excessive padding at the start/end of standalone utterances.
+              nz=np.flatnonzero(np.abs(pcm)>0.006)
+              if len(nz):
+                  pcm=pcm[max(0,nz[0]-int(.045*sr)):min(len(pcm),nz[-1]+int(.085*sr)+1)]
+              peak=float(np.max(np.abs(pcm)))
+              rms=float(np.sqrt(np.mean(pcm**2)))
+              gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
+              return pcm*gain
+          for i,c in enumerate(clips):
+              target=out/(c['id']+'.mp3');peakpath=out/(c['id']+'.json')
+              if target.exists() and peakpath.exists() and target.stat().st_size>1000:continue
+              pieces=[np.zeros(int(.12*rate),np.float32)]
+              for j,s in enumerate(c['segments']):
+                  pieces.append(speak(s['text'],s['voice'],s.get('phonemes','')))
+                  pause=200 if j==len(c['segments'])-1 else s['pause']
+                  pieces.append(np.zeros(int(rate*pause/1000),np.float32))
+              pcm=np.concatenate(pieces)
+              if len(pcm)<rate:raise RuntimeError('Clip too short')
+              temporary=out/(c['id']+'.tmp.mp3')
+              subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','f32le','-ar',str(rate),'-ac','1','-i','-','-c:a','libmp3lame','-b:a','64k','-write_xing','1',str(temporary)],input=pcm.astype('<f4').tobytes(),check=True)
+              split=np.array_split(pcm,64);peaks=[float(np.sqrt(np.mean(x*x))) for x in split];mx=max(.001,max(peaks))
+              peakpath.write_text(json.dumps([max(7,round(93*(x/mx)**.65)) for x in peaks],separators=(',',':')))
+              temporary.replace(target)
+              print(f"Shard {shard}: {i+1}/{len(clips)} · {c['id']} · {len(pcm)/rate:.1f}s",flush=True)
+          TOEIC_GENERATE_PY_END
+          python generate.py "$SHARD" 12
+
+      - name: Kiem tra MP3
+        run: |
+          python - <<'PY_VERIFY'
+          import json, subprocess, os
+          from pathlib import Path
+          shard=int(os.environ['SHARD'])
+          clips=json.loads(Path('plan/manifest.json').read_text())[shard::12]
+          for clip in clips:
+              key=clip['id'];mp3=Path('audio-v6',key+'.mp3');peak=Path('audio-v6',key+'.json')
+              assert mp3.stat().st_size>1000 and len(json.loads(peak.read_text()))==64,key
+              dur=subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(mp3)],text=True).strip()
+              assert float(dur)>1,key
+          print('Verified',len(clips),'MP3 files')
+          PY_VERIFY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toeic-mp3-${{ matrix.shard }}
+          path: audio-v6/
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
+  build:
+    name: Kiem tra toan bo thu vien MP3
+    needs: [prepare, audio]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: toeic-plan
+          path: plan
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: toeic-mp3-*
+          path: plan/site/audio-v6
+          merge-multiple: true
+      - name: Kiem tra du tat ca file
+        run: |
+          python - <<'PY_VERIFY_SITE'
+          import json
+          from pathlib import Path
+          clips=json.loads(Path('plan/manifest.json').read_text())
+          site=Path('plan/site');audio=site/'audio-v6'
+          assert {p.stem for p in audio.glob('*.mp3')}=={c['id'] for c in clips},'Missing or extra MP3'
+          assert {p.stem for p in audio.glob('*.json')}=={c['id'] for c in clips},'Missing or extra waveform'
+          for c in clips:
+              p=audio/(c['id']+'.mp3');assert p.stat().st_size>1000,p
+          assert (site/'index.html').is_file()
+          size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
+          assert size<900_000_000,'Site too large'
+          print(f'All {len(clips)} neural MP3 files validated. Site size: {size/1e6:.1f} MB')
+          PY_VERIFY_SITE
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: plan/site
+          retention-days: 1
+
+  deploy:
+    name: Cap nhat website
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
