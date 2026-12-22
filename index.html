@@ -1196,4 +1196,199 @@ render();
 })();
 
 </script>
+<script id="neural-audio-v5">
+// Audio v5 patch for English Compass Study Studio.
+// The bank, localStorage keys, layout and review workflow are preserved.
+(function(){
+'use strict';
+const version='kokoro-v5-1';
+const pending=new Map(), memory=new Map(), inFlight=new Map();
+let worker=null, serial=0, dbPromise=null, activeJobURL=null;
+const savedMode=()=>st.neuralAudioMode==='device'?'device':'neural';
+const hash=t=>{let h=2166136261;for(const c of t){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
+function segments(q){
+ const british=hash(q.audio)%3===0, female=british?'bf_emma':'af_heart', male=british?'bm_fable':'am_michael';
+ const narrator=hash(q.audio)%2?female:male;
+ return buildSpeechSegments(q.audio,q).map(s=>({
+  text:s.text,voice:s.role==='female'?female:s.role==='male'?male:s.role==='another'?(british?'af_bella':'bf_emma'):narrator,
+  pause:Math.min(900,Math.max(140,s.pause||300))
+ }));
+}
+function db(){
+ if(!window.indexedDB)return Promise.resolve(null);
+ if(!dbPromise)dbPromise=new Promise(resolve=>{
+  const r=indexedDB.open('english-compass-neural-v5',1);
+  r.onupgradeneeded=()=>r.result.createObjectStore('clips',{keyPath:'key'});
+  r.onsuccess=()=>resolve(r.result);r.onerror=r.onblocked=()=>resolve(null);
+ });
+ return dbPromise;
+}
+async function cached(key){
+ try{const d=await db();if(!d)return null;return await new Promise(resolve=>{
+  const tx=d.transaction('clips','readonly'),r=tx.objectStore('clips').get(key);r.onsuccess=()=>resolve(r.result||null);r.onerror=()=>resolve(null)
+ })}catch(e){return null}
+}
+async function persist(record){
+ try{const d=await db();if(!d)return;const tx=d.transaction('clips','readwrite'),s=tx.objectStore('clips');s.put(record);
+ const r=s.getAll();r.onsuccess=()=>{const a=r.result.sort((x,y)=>y.at-x.at);let size=0;for(const row of a){size+=row.blob.size;if(size>120*1024*1024)s.delete(row.key)}};
+ }catch(e){}
+}
+function remember(key,record){memory.delete(key);memory.set(key,record);while(memory.size>6)memory.delete(memory.keys().next().value)}
+function resetWorker(error){
+ try{worker?.terminate()}catch(e){}worker=null;
+ for(const [id,r] of pending){clearTimeout(r.timer);r.reject(error)}pending.clear();
+}
+function getWorker(){
+ if(worker)return worker;
+ worker=new Worker(new URL('./compass-neural-worker-v5.js',location.href),{type:'module'});
+ worker.onmessage=({data:m})=>{
+  const r=pending.get(m.id);if(!r)return;
+  if(m.status){r.status(m.status);return}
+  pending.delete(m.id);clearTimeout(r.timer);
+  if(m.error){console.warn('Voice synthesis:',m.error);r.reject(Error(m.error))}
+  else if(m.buffer&&m.peaks)r.resolve({blob:new Blob([m.buffer],{type:'audio/wav'}),peaks:m.peaks})
+  else r.reject(Error('Invalid voice response'))
+ };
+ worker.onerror=e=>resetWorker(Error(e.message||'Neural worker lỗi'));
+ return worker;
+}
+function synth(q,status){
+ const list=segments(q),key=version+'|'+JSON.stringify(list);
+ if(!list.length)return Promise.reject(Error('Không có nội dung đoạn nghe'));
+ if(memory.has(key))return Promise.resolve(memory.get(key));
+ if(inFlight.has(key)){const old=inFlight.get(key);old.listeners.add(status);return old.promise}
+ const listeners=new Set([status]),emit=m=>{for(const f of listeners){try{f(m)}catch(e){}}};
+ const promise=(async()=>{
+  const hit=await cached(key);
+  if(hit?.blob?.size){remember(key,hit);emit('Đã lấy giọng neural đã lưu');return hit}
+  emit('Chuẩn bị giọng neural… Lần đầu cần tải mô hình.');
+  const result=await new Promise((resolve,reject)=>{
+   try{
+    const w=getWorker(),id=++serial;
+    const timer=setTimeout(()=>resetWorker(Error('Quá thời gian tạo giọng')),300000);
+    pending.set(id,{resolve,reject,status:emit,timer});w.postMessage({id,segments:list})
+   }catch(e){reject(e)}
+  });
+  const rec={key,...result,at:Date.now()};remember(key,rec);persist(rec);return rec;
+ })();
+ inFlight.set(key,{promise,listeners});promise.then(()=>inFlight.delete(key),()=>inFlight.delete(key));return promise;
+}
+function warmNext(q){
+ if(savedMode()!=='neural'||page!=='quiz'||!st.session)return;
+ const s=st.session;
+ for(let i=s.index+1;i<s.ids.length;i++){
+  const next=QMAP[s.ids[i]];
+  if(!next||next.part>4)return;
+  if(next.audio===q.audio)continue;
+  // Prepare only the next distinct clip while the current one is playing.
+  synth(next,()=>{}).catch(()=>{});return
+ }
+}
+function label(){return savedMode()==='neural'?'Giọng neural Mỹ / Anh':'Giọng English của thiết bị (dự phòng)'}
+window.compassVoiceMode=function(mode){
+ if(savedMode()===mode)return;
+ stopAudio(true);studioDispose();st.neuralAudioMode=mode==='device'?'device':'neural';save();render();
+ toast(mode==='device'?'Đã chọn giọng thiết bị. Tua theo giây không khả dụng.':'Đã chọn giọng neural.');
+};
+function switcher(){
+ return '<div class="row wrap" style="gap:7px;margin-top:9px"><button type="button" class="studio-tool" onclick="compassVoiceMode(\''+(savedMode()==='neural'?'device':'neural')+'\')">'+(savedMode()==='neural'?'Dùng giọng thiết bị':'Đổi sang giọng neural')+'</button><small class="muted">'+(savedMode()==='neural'?'Lần đầu tải mô hình; câu tiếp theo được chuẩn bị trước.':'Tua chính xác chỉ có trong chế độ neural.')+'</small></div>';
+}
+const oldDispose=studioDispose, oldToggle=studioToggle, oldReplay=studioReplay, oldPlayer=studioPlayer, oldQuizAudio=quizAudio, oldSpeech=playSpeechOrFile, oldSync=studioSync, oldStop=stopAudio, oldFinish=finishAudio;
+studioDispose=function(){const url=studioAudioState?.url;oldDispose();if(url)URL.revokeObjectURL(url)};
+studioPrepare=function(q,s){
+ const key=groupKey(s,q);
+ if(studioAudioState?.key===key)return studioAudioState;
+ studioDispose();
+ const device=savedMode()==='device';
+ return studioAudioState={key,id:q.id,q,media:null,ready:false,loading:false,fallback:device,source:device?'device':'neural',status:device?'Giọng English thiết bị · không tua theo giây':'Giọng neural Mỹ / Anh · bấm ▶ để tạo âm thanh',peaks:null,intent:false,lastError:''}
+};
+function attach(x,r){
+ if(studioAudioState!==x)return;
+ const a=new Audio(),url=URL.createObjectURL(r.blob);x.url=url;x.media=a;x.peaks=r.peaks;x.loading=true;x.source='neural';
+ a.preload='auto';a.playbackRate=Number(st.rate)||.9;a.volume=1;
+ a.onloadedmetadata=()=>{if(studioAudioState!==x)return;x.ready=Number.isFinite(a.duration)&&a.duration>0;x.loading=false;studioSetStatus(x,'Giọng neural · sẵn sàng phát');if(x.intent){x.intent=false;studioPlay(x)}};
+ a.ontimeupdate=()=>studioAudioState===x&&studioSync();
+ a.onplay=()=>{studioSetStatus(x,'Đang phát giọng neural · '+a.playbackRate+'×');warmNext(x.q)};
+ a.onpause=()=>{if(studioAudioState===x&&!a.ended)studioSetStatus(x,'Đã tạm dừng · có thể tiếp tục')};
+ a.onended=()=>studioSetStatus(x,'Đã nghe xong · có thể tua hoặc nghe lại');
+ a.onerror=()=>{if(studioAudioState!==x)return;x.loading=false;x.ready=false;x.intent=false;URL.revokeObjectURL(url);x.url=null;x.media=null;studioSetStatus(x,'Không phát được âm thanh. Bấm phát để thử lại hoặc chọn giọng thiết bị.')};
+ a.src=url;a.load();studioSync();
+}
+function start(x){
+ x.loading=true;x.intent=true;studioSetStatus(x,'Đang chuẩn bị giọng neural…');
+ synth(x.q,m=>studioSetStatus(x,m)).then(r=>{if(studioAudioState===x)attach(x,r)},e=>{
+  console.warn(e);if(studioAudioState!==x)return;x.loading=false;x.intent=false;studioSetStatus(x,'Chưa tải được giọng neural. Bấm ▶ thử lại hoặc chọn giọng thiết bị ở dưới.')
+ });
+}
+studioToggle=function(){
+ const x=studioCurrent();if(!x)return;
+ if(x.fallback||x.ready)return oldToggle();
+ if(x.loading){x.intent=!x.intent;studioSetStatus(x,x.intent?'Đang tạo âm thanh · sẽ phát khi sẵn sàng':'Đang tạo âm thanh · sẽ chờ anh bấm phát');return}
+ start(x)
+};
+studioReplay=function(){const x=studioCurrent();if(!x)return;if(!x.ready&&!x.fallback){if(!x.loading)start(x);return}return oldReplay()};
+studioPlayer=function(q,s){return oldPlayer(q,s).replace('</div></div><div class="studio-keys">','</div>'+switcher()+'</div><div class="studio-keys">')};
+// No download of the old, robotic FLITE banks in the neural mode.
+preloadListeningV4=function(){};
+function clearJobURL(){if(activeJobURL){URL.revokeObjectURL(activeJobURL);activeJobURL=null}}
+stopAudio=function(...args){const r=oldStop.apply(this,args);clearJobURL();return r};
+finishAudio=function(job,...args){if(audioJob===job)clearJobURL();return oldFinish.call(this,job,...args)};
+playPreparedListeningV4=function(job){
+ if(savedMode()==='device'){
+  job.src=null;job.packedMissing=false;return readSpeechJob(job)
+ }
+ job.mode='loading';job.status='Đang tạo giọng neural…';audioStatus(job,job.status);syncAudioControls();
+ // Show feedback for dictation, review and speaking-related clip playback too.
+ if(!$('#audioStatus')&&page!=='quiz')toast('Đang tạo giọng neural. Lần đầu có thể cần chờ tải mô hình.');
+ synth(job.q,m=>{if(audioJob===job){job.status=m;audioStatus(job,m);syncAudioControls()}}).then(r=>{
+  if(audioJob!==job)return;
+  let a;
+  try{
+   clearJobURL();activeJobURL=URL.createObjectURL(r.blob);a=new Audio(activeJobURL);activeAudio=a;
+   a.playbackRate=job.rate;a.volume=1;job.mode='packed';job.status='Đang phát giọng neural · '+job.rate+'×';audioStatus(job,job.status);syncAudioControls();
+   a.onplay=()=>warmNext(job.q);
+   a.onended=()=>{if(audioJob===job)finishAudio(job,true)};
+   a.onerror=()=>{if(audioJob===job)finishAudio(job,false,'Không mở được giọng neural; bấm nghe lại.')};
+   Promise.resolve(a.play()).catch(()=>{if(audioJob===job)finishAudio(job,false,'Bấm phát lại để nghe; trình duyệt có thể chặn tự phát.')})
+  }catch(e){if(audioJob===job)finishAudio(job,false,'Không phát được giọng neural. Thử lại.')}
+ },e=>{console.warn(e);if(audioJob===job){finishAudio(job,false,'Không tải được giọng neural. Thử lại hoặc đổi sang giọng thiết bị.');toast('Chưa tải được giọng neural. Thử lại hoặc đổi chế độ.')}})
+};
+playSpeechOrFile=function(src,text,onEnd=()=>{},options={}){
+ if(options.q?.part>=1&&options.q?.part<=4){
+  // Force every listening question to use the v5 engine, even if a packed clip is missing.
+  if(savedMode()==='device')return oldSpeech(null,text,onEnd,{...options,skipPacked:true});
+  stopAudio(true);const job={token:++activeSpeechToken,src:null,text,onEnd,q:options.q,group:options.group||null,rate:audioRateFor(options.q),status:'Đang chuẩn bị giọng neural…',mode:'loading'};
+  audioJob=job;audioStatus(job,job.status);syncAudioControls();playPreparedListeningV4(job);return true
+ }
+ return oldSpeech(src,text,onEnd,options)
+};
+quizAudio=function(q,s){
+ return oldQuizAudio(q,s).replace('Có bản thu tổng hợp English đi kèm, không cần cài giọng.',label()+' · bấm phát để nghe.')+switcher()
+};
+// New version and audio choice visible on settings/home without touching stored progress.
+const previousSample=sampleVoice;
+sampleVoice=function(){
+ if(savedMode()==='device')return previousSample();
+ const sample={id:'neural-demo',part:3,audio:'Woman: Good morning. Could you send me the updated schedule? Man: Of course. I will email it to you this afternoon.'};
+ return playSpeechOrFile(null,sample.audio,()=>{},{q:sample,group:'neural-demo'});
+};
+const baseRender=render;
+render=function(...args){
+ const result=baseRender.apply(this,args);
+ const footer=document.querySelector('.sidefoot');if(footer)footer.innerHTML=footer.innerHTML.replace(/Audio v4/g,'Neural Audio v5');
+ if(page==='settings'){
+  const panel=$('#audioSettings');
+  if(panel){
+   const intro=panel.querySelector('h3 + p');if(intro)intro.textContent='Part 1–4 mặc định tạo giọng neural Mỹ và Anh. Các lựa chọn giọng thiết bị bên dưới là dự phòng hoặc dùng khi nghe từ vựng.';
+   const note=$('#voiceSampleStatus');if(note&&!audioJob)note.textContent='Bấm nghe thử để kiểm tra giọng hiện tại. Chế độ neural cần tải mô hình lần đầu.';
+  }
+  if(panel&&!$('#neuralVoiceOptions')){const box=document.createElement('div');box.id='neuralVoiceOptions';box.className='notice';box.innerHTML='<b>Listening · Audio neural v5</b><p>'+label()+'. Giọng AI, không phải bản thu ETS.</p>'+switcher();panel.prepend(box)}
+ }
+ return result
+};
+document.title='English Compass · Neural Audio v5 · TOEIC 800+';
+render();
+})();
+
+</script>
 </body></html>
