@@ -1,4 +1,4 @@
-name: TOEIC 800 - Nghe chep Reading Phat am V9
+name: TOEIC 800 - Listening Thi thu Cham diem V10
 on:
   workflow_dispatch:
 
@@ -756,6 +756,211 @@ jobs:
           print('Prepared',len(clips),'unique neural pronunciation files for',len(words),'vocabulary entries and',len(phrases),'long phrases')
           V9_PREPARE_VOCAB_AUDIO_PY_END
           python prepare_vocab_audio.py plan
+          cat > study.js <<'V10_STUDY_JS_END'
+          /* English Compass V10 — learning dashboard, Listening hub and scored exam review. */
+          const V10_OLD_RENDER=render,V10_OLD_STOP=stopAudio,V10_OLD_FINISH=finishQuiz,V10_OLD_READING=goReading;
+          let v10ListenSize=24,v10ExamTab='all',v10ResultFilter='all',v10ResultPart=0,v10ResultPage=0;
+          let v10ShadowPart=2,v10ShadowForm=0,v10ShadowIndex=0,v10ShadowRate=.9,v10ShadowRepeat=2,v10ShadowReveal=true,v10ShadowAudio=null,v10ShadowTimer=null,v10ShadowToken=0,v10ShadowStatus='Sẵn sàng nghe mẫu';
+          const V10_PARTS=[6,25,39,30,30,16,54];
+          const V10_TIPS=['Nhận diện hành động, vị trí, đồ vật và trạng thái.','Nghe từ để hỏi, câu trả lời gián tiếp; tránh từ nghe giống nhau.','Đọc trước nhóm câu hỏi, xác định người nói và mục đích.','Nhận diện thông báo, hướng dẫn, thông tin cụ thể.'];
+          function v10Button(label,fn,primary=false,disabled=false){return '<button class="btn '+(primary?'':'out ')+'sm" onclick="'+fn+'" '+(disabled?'disabled':'')+'>'+label+'</button>'}
+          function v10ListeningStats(part=0,since=''){
+           const a=st.attempts.filter(x=>x.date>=since&&x.answer>=0&&QMAP[x.id]?.part<=4&&(!part||QMAP[x.id]?.part===part));
+           return {n:a.length,ok:a.filter(x=>x.ok).length,unique:new Set(a.map(x=>x.id)).size}
+          }
+          function v10ShadowDone(since=''){return Object.values(st.shadow10||{}).filter(v=>v.date>=since).length}
+          function v10DictDone(since=''){return Object.entries(st.dict7Progress||{}).filter(([k,v])=>!k.endsWith(':full')&&v.done&&v.date>=since).length}
+          function v10Metric(label,n,foot=''){return '<div class="card v10-metric"><div class="caption">'+label+'</div><div class="stat">'+n+'</div>'+(foot?'<small class="muted">'+foot+'</small>':'')+'</div>'}
+          function v10ListenStart(p){
+           if(!p){
+            const pools=[1,2,3,4].map(k=>v10ChoosePart(k,Math.max(1,Math.floor(v10ListenSize/4))));
+            return startQuiz(pools.flat().map(q=>q.id),'practice','Listening · luyện tổng hợp');
+           }
+           const qs=v10ChoosePart(p,v10ListenSize);
+           return startQuiz(qs.map(q=>q.id),'practice','Listening · Part '+p+' · '+PARTS[p])
+          }
+          function v10ChoosePart(p,n){
+           let pool=orderedQuestions(p),picked=[],seen=new Set();
+           if(p<3)return pool.slice(0,n);
+           // Keep an entire question group together. The selected count is approximate.
+           for(const q of pool){
+            if(seen.has(q.audio))continue;seen.add(q.audio);
+            picked.push(...QS.filter(x=>x.part===p&&x.audio===q.audio));if(picked.length>=n)break;
+           }
+           return picked;
+          }
+          function v10ListenReview(){
+           const ids=new Set(errItems().filter(a=>QMAP[a.id]?.part<=4).map(a=>a.id));
+           if(!ids.size)return toast('Chưa có câu nghe sai cần ôn.');
+           // Review wrong questions only; the original audio for each question is retained.
+           return startQuiz([...ids].sort((a,b)=>QMAP[a].part-QMAP[b].part),'review','Ôn câu nghe sai')
+          }
+          function v10Listening(){
+           const day=v10ListeningStats(0,today()),all=v10ListeningStats(),wrong=errItems().filter(x=>QMAP[x.id]?.part<=4).length,dict=v10DictDone(today()),shadow=v10ShadowDone(today());
+           let weak=[1,2,3,4].map(p=>({p,...v10ListeningStats(p)})).filter(x=>x.n>=5).sort((a,b)=>a.ok/a.n-b.ok/b.n)[0];
+           layout(header('Listening · Luyện nghe','Luyện từng Part, nghe chép và nói nhại bằng chính MP3 giọng Mỹ / Anh đã có.')+sessionContinue()+
+           '<section class="v10-listen-hero"><div><span class="caption">Kế hoạch luyện nghe</span><h2>'+(weak?'Ưu tiên Part '+weak.p+' · '+PARTS[weak.p]:'Bắt đầu với Part 2 · Hỏi – đáp')+'</h2><p>'+(weak?'Tỷ lệ đúng tích lũy '+pct(weak.ok,weak.n)+'%. Luyện và xem lại câu sai.':'Luyện nghe câu hỏi ngắn, sau đó chọn phản hồi phù hợp.')+'</p><button class="btn" onclick="v10ListenStart('+(weak?.p||2)+')">Bắt đầu luyện →</button></div><div class="v10-hero-target"><b>'+day.unique+'</b><span>câu nghe hôm nay</span><small>'+ (day.n?pct(day.ok,day.n)+'% đúng':'Chưa có lượt trả lời')+'</small></div></section>'+
+           '<div class="grid cols4 v10-stats">'+v10Metric('Đã luyện hôm nay',day.unique,'Câu khác nhau')+v10Metric('Tỷ lệ đúng hôm nay',day.n?pct(day.ok,day.n)+'%':'—',day.ok+'/'+day.n+' lượt trả lời')+v10Metric('Nghe chép hôm nay',dict,'Câu đã đối chiếu')+v10Metric('Shadowing hôm nay',shadow,'Câu đã đọc theo')+'</div>'+
+           '<section class="card v10-section"><div class="row between wrap"><div><h2>Luyện từng Part</h2><p class="muted small">Ưu tiên câu mới rồi đến câu sai. Part 3–4 giữ nguyên nhóm hội thoại.</p></div><label>Phiên luyện khoảng <select aria-label="Số câu mỗi phiên nghe" onchange="v10ListenSize=Number(this.value);render()">'+[12,24,40,60].map(n=>'<option value="'+n+'" '+(n===v10ListenSize?'selected':'')+'>'+n+' câu</option>').join('')+'</select></label></div>'+
+           '<div class="v10-part-grid">'+[1,2,3,4].map(p=>{const a=v10ListeningStats(p),pool=QS.filter(q=>q.part===p).length;return '<article class="v10-part"><div class="row between"><span class="pill">PART '+p+'</span><span class="muted small">'+pool.toLocaleString('vi-VN')+' câu</span></div><h3>'+PARTS[p]+'</h3><p>'+V10_TIPS[p-1]+'</p><div class="small muted">Đã luyện '+a.unique+'/'+pool+' · '+(a.n?pct(a.ok,a.n)+'% đúng':'Chưa luyện')+'</div>'+bar(a.unique,pool)+'<button class="btn out" onclick="v10ListenStart('+p+')">Luyện Part '+p+' →</button></article>'}).join('')+'</div><div class="row wrap" style="margin-top:16px">'+v10Button('Luyện nghe tổng hợp','v10ListenStart(0)',true)+v10Button('Ôn '+wrong+' câu nghe sai','v10ListenReview()',false,!wrong)+'</div></section>'+
+           '<div class="v10-methods"><section class="card"><h2>Nghe chép chính tả</h2><p>Điền từ 30%, 50%, 100%; nghe check, chép toàn đoạn, xem từ vựng sau khi hoàn thành.</p><small class="muted">6.588 lượt câu trong thư viện · 3.612 MP3 câu riêng</small><div class="spacer"></div><button class="btn" onclick="nav(\'dictation\')">Mở thư viện nghe chép →</button></section><section class="card"><h2>Shadowing · Nghe và nói nhại</h2><p>Nghe mẫu, lặp lại, xem câu tiếng Anh và nghĩa nếu có. Luyện theo từng câu của đề.</p><small class="muted">'+v10ShadowDone()+' câu đã đánh dấu luyện</small><div class="spacer"></div><button class="btn" onclick="nav(\'shadowing\')">Luyện nói theo →</button></section></div>'+
+           '<section class="card v10-section"><h2>Kiểm tra năng lực</h2><p class="muted">Thi thử cả Listening & Reading, có thời gian và báo điểm sau khi nộp.</p><div class="row wrap">'+v10Button('Chọn đề thi thử','nav(\'exam\')',true)+v10Button('Tiến độ học tập','nav(\'history\')')+'</div></section>');
+          }
+          /* Standalone shadowing with the same sentence clips as dictation, not browser speech. */
+          function v10ShadowList(){return DICT7.groups[v10ShadowForm]?.parts[v10ShadowPart-1]?.flatMap(c=>DICT7.clips[c][1].map((id,i)=>({id,c,i})))||[]}
+          function v10ShadowKey(r){return r.c+':'+r.i}
+          function v10ShadowSync(){
+           const status=document.getElementById('v10-shadow-status'),play=document.getElementById('v10-shadow-play');
+           if(status)status.textContent=v10ShadowStatus;
+           if(play)play.textContent=v10ShadowAudio&&!v10ShadowAudio.paused?'Ⅱ Tạm dừng':'▶ Phát mẫu';
+          }
+          function v10ShadowStop(){
+           ++v10ShadowToken;clearTimeout(v10ShadowTimer);v10ShadowTimer=null;
+           if(v10ShadowAudio){const a=v10ShadowAudio;v10ShadowAudio=null;a.onended=null;a.onerror=null;a.onplay=null;a.onpause=null;a.pause()}
+           v10ShadowStatus='Sẵn sàng nghe mẫu';v10ShadowSync()
+          }
+          stopAudio=function(...args){v10ShadowStop();return V10_OLD_STOP(...args)};
+          function v10ShadowSet(form,part){
+           stopAudio();v10ShadowForm=Number(form);v10ShadowPart=Number(part);v10ShadowIndex=0;v10ShadowReveal=true;
+           let a=v10ShadowList(),i=a.findIndex(r=>!st.shadow10?.[v10ShadowKey(r)]);v10ShadowIndex=Math.max(0,i);render()
+          }
+          function v10ShadowStep(d){
+           stopAudio();let list=v10ShadowList();v10ShadowIndex=Math.max(0,Math.min(list.length-1,v10ShadowIndex+d));render()
+          }
+          function v10ShadowChangeRate(r){v10ShadowRate=Number(r);if(v10ShadowAudio)v10ShadowAudio.playbackRate=v10ShadowRate}
+          function v10ShadowToggle(){
+           if(v10ShadowAudio){clearTimeout(v10ShadowTimer);v10ShadowTimer=null;if(!v10ShadowAudio.paused){v10ShadowAudio.pause();v10ShadowStatus='Tạm dừng';v10ShadowSync()}else{Promise.resolve(v10ShadowAudio.play()).catch(()=>{v10ShadowStop();v10ShadowStatus='Không phát được MP3.';v10ShadowSync()})}return}
+           v10ShadowPlay()
+          }
+          function v10ShadowPlay(){
+           let row=v10ShadowList()[v10ShadowIndex];if(!row)return;
+           stopAudio(true);let token=v10ShadowToken,count=1,repeats=v10ShadowRepeat,a=new Audio('./audio-dict-v7/'+row.id+'.mp3');v10ShadowAudio=a;a.playbackRate=v10ShadowRate;
+           function fail(){if(token!==v10ShadowToken)return;v10ShadowStop();v10ShadowStatus='Không tải được MP3. Kiểm tra kết nối và thử lại.';v10ShadowSync()}
+           function play(){if(token!==v10ShadowToken)return;v10ShadowTimer=null;v10ShadowStatus='Nghe mẫu '+count+'/'+repeats;v10ShadowSync();Promise.resolve(a.play()).catch(fail)}
+           a.onplay=()=>{v10ShadowStatus='Nghe mẫu '+count+'/'+repeats;v10ShadowSync()};a.onpause=()=>v10ShadowSync();a.onerror=fail;
+           a.onended=()=>{if(token!==v10ShadowToken)return;if(count<repeats){count++;a.currentTime=0;v10ShadowStatus='Đọc theo rồi nghe lại…';v10ShadowSync();v10ShadowTimer=setTimeout(play,1800)}else{v10ShadowStop();v10ShadowStatus='Đến lượt anh đọc theo!';v10ShadowSync()}};
+           studioTouch();play()
+          }
+          function v10ShadowMark(){
+           const r=v10ShadowList()[v10ShadowIndex];if(!r)return;stopAudio();st.shadow10??={};let k=v10ShadowKey(r),old=st.shadow10[k];st.shadow10[k]={date:today(),times:(old?.times||0)+1};save();render();toast('Đã lưu lượt luyện nói theo.')
+          }
+          function v10Shadow(){
+           let a=v10ShadowList(),r=a[v10ShadowIndex],row=r&&DICT7.sentences[r.id],done=a.filter(x=>st.shadow10?.[v10ShadowKey(x)]).length;
+           layout(header('Shadowing · Nghe và nói nhại','Nghe một câu, nói lại thành tiếng theo ngữ điệu và nhịp của giọng mẫu.')+
+           '<div class="card"><div class="row wrap"><button class="btn out sm" onclick="nav(\'listening\')">← Luyện nghe</button><label>Chọn bộ đề <select aria-label="Bộ đề shadowing" onchange="v10ShadowSet(this.value,v10ShadowPart)">'+DICT7.groups.map((g,i)=>'<option value="'+i+'" '+(v10ShadowForm===i?'selected':'')+'>'+esc(g.title)+'</option>').join('')+'</select></label><label>Chọn Part <select aria-label="Part shadowing" onchange="v10ShadowSet(v10ShadowForm,this.value)">'+[1,2,3,4].map(p=>'<option value="'+p+'" '+(v10ShadowPart===p?'selected':'')+'>Part '+p+'</option>').join('')+'</select></label><span class="muted small">'+done+'/'+a.length+' câu đã đọc theo</span></div>'+bar(done,a.length)+'</div>'+
+           (row?'<div class="v10-shadow-grid"><section class="card v10-shadow"><div class="row between"><span class="pill">CÂU '+(v10ShadowIndex+1)+' / '+a.length+'</span>'+ (st.shadow10?.[v10ShadowKey(r)]?'<span class="good">✓ Đã đọc theo</span>':'')+'</div><div class="v10-transcript" lang="en">'+(v10ShadowReveal?esc(row[0]):'••• ••• •••')+'</div><button class="btn out sm" onclick="v10ShadowReveal=!v10ShadowReveal;render()">'+(v10ShadowReveal?'Ẩn câu tiếng Anh':'Hiện câu tiếng Anh')+'</button>'+(v10ShadowReveal?(row[1]?'<p class="v10-translation">'+esc(row[1])+'</p>':'<p class="muted small">Chưa có bản dịch riêng cho câu này.</p>'):'')+
+           '<div class="v10-shadow-controls"><div class="row wrap"><button id="v10-shadow-play" class="btn" onclick="v10ShadowToggle()">▶ Phát mẫu</button>'+v10Button('↻ Nghe lại','v10ShadowPlay()')+v10Button('■ Dừng','v10ShadowStop()')+'</div><div class="row wrap"><label>Tốc độ <select aria-label="Tốc độ shadowing" onchange="v10ShadowChangeRate(this.value)">'+[.65,.8,.9,1,1.1,1.25].map(i=>'<option value="'+i+'" '+(i===v10ShadowRate?'selected':'')+'>'+i+'×</option>').join('')+'</select></label><label>Lặp <select aria-label="Lặp mẫu" onchange="v10ShadowRepeat=Number(this.value)">'+[1,2,3].map(i=>'<option value="'+i+'" '+(i===v10ShadowRepeat?'selected':'')+'>'+i+' lần</option>').join('')+'</select></label></div><p id="v10-shadow-status" role="status">'+esc(v10ShadowStatus)+'</p></div>'+
+           '<div class="row between wrap">'+v10Button('← Câu trước','v10ShadowStep(-1)',false,v10ShadowIndex===0)+v10Button('✓ Đã đọc theo','v10ShadowMark()',true)+v10Button('Câu tiếp theo →','v10ShadowStep(1)',false,v10ShadowIndex===a.length-1)+'</div></section><section class="card"><h2>Cách luyện</h2><ol><li>Nghe mẫu lần đầu để hiểu ý.</li><li>Nghe lại, nhại theo từng cụm, chú ý âm cuối và nối âm.</li><li>Ẩn câu chữ và tự đọc lại. Đánh dấu đã đọc theo.</li></ol><p class="muted small">Đây là tự luyện nói, chưa chấm phát âm qua micro. Không tự đánh dấu hoàn thành khi chỉ phát audio.</p></section></div>':'<div class="empty">Bộ này không có câu nghe phù hợp. Chọn bộ khác.</div>'));
+           v10ShadowSync()
+          }
+          /* In-house linear practice index: this is NOT ETS equating. */
+          function v10Scale(correct,total){return total?5+Math.round(98*Math.max(0,Math.min(1,correct/total)))*5:null}
+          function v10Score(r){return r?.L?.total===100&&r?.R?.total===100?v10Scale(r.L.ok,100)+v10Scale(r.R.ok,100):null}
+          function v10ScoreNote(){return '<p class="v10-score-note">Điểm luyện trên thang 10–990 là quy đổi tuyến tính nội bộ: mỗi kỹ năng 5–495 theo tỷ lệ đúng. Không phải điểm TOEIC chính thức hay dự báo đã được kiểm định; ETS dùng quy trình chuẩn hóa riêng.</p>'}
+          function v10Exam(){
+           let full=st.tests.filter(r=>v10Score(r)!==null),last=full.at(-1),best=full.length?Math.max(...full.map(v10Score)):null;
+           function matches(i){return st.tests.filter(t=>t.total===200&&(t.v10Form===i||t.title==='Đề mô phỏng '+(i+1)+' · 200 câu'))}
+           const completed=DATA.forms.map((_,i)=>matches(i).length>0).filter(Boolean).length;
+           layout(header('Thi thử & chấm điểm','Làm bài có giờ, nộp bài để xem điểm và giải thích từng câu.')+sessionContinue()+
+           '<div class="grid cols3">'+v10Metric('Đề đầy đủ đã làm',completed+'/25')+v10Metric('Điểm luyện gần nhất',last?v10Score(last)+'/990':'—','Chỉ tính đề đủ 200 câu')+v10Metric('Điểm luyện cao nhất',best===null?'—':best+'/990','Mục tiêu tham khảo: 800')+'</div>'+
+           '<section class="card v10-section"><h2>Kiểm tra ngắn</h2><div class="v10-mini-grid">'+[
+           ['40 câu','35 phút · 20 nghe + 20 đọc','Đánh giá đầu vào','startExam(false)'],
+           ['60 câu','55 phút · 30 nghe + 30 đọc','Kiểm tra tổng hợp','startExam(true)'],
+           ['18 câu','18 phút · Reading','Bài Reading riêng','startHoldoutReading()']
+           ].map(x=>'<article class="v10-part"><span class="caption">'+x[2]+'</span><h3>'+x[0]+'</h3><p>'+x[1]+'</p>'+v10Button('Bắt đầu →',x[3],true)+'</article>').join('')+'</div><small class="muted">Bài ngắn chấm số câu đúng và tỷ lệ theo kỹ năng, không quy đổi thang 990.</small></section>'+
+           '<section class="card v10-section"><div class="row between wrap"><div><h2>25 đề thi thử đầy đủ</h2><p class="muted small">200 câu / đề · Listening 45 phút · Reading 75 phút</p></div><div class="seg">'+[['all','Tất cả'],['new','Chưa làm'],['done','Đã làm']].map(([k,l])=>'<button class="'+(v10ExamTab===k?'on':'')+'" onclick="v10ExamTab=\''+k+'\';render()">'+l+'</button>').join('')+'</div></div>'+
+           '<div class="v10-exam-grid">'+DATA.forms.map((form,i)=>{let done=matches(i),t=done.at(-1);if((v10ExamTab==='new'&&t)||(v10ExamTab==='done'&&!t))return '';const current=st.session?.full&&st.session.form===i;return '<article class="v10-part"><div class="row between"><span class="pill">ĐỀ '+String(i+1).padStart(2,'0')+'</span><span class="small '+(t?'good':'muted')+'">'+(current?'Đang làm':t?'✓ Đã làm':'Chưa làm')+'</span></div><h3>TOEIC L&R</h3><p>200 câu · 120 phút</p>'+(t?'<p><b>'+v10Score(t)+'/990</b> <span class="muted small">điểm luyện · '+t.correct+'/200 đúng</span></p>':'<p class="muted small">6 + 25 + 39 + 30 nghe · 30 + 16 + 54 đọc</p>')+'<div class="row wrap">'+v10Button(current?'Tiếp tục →':t?'Làm lại →':'Làm đề →',current?'resumeQuiz()':'startFull('+i+')',true)+(t?.v10Rows?v10Button('Xem kết quả','v10OpenResult('+st.tests.indexOf(t)+')'):'')+'</div></article>'}).join('')+((v10ExamTab==='done'&&!completed)?'<div class="empty">Chưa hoàn thành đề nào.</div>':'')+'</div>'+v10ScoreNote()+'<small class="muted">Đề tự biên soạn từ ngân hàng đang học; một số câu có cấu trúc lặp. Mô phỏng cấu trúc và thời gian ETS, không phải đề ETS chính thức. <a href="https://www.ets.org/toeic/about/listening-reading.html" target="_blank" rel="noopener noreferrer">Thông tin cấu trúc thi ETS</a>.</small></section>'+v10History());
+          }
+          function v10History(){
+           return '<section class="card v10-section"><h2>Lịch sử kiểm tra</h2>'+(st.tests.length?'<div class="tablewrap"><table><thead><tr><th>Ngày</th><th>Bài thi</th><th>Nghe</th><th>Đọc</th><th>Tổng đúng</th><th>Điểm luyện</th><th>Lời giải</th></tr></thead><tbody>'+st.tests.map((t,i)=>({t,i})).reverse().map(({t,i})=>'<tr><td>'+esc(t.date)+'</td><td>'+esc(t.title)+'</td><td>'+t.L.ok+'/'+t.L.total+'</td><td>'+t.R.ok+'/'+t.R.total+'</td><td>'+t.correct+'/'+t.total+'</td><td>'+ (v10Score(t)===null?'—':v10Score(t)+'/990')+'</td><td>'+(t.v10Rows?v10Button('Xem lại','v10OpenResult('+i+')'):'<small class="muted">Bản cũ</small>')+'</td></tr>').join('')+'</tbody></table></div>':'<div class="empty">Chưa có bài kiểm tra nào.</div>')+'</section>'
+          }
+          function v10ResetReview(){v10ResultFilter='all';v10ResultPart=0;v10ResultPage=0}
+          function v10OpenResult(i){
+           let t=st.tests[i];if(!t?.v10Rows)return toast('Bản cũ chỉ lưu tổng điểm, không có từng đáp án.');
+           stopAudio();let rows=t.v10Rows.filter(([id])=>QMAP[id]).map(([id,n])=>({id,answer:n<0?undefined:n,ok:n===QMAP[id].k}));
+           if(!rows.length)return toast('Không còn dữ liệu câu hỏi.');
+           report={...t,rows};v10ResetReview();page='result';activeTask=null;render();window.scrollTo(0,0)
+          }
+          finishQuiz=function(force=false){
+           const s=st.session,previous=st.tests.length;
+           if(s&&!(s.full&&s.phase==='L'))v10ResetReview();
+           const ret=V10_OLD_FINISH(force);
+           if(s?.mode==='exam'&&!st.session&&report?.mode==='exam'&&st.tests.length===previous+1){
+            const t=st.tests.at(-1);t.v10Rows=report.rows.map(r=>[r.id,r.answer??-1]);if(s.full)t.v10Form=s.form;
+            // Store the selections for later review, limiting the detailed history to the latest 60 attempts.
+            const detailed=st.tests.filter(x=>x.v10Rows);for(const old of detailed.slice(0,Math.max(0,detailed.length-60)))delete old.v10Rows;
+            save();
+           }
+           return ret
+          };
+          goReading=function(force=false){
+           const s=st.session,overdue=s?.full&&s.phase==='L'&&force&&phaseSeconds(s)>=45*60,started=s?.phaseStarted;
+           const out=V10_OLD_READING(force);
+           // If the tab was asleep or closed, do not award extra time on resuming.
+           if(overdue&&st.session===s&&s.phase==='R'){s.phaseStarted=started+45*60*1000;save();if(timeLeft(s)<=0)finishQuiz(true)}
+           return out;
+          };
+          function v10ReportRow(x,i){
+           const q=QMAP[x.id];return '<details class="v10-review-row"><summary><span class="'+(x.ok?'good':x.answer===undefined?'muted':'bad')+'">'+(x.ok?'✓ Đúng':x.answer===undefined?'○ Bỏ trống':'✕ Sai')+'</span><b>Câu '+(i+1)+' · Part '+q.part+'</b><span class="muted small">'+(x.answer===undefined?'Chưa chọn':'Anh chọn '+mark(x.answer))+' · Đáp án '+mark(q.k)+'</span></summary><p lang="en">'+esc(q.q)+'</p>'+(q.passage?'<div class="passage">'+esc(q.passage)+'</div>':'')+(q.img!==undefined&&DATA.images[q.img]?'<img class="v10-review-image" src="'+DATA.images[q.img]+'" alt="Hình minh họa">':'')+(q.part<=4?'<div class="row wrap">'+v10Button('🔊 Nghe lại đoạn MP3',"playClip(\'"+q.id+"\')",true)+v10Button('Dừng','stopAudio()')+'</div>':'')+explanation(q,x.answer)+'</details>'
+          }
+          function v10Result(){
+           let r=report;if(!r)return nav('exam');let score=v10Score(r),blank=r.rows.filter(x=>x.answer===undefined).length,wrong=r.total-r.correct-blank,groups=V10_PARTS.map((_,i)=>({p:i+1,rows:r.rows.filter(x=>QMAP[x.id].part===i+1)})).filter(g=>g.rows.length).map(g=>({...g,ok:g.rows.filter(x=>x.ok).length})),weak=[...groups].sort((a,b)=>a.ok/a.rows.length-b.ok/b.rows.length)[0];
+           const filtered=r.rows.map((x,i)=>({x,i})).filter(({x})=>(!v10ResultPart||QMAP[x.id].part===v10ResultPart)&&(v10ResultFilter==='all'||(v10ResultFilter==='correct'&&x.ok)||(v10ResultFilter==='wrong'&&!x.ok&&x.answer!==undefined)||(v10ResultFilter==='blank'&&x.answer===undefined)));
+           const perPage=20,pages=Math.max(1,Math.ceil(filtered.length/perPage));v10ResultPage=Math.min(v10ResultPage,pages-1);
+           layout(header('Kết quả bài học · Thi thử',esc(r.title))+
+           '<div class="v10-score-hero"><div><span class="caption">'+(score===null?'SỐ CÂU ĐÚNG':'ĐIỂM LUYỆN THAM KHẢO')+'</span><div class="v10-score-main">'+(score===null?r.correct+' / '+r.total:score+' <small>/ 990</small>')+'</div><p>'+r.correct+'/'+r.total+' đúng · '+pct(r.correct,r.total)+'% · '+formatTime(r.seconds)+'</p>'+(score===null?'':bar(Math.min(score,800),800)+'<small>'+ (score>=800?'Đạt mốc luyện tập 800 trên thang nội bộ':'Còn '+(800-score)+' điểm tới mốc luyện tập 800')+'</small>')+'</div><div class="v10-score-sides">'+[['Listening',r.L],['Reading',r.R]].map(([n,s])=>'<article><span>'+n+'</span><strong>'+(score===null?s.ok+'/'+s.total:v10Scale(s.ok,s.total)+' / 495')+'</strong><span>'+s.ok+'/'+s.total+' đúng</span>'+bar(s.ok,s.total)+'</article>').join('')+'</div></div>'+(score===null?'':v10ScoreNote())+
+           '<div class="grid cols3 v10-stats">'+v10Metric('Đúng',r.correct)+v10Metric('Sai',wrong)+v10Metric('Bỏ trống',blank)+'</div>'+
+           '<div class="grid cols2"><section class="card"><h2>Phân tích từng Part</h2><div class="week-list">'+groups.map(g=>'<div><div class="row between"><b>Part '+g.p+' · '+PARTS[g.p]+'</b><span>'+g.ok+'/'+g.rows.length+' · '+pct(g.ok,g.rows.length)+'%</span></div>'+bar(g.ok,g.rows.length)+'</div>').join('')+'</div></section><section class="card"><h2>Việc cần làm tiếp theo</h2><p>'+(r.correct===r.total?'Tất cả câu đều đúng. Hãy chọn đề mới.':'Ưu tiên Part '+weak.p+' · '+PARTS[weak.p]+'. Xem lời giải song ngữ, học từ vựng rồi luyện lại.')+'</p><div class="row wrap">'+v10Button('Ôn '+(wrong+blank)+' câu sai / bỏ trống','startReportErrors()',true,wrong+blank===0)+v10Button('Chọn đề thi thử','nav(\'exam\')')+(r.planDay?v10Button('Về buổi '+r.planDay,'openCourse('+r.planDay+')'):'')+'</div></section></div>'+
+           '<section class="card v10-section"><div class="row between wrap"><h2>Lời giải từng câu</h2><label>Part <select aria-label="Lọc lời giải theo Part" onchange="v10ResultPart=Number(this.value);v10ResultPage=0;render()"><option value="0">Tất cả Part</option>'+groups.map(g=>'<option value="'+g.p+'" '+(v10ResultPart===g.p?'selected':'')+'>Part '+g.p+'</option>').join('')+'</select></label></div><div class="seg row wrap">'+[['all','Tất cả '+r.total],['wrong','Sai '+wrong],['blank','Bỏ trống '+blank],['correct','Đúng '+r.correct]].map(([k,l])=>'<button class="'+(v10ResultFilter===k?'on':'')+'" onclick="v10ResultFilter=\''+k+'\';v10ResultPage=0;render()">'+l+'</button>').join('')+'</div><p class="muted small">Hiển thị '+filtered.length+' câu phù hợp. Mở câu để xem câu hỏi, đáp án Anh–Việt, giải thích và từ cần học.</p>'+filtered.slice(v10ResultPage*perPage,(v10ResultPage+1)*perPage).map(({x,i})=>v10ReportRow(x,i)).join('')+(filtered.length?'':'<div class="empty">Không có câu phù hợp.</div>')+'<div class="row between" style="margin-top:15px">'+v10Button('← Trang trước','v10ResultPage--;render()',false,v10ResultPage===0)+'<span class="muted small">Trang '+(v10ResultPage+1)+' / '+pages+'</span>'+v10Button('Trang sau →','v10ResultPage++;render()',false,v10ResultPage>=pages-1)+'</div></section>')
+          }
+          render=function(){
+           if(page==='listening')return v10Listening();
+           if(page==='shadowing')return v10Shadow();
+           if(page==='exam')return v10Exam();
+           if(page==='result'&&report?.mode==='exam')return v10Result();
+           return V10_OLD_RENDER()
+          };
+          function v10HomeTestCard(){
+           let all=st.tests.filter(x=>v10Score(x)!==null),last=all.at(-1),i=last?st.tests.indexOf(last):-1;
+           if(!last)return '<section class="card v10-section"><div class="row between wrap"><div><h2>'+(st.tests.length?'Sẵn sàng thi thử đủ 200 câu':'Đánh giá đầu vào')+'</h2><p class="muted">' +(st.tests.length?'Làm một đề hoàn chỉnh để biết kết quả Nghe, Đọc và Part cần cải thiện.':'Làm bài 40 câu để biết trình độ ban đầu và tìm Part cần ưu tiên.')+'</p></div><button class="btn" onclick="'+(st.tests.length?"nav('exam')":'startExam(false)')+'">'+(st.tests.length?'Chọn đề thi':'Làm test 40 câu')+' →</button></div></section>';
+           return '<section class="card v10-section"><div class="row between wrap"><div><span class="caption">Kết quả đề đầy đủ gần nhất</span><h2>'+v10Score(last)+'/990 <small class="muted">điểm luyện tham khảo</small></h2><p class="muted">'+last.correct+'/200 câu đúng · Nghe '+last.L.ok+'/100 · Đọc '+last.R.ok+'/100</p></div><div class="row wrap">'+(last.v10Rows?v10Button('Xem lời giải','v10OpenResult('+i+')'):'')+v10Button('Làm đề mới',"nav('exam')",true)+'</div></div></section>'
+          }
+          render();
+          V10_STUDY_JS_END
+          cat > study.css <<'V10_STUDY_CSS_END'
+          .v10-section{margin:18px 0}.v10-stats{margin:16px 0}.v10-listen-hero{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:30px;border-radius:20px;background:#153f36;color:#f8faf6;box-shadow:0 5px 18px #173d3212}.v10-listen-hero h2{font-size:26px;margin:8px 0}.v10-listen-hero p{color:#d4e5d9;margin-bottom:17px}.v10-listen-hero .caption{color:#cee2d4}.v10-listen-hero .btn{background:#dceba9;color:#153f36}.v10-hero-target{min-width:140px;padding:18px;border:1px solid #ffffff40;border-radius:16px;text-align:center;display:flex;flex-direction:column;gap:5px}.v10-hero-target b{font-size:42px}.v10-hero-target small{color:#cfdfd0}.v10-part-grid,.v10-mini-grid,.v10-exam-grid,.v10-methods,.v10-shadow-grid{display:grid;gap:14px}.v10-part-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v10-mini-grid,.v10-exam-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0}.v10-methods{grid-template-columns:repeat(2,minmax(0,1fr));margin:14px 0}.v10-shadow-grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr);margin-top:16px}.v10-part{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--paper,#fff);display:flex;flex-direction:column;gap:10px;min-width:0}.v10-part h3{font-size:19px;margin:0}.v10-part p{color:var(--muted);font-size:14px;margin:0;line-height:1.5}.v10-part .btn{align-self:flex-start}.v10-metric .stat{font-size:clamp(19px,2.7vw,30px)}.v10-score-hero{display:grid;grid-template-columns:1fr 1fr;gap:26px;background:#163f36;color:#fff;border-radius:18px;padding:27px;margin-top:12px}.v10-score-hero .caption{color:#d6e5da}.v10-score-main{font-size:clamp(40px,7vw,62px);font-weight:850;line-height:1.12;margin:9px 0}.v10-score-main small{font-size:22px;font-weight:600}.v10-score-hero .bar{background:#86a69550;margin:10px 0}.v10-score-hero .bar span{background:#dbe9a9}.v10-score-sides{display:grid;gap:10px}.v10-score-sides article{border:1px solid #ffffff40;border-radius:13px;padding:13px;display:grid;gap:4px;grid-template-columns:1fr auto}.v10-score-sides article strong{font-size:21px}.v10-score-sides article .bar{grid-column:1/-1;margin:0}.v10-score-note{font-size:13px;color:var(--muted);margin:12px 0;padding:10px;border-left:3px solid #a5aa6e;background:#f5f5ec}.v10-review-row{border-bottom:1px solid var(--line);padding:13px 0}.v10-review-row summary{display:flex;gap:12px;align-items:center;flex-wrap:wrap;cursor:pointer}.v10-review-row summary>span:first-child{min-width:82px}.v10-review-image{max-width:420px;width:100%;border-radius:12px}.v10-transcript{font-size:clamp(23px,3vw,35px);font-weight:750;line-height:1.4;margin:30px 0 18px}.v10-translation{font-size:17px;background:#edf5ed;padding:15px;border-radius:10px;margin:14px 0}.v10-shadow-controls{padding:16px;margin:20px 0;border:1px solid var(--line);background:#f3f6ef;border-radius:12px;display:grid;gap:14px}.v10-shadow-controls p{margin:0}.v10-shadow-grid ol{margin:14px 0;padding-left:20px;line-height:1.65}.v10-shadow-grid li{margin:0 0 12px}.v10-part-grid .bar{margin:0}.v10-section select,.v10-shadow select{max-width:100%}
+          @media(max-width:1050px){.v10-exam-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.v10-shadow-grid{grid-template-columns:1fr}.v10-score-hero{grid-template-columns:1fr}.v10-mini-grid{grid-template-columns:1fr}}
+          @media(max-width:620px){.v10-part-grid,.v10-exam-grid,.v10-methods{grid-template-columns:1fr}.v10-listen-hero{display:block;padding:22px}.v10-hero-target{margin-top:20px;text-align:left;min-width:0}.v10-score-hero{padding:18px}.v10-review-row summary{gap:7px}.v10-review-row summary>span:last-child{width:100%}}
+          V10_STUDY_CSS_END
+          cat > patch.py <<'V10_PATCH_PY_END'
+          from pathlib import Path
+          import sys
+          plan=Path(sys.argv[1]);p=plan/'site/index.html';s=p.read_text(encoding='utf-8')
+          def rep(old,new):
+           global s
+           count=s.count(old)
+           assert count==1,(old,count)
+           s=s.replace(old,new,1)
+          rep("const ICONS=['⌂','▦','▤','◫','◉','▧','◎','Aa','✦','◈','✎','↺','▥','⚙'];","const ICONS=['⌂','▦','▤','◫','♫','◉','▧','◎','Aa','✦','◈','✎','↺','▥','⚙'];")
+          rep("['practice','Luyện TOEIC'],['dictation','Nghe chép'],['reading','Reading'],['exam','Kiểm tra & thi thử']", "['practice','Luyện TOEIC'],['listening','Luyện nghe'],['dictation','Nghe chép'],['reading','Luyện đọc'],['exam','Thi thử & chấm điểm']")
+          rep("['◉','Nghe',c.listening,'câu',\"startMixed('L',\"+targets[2]+\")\",'Part 1–4']", "['◉','Nghe',c.listening,'câu',\"nav('listening')\",'Part 1–4 · Nghe chép · Shadowing']")
+          rep("['▤','Đọc',c.reading,'câu',\"startMixed('R',\"+targets[3]+\")\",'Part 5–7']", "['▤','Đọc',c.reading,'câu',\"nav('reading')\",'Ngữ pháp · Part 5–7']")
+          rep("['◎','Luyện đề',testCount,'bài',\"nav('exam')\",'25 đề TOEIC tự biên soạn']","['◎','Luyện đề',testCount,'bài',\"nav('exam')\",'25 đề · Báo điểm sau nộp']")
+          rep("sessionContinue()+'<div class=\"studio-task-grid\">","sessionContinue()+(typeof v10HomeTestCard==='function'?v10HomeTestCard():'')+'<div class=\"studio-task-grid\">")
+          rep("['quiz','dictation','vocab','phrases','lesson','speaking','writing','result','errors'].includes(page)", "['quiz','dictation','vocab','phrases','lesson','speaking','writing','result','errors','shadowing'].includes(page)")
+          rep("const activeAudioNow=!!(audioJob||studioAudioState?.media&&!studioAudioState.media.paused);","const activeAudioNow=!!(audioJob||studioAudioState?.media&&!studioAudioState.media.paused||(typeof v10ShadowAudio!=='undefined'&&v10ShadowAudio&&!v10ShadowAudio.paused)||(typeof v9Audio!=='undefined'&&v9Audio&&!v9Audio.paused));")
+          rep("function streak(){let days=new Set([...st.attempts,...st.vlogs,...st.activities].map(x=>x.date));","function streak(){let days=new Set([...st.attempts,...st.vlogs,...st.activities,...Object.values(st.dict7Progress||{}),...Object.values(st.shadow10||{})].map(x=>x.date));")
+          # Extend the existing practice screen with entry into listening hub.
+          rep('<button class="btn out" onclick="openDictation()">🎧 Nghe chép chính tả</button>', '<button class="btn out" onclick="nav(&#39;listening&#39;)">♫ Luyện nghe</button><button class="btn out" onclick="openDictation()">🎧 Nghe chép chính tả</button>')
+          # Distinguish the version while leaving old browser-local progress key unchanged.
+          rep('MP3 Neural V6 · Giải đáp song ngữ','MP3 Neural V10 · Giải đáp song ngữ') if s.count('MP3 Neural V6 · Giải đáp song ngữ')==1 else None
+          code=Path('study.js').read_text(encoding='utf-8');css=Path('study.css').read_text(encoding='utf-8')
+          assert '</script>' not in code.lower()
+          rep('</body></html>','<style id="study-v10-css">\n'+css+'\n</style><script id="study-v10">\n'+code+'\n</script>\n</body></html>')
+          p.write_text(s,encoding='utf-8')
+          print('Installed V10 Listening, shadowing and exam review; audio manifests unchanged.')
+          V10_PATCH_PY_END
+          python patch.py plan
 
       - uses: actions/upload-artifact@v4
         with:
@@ -1171,7 +1376,7 @@ jobs:
           assert {p.stem for p in vocab_audio.glob('*.mp3')}==vocab_ids,'Missing or extra vocabulary MP3'
           assert {p.stem for p in vocab_audio.glob('*.json')}==vocab_ids,'Missing or extra vocabulary peaks'
           assert all((vocab_audio/(key+'.mp3')).stat().st_size>500 for key in vocab_ids)
-          assert 'vocab-audio-v9' in html
+          assert 'vocab-audio-v9' in html and 'study-v10' in html
           print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
           size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
           assert size<900_000_000,'Site too large'
