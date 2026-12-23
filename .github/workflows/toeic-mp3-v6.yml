@@ -1,4 +1,4 @@
-name: TOEIC 800 - Nghe chep Reading Tu loai V8
+name: TOEIC 800 - Nghe chep Reading Phat am V9
 on:
   workflow_dispatch:
 
@@ -648,6 +648,114 @@ jobs:
           print('Validated word class labels:',len(b['pos']),'; long phrases:',len(b['phrases']))
           POS_PATCH_POS_PY_END
           python patch_pos.py plan
+          cat > vocab_audio.js <<'V9_VOCAB_AUDIO_JS_END'
+          /* Dedicated pronunciation files, generated during deployment. */
+          let v9Audio=null,v9Timer=null,v9Token=0,v9Auto=false,v9Status='Sẵn sàng nghe từ',v9Rate=1,v9Repeat=2;
+          const V9_BASE_STOP=stopAudio,V9_BASE_WORD=studioWordSay,V9_BASE_PHRASE=phraseSpeak,V9_BASE_CLIP=playClip,V9_BASE_RENDER=render;
+          function v9Sync(){
+           const el=document.getElementById('v9-status'),btn=document.getElementById('v9-auto');
+           if(el)el.textContent=v9Status;
+           if(btn)btn.textContent=v9Auto?'■ Dừng nghe liên tục':'▶ Nghe liên tục';
+          }
+          function v9Stop(){
+           ++v9Token;clearTimeout(v9Timer);v9Timer=null;v9Auto=false;
+           if(v9Audio){v9Audio.onended=null;v9Audio.onerror=null;v9Audio.pause();v9Audio=null}
+           v9Status='Sẵn sàng nghe từ';v9Sync();
+          }
+          stopAudio=function(...args){v9Stop();return V9_BASE_STOP(...args)};
+          function v9SetRate(value){v9Rate=Math.max(.65,Math.min(1.25,Number(value)||1));if(v9Audio)v9Audio.playbackRate=v9Rate}
+          function v9SetRepeat(value){v9Repeat=Math.max(1,Math.min(3,Number(value)||1))}
+          function v9Play(id,term,reps,token,done){
+           if(token!==v9Token)return;
+           if(!id){v9Stop();toast('Không tìm thấy MP3 của từ này.');return}
+           const a=new Audio('./audio-vocab-v9/'+id+'.mp3');v9Audio=a;a.preload='auto';a.playbackRate=v9Rate;
+           let count=1;
+           function fail(){
+            if(token!==v9Token)return;
+            v9Stop();v9Status='Không tải được MP3. Hãy thử lại sau khi trang cập nhật.';v9Sync();toast(v9Status)
+           }
+           function launch(){
+            if(token!==v9Token)return;
+            v9Status='Đang nghe: '+term+' · '+count+'/'+reps;v9Sync();
+            Promise.resolve(a.play()).catch(fail)
+           }
+           a.onerror=fail;
+           a.onended=function(){
+            if(token!==v9Token)return;
+            if(count<reps){count++;v9Timer=setTimeout(()=>{if(token!==v9Token)return;a.currentTime=0;launch()},900)}
+            else{v9Audio=null;a.onended=null;a.onerror=null;done?.()}
+           };
+           launch()
+          }
+          function v9Say(i,long=false){
+           const term=long?LONG_PHRASES[i]?.[1]:VM[i]?.[0],id=(long?V9_AUDIO.phrases:V9_AUDIO.words)[i];
+           if(!term)return;
+           stopAudio(true);
+           v9Play(id,term,v9Repeat,v9Token,()=>{v9Status='Đã nghe: '+term;v9Sync()});
+          }
+          function v9Playlist(){
+           if(v9Auto){v9Stop();return}
+           if(page!=='vocab'||!vList.length)return;
+           stopAudio(true);vMode='cards';vReveal=true;vAnswer=null;typedWord='';typedChecked=false;
+           v9Auto=true;const token=v9Token,studyList=vList;
+           function next(){
+            if(token!==v9Token||!v9Auto)return;
+            if(page!=='vocab'||vMode!=='cards'||vList!==studyList){v9Stop();return}
+            const i=vList[vIndex];vReveal=true;render();
+            v9Play(V9_AUDIO.words[i],VM[i][0],v9Repeat,token,()=>{
+             if(page!=='vocab'||vList!==studyList){v9Stop();return}
+             if(vIndex>=vList.length-1){v9Stop();v9Status='Đã nghe hết nhóm từ.';v9Sync();return}
+             v9Status='Đến lượt anh đọc lại…';v9Sync();
+             v9Timer=setTimeout(()=>{if(token!==v9Token)return;vIndex++;next()},1800)
+            });
+           }
+           next()
+          }
+          function v9Controls(){
+           const opts=[.65,.8,.9,1,1.1,1.25].map(r=>'<option value="'+r+'" '+(r===v9Rate?'selected':'')+'>'+r+'×</option>').join('');
+           return '<div class="v9-listen"><div class="row wrap"><button class="btn sm" id="v9-auto" onclick="v9Playlist()">'+(v9Auto?'■ Dừng nghe liên tục':'▶ Nghe liên tục')+'</button><button class="btn out sm" onclick="v9Stop()">■ Dừng</button><label>Tốc độ <select aria-label="Tốc độ từ vựng" onchange="v9SetRate(this.value)">'+opts+'</select></label><label>Lặp mỗi từ <select aria-label="Số lần lặp" onchange="v9SetRepeat(this.value)">'+[1,2,3].map(n=>'<option value="'+n+'" '+(n===v9Repeat?'selected':'')+'>'+n+' lần</option>').join('')+'</select></label></div><p id="v9-status" role="status">'+esc(v9Status)+'</p><p class="muted small">MP3 giọng Mỹ · Nghe riêng từ/cụm từ. Chế độ liên tục mở nghĩa và chuyển từng thẻ trong nhóm đang học, có khoảng nghỉ để đọc theo. Không tự đánh dấu đã nhớ.</p></div>'
+          }
+          studioWordSay=function(i,example=false){return example?V9_BASE_WORD(i,true):v9Say(i)};
+          phraseSpeak=function(i,example=false){return example?V9_BASE_PHRASE(i,true):v9Say(i,true)};
+          playClip=function(key){return /^v\d+$/.test(key)?v9Say(Number(key.slice(1))):V9_BASE_CLIP(key)};
+          render=function(){if(v9Auto&&(page!=='vocab'||vMode!=='cards'))v9Stop();return V9_BASE_RENDER()};
+          V9_VOCAB_AUDIO_JS_END
+          cat > prepare_vocab_audio.py <<'V9_PREPARE_VOCAB_AUDIO_PY_END'
+          from pathlib import Path
+          import sys,json,hashlib,re
+          plan=Path(sys.argv[1]);p=plan/'site/index.html';s=p.read_text(encoding='utf-8')
+          d=json.JSONDecoder().raw_decode(s.split('const DATA=',1)[1])[0]
+          words=d['vocab']+d['contextVocab'];phrases=d['longPhrases']
+          clips={}
+          def clip(text):
+              t=re.sub(r'\s+',' ',text.replace('’',"'").replace('‘',"'")).strip()
+              assert t
+              voice='af_heart'
+              key=hashlib.sha256((voice+'|'+t).encode()).hexdigest()[:20]
+              clips[key]={'id':key,'segments':[{'text':t,'voice':voice,'pause':200}]}
+              return key
+          ids={'words':[clip(v[0]) for v in words],'phrases':[clip(v[1]) for v in phrases]}
+          assert len(words)==3236 and len(phrases)==160
+          (plan/'vocab-manifest.json').write_text(json.dumps(list(clips.values()),ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+          def rep(a,b):
+              global s
+              assert s.count(a)==1,(a,s.count(a))
+              s=s.replace(a,b,1)
+          rep('onclick="playClip(\\\'v\'+idx+\'\\\')">🔊 Nghe từ & ví dụ</button>', 'onclick="v9Say(\'+idx+\')">🔊 Nghe từ</button><button class="btn out sm" onclick="studioWordSay(\'+idx+\',true)">Nghe ví dụ (giọng thiết bị)</button>')
+          rep('onclick="playClip(\\\'v\'+i+\'\\\')">🔊</button>', 'onclick="v9Say(\'+i+\')" aria-label="Nghe phát âm">🔊 Nghe</button>')
+          rep("+'</div><div class=\"row between\"><button class=\"btn out sm\" onclick=\"moveV(-1)\"", "+'</div>'+v9Controls()+'<div class=\"row between\"><button class=\"btn out sm\" onclick=\"moveV(-1)\"")
+          rep('aria-label="Nghe ví dụ">🔊</button>', 'aria-label="Nghe ví dụ (giọng thiết bị)" title="Giọng thiết bị">🔊</button>')
+          rep('onclick="phraseSpeak(\'+i+\',true)">🔊 Nghe câu ví dụ</button>', 'onclick="phraseSpeak(\'+i+\',true)">🔊 Nghe câu ví dụ (giọng thiết bị)</button>')
+          # The original render executes earlier than the V9 script; definitions are hoisted from
+          # a small earlier script only for rendering the controls, while audio hooks initialize last.
+          # Initial application page is home, so v9Controls is invoked only after initialization.
+          code='const V9_AUDIO='+json.dumps(ids,separators=(',',':'))+';\n'+Path('vocab_audio.js').read_text(encoding='utf-8')
+          assert '</script>' not in code.lower()
+          rep('</body></html>','<style id="vocab-audio-v9-style">.v9-listen{background:#edf6ef;border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0 18px;text-align:left}.v9-listen .row{gap:8px}.v9-listen label{font-size:.83rem;display:flex;gap:6px;align-items:center}.v9-listen select{padding:6px;border:1px solid var(--line);border-radius:8px;background:white}.v9-listen p{margin:8px 0 0}.v9-listen #v9-status{font-weight:650}</style><script id="vocab-audio-v9">\n'+code+'\n</script>\n</body></html>')
+          p.write_text(s,encoding='utf-8')
+          print('Prepared',len(clips),'unique neural pronunciation files for',len(words),'vocabulary entries and',len(phrases),'long phrases')
+          V9_PREPARE_VOCAB_AUDIO_PY_END
+          python prepare_vocab_audio.py plan
 
       - uses: actions/upload-artifact@v4
         with:
@@ -747,6 +855,12 @@ jobs:
 
       - name: Kiem tra MP3
         run: |
+          # A cache hit skips model installation, but ffprobe is required for verification.
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffprobe -version >/dev/null
           python - <<'PY_VERIFY'
           import json, subprocess, os
           from pathlib import Path
@@ -859,6 +973,12 @@ jobs:
 
       - name: Kiem tra MP3
         run: |
+          # A cache hit skips model installation, but ffprobe is required for verification.
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffprobe -version >/dev/null
           python - <<'PY_VERIFY'
           import json, subprocess, os
           from pathlib import Path
@@ -880,9 +1000,127 @@ jobs:
           compression-level: 0
           if-no-files-found: error
 
+  vocab_audio:
+    name: Tao MP3 tu vung nhom ${{ matrix.shard }}
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    env:
+      SHARD: ${{ matrix.shard }}
+      ONNX_PROVIDER: CPUExecutionProvider
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: toeic-plan
+          path: plan
+      - name: Tai lai MP3 da tao neu co
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: audio-vocab-v9
+          key: toeic-vocab-kokoro-061-v9-48k-${{ matrix.shard }}-${{ hashFiles('plan/vocab-manifest.json') }}
+      - uses: actions/setup-python@v5
+        if: steps.cache.outputs.cache-hit != 'true'
+        with:
+          python-version: '3.12'
+      - name: Cai bo tao giong neural
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+          python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+          curl --fail --location --retry 4 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx
+          curl --fail --location --retry 4 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+      - name: Tao file MP3 giong My Anh
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          cat > generate.py <<'TOEIC_GENERATE_PY_END'
+          import os, sys, json, math, subprocess, functools
+          from pathlib import Path
+          import numpy as np
+          from kokoro_onnx import Kokoro
+          shard=int(sys.argv[1]);total=int(sys.argv[2])
+          clips=json.loads(Path('plan/vocab-manifest.json').read_text(encoding='utf-8'))[shard::total]
+          out=Path('audio-vocab-v9');out.mkdir(exist_ok=True)
+          kokoro=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
+          rate=24000
+          @functools.lru_cache(maxsize=128)
+          def speak(text,voice,phonemes):
+              lang='en-gb' if voice.startswith('b') else 'en-us'
+              kw=dict(voice=voice,speed=1.0,lang=lang)
+              if phonemes:
+                  kw['is_phonemes']=True
+                  text=phonemes
+              pcm,sr=kokoro.create(text,**kw)
+              pcm=np.asarray(pcm,dtype=np.float32).reshape(-1)
+              if sr!=rate or len(pcm)<100 or not np.isfinite(pcm).all() or np.max(np.abs(pcm))<.001:
+                  raise RuntimeError(f'Invalid generated PCM: {text!r}')
+              # Keep consonants, but remove excessive padding at the start/end of standalone utterances.
+              nz=np.flatnonzero(np.abs(pcm)>0.006)
+              if len(nz):
+                  pcm=pcm[max(0,nz[0]-int(.045*sr)):min(len(pcm),nz[-1]+int(.085*sr)+1)]
+              peak=float(np.max(np.abs(pcm)))
+              rms=float(np.sqrt(np.mean(pcm**2)))
+              gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
+              return pcm*gain
+          for i,c in enumerate(clips):
+              target=out/(c['id']+'.mp3');peakpath=out/(c['id']+'.json')
+              if target.exists() and peakpath.exists() and target.stat().st_size>500:continue
+              pieces=[np.zeros(int(.12*rate),np.float32)]
+              for j,s in enumerate(c['segments']):
+                  pieces.append(speak(s['text'],s['voice'],s.get('phonemes','')))
+                  pause=200 if j==len(c['segments'])-1 else s['pause']
+                  pieces.append(np.zeros(int(rate*pause/1000),np.float32))
+              pcm=np.concatenate(pieces)
+              if len(pcm)<int(.20*rate):raise RuntimeError('Clip too short')
+              temporary=out/(c['id']+'.tmp.mp3')
+              subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','f32le','-ar',str(rate),'-ac','1','-i','-','-c:a','libmp3lame','-b:a','48k','-write_xing','1',str(temporary)],input=pcm.astype('<f4').tobytes(),check=True)
+              split=np.array_split(pcm,64);peaks=[float(np.sqrt(np.mean(x*x))) for x in split];mx=max(.001,max(peaks))
+              peakpath.write_text(json.dumps([max(7,round(93*(x/mx)**.65)) for x in peaks],separators=(',',':')))
+              temporary.replace(target)
+              print(f"Shard {shard}: {i+1}/{len(clips)} · {c['id']} · {len(pcm)/rate:.1f}s",flush=True)
+          TOEIC_GENERATE_PY_END
+          python generate.py "$SHARD" 16
+
+      - name: Kiem tra MP3
+        run: |
+          # A cache hit skips model installation, but ffprobe is required for verification.
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffprobe -version >/dev/null
+          python - <<'PY_VERIFY'
+          import json, subprocess, os
+          from pathlib import Path
+          shard=int(os.environ['SHARD'])
+          clips=json.loads(Path('plan/vocab-manifest.json').read_text())[shard::16]
+          for clip in clips:
+              key=clip['id'];mp3=Path('audio-vocab-v9',key+'.mp3');peak=Path('audio-vocab-v9',key+'.json')
+              assert mp3.stat().st_size>500 and len(json.loads(peak.read_text()))==64,key
+              dur=subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',str(mp3)],text=True).strip()
+              assert float(dur)>.25,key
+          print('Verified',len(clips),'MP3 files')
+          PY_VERIFY
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toeic-vocab-${{ matrix.shard }}
+          path: audio-vocab-v9/
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+
   build:
     name: Kiem tra toan bo thu vien MP3
-    needs: [prepare, audio, dictation_audio]
+    needs: [prepare, audio, dictation_audio, vocab_audio]
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -901,6 +1139,11 @@ jobs:
         with:
           pattern: toeic-dict-*
           path: plan/site/audio-dict-v7
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: toeic-vocab-*
+          path: plan/site/audio-vocab-v9
           merge-multiple: true
       - name: Kiem tra du tat ca file
         run: |
@@ -923,6 +1166,13 @@ jobs:
           html=(site/'index.html').read_text(encoding='utf-8')
           assert 'dictation-studio-v7' in html and "'reading','Reading'" in html
           print('Validated',len(dict_ids),'separate dictation sentence MP3s')
+          vocab_ids={c['id'] for c in json.loads(Path('plan/vocab-manifest.json').read_text())}
+          vocab_audio=site/'audio-vocab-v9'
+          assert {p.stem for p in vocab_audio.glob('*.mp3')}==vocab_ids,'Missing or extra vocabulary MP3'
+          assert {p.stem for p in vocab_audio.glob('*.json')}==vocab_ids,'Missing or extra vocabulary peaks'
+          assert all((vocab_audio/(key+'.mp3')).stat().st_size>500 for key in vocab_ids)
+          assert 'vocab-audio-v9' in html
+          print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
           size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
           assert size<900_000_000,'Site too large'
           print(f'All {len(clips)} neural MP3 files validated. Site size: {size/1e6:.1f} MB')
