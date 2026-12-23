@@ -1,4 +1,4 @@
-name: TOEIC 800 - Am thanh ro Part 1 2 V14
+name: TOEIC 800 - Dong bo rieng va nhip nghe ETS V15.1
 on:
   workflow_dispatch:
 
@@ -2843,6 +2843,103 @@ jobs:
           p.write_text(h,encoding='utf-8')
           PY_AUDIO_V14
 
+      - name: Cai dong bo Google Drive rieng V15
+        run: |
+          cat > sync-v15.js <<'SYNC_V15_JS'
+          /* English Compass V15: private Google Drive sync. No server secret or access token is persisted. */
+          const V15_API='https://www.googleapis.com/drive/v3',V15_UPLOAD='https://www.googleapis.com/upload/drive/v3',V15_SCOPE='https://www.googleapis.com/auth/drive.file',V15_CONFIG='ec-v15-client-id',V15_MAIN='english-compass-800-v2',V15_TAG='english-compass-private-v15',V15_FIELDS='id,name,size,mimeType,modifiedTime,appProperties,shared';
+          let v15Token='',v15Expiry=0,v15Account='',v15Quota='',v15Folder=null,v15Cloud={},v15Busy=false,v15Status='Chưa kết nối Google Drive.',v15GIS=null;
+          const v15Client=()=>{try{return localStorage.getItem(V15_CONFIG)||''}catch{return ''}},v15Connected=()=>!!v15Token&&Date.now()<v15Expiry;
+          const v15ValidKey=k=>/^(?:manifest|ets-vocab|progress|pdf:20(?:23|24|26|27):(?:lc|rc|tr)|zip:20(?:23|24|26|27)|audio:20(?:23|24|26|27):(?:[1-9]|10):\d{2}(?:-\d{2,3})?)$/.test(k);
+          const v15Local=()=>Object.entries(files).filter(([k,b])=>v15ValidKey(k)&&k!=='progress'&&b instanceof Blob);
+          const v15Size=n=>{n=Number(n)||0;return n>=1e9?(n/1e9).toFixed(2)+' GB':n>=1e6?(n/1e6).toFixed(1)+' MB':(n/1e3).toFixed(1)+' KB'};
+          const v15Label=k=>k==='manifest'?'Chỉ mục và đáp án ETS':k==='ets-vocab'?'Từ vựng ETS':k==='progress'?'Tiến độ toàn bộ chương trình':k.startsWith('pdf:')?k.split(':')[1]+' · '+({lc:'Listening',rc:'Reading',tr:'Transcript'}[k.split(':')[2]]):k.startsWith('zip:')?k.split(':')[1]+' · ZIP âm thanh':k;
+          function v15Paint(){if(view==='sync15'&&$('main'))render()}
+          function v15Say(t){v15Status=t;const e=$('v15-status');if(e)e.textContent=t}
+          function v15Error(e){let m=String(e?.message||e);if(e?.status===401){v15Token='';v15Expiry=0;m='Phiên Google hết hạn. Kết nối lại rồi tiếp tục.'}if(e?.status===403)m+=' Kiểm tra Drive API, quyền của ứng dụng hoặc dung lượng Drive.';return m}
+          async function v15Run(task){if(v15Busy)return;v15Busy=true;v15Paint();try{await task()}catch(e){v15Say(v15Error(e));toast(v15Status)}finally{v15Busy=false;v15Paint()}}
+          function v15SaveClient(){let val=String($('v15-client')?.value||'').trim();if(!/^\d+-[a-z0-9_-]+\.apps\.googleusercontent\.com$/i.test(val)){toast('Client ID chưa đúng định dạng. Không nhập Client secret.');return}if(v15Token&&val!==v15Client())v15Disconnect();try{localStorage.setItem(V15_CONFIG,val)}catch{toast('Trình duyệt không lưu được Client ID.');return}v15Say('Đã lưu Client ID. Bấm Kết nối Google Drive.');v15Paint()}
+          function v15LoadGIS(){if(globalThis.google?.accounts?.oauth2)return Promise.resolve();if(!v15GIS)v15GIS=new Promise((res,rej)=>{let s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.onload=()=>globalThis.google?.accounts?.oauth2?res():rej(Error('Không tải được Google Identity Services'));s.onerror=()=>rej(Error('Không tải được Google Identity Services'));document.head.append(s)}).catch(e=>{v15GIS=null;throw e});return v15GIS}
+          async function v15Connect(){if(v15Busy)return;let id=v15Client();if(!id){toast('Hãy nhập Client ID trước.');return}if(!globalThis.google?.accounts?.oauth2){try{await v15LoadGIS();v15Say('Google đã sẵn sàng. Bấm Kết nối lần nữa để mở cửa sổ đăng nhập.');v15Paint()}catch(e){v15Say(v15Error(e))}return}try{let client=google.accounts.oauth2.initTokenClient({client_id:id,scope:V15_SCOPE,prompt:'select_account',callback:r=>{if(r.error||!r.access_token){v15Say('Không kết nối được Google: '+(r.error||'thiếu token'));v15Paint();return}if(!google.accounts.oauth2.hasGrantedAllScopes(r,V15_SCOPE)){v15Say('Anh chưa cấp quyền truy cập các tệp của ứng dụng.');v15Paint();return}v15Token=r.access_token;v15Expiry=Date.now()+Math.max(0,Number(r.expires_in||3600)-60)*1000;v15Account='';v15Folder=null;v15Cloud={};v15Run(async()=>{let a=await v15JSON(V15_API+'/about?fields=user(displayName,emailAddress),storageQuota(limit,usage)');v15Account=a.user?.emailAddress||a.user?.displayName||'Tài khoản Google';let q=a.storageQuota;v15Quota=q?.limit?'Dung lượng trống: '+v15Size(Math.max(0,Number(q.limit)-Number(q.usage||0))):'';await v15Refresh();v15Say('Đã kết nối '+v15Account+'. Chọn tải lên hoặc tải xuống.')})},error_callback:e=>{v15Say('Không mở được cửa sổ Google: '+(e.type||'đăng nhập bị hủy'));v15Paint()}});client.requestAccessToken()}catch(e){v15Say(v15Error(e));v15Paint()}}
+          function v15Disconnect(){v15Token='';v15Expiry=0;v15Account='';v15Quota='';v15Folder=null;v15Cloud={};v15Say('Đã ngắt kết nối. Dữ liệu còn lưu trên thiết bị này.');v15Paint()}
+          async function v15Fetch(url,opt={}){if(!v15Connected())throw Object.assign(Error('Kết nối lại Google Drive trước.'),{status:401});if(new URL(url).origin!=='https://www.googleapis.com')throw Error('Địa chỉ Drive không hợp lệ.');let headers=new Headers(opt.headers||{});headers.set('Authorization','Bearer '+v15Token);return fetch(url,{...opt,headers,credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'})}
+          async function v15Check(r){if(r.ok)return r;let m='Google Drive trả về mã '+r.status;try{let j=await r.json();if(j.error?.message)m=j.error.message}catch{}throw Object.assign(Error(m),{status:r.status})}
+          async function v15JSON(url,opt){return (await v15Check(await v15Fetch(url,opt))).json()}
+          async function v15List(q){let a=[],page='';do{let p=new URLSearchParams({q,pageSize:'100',fields:'nextPageToken,files('+V15_FIELDS+')',orderBy:'modifiedTime desc'});if(page)p.set('pageToken',page);let j=await v15JSON(V15_API+'/files?'+p);a.push(...(j.files||[]));page=j.nextPageToken||''}while(page);return a}
+          async function v15Refresh(create=false){let f=await v15List("trashed = false and mimeType = 'application/vnd.google-apps.folder' and appProperties has { key='ec_app' and value='"+V15_TAG+"' }");if(f.length>1)throw Error('Có nhiều thư mục đồng bộ. Hãy giữ đúng một thư mục English Compass riêng trên Drive.');v15Folder=f[0]||null;if(!v15Folder&&create)v15Folder=await v15JSON(V15_API+'/files?fields='+V15_FIELDS,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:'English Compass - Kho rieng',mimeType:'application/vnd.google-apps.folder',appProperties:{ec_app:V15_TAG},parents:['root']})});if(v15Folder?.shared)throw Error('Thư mục Drive đang được chia sẻ. Hãy đổi quyền truy cập thành Hạn chế (Restricted) trước.');v15Cloud={};if(v15Folder){let all=await v15List("trashed = false and '"+v15Folder.id+"' in parents and appProperties has { key='ec_app' and value='"+V15_TAG+"' }");for(let x of all){let k=x.appProperties?.ec_key;if(k&&v15ValidKey(k)){if(v15Cloud[k])throw Error('Có hai tệp cùng mã '+k+'. Kiểm tra thư mục Drive.');v15Cloud[k]=x}}}v15Paint()}
+          function v15Main(){let raw=localStorage.getItem(V15_MAIN);if(!raw)return null;let m=JSON.parse(raw);if(!Array.isArray(m.attempts)||!Array.isArray(m.tests))throw Error('Tiến độ chương trình chính không hợp lệ.');return m}
+          function v15Progress(){return new File([JSON.stringify({format:'ec-v15-progress',savedAt:new Date().toISOString(),state:st,main:v15Main()})],'English-Compass-ETS-tien-do.json',{type:'application/json'})}
+          function v15Matches(x,b){return !!x&&!x.shared&&Number(x.size)===b.size&&x.name===b.name&&x.appProperties?.ec_mtime===String(b.lastModified||0)}
+          function v15Meta(k,blob){return {name:blob.name||k,appProperties:{ec_app:V15_TAG,ec_key:k,ec_mtime:String(blob.lastModified||0)}}}
+          async function v15Upload(k,blob){if(!v15ValidKey(k)||!blob.size)throw Error('Tệp không hợp lệ.');let old=v15Cloud[k];if(old?.shared)throw Error('Tệp trên Drive đang chia sẻ. Hãy đổi thành Hạn chế trước khi sửa.');if(!v15Folder)throw Error('Chưa có thư mục Drive.');let meta=v15Meta(k,blob);if(!old)meta.parents=[v15Folder.id];let url=V15_UPLOAD+'/files'+(old?'/'+encodeURIComponent(old.id):'')+'?uploadType=resumable&fields='+encodeURIComponent(V15_FIELDS);let init=await v15Check(await v15Fetch(url,{method:old?'PATCH':'POST',headers:{'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Type':blob.type||'application/octet-stream','X-Upload-Content-Length':String(blob.size)},body:JSON.stringify(meta)}));let uri=init.headers.get('Location');if(!uri||!uri.startsWith('https://www.googleapis.com/upload/'))throw Error('Không nhận được địa chỉ tải lên an toàn từ Drive.');let offset=0,chunk=8*1024*1024,fail=0;
+           async function status(){let a=await v15Fetch(uri,{method:'PUT',headers:{'Content-Range':'bytes */'+blob.size},body:new Blob([])});if(a.ok)return{done:await a.json()};if(a.status===308){let m=a.headers.get('Range')?.match(/bytes=0-(\d+)$/);return{offset:m?Number(m[1])+1:0}}await v15Check(a)}
+           while(offset<blob.size){let end=Math.min(blob.size,offset+chunk),r;try{r=await v15Fetch(uri,{method:'PUT',headers:{'Content-Type':blob.type||'application/octet-stream','Content-Range':`bytes ${offset}-${end-1}/${blob.size}`},body:blob.slice(offset,end)});if(r.ok){let completed=await r.json();if(Number(completed.size)!==blob.size)throw Error('Drive trả về dung lượng không khớp.');v15Cloud[k]=completed;v15Say('Đã tải lên: '+blob.name);return completed}if(r.status===308){let m=r.headers.get('Range')?.match(/bytes=0-(\d+)$/);let next=m?Number(m[1])+1:0;if(next<=offset)throw Error('Không xác nhận được phần đã tải lên.');offset=next;fail=0;v15Say('Đang tải '+blob.name+' · '+Math.round(offset/blob.size*100)+'%');continue}if(r.status===408||r.status===429||r.status>=500)throw Error('Mạng hoặc máy chủ bận.');await v15Check(r)}catch(e){if(e.status===401||e.status===403||e.status===404||++fail>4)throw e;await new Promise(res=>setTimeout(res,Math.min(8000,700*2**fail)));try{let q=await status();if(q.done){if(Number(q.done.size)!==blob.size)throw Error('Dung lượng Drive không khớp.');v15Cloud[k]=q.done;return q.done}offset=q.offset}catch(f){if(f.status===401||f.status===403||f.status===404||fail===4)throw f}}}throw Error('Tải lên chưa hoàn tất. Bấm tải lại sau khi kết nối.')}
+          async function v15UploadAll(){await v15Run(async()=>{await v15Refresh(true);let all=v15Local(),todo=all.filter(([k,b])=>!v15Matches(v15Cloud[k],b));if(!todo.length){v15Say('Tài liệu trên máy đã có trên Drive.');return}let clashes=todo.filter(([k])=>v15Cloud[k]);if(!confirm('Tải '+todo.length+' tệp ('+v15Size(todo.reduce((n,[,b])=>n+b.size,0))+') từ máy này lên Google Drive riêng?'+(clashes.length?' '+clashes.length+' tệp cùng mã sẽ được thay bằng bản đang có trên máy.':'')))return;for(let [k,b] of todo){v15Say('Đang tải lên: '+b.name);await v15Upload(k,b)}await v15Refresh();v15Say('Đã đồng bộ '+todo.length+' tài liệu lên Drive.')})}
+          async function v15DownloadBlob(x){if(!x||x.shared)throw Error('Tệp không có hoặc đang được chia sẻ.');v15Say('Đang tải '+x.name+' · '+v15Size(x.size)+'. Vui lòng giữ trang mở.');let r=await v15Check(await v15Fetch(V15_API+'/files/'+encodeURIComponent(x.id)+'?alt=media'));let expected=Number(x.size)||0,b=await r.blob();if(expected&&b.size!==expected)throw Error('Tải xuống thiếu dữ liệu. Thử lại.');return new File([b],x.name,{type:x.mimeType||b.type,lastModified:Number(x.appProperties?.ec_mtime)||Date.now()})}
+          async function v15Install(k,f){if(!v15ValidKey(k)||k==='progress')throw Error('Loại tệp không hợp lệ.');let parsed=null,z=null;if(k==='manifest')parsed=validatePack(JSON.parse(await f.text()));else if(k==='ets-vocab')parsed=validateVocab(JSON.parse(await f.text()));else if(k.startsWith('pdf:')){if(!new TextDecoder().decode(await f.slice(0,1024).arrayBuffer()).includes('%PDF-'))throw Error('Định dạng PDF không hợp lệ.')}else if(k.startsWith('zip:')){z=await zipEntries(f);if(!z.some(e=>clipMatch(e.name,+k.split(':')[1])))throw Error('ZIP không có các MP3 phù hợp.')}else if(k.startsWith('audio:')){if(clipMatch(f.name,+k.split(':')[1])!==k.slice(6))throw Error('Mã MP3 không khớp.')}await dbPut(k,f);revokeFile(k);files[k]=f;if(k==='manifest')pack=parsed;else if(k==='ets-vocab'){etsVocabPack=parsed;etsStudy=null;etsVF.page=0}else if(z)zipIndex[k]=z}
+          async function v15Pull(keys,overwrite){let done=0;try{for(let k of keys){let x=v15Cloud[k];if(!x||k==='progress'||(!overwrite&&files[k]))continue;let f=await v15DownloadBlob(x);try{await v15Install(k,f)}catch(e){throw Error('Không lưu được '+f.name+': '+e.message+'. Kiểm tra dung lượng trình duyệt, hoặc tải từng tệp nhỏ hơn.')}done++}}finally{await rebuildAudio()}v15Say('Đã tải và nhập '+done+' tài liệu vào thiết bị này.')}
+          async function v15DownloadOne(k){await v15Run(async()=>{await v15Refresh();if(!v15Cloud[k])throw Error('Không tìm thấy tài liệu');if(files[k]&&!confirm('Thay tài liệu hiện tại bằng bản trên Drive?'))return;await v15Pull([k],true)})}
+          async function v15DownloadAll(){await v15Run(async()=>{await v15Refresh();let keys=Object.keys(v15Cloud).filter(k=>k!=='progress'&&!files[k]&&!v15Cloud[k].shared);if(!keys.length){v15Say('Không có tài liệu mới cần tải.');return}let size=keys.reduce((n,k)=>n+Number(v15Cloud[k].size||0),0);if(!confirm('Tải '+keys.length+' tệp chưa có ('+v15Size(size)+') vào bộ nhớ của thiết bị? Không thay các tệp hiện có.'))return;await v15Pull(keys,false)})}
+          async function v15PushProgress(){await v15Run(async()=>{await v15Refresh(true);let old=v15Cloud.progress;if(old&&!confirm('Thay bản tiến độ trên Drive (lưu lúc '+new Date(old.modifiedTime).toLocaleString('vi-VN')+') bằng tiến độ trên máy này? Hãy tải bản mới nhất về trước khi học nếu dùng hai thiết bị.'))return;await v15Upload('progress',v15Progress());await v15Refresh();v15Say('Đã lưu tiến độ cả chương trình chính và ETS/V13 lên Drive (nếu đã học).')})}
+          function v15WriteProgress(ets,main,preserveMissing=true){if(!ets||!Array.isArray(ets.attempts)||main!==null&&(!main||!Array.isArray(main.attempts)||!Array.isArray(main.tests)))throw Error('Bản tiến độ không hợp lệ.');let oldE=localStorage.getItem(LS),oldM=localStorage.getItem(V15_MAIN);localStorage.setItem('ec-v15-previous-progress',JSON.stringify({ets:st,main:v15Main()}));try{localStorage.setItem(LS,JSON.stringify(ets));if(main!==null)localStorage.setItem(V15_MAIN,JSON.stringify(main));else if(!preserveMissing)localStorage.removeItem(V15_MAIN)}catch(e){try{oldE===null?localStorage.removeItem(LS):localStorage.setItem(LS,oldE);oldM===null?localStorage.removeItem(V15_MAIN):localStorage.setItem(V15_MAIN,oldM)}catch{}throw Error('Không đủ bộ nhớ để lưu tiến độ. Hãy xuất bản sao trước.')}st=ets;etsStudy=null}
+          async function v15PullProgress(){await v15Run(async()=>{await v15Refresh();let x=v15Cloud.progress;if(!x)throw Error('Chưa có tiến độ trên Drive.');let f=await v15DownloadBlob(x),j=JSON.parse(await f.text());if(j.format!=='ec-v15-progress'||!j.state||!Array.isArray(j.state.attempts))throw Error('Bản tiến độ không hợp lệ.');if(!confirm('Khôi phục tiến độ từ Drive ('+new Date(x.modifiedTime).toLocaleString('vi-VN')+')? Đóng các tab học khác trước. Tiến độ trên máy này sẽ được thay, có giữ bản sao.'))return;v15WriteProgress({...st,...j.state},j.main??null);v15Say('Đã khôi phục tiến độ từ Drive. Khi học chương trình chính, mở lại trang Tổng quan để đọc tiến độ mới.');render()})}
+          function v15RestorePrevious(){try{let old=JSON.parse(localStorage.getItem('ec-v15-previous-progress')||'null');if(!old?.ets||!Array.isArray(old.ets.attempts)){toast('Chưa có bản sao trước đó.');return}if(!confirm('Khôi phục bản tiến độ ngay trước lần tải từ Drive? Đóng tab học khác trước.'))return;v15WriteProgress(old.ets,old.main??null,false);render();toast('Đã khôi phục bản sao trước đó.')}catch(e){toast(String(e.message||e))}}
+          function v15Page(){let connected=v15Connected(),local=v15Local(),cloud=Object.entries(v15Cloud).filter(([k])=>k!=='progress'),total=local.reduce((n,[,b])=>n+b.size,0),busy=v15Busy,pr=v15Cloud.progress;let items=cloud.map(([k,x])=>'<div class="file-row"><div><b>'+esc(v15Label(k))+'</b><br><small>'+esc(x.name)+' · '+v15Size(x.size)+' · '+(x.shared?'Đang chia sẻ (bị chặn)':files[k]?'Có trên thiết bị':'Chưa tải về')+'</small></div>'+btn(files[k]?'Tải lại':'Tải & nhập','v15DownloadOne('+JSON.stringify(k)+')','sm out',busy||!connected||x.shared)+'</div>').join('');return header('Đồng bộ riêng','Lưu kho ETS và tiến độ V13 trong Drive của chính anh, không công khai lên GitHub.')+'<div class="notice" id="v15-status" role="status" aria-live="polite">'+esc(v15Status)+'</div><section class="card section"><h2>1. Kết nối tài khoản Google</h2><p>'+esc(connected?'Đang kết nối: '+v15Account+(v15Quota?' · '+v15Quota:''):'Chưa kết nối. Dùng cùng một tài khoản trên máy tính và điện thoại.')+'</p>'+(!connected?'<label for="v15-client">Google OAuth Client ID (chỉ nhập lần đầu)</label><input id="v15-client" style="width:100%;margin:8px 0;padding:10px" placeholder="…apps.googleusercontent.com" value="'+esc(v15Client())+'"><div class="row wrap">'+btn('Lưu Client ID','v15SaveClient()','out',busy)+btn('Kết nối Google Drive','v15Connect()','',busy)+'</div>':'<div class="row wrap">'+btn('Làm mới danh sách','v15Run(async()=>{await v15Refresh();v15Say(\'Đã làm mới danh sách.\')})','out',busy)+btn('Ngắt kết nối','v15Disconnect()','out',busy)+'</div>')+'<small>Không nhập mật khẩu hay Client secret. Google chỉ cấp quyền dữ liệu mà ứng dụng tạo. Token giữ trong phiên trình duyệt; kết nối lại khi hết hạn.</small></section><div class="grid cols2 section"><section class="card"><h2>2. Tài liệu trên máy này</h2><p><b>'+local.length+' tệp · '+v15Size(total)+'</b></p><p>Máy tính: nhập tài liệu một lần rồi tải lên Drive. Không gửi lên GitHub.</p>'+btn('Tải tài liệu lên Drive','v15UploadAll()','',busy||!connected||!local.length)+btn('Nhập tài liệu','nav(\'import\')','out',busy)+'</section><section class="card"><h2>3. Tài liệu trên Drive</h2><p><b>'+cloud.length+' tệp · '+v15Size(cloud.reduce((n,[,x])=>n+Number(x.size||0),0))+'</b></p><p>Điện thoại: đăng nhập rồi tải/import tự động một tệp hoặc toàn bộ tệp còn thiếu.</p>'+btn('Tải các tệp còn thiếu','v15DownloadAll()','',busy||!connected||!cloud.length)+'</section></div><section class="card section"><h2>4. Đồng bộ tiến độ</h2><p>'+(pr?'Bản Drive: '+esc(new Date(pr.modifiedTime).toLocaleString('vi-VN')):'Chưa có bản tiến độ trên Drive.')+'</p><div class="row wrap">'+btn('Lưu tiến độ lên Drive','v15PushProgress()','',busy||!connected)+btn('Lấy tiến độ từ Drive','v15PullProgress()','out',busy||!connected||!pr)+btn('Hoàn tác lần tải tiến độ','v15RestorePrevious()','sm out',busy)+'</div><small>Đồng bộ thủ công để tránh ghi đè giữa hai máy. Lấy bản mới nhất trước khi học, lưu lại khi học xong. Áp dụng cả chương trình chính và ETS/V13. Đóng các tab học khác khi khôi phục, rồi mở lại trang học.</small></section><section class="card section"><h2>Danh sách tài liệu riêng trên Drive</h2>'+(items||'<p class="muted">Chưa có tài liệu. Kết nối Google rồi tải lên từ máy tính.</p>')+'</section><div class="notice">Dữ liệu được sao chép vào bộ nhớ cục bộ khi tải về. Tệp lớn có thể cần Wi-Fi, đủ bộ nhớ thiết bị và mở trang trong suốt quá trình; tải từng tệp nếu điện thoại hạn chế dung lượng. Nếu xóa dữ liệu trình duyệt, cần tải lại từ Drive.</div>'}
+          SYNC_V15_JS
+          python - <<'INSTALL_SYNC_V15'
+          from pathlib import Path
+          p=Path('plan/site/ets-studio.html')
+          h=p.read_text(encoding='utf-8')
+          js=Path('sync-v15.js').read_text(encoding='utf-8')
+          def rep(a,b):
+              global h
+              assert h.count(a)==1, (a,h.count(a))
+              h=h.replace(a,b)
+          rep("view==='import'?imports():", "view==='sync15'?v15Page():view==='import'?imports():")
+          rep("view=page13==='etsvocab'", "view=page13==='sync'?'sync15':page13==='etsvocab'")
+          rep("(async()=>{render();try{await openDB();", js+"\nviews.push(['sync15','☁  Đồng bộ riêng']);\n(async()=>{render();try{await openDB();")
+          # Link the file import page directly to cloud settings.
+          rep("<h2>Sao lưu tiến độ</h2>", "<h2>Sao lưu tiến độ</h2><p><button class=\"btn out\" onclick=\"nav('sync15')\">☁ Đồng bộ Google Drive riêng</button></p>")
+          # The HTML text above is inside a JS single-quoted string. Escape its apostrophes.
+          h=h.replace("onclick=\"nav('sync15')\"", "onclick=\"nav(\\'sync15\\')\"")
+          p.write_text(h,encoding='utf-8')
+          p=Path('plan/site/index.html');h=p.read_text(encoding='utf-8')
+          assert 'Học V14 →' in h and 'english-compass-800-v2' in h
+          h=h.replace('Học V14 →','Học V15 →').replace('Từ vựng ETS</a></div>','Từ vựng ETS</a><a href="./ets-studio.html?page=sync">Đồng bộ riêng</a></div>')
+          h=h.replace('#ecc-v11-link{display:flex;gap:12px;align-items:center}', '#ecc-v11-link{display:flex;gap:12px;align-items:center;flex-wrap:wrap;max-width:calc(100vw - 36px)}')
+          p.write_text(h,encoding='utf-8')
+          print('Google Drive sync installed; no private data or credentials included')
+          INSTALL_SYNC_V15
+
+      - name: Nhip nghe ETS - tach ro A B C D V15.1
+        run: |
+          python - <<'V151_RHYTHM'
+          from pathlib import Path
+          import json, shutil
+          for name in ['manifest.json','audio-v13-manifest.json']:
+              p=Path('plan')/name
+              shutil.copyfile(p,p.with_name(p.stem+'-before-v151.json'))
+              clips=json.loads(p.read_text(encoding='utf-8'))
+              n=0
+              for c in clips:
+                  if not c.get('v14_fixed'):continue
+                  seg=c['segments']; labels=[i for i,x in enumerate(seg) if x.get('v14_letter')]
+                  assert len(labels) in (3,4),(c['id'],labels)
+                  for i in labels:
+                      seg[i]['pause']=650
+                      if i>0:seg[i-1]['pause']=1000 if i==labels[0] else 780
+                  seg[-1]['pause']=500
+                  c['v151_rhythm']=True;n+=1
+              assert n>0
+              p.write_text(json.dumps(clips,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+              print(f'V15.1: corrected rhythm for {n} clips in {name}')
+          for f in ['index.html','ets-studio.html']:
+              p=Path('plan/site')/f;s=p.read_text(encoding='utf-8')
+              s=s.replace('?v=14','?v=151').replace('MP3 Neural V14 ·','MP3 Neural V15.1 ·').replace('Học V15 →','Học V15.1 →')
+              if f=='index.html':s=s.replace('session:null,rate:0.9,course:', 'session:null,rate:1,course:')
+              p.write_text(s,encoding='utf-8')
+          V151_RHYTHM
+
       - uses: actions/upload-artifact@v4
         with:
           name: toeic-plan
@@ -2875,8 +2972,9 @@ jobs:
         uses: actions/cache@v4
         with:
           path: audio-v6
-          key: toeic-kokoro-061-v6-64k-v14-clearletters-${{ matrix.shard }}-${{ hashFiles('plan/manifest.json') }}
+          key: toeic-kokoro-061-v6-64k-v151-ets-rhythm-${{ matrix.shard }}-${{ hashFiles('plan/manifest.json') }}
           restore-keys: |
+            toeic-kokoro-061-v6-64k-v14-clearletters-${{ matrix.shard }}-${{ hashFiles('plan/manifest-before-v151.json') }}
             toeic-kokoro-061-v6-64k-${{ matrix.shard }}-${{ hashFiles('plan/manifest-before-v14.json') }}
       - name: Giu MP3 cu - chi tao lai cau da sua
         if: steps.cache.outputs.cache-hit != 'true'
@@ -2923,7 +3021,7 @@ jobs:
           @functools.lru_cache(maxsize=128)
           def speak(text,voice,phonemes,letter=False):
               lang='en-gb' if voice.startswith('b') else 'en-us'
-              kw=dict(voice=voice,speed=.90 if letter else 1.0,lang=lang)
+              kw=dict(voice=voice,speed=1.03 if letter else 1.0,lang=lang)
               if phonemes:
                   kw['is_phonemes']=True
                   text=phonemes
@@ -2935,11 +3033,19 @@ jobs:
               nz=np.flatnonzero(np.abs(pcm)>0.006)
               if len(nz):
                   # Isolated letter consonants receive extra headroom and tail room.
-                  head=.10 if letter else .045; tail=.13 if letter else .085
+                  head=.055 if letter else .045; tail=.075 if letter else .085
                   pcm=pcm[max(0,nz[0]-int(head*sr)):min(len(pcm),nz[-1]+int(tail*sr)+1)]
+              # A short isolated letter should not drag. Pitch-preserving tempo correction;
+              # never cut the spoken phoneme or alter the answer text.
+              if letter and len(pcm)/sr>.62:
+                  tempo=min(1.4,(len(pcm)/sr)/.55)
+                  raw=subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af',f'atempo={tempo:.4f}','-f','f32le','-'],input=pcm.astype('<f4').tobytes(),stdout=subprocess.PIPE,check=True).stdout
+                  candidate=np.frombuffer(raw,dtype='<f4').copy()
+                  if len(candidate)>=int(.20*sr) and np.isfinite(candidate).all() and np.max(np.abs(candidate))>.001:
+                      pcm=candidate
               peak=float(np.max(np.abs(pcm)))
               rms=float(np.sqrt(np.mean(pcm**2)))
-              gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
+              gain=min(2.8,.88/max(peak,.001),(.17 if letter else .14)/max(rms,.001))
               return pcm*gain
           for i,c in enumerate(clips):
               target=out/(c['id']+'.mp3');peakpath=out/(c['id']+'.json')
@@ -3250,8 +3356,9 @@ jobs:
         uses: actions/cache@v4
         with:
           path: audio-v13
-          key: toeic-v13-kokoro-061-48k-v14-clearletters-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest.json') }}
+          key: toeic-v13-kokoro-061-48k-v151-ets-rhythm-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest.json') }}
           restore-keys: |
+            toeic-v13-kokoro-061-48k-v14-clearletters-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest-before-v151.json') }}
             toeic-v13-kokoro-061-48k-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest-before-v14.json') }}
       - name: Giu MP3 cu - chi tao lai cau da sua
         if: steps.cache.outputs.cache-hit != 'true'
@@ -3298,7 +3405,7 @@ jobs:
           @functools.lru_cache(maxsize=128)
           def speak(text,voice,phonemes,letter=False):
               lang='en-gb' if voice.startswith('b') else 'en-us'
-              kw=dict(voice=voice,speed=.90 if letter else 1.0,lang=lang)
+              kw=dict(voice=voice,speed=1.03 if letter else 1.0,lang=lang)
               if phonemes:
                   kw['is_phonemes']=True
                   text=phonemes
@@ -3310,11 +3417,19 @@ jobs:
               nz=np.flatnonzero(np.abs(pcm)>0.006)
               if len(nz):
                   # Isolated letter consonants receive extra headroom and tail room.
-                  head=.10 if letter else .045; tail=.13 if letter else .085
+                  head=.055 if letter else .045; tail=.075 if letter else .085
                   pcm=pcm[max(0,nz[0]-int(head*sr)):min(len(pcm),nz[-1]+int(tail*sr)+1)]
+              # A short isolated letter should not drag. Pitch-preserving tempo correction;
+              # never cut the spoken phoneme or alter the answer text.
+              if letter and len(pcm)/sr>.62:
+                  tempo=min(1.4,(len(pcm)/sr)/.55)
+                  raw=subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af',f'atempo={tempo:.4f}','-f','f32le','-'],input=pcm.astype('<f4').tobytes(),stdout=subprocess.PIPE,check=True).stdout
+                  candidate=np.frombuffer(raw,dtype='<f4').copy()
+                  if len(candidate)>=int(.20*sr) and np.isfinite(candidate).all() and np.max(np.abs(candidate))>.001:
+                      pcm=candidate
               peak=float(np.max(np.abs(pcm)))
               rms=float(np.sqrt(np.mean(pcm**2)))
-              gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
+              gain=min(2.8,.88/max(peak,.001),(.17 if letter else .14)/max(rms,.001))
               return pcm*gain
           for i,c in enumerate(clips):
               target=out/(c['id']+'.mp3');peakpath=out/(c['id']+'.json')
@@ -3431,6 +3546,7 @@ jobs:
           assert all((site/'audio-v13'/(key+'.mp3')).stat().st_size>500 for key in v13_ids)
           assert 'function e13Home()' in (site/'ets-studio.html').read_text(encoding='utf-8')
           print('Validated',len(v13_ids),'V13 MP3s')
+          assert 'function v15Page()' in (site/'ets-studio.html').read_text(encoding='utf-8') and 'page=sync' in html, 'Missing V15 Drive sync'
           # Publish only the app shell and its generated audio, never local imports.
           allowed_root={'index.html','ets-studio.html','.nojekyll'}
           public_audio={'audio-v6':{c['id'] for c in clips},'audio-dict-v7':dict_ids,'audio-vocab-v9':vocab_ids,'audio-v13':v13_ids}
