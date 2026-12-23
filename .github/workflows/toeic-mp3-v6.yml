@@ -1,4 +1,4 @@
-name: TOEIC 800 - TOEIC va giao tiep V13
+name: TOEIC 800 - Am thanh ro Part 1 2 V14
 on:
   workflow_dispatch:
 
@@ -26,8 +26,8 @@ jobs:
           // English Compass • Audio MP3 v6. No speech model or audio CDN is required in the browser.
           (function(){
           'use strict';
-          function mp3URL(q){const loc=listeningLocV4(q);return loc?'./audio-v6/'+String(loc[1])+'.mp3':null}
-          function peakURL(q){const loc=listeningLocV4(q);return loc?'./audio-v6/'+String(loc[1])+'.json':null}
+          function mp3URL(q){const loc=listeningLocV4(q);return loc?'./audio-v6/'+String(loc[1])+'.mp3?v=14':null}
+          function peakURL(q){const loc=listeningLocV4(q);return loc?'./audio-v6/'+String(loc[1])+'.json?v=14':null}
           function failPlayer(x){
            if(studioAudioState!==x)return;
            x.loading=false;x.ready=false;x.intent=false;
@@ -37,10 +37,10 @@ jobs:
            const src=mp3URL(x.q);
            if(!src){failPlayer(x);return}
            const a=new Audio();x.media=a;x.loading=true;x.ready=false;
-           a.preload='metadata';a.playbackRate=Number(st.rate)||.9;a.volume=1;
+           a.preload='metadata';a.playbackRate=Number(st.rate)||1;a.volume=1;
            a.onloadedmetadata=()=>{if(studioAudioState!==x||x.media!==a)return;
             x.ready=Number.isFinite(a.duration)&&a.duration>0;x.loading=false;
-            studioSetStatus(x,'MP3 Neural · sẵn sàng phát');
+            studioSetStatus(x,'MP3 Neural V14 · sẵn sàng phát');
             if(x.intent){x.intent=false;studioPlay(x)}
            };
            a.ontimeupdate=()=>{if(studioAudioState===x&&x.media===a)studioSync()};
@@ -249,8 +249,8 @@ jobs:
            a.ontimeupdate=()=>{if(media===m)sync()};
            a.onended=()=>{if(media!==m)return;if(loop){a.currentTime=0;play()}else{m.status='Đã nghe xong';sync()}};
            a.onerror=()=>{if(media!==m)return;m.ready=false;m.status='Không tải được MP3. Nhấn Phát để thử lại.';sync()};
-           try{fetch(path+'.json',{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(p=>{if(media===m&&Array.isArray(p)&&p.length===64){m.peaks=p;sync()}}).catch(()=>{})}catch(e){}
-           a.src=path+'.mp3';try{a.load()}catch(e){m.status='Không tải được tệp MP3'}
+           try{fetch(path+'.json'+(ds.mode==='full'?'?v=14':''),{cache:'force-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(p=>{if(media===m&&Array.isArray(p)&&p.length===64){m.peaks=p;sync()}}).catch(()=>{})}catch(e){}
+           a.src=path+'.mp3'+(ds.mode==='full'?'?v=14':'');try{a.load()}catch(e){m.status='Không tải được tệp MP3'}
            return m
           }
           function sync(){
@@ -2791,6 +2791,58 @@ jobs:
           print('V13 module installed; existing V10 data, audio IDs and progress preserved.')
           ECC_V11_PATCH
 
+      - name: Sua cach doc A B C D - Part 1 va Part 2
+        run: |
+          python - <<'PY_AUDIO_V14'
+          import json, re, shutil
+          from pathlib import Path
+          read_as={'A':'Ay.','B':'Bee.','C':'See.','D':'Dee.'}
+
+          def improve(c, part):
+              seg=c['segments']
+              labels=[i for i,x in enumerate(seg) if x.get('phonemes') and x['text'].strip().rstrip('.') in read_as]
+              expected='ABCD' if part==1 else 'ABC'
+              assert ''.join(seg[i]['text'].strip().rstrip('.') for i in labels)==expected,(c['id'],labels)
+              for i in labels:
+                  x=seg[i]; letter=x['text'].strip().rstrip('.')
+                  x['read_as']=read_as[letter]; x['v14_letter']=True
+                  x.pop('phonemes',None); x['pause']=260
+                  if i>0:
+                      seg[i-1]['pause']=1050 if part==2 and i==labels[0] else 900
+                  assert i+1<len(seg) and i+1 not in labels
+              seg[-1]['pause']=420
+              c['v14_fixed']=True
+
+          def patch(name, legacy):
+              path=Path('plan')/name
+              backup=path.with_name(path.stem+'-before-v14.json')
+              shutil.copyfile(path,backup)
+              clips=json.loads(path.read_text(encoding='utf-8'))
+              ids=[x['id'] for x in clips]; n=0
+              for c in clips:
+                  if legacy:
+                      part=c.get('part')
+                      if part not in (1,2):continue
+                  else:
+                      if not any(x.get('phonemes') and x['text'].strip().rstrip('.') in read_as for x in c['segments']):continue
+                      part=2
+                  improve(c,part);n+=1
+              assert n>0 and ids==[x['id'] for x in clips],name
+              path.write_text(json.dumps(clips,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+              print(f'V14: {n} corrected clips in {name}; {len(clips)-n} untouched')
+          patch('manifest.json',True)
+          patch('audio-v13-manifest.json',False)
+          p=Path('plan/site/index.html');h=p.read_text(encoding='utf-8')
+          assert 'Học V13 →' in h
+          h=h.replace('Học V13 →','Học V14 →')
+          p.write_text(h,encoding='utf-8')
+          p=Path('plan/site/ets-studio.html');h=p.read_text(encoding='utf-8')
+          old="'./audio-v13/'+id+'.mp3'"
+          assert h.count(old)==1, h.count(old)
+          h=h.replace(old,"'./audio-v13/'+id+'.mp3?v=14'")
+          p.write_text(h,encoding='utf-8')
+          PY_AUDIO_V14
+
       - uses: actions/upload-artifact@v4
         with:
           name: toeic-plan
@@ -2823,7 +2875,26 @@ jobs:
         uses: actions/cache@v4
         with:
           path: audio-v6
-          key: toeic-kokoro-061-v6-64k-${{ matrix.shard }}-${{ hashFiles('plan/manifest.json') }}
+          key: toeic-kokoro-061-v6-64k-v14-clearletters-${{ matrix.shard }}-${{ hashFiles('plan/manifest.json') }}
+          restore-keys: |
+            toeic-kokoro-061-v6-64k-${{ matrix.shard }}-${{ hashFiles('plan/manifest-before-v14.json') }}
+      - name: Giu MP3 cu - chi tao lai cau da sua
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          python - <<'PY_INVALIDATE_V14'
+          import json, os
+          from pathlib import Path
+          shard=int(os.environ['SHARD'])
+          clips=json.loads(Path('plan/manifest.json').read_text(encoding='utf-8'))[shard::12]
+          count=0
+          for c in clips:
+              if c.get('v14_fixed'):
+                  for ext in ('.mp3','.json'):
+                      p=Path('audio-v6',c['id']+ext)
+                      if p.exists():p.unlink()
+                  count+=1
+          print('Regenerate corrected clips:',count,'/',len(clips))
+          PY_INVALIDATE_V14
       - uses: actions/setup-python@v5
         if: steps.cache.outputs.cache-hit != 'true'
         with:
@@ -2850,9 +2921,9 @@ jobs:
           kokoro=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
           rate=24000
           @functools.lru_cache(maxsize=128)
-          def speak(text,voice,phonemes):
+          def speak(text,voice,phonemes,letter=False):
               lang='en-gb' if voice.startswith('b') else 'en-us'
-              kw=dict(voice=voice,speed=1.0,lang=lang)
+              kw=dict(voice=voice,speed=.90 if letter else 1.0,lang=lang)
               if phonemes:
                   kw['is_phonemes']=True
                   text=phonemes
@@ -2863,7 +2934,9 @@ jobs:
               # Keep consonants, but remove excessive padding at the start/end of standalone utterances.
               nz=np.flatnonzero(np.abs(pcm)>0.006)
               if len(nz):
-                  pcm=pcm[max(0,nz[0]-int(.045*sr)):min(len(pcm),nz[-1]+int(.085*sr)+1)]
+                  # Isolated letter consonants receive extra headroom and tail room.
+                  head=.10 if letter else .045; tail=.13 if letter else .085
+                  pcm=pcm[max(0,nz[0]-int(head*sr)):min(len(pcm),nz[-1]+int(tail*sr)+1)]
               peak=float(np.max(np.abs(pcm)))
               rms=float(np.sqrt(np.mean(pcm**2)))
               gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
@@ -2873,8 +2946,8 @@ jobs:
               if target.exists() and peakpath.exists() and target.stat().st_size>1000:continue
               pieces=[np.zeros(int(.12*rate),np.float32)]
               for j,s in enumerate(c['segments']):
-                  pieces.append(speak(s['text'],s['voice'],s.get('phonemes','')))
-                  pause=200 if j==len(c['segments'])-1 else s['pause']
+                  pieces.append(speak(s.get('read_as',s['text']),s['voice'],s.get('phonemes',''),s.get('v14_letter',False)))
+                  pause=(s['pause'] if c.get('v14_fixed') else 200) if j==len(c['segments'])-1 else s['pause']
                   pieces.append(np.zeros(int(rate*pause/1000),np.float32))
               pcm=np.concatenate(pieces)
               if len(pcm)<rate:raise RuntimeError('Clip too short')
@@ -3177,7 +3250,26 @@ jobs:
         uses: actions/cache@v4
         with:
           path: audio-v13
-          key: toeic-v13-kokoro-061-48k-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest.json') }}
+          key: toeic-v13-kokoro-061-48k-v14-clearletters-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest.json') }}
+          restore-keys: |
+            toeic-v13-kokoro-061-48k-${{ matrix.shard }}-${{ hashFiles('plan/audio-v13-manifest-before-v14.json') }}
+      - name: Giu MP3 cu - chi tao lai cau da sua
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          python - <<'PY_INVALIDATE_V14'
+          import json, os
+          from pathlib import Path
+          shard=int(os.environ['SHARD'])
+          clips=json.loads(Path('plan/audio-v13-manifest.json').read_text(encoding='utf-8'))[shard::4]
+          count=0
+          for c in clips:
+              if c.get('v14_fixed'):
+                  for ext in ('.mp3','.json'):
+                      p=Path('audio-v13',c['id']+ext)
+                      if p.exists():p.unlink()
+                  count+=1
+          print('Regenerate corrected clips:',count,'/',len(clips))
+          PY_INVALIDATE_V14
       - uses: actions/setup-python@v5
         if: steps.cache.outputs.cache-hit != 'true'
         with:
@@ -3204,9 +3296,9 @@ jobs:
           kokoro=Kokoro('kokoro-v1.0.onnx','voices-v1.0.bin')
           rate=24000
           @functools.lru_cache(maxsize=128)
-          def speak(text,voice,phonemes):
+          def speak(text,voice,phonemes,letter=False):
               lang='en-gb' if voice.startswith('b') else 'en-us'
-              kw=dict(voice=voice,speed=1.0,lang=lang)
+              kw=dict(voice=voice,speed=.90 if letter else 1.0,lang=lang)
               if phonemes:
                   kw['is_phonemes']=True
                   text=phonemes
@@ -3217,7 +3309,9 @@ jobs:
               # Keep consonants, but remove excessive padding at the start/end of standalone utterances.
               nz=np.flatnonzero(np.abs(pcm)>0.006)
               if len(nz):
-                  pcm=pcm[max(0,nz[0]-int(.045*sr)):min(len(pcm),nz[-1]+int(.085*sr)+1)]
+                  # Isolated letter consonants receive extra headroom and tail room.
+                  head=.10 if letter else .045; tail=.13 if letter else .085
+                  pcm=pcm[max(0,nz[0]-int(head*sr)):min(len(pcm),nz[-1]+int(tail*sr)+1)]
               peak=float(np.max(np.abs(pcm)))
               rms=float(np.sqrt(np.mean(pcm**2)))
               gain=min(2.8,.88/max(peak,.001),.14/max(rms,.001))
@@ -3227,8 +3321,8 @@ jobs:
               if target.exists() and peakpath.exists() and target.stat().st_size>500:continue
               pieces=[np.zeros(int(.12*rate),np.float32)]
               for j,s in enumerate(c['segments']):
-                  pieces.append(speak(s['text'],s['voice'],s.get('phonemes','')))
-                  pause=200 if j==len(c['segments'])-1 else s['pause']
+                  pieces.append(speak(s.get('read_as',s['text']),s['voice'],s.get('phonemes',''),s.get('v14_letter',False)))
+                  pause=(s['pause'] if c.get('v14_fixed') else 200) if j==len(c['segments'])-1 else s['pause']
                   pieces.append(np.zeros(int(rate*pause/1000),np.float32))
               pcm=np.concatenate(pieces)
               if len(pcm)<int(.20*rate):raise RuntimeError('Clip too short')
