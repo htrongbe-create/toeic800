@@ -1,4 +1,4 @@
-name: TOEIC 800 - English Compass Complete V22
+name: TOEIC 800 - English Compass Speaking Studio V23
 'on':
   workflow_dispatch: null
 permissions:
@@ -733,6 +733,34 @@ jobs:
           assert "Học V22 →" in Path("plan/site/index.html").read_text()
           assert "v22InitVideo();" in h
           VERIFY_V22
+      - name: Cai Speaking Studio V23
+        run: |
+          python - <<'PY_SPEAK23'
+          from pathlib import Path
+          import shutil
+          site=Path('plan/site')
+          source=Path('speaking-v23.html')
+          assert source.is_file() and source.stat().st_size<2_000_000
+          shutil.copyfile(source,site/'speaking-v23.html')
+          p=site/'index.html';h=p.read_text(encoding='utf-8')
+          a='<a href="./ets-studio.html">Học V22 →</a>'
+          assert h.count(a)==1
+          h=h.replace(a,'<a href="./speaking-v23.html">🎙 Luyện nói V23</a><a href="./ets-studio.html">Học TOEIC &amp; V22 →</a>',1)
+          p.write_text(h,encoding='utf-8')
+          p=site/'ets-studio.html';h=p.read_text(encoding='utf-8')
+          a="+'</button>'"
+          # Inject into nav render before the existing program-main control.
+          a="""+'<button onclick="location.href=\\'./\\'">← Chương trình chính</button>'"""
+          b="""+'<button onclick="location.href=\\'./speaking-v23.html\\'">🎙 Luyện nói & phát âm V23</button><button onclick="location.href=\\'./\\'">← Chương trình chính</button>'"""
+          assert h.count(a)==1,(a,h.count(a))
+          h=h.replace(a,b,1)
+          a="return h+'<section class=\"v22hero\">"
+          b="""return h+'<section class="card section"><div class="row between wrap"><div><b>Speaking Studio V23</b><p>Luyện nói &amp; phát âm · 264 bài giao tiếp · ôn tập theo tiến độ.</p></div><a class="btn primary" href="./speaking-v23.html">Mở luyện nói →</a></div></section><section class="v22hero">"""
+          assert h.count(a)==1
+          h=h.replace(a,b)
+          p.write_text(h,encoding='utf-8')
+          print('Speaking Studio V23 installed. V22 data and audio manifests unchanged.')
+          PY_SPEAK23
       - uses: actions/upload-artifact@v4
         with:
           name: toeic-plan
@@ -1235,7 +1263,7 @@ jobs:
           print('Validated',len(v13_ids),'V13 MP3s')
           assert 'function v15Page()' in (site/'ets-studio.html').read_text(encoding='utf-8') and 'page=sync' in html, 'Missing V15 Drive sync'
           # Publish only the app shell and its generated audio, never local imports.
-          allowed_root={'index.html','ets-studio.html','.nojekyll'}
+          allowed_root={'index.html','ets-studio.html','speaking-v23.html','.nojekyll'}
           v16_ids={c['id'] for c in json.loads(Path('plan/audio-v16-manifest.json').read_text())}
           assert len(v16_ids)==145
           assert {p.stem for p in (site/'audio-v16').glob('*.mp3')}==v16_ids,'Missing V16 MP3'
@@ -1251,6 +1279,15 @@ jobs:
           assert 'function t17View()' in (site/'ets-studio.html').read_text(encoding='utf-8')
           assert 'function c18View()' in (site/'ets-studio.html').read_text(encoding='utf-8'),'Missing communication V18'
           print('Validated',len(v17_ids),'technical MP3s')
+          import re
+          sp=(site/'speaking-v23.html').read_text()
+          bank=json.loads(re.search(r'<script type="application/json" id="bank">(.*?)</script>',sp,re.S).group(1))
+          assert len(bank['lessons'])==264 and len(bank['sounds'])==44
+          for l in bank['lessons']+bank['sounds']:
+              for row in l['lines']+l.get('warmup',[]):
+                  for key in ('audio','qaudio'):
+                      ref=row.get(key)
+                      if ref: assert (site/ref).is_file(),ref
           public_audio={'audio-v6':{c['id'] for c in clips},'audio-dict-v7':dict_ids,'audio-vocab-v9':vocab_ids,'audio-v13':v13_ids,'audio-v16':v16_ids,'audio-tech-v17':v17_ids}
           for p in site.rglob('*'):
               parts=p.relative_to(site).parts
