@@ -1,4 +1,4 @@
-name: TOEIC 800 - English Compass Complete V25
+name: TOEIC 800 - English Compass Complete V26
 'on':
   workflow_dispatch: null
 permissions:
@@ -20,11 +20,12 @@ jobs:
     - name: Khoi phuc chuong trinh va cai V25
       run: |
         set -euo pipefail
-        test -f compass-v25-pack.zip
-        python -m zipfile -e compass-v25-pack.zip .compass-v25
+        test -f compass-v26-pack.zip
+        python -m zipfile -e compass-v26-pack.zip .compass-v25
         if [ ! -f speaking-v23.html ]; then cp .compass-v25/speaking-original.html speaking-v23.html; fi
         for f in .compass-v25/base-steps/*.sh; do bash -e "$f"; done
         python .compass-v25/install-v25.py
+        python .compass-v25/install-v26.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -562,7 +563,7 @@ jobs:
         print('Validated',len(v13_ids),'V13 MP3s')
         assert 'function v15Page()' in (site/'ets-studio.html').read_text(encoding='utf-8') and 'page=sync' in html, 'Missing V15 Drive sync'
         # Publish only the app shell and its generated audio, never local imports.
-        allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','.nojekyll'}
+        allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','.nojekyll'}
         v16_ids={c['id'] for c in json.loads(Path('plan/audio-v16-manifest.json').read_text())}
         assert len(v16_ids)==145
         assert {p.stem for p in (site/'audio-v16').glob('*.mp3')}==v16_ids,'Missing V16 MP3'
@@ -588,7 +589,7 @@ jobs:
                     ref=row.get(key)
                     if ref: assert (site/ref).is_file(),ref
         public_audio={'audio-v6':{c['id'] for c in clips},'audio-dict-v7':dict_ids,'audio-vocab-v9':vocab_ids,'audio-v13':v13_ids,'audio-v16':v16_ids,'audio-tech-v17':v17_ids}
-        for name in ['listening-v25.html','speaking-toeic-v25.html','study-v25.js','writing-v24.html']:
+        for name in ['listening-v25.html','speaking-toeic-v25.html','study-v25.js','writing-v24.html','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js']:
             assert (site/name).stat().st_size>500,name
         v25ids={x['id'] for x in json.loads(Path('plan/audio-v25-manifest.json').read_text())}|{'bed-bright','bed-calm'}
         public_audio['audio-v25']=v25ids
