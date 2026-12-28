@@ -1,4 +1,4 @@
-name: TOEIC 990 - English Compass Pro V60
+name: TOEIC 990 - English Compass Pro V80
 'on':
   workflow_dispatch: null
 permissions:
@@ -17,11 +17,11 @@ jobs:
     - uses: actions/setup-python@v5
       with:
         python-version: '3.12'
-    - name: Khoi phuc chuong trinh va cai V60
+    - name: Khoi phuc chuong trinh va cai V80
       run: |
         set -euo pipefail
-        test -f compass-v60-pack.zip
-        python -m zipfile -e compass-v60-pack.zip .compass-v25
+        test -f compass-v80-pack.zip
+        python -m zipfile -e compass-v80-pack.zip .compass-v25
         if [ ! -f speaking-v23.html ]; then cp .compass-v25/speaking-original.html speaking-v23.html; fi
         for f in .compass-v25/base-steps/*.sh; do bash -e "$f"; done
         python .compass-v25/install-v25.py
@@ -31,6 +31,7 @@ jobs:
         python .compass-v25/install-v34.py
         python .compass-v25/install-v45.py
         python .compass-v25/install-v60.py
+        python .compass-v25/install-v80.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -550,7 +551,7 @@ jobs:
         assert {p.stem for p in dict_audio.glob('*.json')}==dict_ids,'Missing or extra dictation peaks'
         assert all((dict_audio/(key+'.mp3')).stat().st_size>500 for key in dict_ids)
         html=(site/'legacy-v27.html').read_text(encoding='utf-8')
-        assert 'pro-v60.html' in (site/'index.html').read_text(encoding='utf-8') and (site/'index.html').stat().st_size<10000
+        assert 'pro-v80.html' in (site/'index.html').read_text(encoding='utf-8') and (site/'index.html').stat().st_size<10000
         assert 'Number.isInteger(q.img)' in html and 'v27Photo(q)' in html, 'Missing Part 1 fix'
         assert 'dictation-studio-v7' in html and "'reading','Luyện đọc'" in html
         print('Validated',len(dict_ids),'separate dictation sentence MP3s')
@@ -570,7 +571,7 @@ jobs:
         print('Validated',len(v13_ids),'V13 MP3s')
         assert 'function v15Page()' in (site/'ets-studio.html').read_text(encoding='utf-8') and 'page=sync' in html, 'Missing V15 Drive sync'
         # Publish only the app shell and its generated audio, never local imports.
-        allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css','video-v28.html','video-v28-data.js','video-v28-core.js','video-v28-app.js','video-v28.css','study-v29.js','studio-v34.html','studio-v34.js','studio-v34.css','v34-dialogues.json','v34-pronunciation.json','v34-technical.json','manifest-v34.webmanifest','sw-v34.js','icon-v34-192.png','icon-v34-512.png','pro-v45.html','pro-v45.js','pro-v45.css','study-v35.js','v45-data.json','pro-v60.html','pro-v60.js','pro-v60.css','v60-data.json','.nojekyll'}
+        allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css','video-v28.html','video-v28-data.js','video-v28-core.js','video-v28-app.js','video-v28.css','study-v29.js','studio-v34.html','studio-v34.js','studio-v34.css','v34-dialogues.json','v34-pronunciation.json','v34-technical.json','manifest-v34.webmanifest','sw-v34.js','icon-v34-192.png','icon-v34-512.png','pro-v45.html','pro-v45.js','pro-v45.css','study-v35.js','v45-data.json','pro-v60.html','pro-v60.js','pro-v60.css','v60-data.json','pro-v80.html','pro-v80.js','pro-v80.css','nav-v80.js','nav-v80.css','core-v80.js','v80-data.json','v80-course.json','v80-dialogues.json','v80-technical.json','studio-v80.html','studio-v80.js','manifest-v80.webmanifest','sw-v80.js','v80-bed.mp3','.nojekyll'}
         v16_ids={c['id'] for c in json.loads(Path('plan/audio-v16-manifest.json').read_text())}
         assert len(v16_ids)==145
         assert {p.stem for p in (site/'audio-v16').glob('*.mp3')}==v16_ids,'Missing V16 MP3'
@@ -600,6 +601,18 @@ jobs:
             assert (site/name).stat().st_size>500,name
         for name in ['study-v29.js', 'studio-v34.html', 'studio-v34.js', 'studio-v34.css', 'v34-dialogues.json', 'v34-pronunciation.json', 'v34-technical.json', 'manifest-v34.webmanifest', 'sw-v34.js', 'icon-v34-192.png', 'icon-v34-512.png','pro-v45.html','pro-v45.js','pro-v45.css','study-v35.js','v45-data.json','pro-v60.html','pro-v60.js','pro-v60.css','v60-data.json']:
             assert (site/name).is_file() and (site/name).stat().st_size>0,name
+        v80_required=['pro-v80.html','pro-v80.js','pro-v80.css','nav-v80.js','nav-v80.css','core-v80.js','v80-data.json','v80-course.json','v80-dialogues.json','v80-technical.json','studio-v80.html','studio-v80.js','manifest-v80.webmanifest','sw-v80.js','v80-bed.mp3']
+        assert all((site/f).is_file() and (site/f).stat().st_size>0 for f in v80_required)
+        v80=json.loads((site/'v80-data.json').read_text())
+        course=json.loads((site/'v80-course.json').read_text())
+        assert [p['day'] for p in course['plans']]==list(range(1,121))
+        assert len(course['weeks'])==20 and len(v80['questions'])==288 and len(v80['grammar'])==16
+        nav=(site/'nav-v80.js').read_text(encoding='utf-8')
+        assert 'Giáo trình 120 buổi' in nav and 'Tiến độ tuần / tháng' in nav and 'Part 1 · Nghe tranh' in nav
+        assert 'nav-v80.js' in (site/'pro-v80.html').read_text(encoding='utf-8')
+        assert 'pro-v80.js' in (site/'pro-v80.html').read_text(encoding='utf-8')
+        assert (site/'v80-bed.mp3').stat().st_size>1000
+        print('Validated V80 versioned assets, curriculum and navigation.')
         v25ids={x['id'] for x in json.loads(Path('plan/audio-v25-manifest.json').read_text())}|{'bed-bright','bed-calm'}
         public_audio['audio-v25']=v25ids
         for name in ['bed-bright','bed-calm']:
