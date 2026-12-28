@@ -1,4 +1,4 @@
-name: TOEIC 800 - English Compass Personal Teacher V27
+name: TOEIC 990 - English Compass Pro V60
 'on':
   workflow_dispatch: null
 permissions:
@@ -17,16 +17,20 @@ jobs:
     - uses: actions/setup-python@v5
       with:
         python-version: '3.12'
-    - name: Khoi phuc chuong trinh va cai V27
+    - name: Khoi phuc chuong trinh va cai V60
       run: |
         set -euo pipefail
-        test -f compass-v27-pack.zip
-        python -m zipfile -e compass-v27-pack.zip .compass-v25
+        test -f compass-v60-pack.zip
+        python -m zipfile -e compass-v60-pack.zip .compass-v25
         if [ ! -f speaking-v23.html ]; then cp .compass-v25/speaking-original.html speaking-v23.html; fi
         for f in .compass-v25/base-steps/*.sh; do bash -e "$f"; done
         python .compass-v25/install-v25.py
         python .compass-v25/install-v26.py
         python .compass-v25/install-v27.py
+        python .compass-v25/install-v28.py
+        python .compass-v25/install-v34.py
+        python .compass-v25/install-v45.py
+        python .compass-v25/install-v60.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -546,7 +550,7 @@ jobs:
         assert {p.stem for p in dict_audio.glob('*.json')}==dict_ids,'Missing or extra dictation peaks'
         assert all((dict_audio/(key+'.mp3')).stat().st_size>500 for key in dict_ids)
         html=(site/'legacy-v27.html').read_text(encoding='utf-8')
-        assert 'coach-v27.html' in (site/'index.html').read_text(encoding='utf-8') and (site/'index.html').stat().st_size<10000
+        assert 'pro-v60.html' in (site/'index.html').read_text(encoding='utf-8') and (site/'index.html').stat().st_size<10000
         assert 'Number.isInteger(q.img)' in html and 'v27Photo(q)' in html, 'Missing Part 1 fix'
         assert 'dictation-studio-v7' in html and "'reading','Luyện đọc'" in html
         print('Validated',len(dict_ids),'separate dictation sentence MP3s')
@@ -566,7 +570,7 @@ jobs:
         print('Validated',len(v13_ids),'V13 MP3s')
         assert 'function v15Page()' in (site/'ets-studio.html').read_text(encoding='utf-8') and 'page=sync' in html, 'Missing V15 Drive sync'
         # Publish only the app shell and its generated audio, never local imports.
-        allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css','.nojekyll'}
+        allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css','video-v28.html','video-v28-data.js','video-v28-core.js','video-v28-app.js','video-v28.css','study-v29.js','studio-v34.html','studio-v34.js','studio-v34.css','v34-dialogues.json','v34-pronunciation.json','v34-technical.json','manifest-v34.webmanifest','sw-v34.js','icon-v34-192.png','icon-v34-512.png','pro-v45.html','pro-v45.js','pro-v45.css','study-v35.js','v45-data.json','pro-v60.html','pro-v60.js','pro-v60.css','v60-data.json','.nojekyll'}
         v16_ids={c['id'] for c in json.loads(Path('plan/audio-v16-manifest.json').read_text())}
         assert len(v16_ids)==145
         assert {p.stem for p in (site/'audio-v16').glob('*.mp3')}==v16_ids,'Missing V16 MP3'
@@ -592,8 +596,10 @@ jobs:
                     ref=row.get(key)
                     if ref: assert (site/ref).is_file(),ref
         public_audio={'audio-v6':{c['id'] for c in clips},'audio-dict-v7':dict_ids,'audio-vocab-v9':vocab_ids,'audio-v13':v13_ids,'audio-v16':v16_ids,'audio-tech-v17':v17_ids}
-        for name in ['listening-v25.html','speaking-toeic-v25.html','study-v25.js','writing-v24.html','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css']:
+        for name in ['listening-v25.html','speaking-toeic-v25.html','study-v25.js','writing-v24.html','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css','video-v28.html','video-v28-data.js','video-v28-core.js','video-v28-app.js','video-v28.css']:
             assert (site/name).stat().st_size>500,name
+        for name in ['study-v29.js', 'studio-v34.html', 'studio-v34.js', 'studio-v34.css', 'v34-dialogues.json', 'v34-pronunciation.json', 'v34-technical.json', 'manifest-v34.webmanifest', 'sw-v34.js', 'icon-v34-192.png', 'icon-v34-512.png','pro-v45.html','pro-v45.js','pro-v45.css','study-v35.js','v45-data.json','pro-v60.html','pro-v60.js','pro-v60.css','v60-data.json']:
+            assert (site/name).is_file() and (site/name).stat().st_size>0,name
         v25ids={x['id'] for x in json.loads(Path('plan/audio-v25-manifest.json').read_text())}|{'bed-bright','bed-calm'}
         public_audio['audio-v25']=v25ids
         for name in ['bed-bright','bed-calm']:
