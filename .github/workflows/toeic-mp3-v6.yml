@@ -1,7 +1,12 @@
-name: TOEIC 990 - English Compass V120 - Learning Studio
+name: TOEIC 990 - English Compass V150 - Quality Update
 'on':
   workflow_dispatch:
     inputs:
+      create_v150_mp3:
+        description: 'Tao 287 MP3 moi V150 (tat de cap nhat nhanh)'
+        type: boolean
+        required: false
+        default: true
       create_v120_mp3:
         description: 'Tao 362 MP3 moi V120 (tat de cap nhat nhanh)'
         type: boolean
@@ -71,6 +76,10 @@ jobs:
         test -f compass-v120-addon.zip
         python -m zipfile -e compass-v120-addon.zip .compass-v120
         python .compass-v120/install-v120.py
+        test -f compass-v150-addon.zip
+        python -m zipfile -e compass-v150-addon.zip .compass-v150
+        python -m pip install --disable-pip-version-check Pillow
+        python .compass-v150/install-v150.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -314,6 +323,35 @@ jobs:
           plan/site/v120/v120-audio
           plan/site/v120/v120-practice-audio
         key: toeic-v120-practice-audio-${{ hashFiles('.compass-v120/v120/v120-audio-manifest.json') }}
+    - name: Khoi phuc audio V150
+      id: v150cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v150/v150-audio
+          plan/site/v150/v150-practice-audio
+        key: toeic-v150-practice-audio-${{ hashFiles('.compass-v150/v150/v150-audio-manifest.json', '.compass-v150/v150/practice-audio-manifest.json') }}
+    - name: Tao MP3 neural V150 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v150_mp3 && steps.v150cache.outputs.cache-hit != 'true'
+      id: generate150
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        python .compass-v150/render-v150.py --root plan/site/v150 --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+    - uses: actions/cache/save@v4
+      if: inputs.create_v150_mp3 && steps.v150cache.outputs.cache-hit != 'true' && steps.generate150.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v150/v150-audio
+          plan/site/v150/v150-practice-audio
+        key: toeic-v150-practice-audio-${{ hashFiles('.compass-v150/v150/v150-audio-manifest.json', '.compass-v150/v150/practice-audio-manifest.json') }}
     - uses: actions/upload-artifact@v4
       with:
         name: toeic-plan
@@ -889,11 +927,11 @@ jobs:
         v86=site/'v86'
         vb=json.loads((v86/'v86-toeic.json').read_text())
         ex=[g for g in vb['lessons'] if g.get('exam_type')=='LR']
-        assert len(ex)==1133 and sum(len(g['questions']) for g in ex)==2200
-        assert {g['exam'] for g in ex}=={f'LR{i:02}' for i in range(1,12)}
+        assert len(ex)==1236 and sum(len(g['questions']) for g in ex)==2400
+        assert {g['exam'] for g in ex}=={f'LR{i:02}' for i in range(1,13)}
         assert all((v86/g['image']).is_file() for g in vb['lessons'] if g.get('image'))
         assert len([g for g in vb['lessons'] if g['skill']=='dictation'])==16
-        assert 'Thi thử TOEIC · 11/100 đề' in (site/'nav-v84.js').read_text()
+        assert 'Thi thử TOEIC · 12/100 đề' in (site/'nav-v84.js').read_text()
         manifest=json.loads((v86/'v86-audio-manifest.json').read_text())
         allowed86audio={r['id']+'.mp3' for r in manifest}
         print('V86 neural audio present:',sum((v86/r['file']).is_file() for r in manifest),'/',len(manifest),'not acoustically approved')
@@ -903,7 +941,7 @@ jobs:
         assert len(b87['groups'])==152 and sum(len(g['lines']) for g in b87['groups'])==513
         assert len(man87)==232 and len({r['id'] for r in man87})==232
         assert all((v87/g['image']).is_file() for g in b87['groups'] if g.get('image'))
-        assert 'Nghe chép TOEIC Part 1–4 · V120' in (site/'nav-v84.js').read_text()
+        assert 'Nghe chép TOEIC Part 1–4 · V150' in (site/'nav-v84.js').read_text()
         allowed87audio={r['id']+'.mp3' for r in man87}
         print('V87 neural audio present:',sum((v87/r['file']).is_file() for r in man87),'/',len(man87),'review pending')
         v88=site/'v88'
@@ -928,7 +966,7 @@ jobs:
         allowed90audio={r['id']+'.mp3' for r in man90}
         assert len(list((v90/'photos').glob('*.jpg')))==18
         assert not json.loads((v90/'qa-report.json').read_text())['issues']
-        assert len({q['id'] for g in ex for q in g['questions']})==2200
+        assert len({q['id'] for g in ex for q in g['questions']})==2400
         print('V90 neural audio present:',sum((v90/r['file']).is_file() for r in man90),'/',len(man90),'review pending')
         v100=site/'v100'
         b100=json.loads((v100/'bank.json').read_text())['groups']
@@ -955,6 +993,17 @@ jobs:
         assert not json.loads((v120/'qa-report.json').read_text())['issues']
         allowed120audio={r['file'] for r in man120}
         print('V120 neural audio present:',sum((v120/r['file']).is_file() for r in man120),'/',len(man120),'review pending')
+        v150=site/'v150'
+        b150=json.loads((v150/'practice-bank.json').read_text())['groups']
+        st150=json.loads((v150/'studio-bank.json').read_text())['groups']
+        man150=json.loads((v150/'v150-audio-manifest.json').read_text())+json.loads((v150/'practice-audio-manifest.json').read_text())
+        assert len(b150)==14 and len(st150)==10 and len(man150)==287==len({r['id'] for r in man150})
+        assert len(list((v150/'photos').glob('*.jpg')))==6
+        assert not json.loads((v150/'qa-report.json').read_text())['issues']
+        allowed150audio={r['file'] for r in man150}
+        assert '[30,50,70,100]' in (v100/'app.js').read_text()
+        assert '[30,50,70,100]' in (v87/'app.js').read_text()
+        print('V150 neural MP3 present:',sum((v150/r['file']).is_file() for r in man150),'/',len(man150),'review pending')
         for p in site.rglob('*'):
             parts=p.relative_to(site).parts
             allowed=(len(parts)==1 and ((p.is_file() and p.name in allowed_root) or (p.is_dir() and p.name in public_audio))) or (len(parts)==2 and p.is_file() and parts[0] in public_audio and p.suffix in {'.mp3','.json'} and p.stem in public_audio[parts[0]])
@@ -992,6 +1041,11 @@ jobs:
                 if len(parts)==1: allowed=p.is_dir()
                 elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v120-audio','v120-practice-audio','photos'}) or (p.is_file() and p.name in {'index.html','app.js','style.css','bank-lr11.json','practice-bank.json','studio-bank.json','qa-report.json','v120-audio-manifest.json','practice-audio-manifest.json','v120-audio-render-report.json'})
                 elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed120audio and p.stat().st_size>500) or (parts[1]=='photos' and p.suffix=='.jpg'))
+                else: allowed=False
+            if parts[0]=='v150':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v150-audio','v150-practice-audio','photos'}) or (p.is_file() and p.name in {'index.html','app.js','style.css','bank-lr12.json','practice-bank.json','studio-bank.json','qa-report.json','v150-audio-manifest.json','practice-audio-manifest.json','v150-audio-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed150audio and p.stat().st_size>500) or (parts[1]=='photos' and p.suffix=='.jpg'))
                 else: allowed=False
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
