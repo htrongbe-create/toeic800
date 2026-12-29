@@ -1,4 +1,4 @@
-name: TOEIC 990 - English Compass Pro V84 - Four Skills
+name: TOEIC 990 - English Compass V86 - 5 Test Pilot
 'on':
   workflow_dispatch: null
 permissions:
@@ -17,11 +17,11 @@ jobs:
     - uses: actions/setup-python@v5
       with:
         python-version: '3.12'
-    - name: Khoi phuc chuong trinh va cai V84
+    - name: Khoi phuc chuong trinh va cai V85
       run: |
         set -euo pipefail
-        test -f compass-v84-pack.zip
-        python -m zipfile -e compass-v84-pack.zip .compass-v25
+        test -f compass-v85-pack.zip
+        python -m zipfile -e compass-v85-pack.zip .compass-v25
         if [ ! -f speaking-v23.html ]; then cp .compass-v25/speaking-original.html speaking-v23.html; fi
         for f in .compass-v25/base-steps/*.sh; do bash -e "$f"; done
         python .compass-v25/install-v25.py
@@ -33,6 +33,10 @@ jobs:
         python .compass-v25/install-v60.py
         python .compass-v25/install-v80.py
         python .compass-v25/install-v84.py
+        python .compass-v25/install-v85.py
+        test -f compass-v86-addon.zip
+        python -m zipfile -e compass-v86-addon.zip .compass-v86
+        python .compass-v86/install-v86.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -71,7 +75,7 @@ jobs:
       uses: actions/cache/restore@v4
       with:
         path: plan/site/audio-v84
-        key: toeic-v84-neural-${{ hashFiles('compass-v84-pack.zip') }}
+        key: toeic-v84-neural-${{ hashFiles('.compass-v25/v84-audio-manifest.json') }}
     - name: Tao 178 MP3 neural Four Skills (tuy chon)
       if: steps.v84cache.outputs.cache-hit != 'true'
       continue-on-error: true
@@ -96,7 +100,32 @@ jobs:
       continue-on-error: true
       with:
         path: plan/site/audio-v84
-        key: toeic-v84-neural-${{ hashFiles('compass-v84-pack.zip') }}
+        key: toeic-v84-neural-${{ hashFiles('.compass-v25/v84-audio-manifest.json') }}
+    - name: Khoi phuc audio V86
+      id: v86cache
+      uses: actions/cache/restore@v4
+      with:
+        path: plan/site/v86/v86-audio
+        key: toeic-v86-pilot-audio-${{ hashFiles('.compass-v86/v86/v86-audio-manifest.json') }}
+    - name: Tao MP3 neural V86 (tuy chon, chua nghiem thu nghe)
+      if: steps.v86cache.outputs.cache-hit != 'true'
+      id: generate86
+      continue-on-error: true
+      timeout-minutes: 75
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        python .compass-v86/render-v86.py --root plan/site/v86 --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+    - uses: actions/cache/save@v4
+      if: steps.v86cache.outputs.cache-hit != 'true' && steps.generate86.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: plan/site/v86/v86-audio
+        key: toeic-v86-pilot-audio-${{ hashFiles('.compass-v86/v86/v86-audio-manifest.json') }}
     - uses: actions/upload-artifact@v4
       with:
         name: toeic-plan
@@ -576,6 +605,10 @@ jobs:
         for c in clips:
             p=audio/(c['id']+'.mp3');assert p.stat().st_size>1000,p
         assert (site/'index.html').is_file()
+        audit=json.loads((site/'v85-audit.json').read_text())
+        assert audit['legacyQuestionsAfter']==808 and audit['dictCuratedTotal']==813 and audit['photos']==16
+        assert 'd85View' in (site/'dictation-v26.js').read_text()
+        print('V85 curated pool:',audit)
         dict_clips=json.loads(Path('plan/dictation-manifest.json').read_text())
         dict_audio=site/'audio-dict-v7'
         dict_ids={c['id'] for c in dict_clips}
@@ -604,7 +637,7 @@ jobs:
         assert 'function v15Page()' in (site/'ets-studio.html').read_text(encoding='utf-8') and 'page=sync' in html, 'Missing V15 Drive sync'
         # Publish only the app shell and its generated audio, never local imports.
         allowed_root={'index.html','ets-studio.html','speaking-v23.html','writing-v24.html','speaking-toeic-v25.html','listening-v25.html','study-v25.js','study-v26.js','native-v26.html','media-v26.html','studio-v26.css','dictation-v26.js','legacy-v27.html','coach-v27.html','compass-v27-data.js','compass-v27-core.js','compass-v27-app.js','compass-v27-mobile.js','compass-v27.css','video-v28.html','video-v28-data.js','video-v28-core.js','video-v28-app.js','video-v28.css','study-v29.js','studio-v34.html','studio-v34.js','studio-v34.css','v34-dialogues.json','v34-pronunciation.json','v34-technical.json','manifest-v34.webmanifest','sw-v34.js','icon-v34-192.png','icon-v34-512.png','pro-v45.html','pro-v45.js','pro-v45.css','study-v35.js','v45-data.json','pro-v60.html','pro-v60.js','pro-v60.css','v60-data.json','pro-v80.html','pro-v80.js','pro-v80.css','nav-v80.js','nav-v80.css','core-v80.js','v80-data.json','v80-course.json','v80-dialogues.json','v80-technical.json','studio-v80.html','studio-v80.js','manifest-v80.webmanifest','sw-v80.js','v80-bed.mp3','.nojekyll'}
-        allowed_root.update(['pro-v84.html', 'pro-v84.js', 'nav-v84.js', 'core-v84.js', 'manifest-v84.webmanifest', 'sw-v84.js', 'skills-v84.html', 'skills-v84.js', 'skills-v84.css', 'v84-skills.json', 'v84-scenes.png'])
+        allowed_root.update(['pro-v84.html', 'pro-v84.js', 'nav-v84.js', 'core-v84.js', 'manifest-v84.webmanifest', 'sw-v84.js', 'skills-v84.html', 'skills-v84.js', 'skills-v84.css', 'v84-skills.json', 'v84-scenes.png', 'v85-audit.json'])
         v16_ids={c['id'] for c in json.loads(Path('plan/audio-v16-manifest.json').read_text())}
         assert len(v16_ids)==145
         assert {p.stem for p in (site/'audio-v16').glob('*.mp3')}==v16_ids,'Missing V16 MP3'
@@ -665,9 +698,25 @@ jobs:
         assert len(v84ids)==178
         public_audio['audio-v84']=v84ids
         print('V84 MP3s present:',len(list((site/'audio-v84').glob('*.mp3'))),'of 178; other clips use device fallback')
+        v86=site/'v86'
+        vb=json.loads((v86/'v86-toeic.json').read_text())
+        ex=[g for g in vb['lessons'] if g.get('exam_type')=='LR']
+        assert len(ex)==515 and sum(len(g['questions']) for g in ex)==1000
+        assert len({g['exam'] for g in ex})==5
+        assert all((v86/g['image']).is_file() for g in vb['lessons'] if g.get('image'))
+        assert len([g for g in vb['lessons'] if g['skill']=='dictation'])==16
+        assert 'V86 · 5 đề mới' in (site/'nav-v84.js').read_text()
+        manifest=json.loads((v86/'v86-audio-manifest.json').read_text())
+        allowed86audio={r['id']+'.mp3' for r in manifest}
+        print('V86 neural audio present:',sum((v86/r['file']).is_file() for r in manifest),'/',len(manifest),'not acoustically approved')
         for p in site.rglob('*'):
             parts=p.relative_to(site).parts
             allowed=(len(parts)==1 and ((p.is_file() and p.name in allowed_root) or (p.is_dir() and p.name in public_audio))) or (len(parts)==2 and p.is_file() and parts[0] in public_audio and p.suffix in {'.mp3','.json'} and p.stem in public_audio[parts[0]])
+            if parts[0]=='v86':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v86-audio','v86-photos','licenses'}) or (p.is_file() and p.suffix in {'.html','.js','.css','.json'})
+                elif len(parts)==3: allowed=p.is_file() and ((parts[1]=='v86-audio' and p.name in allowed86audio and p.stat().st_size>500) or (parts[1]=='v86-photos' and p.suffix=='.jpg') or (parts[1]=='licenses' and p.suffix in {'.md','.txt','.json'}))
+                else: allowed=False
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
         size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
