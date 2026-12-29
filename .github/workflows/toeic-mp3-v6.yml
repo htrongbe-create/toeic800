@@ -1,4 +1,4 @@
-name: TOEIC 990 - English Compass V86 - 5 Test Pilot
+name: TOEIC 990 - English Compass V87 - Dictation
 'on':
   workflow_dispatch: null
 permissions:
@@ -37,6 +37,9 @@ jobs:
         test -f compass-v86-addon.zip
         python -m zipfile -e compass-v86-addon.zip .compass-v86
         python .compass-v86/install-v86.py
+        test -f compass-v87-addon.zip
+        python -m zipfile -e compass-v87-addon.zip .compass-v87
+        python .compass-v87/install-v87.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -126,6 +129,31 @@ jobs:
       with:
         path: plan/site/v86/v86-audio
         key: toeic-v86-pilot-audio-${{ hashFiles('.compass-v86/v86/v86-audio-manifest.json') }}
+    - name: Khoi phuc audio V87
+      id: v87cache
+      uses: actions/cache/restore@v4
+      with:
+        path: plan/site/v87/v87-audio
+        key: toeic-v87-dictation-audio-${{ hashFiles('.compass-v87/v87/v87-audio-manifest.json') }}
+    - name: Tao MP3 neural V87 (tuy chon, chua nghiem thu nghe)
+      if: steps.v87cache.outputs.cache-hit != 'true'
+      id: generate87
+      continue-on-error: true
+      timeout-minutes: 45
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        python .compass-v87/render-v87.py --root plan/site/v87 --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+    - uses: actions/cache/save@v4
+      if: steps.v87cache.outputs.cache-hit != 'true' && steps.generate87.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: plan/site/v87/v87-audio
+        key: toeic-v87-dictation-audio-${{ hashFiles('.compass-v87/v87/v87-audio-manifest.json') }}
     - uses: actions/upload-artifact@v4
       with:
         name: toeic-plan
@@ -709,6 +737,15 @@ jobs:
         manifest=json.loads((v86/'v86-audio-manifest.json').read_text())
         allowed86audio={r['id']+'.mp3' for r in manifest}
         print('V86 neural audio present:',sum((v86/r['file']).is_file() for r in manifest),'/',len(manifest),'not acoustically approved')
+        v87=site/'v87'
+        b87=json.loads((v87/'bank.json').read_text())
+        man87=json.loads((v87/'v87-audio-manifest.json').read_text())
+        assert len(b87['groups'])==76 and sum(len(g['lines']) for g in b87['groups'])==232
+        assert len(man87)==232 and len({r['id'] for r in man87})==232
+        assert all((v87/g['image']).is_file() for g in b87['groups'] if g.get('image'))
+        assert 'Nghe chép TOEIC Part 1–4 · V87' in (site/'nav-v84.js').read_text()
+        allowed87audio={r['id']+'.mp3' for r in man87}
+        print('V87 neural audio present:',sum((v87/r['file']).is_file() for r in man87),'/',len(man87),'review pending')
         for p in site.rglob('*'):
             parts=p.relative_to(site).parts
             allowed=(len(parts)==1 and ((p.is_file() and p.name in allowed_root) or (p.is_dir() and p.name in public_audio))) or (len(parts)==2 and p.is_file() and parts[0] in public_audio and p.suffix in {'.mp3','.json'} and p.stem in public_audio[parts[0]])
@@ -716,6 +753,11 @@ jobs:
                 if len(parts)==1: allowed=p.is_dir()
                 elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v86-audio','v86-photos','licenses'}) or (p.is_file() and p.suffix in {'.html','.js','.css','.json'})
                 elif len(parts)==3: allowed=p.is_file() and ((parts[1]=='v86-audio' and p.name in allowed86audio and p.stat().st_size>500) or (parts[1]=='v86-photos' and p.suffix=='.jpg') or (parts[1]=='licenses' and p.suffix in {'.md','.txt','.json'}))
+                else: allowed=False
+            if parts[0]=='v87':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v87-audio','v87-photos'}) or (p.is_file() and p.name in {'index.html','core.js','app.js','style.css','bank.json','v87-audio-manifest.json','qa-report.json','v87-audio-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and ((parts[1]=='v87-audio' and p.name in allowed87audio and p.stat().st_size>500) or (parts[1]=='v87-photos' and p.suffix=='.jpg'))
                 else: allowed=False
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
