@@ -1,7 +1,32 @@
-name: TOEIC 990 - English Compass V180 - Quality Update
+name: TOEIC 990 - English Compass V600 - LR24 & Exam Room
 'on':
   workflow_dispatch:
     inputs:
+      create_v600_mp3:
+        description: "Tao MP3 neural V280, V300, V320, V340, V360, V400, V450, V500, V550, V600 (LR15-24, bai luyen va media)"
+        type: boolean
+        required: false
+        default: true
+      create_v260_mp3:
+        description: "Tao 213 MP3 US/UK, 2 video va 1 bai spoken-word V260"
+        type: boolean
+        required: false
+        default: true
+      create_v240_mp3:
+        description: "Tao 214 MP3 US/UK, 3 video va 2 bai spoken-word V240"
+        type: boolean
+        required: false
+        default: true
+      create_v220_mp3:
+        description: "Tao 16 MP3 hoi thoai US/UK V220"
+        type: boolean
+        required: false
+        default: true
+      create_v200_mp3:
+        description: 'Tao 290 MP3 moi V200 (tat de cap nhat nhanh)'
+        type: boolean
+        required: false
+        default: true
       create_v180_mp3:
         description: 'Tao 301 MP3 moi V180 (tat de cap nhat nhanh)'
         type: boolean
@@ -88,6 +113,54 @@ jobs:
         test -f compass-v180-addon.zip
         python -m zipfile -e compass-v180-addon.zip .compass-v180
         python .compass-v180/install-v180.py
+        test -f compass-v200-addon.zip
+        python -m zipfile -e compass-v200-addon.zip .compass-v200
+        python .compass-v200/install-v200.py
+        test -f compass-v201-addon.zip
+        python -m zipfile -e compass-v201-addon.zip .compass-v201
+        python .compass-v201/install-v201.py
+        test -f compass-v220-addon.zip
+        python -m zipfile -e compass-v220-addon.zip .compass-v220
+        python .compass-v220/install-v220.py
+        test -f compass-v240-addon.zip
+        python -m zipfile -e compass-v240-addon.zip .compass-v240
+        python .compass-v240/install-v240.py
+        test -f compass-v241-addon.zip
+        python -m zipfile -e compass-v241-addon.zip .compass-v241
+        python .compass-v241/install-v241.py
+        test -f compass-v260-addon.zip
+        python -m zipfile -e compass-v260-addon.zip .compass-v260
+        python .compass-v260/install-v260.py
+        test -f compass-v280-addon.zip
+        python -m zipfile -e compass-v280-addon.zip .compass-v280
+        python .compass-v280/install-v280.py
+        test -f compass-v300-addon.zip
+        python -m zipfile -e compass-v300-addon.zip .compass-v300
+        python .compass-v300/install-v300.py
+        test -f compass-v320-addon.zip
+        python -m zipfile -e compass-v320-addon.zip .compass-v320
+        python .compass-v320/install-v320.py
+        test -f compass-v340-addon.zip
+        python -m zipfile -e compass-v340-addon.zip .compass-v340
+        python .compass-v340/install-v340.py
+        test -f compass-v360-addon.zip
+        python -m zipfile -e compass-v360-addon.zip .compass-v360
+        python .compass-v360/install-v360.py
+        test -f compass-v400-addon.zip
+        python -m zipfile -e compass-v400-addon.zip .compass-v400
+        python .compass-v400/install-v400.py
+        test -f compass-v450-addon.zip
+        python -m zipfile -e compass-v450-addon.zip .compass-v450
+        python .compass-v450/install-v450.py
+        test -f compass-v500-addon.zip
+        python -m zipfile -e compass-v500-addon.zip .compass-v500
+        python .compass-v500/install-v500.py
+        test -f compass-v550-addon.zip
+        python -m zipfile -e compass-v550-addon.zip .compass-v550
+        python .compass-v550/install-v550.py
+        test -f compass-v600-addon.zip
+        python -m zipfile -e compass-v600-addon.zip .compass-v600
+        python .compass-v600/install-v600.py
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -389,6 +462,489 @@ jobs:
           plan/site/v180/v180-audio
           plan/site/v180/v180-practice-audio
         key: toeic-v180-practice-audio-${{ hashFiles('.compass-v180/v180/v180-audio-manifest.json', '.compass-v180/v180/practice-audio-manifest.json') }}
+    - name: Khoi phuc audio V200
+      id: v200cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v200/v200-audio
+          plan/site/v200/v200-practice-audio
+        key: toeic-v200-practice-audio-${{ hashFiles('.compass-v200/v200/v200-audio-manifest.json', '.compass-v200/v200/practice-audio-manifest.json') }}
+    - name: Tao MP3 neural V200 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v200_mp3 && steps.v200cache.outputs.cache-hit != 'true'
+      id: generate200
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        python .compass-v200/render-v200.py --root plan/site/v200 --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+    - uses: actions/cache/save@v4
+      if: inputs.create_v200_mp3 && steps.v200cache.outputs.cache-hit != 'true' && steps.generate200.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v200/v200-audio
+          plan/site/v200/v200-practice-audio
+        key: toeic-v200-practice-audio-${{ hashFiles('.compass-v200/v200/v200-audio-manifest.json', '.compass-v200/v200/practice-audio-manifest.json') }}
+    - name: Khoi phuc audio V220
+      id: v220cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v220/audio
+        key: toeic-v220-practice-audio-${{ hashFiles('.compass-v220/v220/voice-manifest.json') }}
+    - name: Tao MP3 neural V220 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v220_mp3 && steps.v220cache.outputs.cache-hit != 'true'
+      id: generate220
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        python .compass-v220/render-v220.py --root plan/site/v220 --model kokoro-v1.0.onnx --voices voices-v1.0.bin
+    - uses: actions/cache/save@v4
+      if: inputs.create_v220_mp3 && steps.v220cache.outputs.cache-hit != 'true' && steps.generate220.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v220/audio
+        key: toeic-v220-practice-audio-${{ hashFiles('.compass-v220/v220/voice-manifest.json') }}
+    - name: Khoi phuc audio V240
+      id: v240cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v240/audio
+          plan/site/v240/media
+          plan/site/v240/audio-render-report.json
+          plan/site/v240/media-render-report.json
+        key: toeic-v240-practice-audio-${{ hashFiles('.compass-v240/v240/audio-manifest.json') }}
+    - name: Tao MP3 neural V240 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v240_mp3 && steps.v240cache.outputs.cache-hit != 'true'
+      id: generate240
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v240/render-v240.py --root plan/site/v240 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v240/render-media.py --root plan/site/v240 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v240_mp3 && steps.v240cache.outputs.cache-hit != 'true' && steps.generate240.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v240/audio
+          plan/site/v240/media
+          plan/site/v240/audio-render-report.json
+          plan/site/v240/media-render-report.json
+        key: toeic-v240-practice-audio-${{ hashFiles('.compass-v240/v240/audio-manifest.json') }}
+    - name: Khoi phuc audio V260
+      id: v260cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v260/audio
+          plan/site/v260/media
+          plan/site/v260/audio-render-report.json
+          plan/site/v260/media-render-report.json
+        key: toeic-v260-practice-audio-${{ hashFiles('.compass-v260/v260/audio-manifest.json') }}
+    - name: Tao MP3 neural V260 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v260_mp3 && steps.v260cache.outputs.cache-hit != 'true'
+      id: generate260
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v260/render-v260.py --root plan/site/v260 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v260/render-media.py --root plan/site/v260 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v260_mp3 && steps.v260cache.outputs.cache-hit != 'true' && steps.generate260.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v260/audio
+          plan/site/v260/media
+          plan/site/v260/audio-render-report.json
+          plan/site/v260/media-render-report.json
+        key: toeic-v260-practice-audio-${{ hashFiles('.compass-v260/v260/audio-manifest.json') }}
+    - name: Khoi phuc audio V280
+      id: v280cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v280/audio
+          plan/site/v280/audio-render-report.json
+        key: toeic-v280-practice-audio-${{ hashFiles('.compass-v280/v280/audio-manifest.json') }}
+    - name: Tao MP3 neural V280 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v280cache.outputs.cache-hit != 'true'
+      id: generate280
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v280/render-v280.py --root plan/site/v280 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v280cache.outputs.cache-hit != 'true' && steps.generate280.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v280/audio
+          plan/site/v280/audio-render-report.json
+        key: toeic-v280-practice-audio-${{ hashFiles('.compass-v280/v280/audio-manifest.json') }}
+    - name: Khoi phuc audio V300
+      id: v300cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v300/audio
+          plan/site/v300/audio-render-report.json
+          plan/site/v300/media
+          plan/site/v300/media-render-report.json
+        key: toeic-v300-practice-audio-${{ hashFiles('.compass-v300/v300/audio-manifest.json') }}
+    - name: Tao MP3 neural V300 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v300cache.outputs.cache-hit != 'true'
+      id: generate300
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v300/render-v300.py --root plan/site/v300 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v300/render-media.py --root plan/site/v300 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v300cache.outputs.cache-hit != 'true' && steps.generate300.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v300/audio
+          plan/site/v300/audio-render-report.json
+          plan/site/v300/media
+          plan/site/v300/media-render-report.json
+        key: toeic-v300-practice-audio-${{ hashFiles('.compass-v300/v300/audio-manifest.json') }}
+    - name: Khoi phuc audio V320
+      id: v320cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v320/audio
+          plan/site/v320/audio-render-report.json
+          plan/site/v320/media
+          plan/site/v320/media-render-report.json
+        key: toeic-v320-practice-audio-${{ hashFiles('.compass-v320/v320/audio-manifest.json') }}
+    - name: Tao MP3 neural V320 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v320cache.outputs.cache-hit != 'true'
+      id: generate320
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v320/render-v320.py --root plan/site/v320 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v320/render-media.py --root plan/site/v320 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v320cache.outputs.cache-hit != 'true' && steps.generate320.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v320/audio
+          plan/site/v320/audio-render-report.json
+          plan/site/v320/media
+          plan/site/v320/media-render-report.json
+        key: toeic-v320-practice-audio-${{ hashFiles('.compass-v320/v320/audio-manifest.json') }}
+    - name: Khoi phuc audio V340
+      id: v340cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v340/audio
+          plan/site/v340/audio-render-report.json
+          plan/site/v340/media
+          plan/site/v340/media-render-report.json
+        key: toeic-v340-practice-audio-${{ hashFiles('.compass-v340/v340/audio-manifest.json') }}
+    - name: Tao MP3 neural V340 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v340cache.outputs.cache-hit != 'true'
+      id: generate340
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v340/render-v340.py --root plan/site/v340 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v340/render-media.py --root plan/site/v340 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v340cache.outputs.cache-hit != 'true' && steps.generate340.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v340/audio
+          plan/site/v340/audio-render-report.json
+          plan/site/v340/media
+          plan/site/v340/media-render-report.json
+        key: toeic-v340-practice-audio-${{ hashFiles('.compass-v340/v340/audio-manifest.json') }}
+    - name: Khoi phuc audio V360
+      id: v360cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v360/audio
+          plan/site/v360/audio-render-report.json
+          plan/site/v360/media
+          plan/site/v360/media-render-report.json
+        key: toeic-v360-practice-audio-${{ hashFiles('.compass-v360/v360/audio-manifest.json') }}
+    - name: Tao MP3 neural V360 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v360cache.outputs.cache-hit != 'true'
+      id: generate360
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v360/render-v360.py --root plan/site/v360 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v360/render-media.py --root plan/site/v360 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v360cache.outputs.cache-hit != 'true' && steps.generate360.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v360/audio
+          plan/site/v360/audio-render-report.json
+          plan/site/v360/media
+          plan/site/v360/media-render-report.json
+        key: toeic-v360-practice-audio-${{ hashFiles('.compass-v360/v360/audio-manifest.json') }}
+    - name: Khoi phuc audio V400
+      id: v400cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v400/audio
+          plan/site/v400/audio-render-report.json
+          plan/site/v400/media
+          plan/site/v400/media-render-report.json
+        key: toeic-v400-practice-audio-${{ hashFiles('.compass-v400/v400/audio-manifest.json') }}
+    - name: Tao MP3 neural V400 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v400cache.outputs.cache-hit != 'true'
+      id: generate400
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v400/render-v400.py --root plan/site/v400 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v400/render-media.py --root plan/site/v400 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v400cache.outputs.cache-hit != 'true' && steps.generate400.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v400/audio
+          plan/site/v400/audio-render-report.json
+          plan/site/v400/media
+          plan/site/v400/media-render-report.json
+        key: toeic-v400-practice-audio-${{ hashFiles('.compass-v400/v400/audio-manifest.json') }}
+    - name: Khoi phuc audio V450
+      id: v450cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v450/audio
+          plan/site/v450/audio-render-report.json
+          plan/site/v450/media
+          plan/site/v450/media-render-report.json
+        key: toeic-v450-practice-audio-${{ hashFiles('.compass-v450/v450/audio-manifest.json') }}
+    - name: Tao MP3 neural V450 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v450cache.outputs.cache-hit != 'true'
+      id: generate450
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v450/render-v450.py --root plan/site/v450 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v450/render-media.py --root plan/site/v450 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v450cache.outputs.cache-hit != 'true' && steps.generate450.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v450/audio
+          plan/site/v450/audio-render-report.json
+          plan/site/v450/media
+          plan/site/v450/media-render-report.json
+        key: toeic-v450-practice-audio-${{ hashFiles('.compass-v450/v450/audio-manifest.json') }}
+    - name: Khoi phuc audio V500
+      id: v500cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v500/audio
+          plan/site/v500/audio-render-report.json
+          plan/site/v500/media
+          plan/site/v500/media-render-report.json
+        key: toeic-v500-practice-audio-${{ hashFiles('.compass-v500/v500/audio-manifest.json') }}
+    - name: Tao MP3 neural V500 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v500cache.outputs.cache-hit != 'true'
+      id: generate500
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v500/render-v500.py --root plan/site/v500 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v500/render-media.py --root plan/site/v500 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v500cache.outputs.cache-hit != 'true' && steps.generate500.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v500/audio
+          plan/site/v500/audio-render-report.json
+          plan/site/v500/media
+          plan/site/v500/media-render-report.json
+        key: toeic-v500-practice-audio-${{ hashFiles('.compass-v500/v500/audio-manifest.json') }}
+    - name: Khoi phuc audio V550
+      id: v550cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v550/audio
+          plan/site/v550/audio-render-report.json
+          plan/site/v550/media
+          plan/site/v550/media-render-report.json
+        key: toeic-v550-practice-audio-${{ hashFiles('.compass-v550/v550/audio-manifest.json') }}
+    - name: Tao MP3 neural V550 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v550cache.outputs.cache-hit != 'true'
+      id: generate550
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v550/render-v550.py --root plan/site/v550 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v550/render-media.py --root plan/site/v550 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v550cache.outputs.cache-hit != 'true' && steps.generate550.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v550/audio
+          plan/site/v550/audio-render-report.json
+          plan/site/v550/media
+          plan/site/v550/media-render-report.json
+        key: toeic-v550-practice-audio-${{ hashFiles('.compass-v550/v550/audio-manifest.json') }}
+    - name: Khoi phuc audio V600
+      id: v600cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          plan/site/v600/audio
+          plan/site/v600/audio-render-report.json
+          plan/site/v600/media
+          plan/site/v600/media-render-report.json
+        key: toeic-v600-practice-audio-${{ hashFiles('.compass-v600/v600/audio-manifest.json') }}
+    - name: Tao MP3 neural V600 (tuy chon, chua nghiem thu nghe)
+      if: inputs.create_v600_mp3 && steps.v600cache.outputs.cache-hit != 'true'
+      id: generate600
+      continue-on-error: true
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg espeak-ng libespeak-ng1
+        python -m pip install --disable-pip-version-check 'kokoro-onnx==0.6.1' soundfile
+        if [ ! -s kokoro-v1.0.onnx ]; then curl --fail --location --retry 2 --output kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.onnx; fi
+        if [ ! -s voices-v1.0.bin ]; then curl --fail --location --retry 2 --output voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin; fi
+        code=0
+        python .compass-v600/render-v600.py --root plan/site/v600 --model kokoro-v1.0.onnx --voices voices-v1.0.bin || code=1
+        python .compass-v600/render-media.py --root plan/site/v600 || code=1
+        exit $code
+    - uses: actions/cache/save@v4
+      if: inputs.create_v600_mp3 && steps.v600cache.outputs.cache-hit != 'true' && steps.generate600.outcome == 'success'
+      continue-on-error: true
+      with:
+        path: |
+          plan/site/v600/audio
+          plan/site/v600/audio-render-report.json
+          plan/site/v600/media
+          plan/site/v600/media-render-report.json
+        key: toeic-v600-practice-audio-${{ hashFiles('.compass-v600/v600/audio-manifest.json') }}
     - uses: actions/upload-artifact@v4
       with:
         name: toeic-plan
@@ -964,11 +1520,11 @@ jobs:
         v86=site/'v86'
         vb=json.loads((v86/'v86-toeic.json').read_text())
         ex=[g for g in vb['lessons'] if g.get('exam_type')=='LR']
-        assert len(ex)==1339 and sum(len(g['questions']) for g in ex)==2600
-        assert {g['exam'] for g in ex}=={f'LR{i:02}' for i in range(1,14)}
+        assert len(ex)==2472 and sum(len(g['questions']) for g in ex)==4800
+        assert {g['exam'] for g in ex}=={f'LR{i:02}' for i in range(1,25)}
         assert all((v86/g['image']).is_file() for g in vb['lessons'] if g.get('image'))
         assert len([g for g in vb['lessons'] if g['skill']=='dictation'])==16
-        assert 'Thi thử TOEIC · 13/100 đề' in (site/'nav-v84.js').read_text()
+        assert 'Thi thử TOEIC · 24/100 đề' in (site/'nav-v84.js').read_text()
         manifest=json.loads((v86/'v86-audio-manifest.json').read_text())
         allowed86audio={r['id']+'.mp3' for r in manifest}
         print('V86 neural audio present:',sum((v86/r['file']).is_file() for r in manifest),'/',len(manifest),'not acoustically approved')
@@ -978,7 +1534,7 @@ jobs:
         assert len(b87['groups'])==152 and sum(len(g['lines']) for g in b87['groups'])==513
         assert len(man87)==232 and len({r['id'] for r in man87})==232
         assert all((v87/g['image']).is_file() for g in b87['groups'] if g.get('image'))
-        assert 'Nghe chép TOEIC Part 1–4 · V180' in (site/'nav-v84.js').read_text()
+        assert 'Nghe chép TOEIC Part 1–4 · V200' in (site/'nav-v84.js').read_text()
         allowed87audio={r['id']+'.mp3' for r in man87}
         print('V87 neural audio present:',sum((v87/r['file']).is_file() for r in man87),'/',len(man87),'review pending')
         v88=site/'v88'
@@ -1003,7 +1559,7 @@ jobs:
         allowed90audio={r['id']+'.mp3' for r in man90}
         assert len(list((v90/'photos').glob('*.jpg')))==18
         assert not json.loads((v90/'qa-report.json').read_text())['issues']
-        assert len({q['id'] for g in ex for q in g['questions']})==2600
+        assert len({q['id'] for g in ex for q in g['questions']})==4800
         print('V90 neural audio present:',sum((v90/r['file']).is_file() for r in man90),'/',len(man90),'review pending')
         v100=site/'v100'
         b100=json.loads((v100/'bank.json').read_text())['groups']
@@ -1050,6 +1606,195 @@ jobs:
         assert not json.loads((v180/'qa-report.json').read_text())['issues']
         allowed180audio={r['file'] for r in man180}
         print('V180 neural MP3 present:',sum((v180/r['file']).is_file() for r in man180),'/',len(man180),'review pending')
+        v200=site/'v200'
+        b200=json.loads((v200/'practice-bank.json').read_text())['groups']
+        st200=json.loads((v200/'studio-bank.json').read_text())['groups']
+        man200=json.loads((v200/'v200-audio-manifest.json').read_text())+json.loads((v200/'practice-audio-manifest.json').read_text())
+        assert len(b200)==20 and len(st200)==10 and len(man200)==290==len({r['id'] for r in man200})
+        assert len(list((v200/'photos').glob('*.jpg')))==6
+        assert not json.loads((v200/'qa-report.json').read_text())['issues']
+        allowed200audio={r['file'] for r in man200}
+        print('V200 neural MP3 present:',sum((v200/r['file']).is_file() for r in man200),'/',len(man200),'review pending')
+        assert (site/'v201/index.html').is_file()
+        assert 'v201/index.html' in (site/'index.html').read_text()
+        assert 'v600/index.html' in (site/'index.html').read_text()
+        assert all((site/'v241'/n).is_file() for n in ['index.html','catalog.js','style.css','app.js','global.css','global.js'])
+        assert 'bindBlanks' in (site/'v100/app.js').read_text()
+        assert 'bindBlanks' in (site/'v87/app.js').read_text()
+        v240=site/'v240'
+        d240=json.loads((v240/'content.json').read_text())
+        m240=json.loads((v240/'audio-manifest.json').read_text())
+        assert len(m240)==214==len({r['id'] for r in m240})
+        assert sum(len(g['questions']) for g in d240['listening'])==30
+        assert sum(len(g['questions']) for g in d240['reading'])==32
+        assert sum(len(g['source']) for g in d240['dictation'])==32
+        assert len(list((v240/'photos').glob('*.jpg')))==4
+        assert not json.loads((v240/'qa-report.json').read_text())['issues']
+        allowed240audio={r['file'] for r in m240}
+        allowed240media={g['id']+s for k in ('media','music') for g in d240[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V240 audio present:',sum((v240/r['file']).is_file() for r in m240),'/',len(m240),'review pending')
+        v260=site/'v260'
+        d260=json.loads((v260/'content.json').read_text())
+        m260=json.loads((v260/'audio-manifest.json').read_text())
+        assert len(m260)==213==len({r['id'] for r in m260})
+        assert sum(len(g['questions']) for g in d260['listening'])==23
+        assert sum(len(g['questions']) for g in d260['reading'])==32
+        assert sum(len(g['source']) for g in d260['dictation'])==40
+        assert len(list((v260/'photos').glob('*.png')))==3
+        assert not json.loads((v260/'qa-report.json').read_text())['issues']
+        allowed260audio={r['file'] for r in m260}
+        allowed260media={g['id']+s for k in ('media','music') for g in d260[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V260 audio present:',sum((v260/r['file']).is_file() for r in m260),'/',len(m260),'review pending')
+        v280=site/'v280'
+        d280=json.loads((v280/'content.json').read_text())
+        m280=json.loads((v280/'audio-manifest.json').read_text())
+        assert len(m280)==342==len({r['id'] for r in m280})
+        assert len(d280['dictation'])==8 and sum(len(g['source']) for g in d280['dictation'])==32
+        assert len(d280['vocab'])==20
+        assert len(list((v280/'photos').glob('*.jpg')))==6
+        assert not json.loads((v280/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR15'])==103
+        allowed280audio={r['file'] for r in m280}
+        print('V280 audio present:',sum((v280/r['file']).is_file() for r in m280),'/',len(m280),'review pending')
+        v300=site/'v300'
+        d300=json.loads((v300/'content.json').read_text())
+        m300=json.loads((v300/'audio-manifest.json').read_text())
+        assert len(m300)==430==len({r['id'] for r in m300})
+        assert len(d300['dictation'])==12 and sum(len(g['source']) for g in d300['dictation'])==48
+        assert len(d300['vocab'])==24
+        assert len(list((v300/'photos').glob('*.jpg')))==6
+        assert not json.loads((v300/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR16'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR16')==200
+        allowed300audio={r['file'] for r in m300}
+        allowed300media={g['id']+s for k in ('media','music') for g in d300[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V300 audio present:',sum((v300/r['file']).is_file() for r in m300),'/',len(m300),'review pending')
+        v320=site/'v320'
+        d320=json.loads((v320/'content.json').read_text())
+        m320=json.loads((v320/'audio-manifest.json').read_text())
+        assert len(m320)==478==len({r['id'] for r in m320})
+        assert len(d320['dictation'])==16 and sum(len(g['source']) for g in d320['dictation'])==64
+        assert len(d320['vocab'])==30
+        assert len(list((v320/'photos').glob('*.jpg')))==6
+        assert not json.loads((v320/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR17'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR17')==200
+        allowed320audio={r['file'] for r in m320}
+        allowed320media={g['id']+s for k in ('media','music') for g in d320[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V320 audio present:',sum((v320/r['file']).is_file() for r in m320),'/',len(m320),'review pending')
+        assert len(json.loads((v320/'pronunciation.json').read_text()))==8
+        v340=site/'v340'
+        d340=json.loads((v340/'content.json').read_text())
+        m340=json.loads((v340/'audio-manifest.json').read_text())
+        assert len(m340)==485==len({r['id'] for r in m340})
+        assert len(d340['dictation'])==16 and sum(len(g['source']) for g in d340['dictation'])==64
+        assert len(d340['vocab'])==23
+        assert len(list((v340/'photos').glob('*.jpg')))==6
+        assert not json.loads((v340/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR18'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR18')==200
+        allowed340audio={r['file'] for r in m340}
+        allowed340media={g['id']+s for k in ('media','music') for g in d340[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V340 audio present:',sum((v340/r['file']).is_file() for r in m340),'/',len(m340),'review pending')
+        assert len(json.loads((v340/'pronunciation.json').read_text()))==8
+        v360=site/'v360'
+        d360=json.loads((v360/'content.json').read_text())
+        m360=json.loads((v360/'audio-manifest.json').read_text())
+        assert len(m360)==553==len({r['id'] for r in m360})
+        assert len(d360['dictation'])==20 and sum(len(g['source']) for g in d360['dictation'])==80
+        assert len(d360['vocab'])==30
+        assert len(list((v360/'photos').glob('*.jpg')))==8
+        assert not json.loads((v360/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR19'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR19')==200
+        allowed360audio={r['file'] for r in m360}
+        allowed360media={g['id']+s for k in ('media','music') for g in d360[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V360 audio present:',sum((v360/r['file']).is_file() for r in m360),'/',len(m360),'review pending')
+        assert len(json.loads((v360/'pronunciation.json').read_text()))==10
+        v400=site/'v400'
+        d400=json.loads((v400/'content.json').read_text())
+        m400=json.loads((v400/'audio-manifest.json').read_text())
+        assert len(m400)==564==len({r['id'] for r in m400})
+        assert len(d400['dictation'])==12 and sum(len(g['source']) for g in d400['dictation'])==48
+        assert len(d400['vocab'])==20
+        assert len(list((v400/'photos').glob('*.jpg')))==8
+        assert not json.loads((v400/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR20'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR20')==200
+        allowed400audio={r['file'] for r in m400}
+        allowed400media={g['id']+s for k in ('media','music') for g in d400[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V400 audio present:',sum((v400/r['file']).is_file() for r in m400),'/',len(m400),'review pending')
+        assert len(json.loads((v400/'pronunciation.json').read_text()))==10
+        lab400=json.loads((v400/'lab-data.json').read_text())
+        assert len(lab400['micro'])==24 and len(lab400['translation'])==12
+        assert len({x['id'] for x in lab400['micro']+lab400['translation']})==36
+        assert all(x['variants'] for x in lab400['micro'])
+        assert all(x['audioUS'] in allowed400audio and x['audioUK'] in allowed400audio for x in lab400['micro']+lab400['translation'])
+        v450=site/'v450'
+        d450=json.loads((v450/'content.json').read_text())
+        m450=json.loads((v450/'audio-manifest.json').read_text())
+        assert len(m450)==508==len({r['id'] for r in m450})
+        assert len(d450['dictation'])==10 and sum(len(g['source']) for g in d450['dictation'])==40
+        assert len(d450['vocab'])==16
+        assert len(list((v450/'photos').glob('*.jpg')))==8
+        assert not json.loads((v450/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR21'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR21')==200
+        allowed450audio={r['file'] for r in m450}
+        allowed450media={g['id']+s for k in ('media','music') for g in d450[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V450 audio present:',sum((v450/r['file']).is_file() for r in m450),'/',len(m450),'review pending')
+        assert len(json.loads((v450/'pronunciation.json').read_text()))==10
+        focus450=json.loads((v450/'focus-data.json').read_text())
+        assert len(focus450)==24 and len({x['id'] for x in focus450})==24
+        assert all(len(x['options'])==4 and 0<=x['correct']<4 for x in focus450)
+        assert all(x['audioUS'] in allowed450audio and x['audioUK'] in allowed450audio for x in focus450 if x['skill']=='listening')
+        v500=site/'v500'
+        d500=json.loads((v500/'content.json').read_text())
+        m500=json.loads((v500/'audio-manifest.json').read_text())
+        assert len(m500)==422==len({r['id'] for r in m500})
+        assert len(d500['dictation'])==12 and sum(len(g['source']) for g in d500['dictation'])==48
+        assert len(d500['vocab'])==8
+        assert len(list((v500/'photos').glob('*.jpg')))==8
+        assert not json.loads((v500/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR22'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR22')==200
+        allowed500audio={r['file'] for r in m500}
+        allowed500media={g['id']+s for k in ('media','music') for g in d500[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V500 audio present:',sum((v500/r['file']).is_file() for r in m500),'/',len(m500),'review pending')
+        assert len(json.loads((v500/'pronunciation.json').read_text()))==8
+        v550=site/'v550'
+        d550=json.loads((v550/'content.json').read_text())
+        m550=json.loads((v550/'audio-manifest.json').read_text())
+        assert len(m550)==609==len({r['id'] for r in m550})
+        assert len(d550['dictation'])==12 and sum(len(g['source']) for g in d550['dictation'])==48
+        assert len(d550['listening'])==62 and sum(len(g['questions']) for g in d550['listening'])==62
+        assert len(d550['reading'])==12 and len(d550['vocab'])==11
+        assert len(list((v550/'photos').glob('*.jpg')))==18
+        assert not json.loads((v550/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR23'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR23')==200
+        assert all(g['vocab'] for g in ex if g['exam']=='LR23')
+        allowed550audio={r['file'] for r in m550}
+        allowed550media={g['id']+s for k in ('media','music') for g in d550[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V550 audio present:',sum((v550/r['file']).is_file() for r in m550),'/',len(m550),'review pending')
+        assert len(json.loads((v550/'pronunciation.json').read_text()))==5
+        v600=site/'v600'
+        d600=json.loads((v600/'content.json').read_text())
+        m600=json.loads((v600/'audio-manifest.json').read_text())
+        assert len(m600)==488==len({r['id'] for r in m600})
+        assert len(d600['dictation'])==12 and sum(len(g['source']) for g in d600['dictation'])==48
+        assert len(d600['listening'])==6 and sum(len(g['questions']) for g in d600['listening'])==12
+        assert len(d600['reading'])==12 and len(d600['vocab'])==11
+        assert len(list((v600/'photos').glob('*.jpg')))==6
+        assert not json.loads((v600/'qa-report.json').read_text())['issues']
+        assert len([g for g in ex if g['exam']=='LR24'])==103
+        assert sum(len(g['questions']) for g in ex if g['exam']=='LR24')==200
+        assert all(g['vocab'] for g in ex if g['exam']=='LR24')
+        allowed600audio={r['file'] for r in m600}
+        allowed600media={g['id']+s for k in ('media','music') for g in d600[k] for s in ('.mp4' if k=='media' else '.mp3','-timeline.json','-en.vtt','-vi.vtt','-both.vtt')}
+        print('V600 audio present:',sum((v600/r['file']).is_file() for r in m600),'/',len(m600),'review pending')
+        assert len(json.loads((v600/'pronunciation.json').read_text()))==5
+        assert all((v600/n).is_file() for n in ['strict.html','strict.js','strict-core.js','strict.css'])
         for p in site.rglob('*'):
             parts=p.relative_to(site).parts
             allowed=(len(parts)==1 and ((p.is_file() and p.name in allowed_root) or (p.is_dir() and p.name in public_audio))) or (len(parts)==2 and p.is_file() and parts[0] in public_audio and p.suffix in {'.mp3','.json'} and p.stem in public_audio[parts[0]])
@@ -1097,6 +1842,84 @@ jobs:
                 if len(parts)==1: allowed=p.is_dir()
                 elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v180-audio','v180-practice-audio','photos'}) or (p.is_file() and p.name in {'index.html','ab-loop.js','lab.html','lab.js','bank-lr13.json','practice-bank.json','studio-bank.json','qa-report.json','v180-audio-manifest.json','practice-audio-manifest.json','v180-audio-render-report.json'})
                 elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed180audio and p.stat().st_size>500) or (parts[1]=='photos' and p.suffix=='.jpg'))
+                else: allowed=False
+            if parts[0]=='v200':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v200-audio','v200-practice-audio','photos'}) or (p.is_file() and p.name in {'index.html','master.html','master.css','master.js','sw.js','bank-lr14.json','practice-bank.json','studio-bank.json','qa-report.json','v200-audio-manifest.json','practice-audio-manifest.json','v200-audio-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed200audio and p.stat().st_size>500) or (parts[1]=='photos' and p.suffix=='.jpg'))
+                else: allowed=False
+            if parts[0]=='v201':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=p.is_file() and p.name in {'index.html','style.css','app.js','enhance.css','enhance.js'}
+                else: allowed=False
+            if parts[0]=='v220':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name=='audio') or (p.is_file() and p.name in {'theme.css','media.css','shell.js','legacy-theme.js','word-audio.js','voice.html','voice.js','voice-lessons.json','voice-manifest.json','voice-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and parts[1]=='audio' and p.suffix=='.mp3' and p.stem in {r['id'] for r in json.loads((site/'v220/voice-manifest.json').read_text())} and p.stat().st_size>500
+                else: allowed=False
+            if parts[0]=='v240':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','app.js','core.js','dictionary.js','dictionary.css','style.css','vocab-data.js','content.json','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed240audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {'florist.jpg','cart.jpg','cycle.jpg','library.jpg'}) or (parts[1]=='media' and p.name in allowed240media))
+                else: allowed=False
+            if parts[0]=='v241':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=p.is_file() and p.name in {'index.html','catalog.js','style.css','app.js','global.css','global.js'}
+                else: allowed=False
+            if parts[0]=='v260':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','app.js','style.css','catalog.js','tools.html','tools.js','tools.css','core.js','assist.js','assist.css','content.json','pronunciation.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed260audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {'bicycle-repair.png','library-desk.png','writing-cafe.png'}) or (parts[1]=='media' and p.name in allowed260media))
+                else: allowed=False
+            if parts[0]=='v280':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','quality.html','quality.js','content.json','bank-lr15.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed280audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'lr15-{i}.jpg' for i in range(1,7)}))
+                else: allowed=False
+            if parts[0]=='v300':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','quality.html','quality.js','content.json','bank-lr16.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed300audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'lr16-{i}.jpg' for i in range(1,7)}) or (parts[1]=='media' and p.name in allowed300media))
+                else: allowed=False
+            if parts[0]=='v320':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','phrases.html','phrases.js','pronunciation.json','quality.html','quality.js','content.json','bank-lr17.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed320audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'lr17-{i}.jpg' for i in range(1,7)}) or (parts[1]=='media' and p.name in allowed320media))
+                else: allowed=False
+            if parts[0]=='v340':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','phrases.html','phrases.js','pronunciation.json','quality.html','quality.js','content.json','bank-lr18.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed340audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'lr18-{i}.jpg' for i in range(1,7)}) or (parts[1]=='media' and p.name in allowed340media))
+                else: allowed=False
+            if parts[0]=='v360':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','phrases.html','phrases.js','pronunciation.json','quality.html','quality.js','content.json','bank-lr19.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed360audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in ({f'lr19-{i}.jpg' for i in range(1,7)}|{'speak-cafe.jpg','write-stockroom.jpg'})) or (parts[1]=='media' and p.name in allowed360media))
+                else: allowed=False
+            if parts[0]=='v400':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','phrases.html','phrases.js','pronunciation.json','quality.html','quality.js','content.json','bank-lr20.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css','study-lab.html','study-lab.js','study-lab.css','lab-core.js','lab-data.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed400audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in ({f'lr20-{i}.jpg' for i in range(1,7)}|{'speak-desk.jpg','write-market.jpg'})) or (parts[1]=='media' and p.name in allowed400media))
+                else: allowed=False
+            if parts[0]=='v450':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','phrases.html','phrases.js','pronunciation.json','quality.html','quality.js','content.json','bank-lr21.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css','focus.html','focus.js','focus.css','focus-core.js','focus-data.json'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed450audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in ({f'lr21-{i}.jpg' for i in range(1,7)}|{'speak-reception.jpg','write-printshop.jpg'})) or (parts[1]=='media' and p.name in allowed450media))
+                else: allowed=False
+            if parts[0]=='v500':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','phrases.html','phrases.js','pronunciation.json','quality.html','quality.js','content.json','bank-lr22.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css','dict-master.html','dict-master.js','dict-master.css','dict-master-core.js'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed500audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in ({f'lr22-{i}.jpg' for i in range(1,7)}|{'speak-calendar.jpg','write-bowls.jpg'})) or (parts[1]=='media' and p.name in allowed500media))
+                else: allowed=False
+            if parts[0]=='v550':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','pronunciation.json','quality.html','quality.js','content.json','bank-lr23.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css','diagnostics.html','diagnostics.js','diagnostics.css','diagnostics-core.js'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed550audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'{prefix}-{i}.jpg' for prefix in ('lr23','practice1','practice2') for i in range(1,7)}) or (parts[1]=='media' and p.name in allowed550media))
+                else: allowed=False
+            if parts[0]=='v600':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','pronunciation.json','quality.html','quality.js','content.json','bank-lr24.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css','diagnostics.html','diagnostics.js','diagnostics.css','diagnostics-core.js','strict.html','strict.js','strict-core.js','strict.css'})
+                elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed600audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'{prefix}-{i}.jpg' for prefix in ('lr24',) for i in range(1,7)}) or (parts[1]=='media' and p.name in allowed600media))
                 else: allowed=False
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
