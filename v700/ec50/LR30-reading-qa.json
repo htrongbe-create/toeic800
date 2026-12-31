@@ -1,0 +1,339 @@
+{
+  "sha256": "9f5609d1ba3852046cb1a7d5d10a5874548f3eb453a443cc54c4115da1f5c435",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 22966,
+  "full_repeated_source_char_count": 119077,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "3": 7,
+      "1": 8,
+      "2": 8,
+      "0": 7
+    },
+    "6": {
+      "2": 4,
+      "0": 4,
+      "1": 4,
+      "3": 4
+    },
+    "7": {
+      "0": 13,
+      "1": 13,
+      "2": 14,
+      "3": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr30-p5-01-q1",
+      "maximum_sequence_ratio": 0.4762,
+      "old_id": "v700-lr28-p5-26-q1",
+      "old_stem": "The director requested a detailed ------- of the proposed savings before authorizing the cost-reduction initiative."
+    },
+    {
+      "id": "v700-lr30-p5-02-q1",
+      "maximum_sequence_ratio": 0.4878,
+      "old_id": "v340-lr18-p5-09-q1",
+      "old_stem": "The replacement batteries last considerably ------- than the original ones."
+    },
+    {
+      "id": "v700-lr30-p5-03-q1",
+      "maximum_sequence_ratio": 0.5229,
+      "old_id": "v180-lr13-p5-21-q1",
+      "old_stem": "Not until the final inspection was completed _____ permission to reopen the exhibition hall."
+    },
+    {
+      "id": "v700-lr30-p5-04-q1",
+      "maximum_sequence_ratio": 0.4699,
+      "old_id": "v88-lr06-p5-20-q1",
+      "old_stem": "The monthly report was reviewed _____ before it was sent to investors."
+    },
+    {
+      "id": "v700-lr30-p5-05-q1",
+      "maximum_sequence_ratio": 0.4545,
+      "old_id": "v550-lr23-p5-16-q1",
+      "old_stem": "Please sign the attendance sheet ------- leaving the orientation session."
+    },
+    {
+      "id": "v700-lr30-p5-06-q1",
+      "maximum_sequence_ratio": 0.5176,
+      "old_id": "v86-to-lr05-p5-02-q1",
+      "old_stem": "The hotel has made special _____ for guests arriving after midnight."
+    },
+    {
+      "id": "v700-lr30-p5-07-q1",
+      "maximum_sequence_ratio": 0.4808,
+      "old_id": "v700-lr29-p5-17-q1",
+      "old_stem": "The operations team introduced a revised staffing pattern to ------- the sharp increase in weekend bookings."
+    },
+    {
+      "id": "v700-lr30-p5-08-q1",
+      "maximum_sequence_ratio": 0.6207,
+      "old_id": "v340-lr18-p5-29-q1",
+      "old_stem": "The accountant requested a detailed ------- of the travel expenses before processing the claim."
+    },
+    {
+      "id": "v700-lr30-p5-09-q1",
+      "maximum_sequence_ratio": 0.5445,
+      "old_id": "v700-lr27-p5-13-q1",
+      "old_stem": "The reservation will be canceled automatically ------- the deposit is received within forty-eight hours."
+    },
+    {
+      "id": "v700-lr30-p5-10-q1",
+      "maximum_sequence_ratio": 0.4734,
+      "old_id": "v320-lr17-p5-21-q1",
+      "old_stem": "The parcel ------- at the reception desk this morning is for the new marketing coordinator."
+    },
+    {
+      "id": "v700-lr30-p5-11-q1",
+      "maximum_sequence_ratio": 0.492,
+      "old_id": "v89-lr07-p5-30-q1",
+      "old_stem": "The online session is available only to employees _____ remotely on the day of training."
+    },
+    {
+      "id": "v700-lr30-p5-12-q1",
+      "maximum_sequence_ratio": 0.5455,
+      "old_id": "v120-lr11-p5-04-q1",
+      "old_stem": "_____ the original venue was fully booked, the committee arranged to hold the reception elsewhere."
+    },
+    {
+      "id": "v700-lr30-p5-13-q1",
+      "maximum_sequence_ratio": 0.4837,
+      "old_id": "v500-lr22-p5-17-q1",
+      "old_stem": "The coordinator suggested _____ the seminar into two shorter sessions."
+    },
+    {
+      "id": "v700-lr30-p5-14-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v180-lr13-p5-10-q1",
+      "old_stem": "The revised checkout process is considerably _____ than the previous version."
+    },
+    {
+      "id": "v700-lr30-p5-15-q1",
+      "maximum_sequence_ratio": 0.4796,
+      "old_id": "v120-lr11-p5-12-q1",
+      "old_stem": "All participants must complete the feedback form, _____ they attended the morning or afternoon session."
+    },
+    {
+      "id": "v700-lr30-p5-16-q1",
+      "maximum_sequence_ratio": 0.4633,
+      "old_id": "v360-lr19-p5-09-q1",
+      "old_stem": "The number of applications received this month _____ higher than expected."
+    },
+    {
+      "id": "v700-lr30-p5-17-q1",
+      "maximum_sequence_ratio": 0.4609,
+      "old_id": "v700-lr28-p5-07-q1",
+      "old_stem": "In the revised agreement, the buyer may ------- payment until the remaining parts of the order have been delivered."
+    },
+    {
+      "id": "v700-lr30-p5-18-q1",
+      "maximum_sequence_ratio": 0.4727,
+      "old_id": "v86-to-lr04-p5-05-q1",
+      "old_stem": "The branch will reopen _____ the building owner has completed the electrical work."
+    },
+    {
+      "id": "v700-lr30-p5-19-q1",
+      "maximum_sequence_ratio": 0.5297,
+      "old_id": "v88-lr06-p5-19-q1",
+      "old_stem": "The customer service team added captions to make the webinar _____ to overseas participants."
+    },
+    {
+      "id": "v700-lr30-p5-20-q1",
+      "maximum_sequence_ratio": 0.4717,
+      "old_id": "v150-lr12-p5-30-q1",
+      "old_stem": "Because the initial survey was inconclusive, the team decided to gather _____ evidence."
+    },
+    {
+      "id": "v700-lr30-p5-21-q1",
+      "maximum_sequence_ratio": 0.4563,
+      "old_id": "v700-lr26-p5-28-q1",
+      "old_stem": "The property manager requested an independent second opinion because the first repair quote seemed ------- high for such a minor problem."
+    },
+    {
+      "id": "v700-lr30-p5-22-q1",
+      "maximum_sequence_ratio": 0.4741,
+      "old_id": "v280-lr15-p5-26-q1",
+      "old_stem": "If the supplier had confirmed the shipment yesterday, we _____ a temporary stockroom."
+    },
+    {
+      "id": "v700-lr30-p5-23-q1",
+      "maximum_sequence_ratio": 0.4883,
+      "old_id": "v88-lr06-p5-28-q1",
+      "old_stem": "The bakery obtained permission to use the vacant courtyard _____ the duration of the summer festival."
+    },
+    {
+      "id": "v700-lr30-p5-24-q1",
+      "maximum_sequence_ratio": 0.4824,
+      "old_id": "v88-lr06-p5-13-q1",
+      "old_stem": "The laboratory purchased additional _____ for testing rechargeable batteries."
+    },
+    {
+      "id": "v700-lr30-p5-25-q1",
+      "maximum_sequence_ratio": 0.5051,
+      "old_id": "v86-to-r01-p5-08-q1",
+      "old_stem": "The bakery's online store allows customers _____ delivery instructions when placing an order."
+    },
+    {
+      "id": "v700-lr30-p5-26-q1",
+      "maximum_sequence_ratio": 0.4979,
+      "old_id": "v700-lr27-p5-02-q1",
+      "old_stem": "The survey will be distributed in both digital and printed formats ------- employees without computer access can participate."
+    },
+    {
+      "id": "v700-lr30-p5-27-q1",
+      "maximum_sequence_ratio": 0.5419,
+      "old_id": "v320-lr17-p5-12-q1",
+      "old_stem": "The director asked the finance team ------- the expenditure figures before making the presentation."
+    },
+    {
+      "id": "v700-lr30-p5-28-q1",
+      "maximum_sequence_ratio": 0.4886,
+      "old_id": "v86-to-lr02-p5-01-q1",
+      "old_stem": "The updated visitor pass is valid _____ the end of the calendar year."
+    },
+    {
+      "id": "v700-lr30-p5-29-q1",
+      "maximum_sequence_ratio": 0.4579,
+      "old_id": "v88-lr06-p5-30-q1",
+      "old_stem": "Guests are advised to retain their luggage receipts in case they need to _____ a missing suitcase."
+    },
+    {
+      "id": "v700-lr30-p5-30-q1",
+      "maximum_sequence_ratio": 0.4737,
+      "old_id": "v200-lr14-p5-21-q1",
+      "old_stem": "The auditorium's seating capacity _____ following the removal of two rows near the entrance."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr30-p6-01",
+      "maximum_4gram_jaccard": 0.0056,
+      "old_id": "v89-lr07-p7-03"
+    },
+    {
+      "id": "v700-lr30-p6-02",
+      "maximum_4gram_jaccard": 0.0075,
+      "old_id": "v700-lr26-p7-12"
+    },
+    {
+      "id": "v700-lr30-p6-03",
+      "maximum_4gram_jaccard": 0.0047,
+      "old_id": "v86-to-lr03-p7-e"
+    },
+    {
+      "id": "v700-lr30-p6-04",
+      "maximum_4gram_jaccard": 0.0102,
+      "old_id": "v90-lr10-p6-02"
+    },
+    {
+      "id": "v700-lr30-p7-01",
+      "maximum_4gram_jaccard": 0.0051,
+      "old_id": "v700-lr27-p7-09"
+    },
+    {
+      "id": "v700-lr30-p7-02",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v300-lr16-p7-05"
+    },
+    {
+      "id": "v700-lr30-p7-03",
+      "maximum_4gram_jaccard": 0.0049,
+      "old_id": "v450-lr21-p7-10"
+    },
+    {
+      "id": "v700-lr30-p7-04",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v180-lr13-p7-04"
+    },
+    {
+      "id": "v700-lr30-p7-05",
+      "maximum_4gram_jaccard": 0.0055,
+      "old_id": "v86-to-lr03-p7-b"
+    },
+    {
+      "id": "v700-lr30-p7-06",
+      "maximum_4gram_jaccard": 0.0314,
+      "old_id": "v700-lr25-p7-07"
+    },
+    {
+      "id": "v700-lr30-p7-07",
+      "maximum_4gram_jaccard": 0.0122,
+      "old_id": "v90-lr10-p7-02"
+    },
+    {
+      "id": "v700-lr30-p7-08",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v88-lr06-p6-02"
+    },
+    {
+      "id": "v700-lr30-p7-09",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v400-lr20-p7-09"
+    },
+    {
+      "id": "v700-lr30-p7-10",
+      "maximum_4gram_jaccard": 0.0132,
+      "old_id": "v500-lr22-p7-07"
+    },
+    {
+      "id": "v700-lr30-p7-11",
+      "maximum_4gram_jaccard": 0.0094,
+      "old_id": "v86-to-lr02-p7-o"
+    },
+    {
+      "id": "v700-lr30-p7-12",
+      "maximum_4gram_jaccard": 0.0071,
+      "old_id": "v86-to-lr05-ocean-p6-g36"
+    },
+    {
+      "id": "v700-lr30-p7-13",
+      "maximum_4gram_jaccard": 0.0034,
+      "old_id": "v86-to-r01-p6-a"
+    },
+    {
+      "id": "v700-lr30-p7-14",
+      "maximum_4gram_jaccard": 0.0079,
+      "old_id": "v500-lr22-p7-06"
+    },
+    {
+      "id": "v700-lr30-p7-15",
+      "maximum_4gram_jaccard": 0.0055,
+      "old_id": "v400-lr20-p7-01"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr30-p6-01",
+      "filled_passage": "To: Event Services Staff\nFrom: Facilities Administration\nSubject: Temporary equipment storage\nThe basement storage room must be cleared before the fire-safety inspection next month. Staff are asked to move all unused exhibition display boards and directional signs to the adjacent rear storage area by Friday. The new area will be accessible only via the loading corridor. Please label all items with the relevant department name before moving them. Sets containing separate parts should be bundled together or marked with the same reference number. This will allow us to reunite any equipment that is accidentally separated during the relocation. A member of the facilities team will inspect the basement after the move and report any remaining items. Nothing may be returned to the basement until the inspection has been completed. Please contact Facilities if you need additional assistance moving large equipment."
+    },
+    {
+      "id": "v700-lr30-p6-02",
+      "filled_passage": "Dear Ms. Perrault,\nOn behalf of the Lakeside Community Kitchen, I would like to thank your company for donating six commercial soup kettles to our program. Prior to receiving the kettles, our volunteers had been cooking meals in small batches, which meant that food preparation was highly time-consuming. The new equipment will allow us to serve twice as many meals without significantly extending cooking hours. We are planning an appreciation lunch for donors on June 20. We would be grateful if you could send a representative to join us. In the meantime, we will include your company's name in our next supporter newsletter, unless you prefer that your contribution remain anonymous. Thank you once again for your generous support of our work.\nYours sincerely,\nAva Serrano"
+    },
+    {
+      "id": "v700-lr30-p6-03",
+      "filled_passage": "Beginning May 1, all participating branches of the Maplefield Mail Network will make reusable shipping boxes available for local deliveries. Customers may obtain a box by paying a small refundable deposit. The boxes are designed to be opened and closed multiple times without the need for adhesive tape. Each box also carries a unique coded label so that we can track how often it is used. Customers can return an empty box to any participating branch, rather than returning it to the original branch. The deposit will be refunded upon return, provided the box is still in usable condition. Because the program is still being piloted, availability may vary from one location to another. Customers who require a large number of boxes should contact their local branch in advance so that sufficient quantities can be reserved."
+    },
+    {
+      "id": "v700-lr30-p6-04",
+      "filled_passage": "The Brookton Staff Ideas Program is moving from an email-based system to a dedicated form on the staff portal. Each suggestion will receive a reference number and will be forwarded to the department most appropriate for reviewing it. The form will ask contributors to describe the implementation cost, where known, and the expected benefit. Contributors willing to answer questions may also enter a contact email address on the form. This will help reviewers ask for clarification without searching through earlier email threads. Suggestions may still be submitted anonymously; however, the review team will not be able to request further details in those cases. All ideas already submitted by email will remain under consideration and need not be resubmitted. We look forward to receiving contributions that support a more efficient workplace."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

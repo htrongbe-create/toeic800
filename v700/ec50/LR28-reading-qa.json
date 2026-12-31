@@ -1,0 +1,336 @@
+{
+  "sha256": "2a372ed82f811927bd9dcac9a85858fff69d7bd2490975862fa3f0bbd2b1bcb1",
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "2": 7,
+      "1": 7,
+      "0": 8,
+      "3": 8
+    },
+    "6": {
+      "3": 4,
+      "0": 4,
+      "1": 4,
+      "2": 4
+    },
+    "7": {
+      "0": 14,
+      "1": 13,
+      "3": 14,
+      "2": 13
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr28-p5-01-q1",
+      "maximum_sequence_ratio": 0.474,
+      "old_id": "v86-to-lr03-p5-07-q1",
+      "old_stem": "The interior of the restaurant was designed to create an _____ atmosphere for families."
+    },
+    {
+      "id": "v700-lr28-p5-02-q1",
+      "maximum_sequence_ratio": 0.534,
+      "old_id": "v86-to-r01-p5-15-q1",
+      "old_stem": "The regional office has appointed a new manager, _____ previous position was in product development."
+    },
+    {
+      "id": "v700-lr28-p5-03-q1",
+      "maximum_sequence_ratio": 0.4755,
+      "old_id": "v280-lr15-p5-24-q1",
+      "old_stem": "The software update will be installed _____ during the weekend."
+    },
+    {
+      "id": "v700-lr28-p5-04-q1",
+      "maximum_sequence_ratio": 0.4649,
+      "old_id": "v88-lr06-p5-19-q1",
+      "old_stem": "The customer service team added captions to make the webinar _____ to overseas participants."
+    },
+    {
+      "id": "v700-lr28-p5-05-q1",
+      "maximum_sequence_ratio": 0.4727,
+      "old_id": "v89-lr07-p5-02-q1",
+      "old_stem": "_____ the shipping delay, the supplier still expects to meet the project deadline."
+    },
+    {
+      "id": "v700-lr28-p5-06-q1",
+      "maximum_sequence_ratio": 0.466,
+      "old_id": "v86-to-pr3-p5-18-q1",
+      "old_stem": "_____ the delivery date, the two quotations include substantially the same terms and conditions."
+    },
+    {
+      "id": "v700-lr28-p5-07-q1",
+      "maximum_sequence_ratio": 0.4884,
+      "old_id": "v600-lr24-p5-14-q1",
+      "old_stem": "The sign will remain in place ------- the damaged stairs have been repaired."
+    },
+    {
+      "id": "v700-lr28-p5-08-q1",
+      "maximum_sequence_ratio": 0.5028,
+      "old_id": "v86-to-lr03-p5-21-q1",
+      "old_stem": "The equipment will be available for inspection _____ the manufacturer's representative arrives."
+    },
+    {
+      "id": "v700-lr28-p5-09-q1",
+      "maximum_sequence_ratio": 0.4902,
+      "old_id": "v86-to-r01-p5-11-q1",
+      "old_stem": "By the time the courier arrived, the receptionist _____ the parcel on the collection shelf."
+    },
+    {
+      "id": "v700-lr28-p5-10-q1",
+      "maximum_sequence_ratio": 0.5083,
+      "old_id": "v600-lr24-p5-10-q1",
+      "old_stem": "The warehouse supervisor spoke ------- about the benefits of the new shelving system."
+    },
+    {
+      "id": "v700-lr28-p5-11-q1",
+      "maximum_sequence_ratio": 0.4561,
+      "old_id": "v360-lr19-p5-01-q1",
+      "old_stem": "The new ticketing system has _____ reduced the average waiting time."
+    },
+    {
+      "id": "v700-lr28-p5-12-q1",
+      "maximum_sequence_ratio": 0.4953,
+      "old_id": "v280-lr15-p5-11-q1",
+      "old_stem": "Because the road is narrow, large delivery vehicles must use the _____ entrance at the rear of the building."
+    },
+    {
+      "id": "v700-lr28-p5-13-q1",
+      "maximum_sequence_ratio": 0.44,
+      "old_id": "v86-to-lr04-p5-19-q1",
+      "old_stem": "The delivery company asked us to confirm the address _____ submitting the shipment request."
+    },
+    {
+      "id": "v700-lr28-p5-14-q1",
+      "maximum_sequence_ratio": 0.5202,
+      "old_id": "v90-lr09-p5-22-q1",
+      "old_stem": "A final inspection will be conducted once the additional shelves _____ installed."
+    },
+    {
+      "id": "v700-lr28-p5-15-q1",
+      "maximum_sequence_ratio": 0.4881,
+      "old_id": "v200-lr14-p5-02-q1",
+      "old_stem": "The courier left the documents _____ the concierge during the tenant's absence."
+    },
+    {
+      "id": "v700-lr28-p5-16-q1",
+      "maximum_sequence_ratio": 0.4421,
+      "old_id": "v86-to-r01-p5-10-q1",
+      "old_stem": "The committee postponed its decision because the second proposal was not _____ detailed."
+    },
+    {
+      "id": "v700-lr28-p5-17-q1",
+      "maximum_sequence_ratio": 0.5083,
+      "old_id": "v340-lr18-p5-30-q1",
+      "old_stem": "The committee will evaluate each bid on its own ------- rather than on the reputation of the bidder."
+    },
+    {
+      "id": "v700-lr28-p5-18-q1",
+      "maximum_sequence_ratio": 0.5229,
+      "old_id": "v90-lr08-p5-27-q1",
+      "old_stem": "The hotel is _____ situated within easy walking distance of the museum."
+    },
+    {
+      "id": "v700-lr28-p5-19-q1",
+      "maximum_sequence_ratio": 0.4908,
+      "old_id": "v150-lr12-p5-05-q1",
+      "old_stem": "The committee reached a _____ decision to postpone the outdoor ceremony."
+    },
+    {
+      "id": "v700-lr28-p5-20-q1",
+      "maximum_sequence_ratio": 0.514,
+      "old_id": "v86-to-lr03-p5-13-q1",
+      "old_stem": "The customer requested that the incorrect amount be _____ from her next invoice."
+    },
+    {
+      "id": "v700-lr28-p5-21-q1",
+      "maximum_sequence_ratio": 0.4623,
+      "old_id": "v320-lr17-p5-20-q1",
+      "old_stem": "The lift will remain out of ------- until the scheduled inspection has been completed."
+    },
+    {
+      "id": "v700-lr28-p5-22-q1",
+      "maximum_sequence_ratio": 0.4607,
+      "old_id": "v320-lr17-p5-24-q1",
+      "old_stem": "The committee will ------- the applications according to the published selection criteria."
+    },
+    {
+      "id": "v700-lr28-p5-23-q1",
+      "maximum_sequence_ratio": 0.4706,
+      "old_id": "v700-lr27-p5-17-q1",
+      "old_stem": "Since the reception desk was relocated in April, the number of visitors entering through the wrong door ------- substantially."
+    },
+    {
+      "id": "v700-lr28-p5-24-q1",
+      "maximum_sequence_ratio": 0.4686,
+      "old_id": "v89-lr07-p5-19-q1",
+      "old_stem": "The repair request will not be processed _____ the customer provides the product serial number."
+    },
+    {
+      "id": "v700-lr28-p5-25-q1",
+      "maximum_sequence_ratio": 0.5181,
+      "old_id": "v86-to-r01-p5-11-q1",
+      "old_stem": "By the time the courier arrived, the receptionist _____ the parcel on the collection shelf."
+    },
+    {
+      "id": "v700-lr28-p5-26-q1",
+      "maximum_sequence_ratio": 0.6042,
+      "old_id": "v340-lr18-p5-29-q1",
+      "old_stem": "The accountant requested a detailed ------- of the travel expenses before processing the claim."
+    },
+    {
+      "id": "v700-lr28-p5-27-q1",
+      "maximum_sequence_ratio": 0.4876,
+      "old_id": "v88-lr06-p5-29-q1",
+      "old_stem": "By the time the regional manager visits next Monday, the damaged display window _____ replaced."
+    },
+    {
+      "id": "v700-lr28-p5-28-q1",
+      "maximum_sequence_ratio": 0.5119,
+      "old_id": "v340-lr18-p5-09-q1",
+      "old_stem": "The replacement batteries last considerably ------- than the original ones."
+    },
+    {
+      "id": "v700-lr28-p5-29-q1",
+      "maximum_sequence_ratio": 0.459,
+      "old_id": "v700-lr26-p5-15-q1",
+      "old_stem": "The consultant explained the new reporting requirements so ------- that even first-time users could follow the procedure."
+    },
+    {
+      "id": "v700-lr28-p5-30-q1",
+      "maximum_sequence_ratio": 0.5028,
+      "old_id": "v450-lr21-p5-27-q1",
+      "old_stem": "The supplier sent us a sample _____ we could examine the material before ordering."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr28-p6-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr28-p6-02",
+      "maximum_4gram_jaccard": 0.017,
+      "old_id": "v500-lr22-p6-01"
+    },
+    {
+      "id": "v700-lr28-p6-03",
+      "maximum_4gram_jaccard": 0.006,
+      "old_id": "v600-lr24-p6-01"
+    },
+    {
+      "id": "v700-lr28-p6-04",
+      "maximum_4gram_jaccard": 0.0153,
+      "old_id": "v86-to-lr03-p7-j"
+    },
+    {
+      "id": "v700-lr28-p7-01",
+      "maximum_4gram_jaccard": 0.0108,
+      "old_id": "v700-lr25-p7-03"
+    },
+    {
+      "id": "v700-lr28-p7-02",
+      "maximum_4gram_jaccard": 0.0056,
+      "old_id": "v200-lr14-p7-01"
+    },
+    {
+      "id": "v700-lr28-p7-03",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v200-lr14-p7-09"
+    },
+    {
+      "id": "v700-lr28-p7-04",
+      "maximum_4gram_jaccard": 0.0027,
+      "old_id": "v700-lr26-p7-15"
+    },
+    {
+      "id": "v700-lr28-p7-05",
+      "maximum_4gram_jaccard": 0.0057,
+      "old_id": "v280-lr15-p7-09"
+    },
+    {
+      "id": "v700-lr28-p7-06",
+      "maximum_4gram_jaccard": 0.0074,
+      "old_id": "v89-lr07-p7-12"
+    },
+    {
+      "id": "v700-lr28-p7-07",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr28-p7-08",
+      "maximum_4gram_jaccard": 0.0059,
+      "old_id": "v200-lr14-p7-03"
+    },
+    {
+      "id": "v700-lr28-p7-09",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr28-p7-10",
+      "maximum_4gram_jaccard": 0.04,
+      "old_id": "v180-lr13-p7-10"
+    },
+    {
+      "id": "v700-lr28-p7-11",
+      "maximum_4gram_jaccard": 0.0038,
+      "old_id": "v320-lr17-p6-03"
+    },
+    {
+      "id": "v700-lr28-p7-12",
+      "maximum_4gram_jaccard": 0.0037,
+      "old_id": "v700-lr25-p7-01"
+    },
+    {
+      "id": "v700-lr28-p7-13",
+      "maximum_4gram_jaccard": 0.003,
+      "old_id": "v360-lr19-p7-01"
+    },
+    {
+      "id": "v700-lr28-p7-14",
+      "maximum_4gram_jaccard": 0.0032,
+      "old_id": "v89-lr07-p7-02"
+    },
+    {
+      "id": "v700-lr28-p7-15",
+      "maximum_4gram_jaccard": 0.0074,
+      "old_id": "v89-lr07-p7-15"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr28-p6-01",
+      "filled_passage": "To: Front Desk Staff\nFrom: Keira Park, Building Services\nSubject: Visitor cards\nBeginning on Monday, all visitor cards will be generated electronically at the reception terminal rather than written by hand. Staff are asked to enter the visitor's name exactly as it appears on the visitor's identification document. The terminal will automatically add a time stamp and print a temporary access code. Each visitor should wear the card in a visible location throughout the visit. The code printed on the card will deactivate when the visitor checks out. Visitors who do not have identification should be referred to the duty manager before being admitted. Please attend one of the brief demonstrations on Friday so that you can operate the equipment properly."
+    },
+    {
+      "id": "v700-lr28-p6-02",
+      "filled_passage": "Dear League Members,\nWe have been advised that the surface of the outdoor training pitch needs to be replaced. As a result, the club will be using the indoor arena while the resurfacing work is taking place. The indoor arena is smaller, so each evening group will be divided into two sessions. Coaches will email each member with an assigned starting time. If you are unable to attend the assigned session, please speak to your coach rather than exchanging places independently. We expect the outdoor pitch to be available for use again in early April, weather permitting. Updated schedules will be posted on the members' site and at the clubhouse. Thank you for your flexibility during this period of disruption.\nLeague Administration"
+    },
+    {
+      "id": "v700-lr28-p6-03",
+      "filled_passage": "The Branton Records Office will replace its document-stamping equipment next month. Although the office will remain open, certain specialized services will be temporarily suspended from May 2 to May 6. Staff will continue to receive ordinary applications and answer inquiries. Customers who need specialized authentication may still leave their applications at the counter. Those applications will be processed in the order in which they were received once the replacement equipment is operational. Customers traveling from outside the district should check the service page before departing to avoid unnecessary journeys. The office has arranged to assign additional staff during the following week to reduce the backlog. We appreciate your understanding and apologize for any inconvenience the change may cause."
+    },
+    {
+      "id": "v700-lr28-p6-04",
+      "filled_passage": "The Green Acre Foundation has established a seed library for residents who wish to start gardens at home. Members can borrow small packets of vegetable and flower seeds at no cost. The scheme also encourages participants to return seeds collected from their own plants at the end of the season. These contributions help ensure that the collection is replenished each year. To help preserve the quality of the collection, the foundation asks members to provide a note identifying the plant variety where possible. All seeds donated to the library must be thoroughly dried before being placed in envelopes. A series of short training videos is available on the foundation's website. Although experienced gardeners contribute most of the returned seeds, beginners are equally welcome to join. We hope the initiative will make gardening more affordable to residents with limited budgets."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

@@ -1,0 +1,336 @@
+{
+  "sha256": "89c4a39f4fd53d36e7ec780fe64320d11e4f5f4ed3f0658196bda0cd20d74dc7",
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "0": 7,
+      "2": 8,
+      "1": 8,
+      "3": 7
+    },
+    "6": {
+      "0": 4,
+      "1": 4,
+      "3": 4,
+      "2": 4
+    },
+    "7": {
+      "1": 14,
+      "3": 13,
+      "0": 14,
+      "2": 13
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr29-p5-01-q1",
+      "maximum_sequence_ratio": 0.492,
+      "old_id": "v86-to-lr03-p5-08-q1",
+      "old_stem": "The report includes a detailed _____ of the expenses incurred during the relocation."
+    },
+    {
+      "id": "v700-lr29-p5-02-q1",
+      "maximum_sequence_ratio": 0.4835,
+      "old_id": "v90-lr10-p5-25-q1",
+      "old_stem": "_____ of the two proposed locations meets the accessibility requirements."
+    },
+    {
+      "id": "v700-lr29-p5-03-q1",
+      "maximum_sequence_ratio": 0.5029,
+      "old_id": "v550-lr23-p5-06-q1",
+      "old_stem": "Customers are advised to ------- the label before washing the new fabric."
+    },
+    {
+      "id": "v700-lr29-p5-04-q1",
+      "maximum_sequence_ratio": 0.5089,
+      "old_id": "v200-lr14-p5-15-q1",
+      "old_stem": "By the time the new collection goes on sale, the marketing team _____ a promotional video for every product line."
+    },
+    {
+      "id": "v700-lr29-p5-05-q1",
+      "maximum_sequence_ratio": 0.48,
+      "old_id": "v150-lr12-p5-04-q1",
+      "old_stem": "The technician advised us to unplug the device _____ attempting to clean the screen."
+    },
+    {
+      "id": "v700-lr29-p5-06-q1",
+      "maximum_sequence_ratio": 0.4821,
+      "old_id": "v86-to-lr02-p5-11-q1",
+      "old_stem": "The manager praised the support team for responding to customer messages so _____."
+    },
+    {
+      "id": "v700-lr29-p5-07-q1",
+      "maximum_sequence_ratio": 0.4916,
+      "old_id": "v550-lr23-p5-22-q1",
+      "old_stem": "The revised instructions are intended to ------- confusion among first-time users."
+    },
+    {
+      "id": "v700-lr29-p5-08-q1",
+      "maximum_sequence_ratio": 0.4804,
+      "old_id": "v180-lr13-p5-04-q1",
+      "old_stem": "Customers are encouraged _____ their preferred delivery window when completing the registration form."
+    },
+    {
+      "id": "v700-lr29-p5-09-q1",
+      "maximum_sequence_ratio": 0.4206,
+      "old_id": "v320-lr17-p5-13-q1",
+      "old_stem": "If the spare parts arrive before noon, the technician ------- the machine by closing time."
+    },
+    {
+      "id": "v700-lr29-p5-10-q1",
+      "maximum_sequence_ratio": 0.4778,
+      "old_id": "v150-lr12-p5-12-q1",
+      "old_stem": "The analyst presented the data in a format that was _____ to nontechnical readers."
+    },
+    {
+      "id": "v700-lr29-p5-11-q1",
+      "maximum_sequence_ratio": 0.4945,
+      "old_id": "v550-lr23-p5-17-q1",
+      "old_stem": "The courier could not ------- the recipient because the phone number was incomplete."
+    },
+    {
+      "id": "v700-lr29-p5-12-q1",
+      "maximum_sequence_ratio": 0.4717,
+      "old_id": "v320-lr17-p5-03-q1",
+      "old_stem": "------- the courier was delayed by roadworks, the samples arrived in time for the demonstration."
+    },
+    {
+      "id": "v700-lr29-p5-13-q1",
+      "maximum_sequence_ratio": 0.4639,
+      "old_id": "v600-lr24-p5-16-q1",
+      "old_stem": "The consultant ------- report was cited in the announcement will speak at the conference."
+    },
+    {
+      "id": "v700-lr29-p5-14-q1",
+      "maximum_sequence_ratio": 0.4948,
+      "old_id": "v90-lr09-p5-11-q1",
+      "old_stem": "Ms. Nair requested a breakdown of the charges _____ deciding whether to renew the service."
+    },
+    {
+      "id": "v700-lr29-p5-15-q1",
+      "maximum_sequence_ratio": 0.5104,
+      "old_id": "v86-to-r01-p5-10-q1",
+      "old_stem": "The committee postponed its decision because the second proposal was not _____ detailed."
+    },
+    {
+      "id": "v700-lr29-p5-16-q1",
+      "maximum_sequence_ratio": 0.4516,
+      "old_id": "v360-lr19-p5-16-q1",
+      "old_stem": "Employees are encouraged to _____ any suggestions for improving the visitor experience."
+    },
+    {
+      "id": "v700-lr29-p5-17-q1",
+      "maximum_sequence_ratio": 0.4789,
+      "old_id": "v700-lr28-p5-12-q1",
+      "old_stem": "The operations manager reminded every shift supervisor ------- the updated emergency contact list at the start of the week."
+    },
+    {
+      "id": "v700-lr29-p5-18-q1",
+      "maximum_sequence_ratio": 0.4974,
+      "old_id": "v340-lr18-p5-06-q1",
+      "old_stem": "------- the delivery was delayed, the organisers managed to open the exhibition on schedule."
+    },
+    {
+      "id": "v700-lr29-p5-19-q1",
+      "maximum_sequence_ratio": 0.5093,
+      "old_id": "v90-lr10-p5-23-q1",
+      "old_stem": "The project leader presented the estimates _____, allowing participants to compare them easily."
+    },
+    {
+      "id": "v700-lr29-p5-20-q1",
+      "maximum_sequence_ratio": 0.5497,
+      "old_id": "v86-to-lr03-p5-26-q1",
+      "old_stem": "Only after reviewing all the bids _____ the committee announce its decision."
+    },
+    {
+      "id": "v700-lr29-p5-21-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v86-to-pr3-p5-10-q1",
+      "old_stem": "It is important that each of the reference letters _____ signed by the applicant’s former supervisor."
+    },
+    {
+      "id": "v700-lr29-p5-22-q1",
+      "maximum_sequence_ratio": 0.47,
+      "old_id": "v86-to-lr03-p5-24-q1",
+      "old_stem": "Mr. Silva completed the customer-service course _____ he had been working in that field for years."
+    },
+    {
+      "id": "v700-lr29-p5-23-q1",
+      "maximum_sequence_ratio": 0.5195,
+      "old_id": "v450-lr21-p5-17-q1",
+      "old_stem": "The replacement cable was _____ the same length as the original."
+    },
+    {
+      "id": "v700-lr29-p5-24-q1",
+      "maximum_sequence_ratio": 0.472,
+      "old_id": "v86-to-lr03-p5-28-q1",
+      "old_stem": "The growth in demand has made it necessary _____ additional warehouse space."
+    },
+    {
+      "id": "v700-lr29-p5-25-q1",
+      "maximum_sequence_ratio": 0.467,
+      "old_id": "v86-to-lr04-p5-12-q1",
+      "old_stem": "The company's decision to expand into neighboring markets is based _____ on customer feedback."
+    },
+    {
+      "id": "v700-lr29-p5-26-q1",
+      "maximum_sequence_ratio": 0.5189,
+      "old_id": "v700-lr28-p5-26-q1",
+      "old_stem": "The director requested a detailed ------- of the proposed savings before authorizing the cost-reduction initiative."
+    },
+    {
+      "id": "v700-lr29-p5-27-q1",
+      "maximum_sequence_ratio": 0.55,
+      "old_id": "v340-lr18-p5-18-q1",
+      "old_stem": "Please confirm ------- the installation can be completed without interrupting production."
+    },
+    {
+      "id": "v700-lr29-p5-28-q1",
+      "maximum_sequence_ratio": 0.4975,
+      "old_id": "v88-lr06-p5-21-q1",
+      "old_stem": "The maintenance team postponed the elevator inspection _____ replacement parts had not arrived."
+    },
+    {
+      "id": "v700-lr29-p5-29-q1",
+      "maximum_sequence_ratio": 0.4855,
+      "old_id": "v86-to-r01-p5-24-q1",
+      "old_stem": "The latest delivery estimate is considerably _____ than the one provided last week."
+    },
+    {
+      "id": "v700-lr29-p5-30-q1",
+      "maximum_sequence_ratio": 0.4881,
+      "old_id": "v90-lr10-p5-13-q1",
+      "old_stem": "The company uses a different courier for parcels _____ more than twenty kilograms."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr29-p6-01",
+      "maximum_4gram_jaccard": 0.005,
+      "old_id": "v86-to-lr02-p6-a"
+    },
+    {
+      "id": "v700-lr29-p6-02",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v90-lr09-p6-01"
+    },
+    {
+      "id": "v700-lr29-p6-03",
+      "maximum_4gram_jaccard": 0.0102,
+      "old_id": "v700-lr25-p7-08"
+    },
+    {
+      "id": "v700-lr29-p6-04",
+      "maximum_4gram_jaccard": 0.0094,
+      "old_id": "v400-lr20-p7-04"
+    },
+    {
+      "id": "v700-lr29-p7-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr29-p7-02",
+      "maximum_4gram_jaccard": 0.0056,
+      "old_id": "v500-lr22-p6-01"
+    },
+    {
+      "id": "v700-lr29-p7-03",
+      "maximum_4gram_jaccard": 0.0047,
+      "old_id": "v500-lr22-p7-09"
+    },
+    {
+      "id": "v700-lr29-p7-04",
+      "maximum_4gram_jaccard": 0.0098,
+      "old_id": "v86-to-lr03-p7-f"
+    },
+    {
+      "id": "v700-lr29-p7-05",
+      "maximum_4gram_jaccard": 0.0074,
+      "old_id": "v700-lr28-p7-12"
+    },
+    {
+      "id": "v700-lr29-p7-06",
+      "maximum_4gram_jaccard": 0.0325,
+      "old_id": "v600-lr24-p6-03"
+    },
+    {
+      "id": "v700-lr29-p7-07",
+      "maximum_4gram_jaccard": 0.005,
+      "old_id": "v700-lr25-p7-06"
+    },
+    {
+      "id": "v700-lr29-p7-08",
+      "maximum_4gram_jaccard": 0.0062,
+      "old_id": "v89-lr07-p7-04"
+    },
+    {
+      "id": "v700-lr29-p7-09",
+      "maximum_4gram_jaccard": 0.0047,
+      "old_id": "v700-lr25-p7-09"
+    },
+    {
+      "id": "v700-lr29-p7-10",
+      "maximum_4gram_jaccard": 0.0169,
+      "old_id": "v86-to-lr04-ocean-p7-r94"
+    },
+    {
+      "id": "v700-lr29-p7-11",
+      "maximum_4gram_jaccard": 0.0081,
+      "old_id": "v88-lr06-p7-11"
+    },
+    {
+      "id": "v700-lr29-p7-12",
+      "maximum_4gram_jaccard": 0.0037,
+      "old_id": "v90-lr10-p7-01"
+    },
+    {
+      "id": "v700-lr29-p7-13",
+      "maximum_4gram_jaccard": 0.0047,
+      "old_id": "v300-lr16-p7-14"
+    },
+    {
+      "id": "v700-lr29-p7-14",
+      "maximum_4gram_jaccard": 0.0028,
+      "old_id": "v86-to-lr02-p6-d"
+    },
+    {
+      "id": "v700-lr29-p7-15",
+      "maximum_4gram_jaccard": 0.007,
+      "old_id": "v86-to-lr05-sup-p7-b"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr29-p6-01",
+      "filled_passage": "To: Illustration Team\nFrom: Design Operations\nSubject: Submission procedure\nStarting with the next catalog, illustrators will submit their final image files through a new approval form rather than attaching them to email messages. The form accepts only high-resolution files, so please check the file settings before uploading your work. Each submission generates a unique reference number and a receipt. The receipt can be downloaded immediately and displays the reference at the top. This number should be quoted when you contact the review team about the status of your submission. Please do not submit a revised version until you have received feedback on the original file. The approval form will help us avoid duplicate copies and will allow the review process to operate more efficiently."
+    },
+    {
+      "id": "v700-lr29-p6-02",
+      "filled_passage": "Dear Ms. Noel,\nI am writing to confirm the installation of your custom shelving units at your office. The units have been completed and could be delivered on the originally scheduled date, Thursday 14 July. Our installation team, however, is currently assigned to a project that has taken longer than anticipated. They will therefore be unable to attend your office on Thursday. We propose delivering and installing your shelving on Friday morning instead. There will be no additional charge for the revised installation appointment. In the meantime, the units will be stored at our depot to avoid taking up space in your office overnight. Please advise us whether the revised arrangement is acceptable to you.\nSincerely,\nLeroy Dinh, Customer Projects"
+    },
+    {
+      "id": "v700-lr29-p6-03",
+      "filled_passage": "The Glenwood Juice Company is preparing to introduce a redesigned range of bottle labels during the coming quarter. All flavors will retain their existing colors, but the typeface on the ingredients list has been enlarged to make the text more legible. A narrow space near the lower edge of each label has been set aside for the production batch number. The number will be printed in black ink on a white background on every bottle. This should make it easier for customers to identify the relevant details when contacting our consumer helpline. Bottles bearing the old labels will continue to appear in stores until existing stock is sold. The change relates only to the appearance of the packaging; no alterations have been made to the product formula."
+    },
+    {
+      "id": "v700-lr29-p6-04",
+      "filled_passage": "The Elmfield Student Association is introducing a textbook exchange to help students reduce course-related costs. Anyone who wishes to offer a used textbook should bring it to the collection desk during the first week of term. Association volunteers will check that the edition remains relevant for a currently offered course. Textbooks will then be displayed on labeled shelves arranged by subject. Anyone contributing an accepted book will receive a voucher that can be exchanged for another title. This system will enable students to obtain the texts they need without paying cash at the desk. If a book has not been claimed by the end of the second week, the donor may either collect it or donate it to the community learning center. The association will publish an updated list of available titles regularly to ensure students have accurate information. Please note that textbooks must be in a usable condition and free from significant damage."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

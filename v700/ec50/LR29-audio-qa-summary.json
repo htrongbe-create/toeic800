@@ -1,0 +1,95 @@
+{
+  "sourceSha256": "4b26fbd3f77efd859c93e077a24e141471be8a59a4b5988cbe98c44b81bc3ab8",
+  "manifestSha256": "4388c86f30dd575f28522ec992e7c22618ffffc7743db7f9b1594aa308616e71",
+  "cuesSha256": "0b4270294c581e8f0a5b61ad71effeb2a6702d8c9b753b7b11da0b71fc530799",
+  "clips": 255,
+  "bytes": 9759548,
+  "countsByPartAndRole": {
+    "Part 1 source": 24,
+    "Part 2 source": 100,
+    "Part 3 source": 52,
+    "Part 3 question": 39,
+    "Part 4 source": 10,
+    "Part 4 question": 30
+  },
+  "voices": {
+    "en-AU-NatashaNeural": 40,
+    "en-CA-LiamNeural": 35,
+    "en-US-AriaNeural": 30,
+    "en-GB-RyanNeural": 42,
+    "en-AU-WilliamNeural": 14,
+    "en-CA-ClaraNeural": 12,
+    "en-US-GuyNeural": 70,
+    "en-GB-SoniaNeural": 12
+  },
+  "totalSpeechFileDurationSeconds": 1626.552,
+  "sourceCueRecords": 62,
+  "distinctSpeakerGroupsVerified": 13,
+  "threeSpeakerGroupsVerified": 2,
+  "cueSentences": 183,
+  "methods": {
+    "tts-boundary+pause": 58,
+    "tts-single": 3,
+    "tts-concat": 1
+  },
+  "perPartSentences": {
+    "3": 109,
+    "4": 74
+  },
+  "individualCueVietnameseCount": 3,
+  "allClipVerification": "Exact final expected text, provider SentenceBoundary metadata reconstruction, ffprobe duration, ffmpeg decoded audible PCM, SHA-256, stable source path and ID. All source and P3/P4 question speech generated from original content only.",
+  "cueVerification": "Interior cue boundaries in independently verified waveform quiet intervals, actual MP3 endpoint. Exact source text reconstruction.",
+  "browserPlayback": {
+    "logSha256": "09ce5348266b9241dead2f98d03687879ccc27e4f1198b6f1ffa826b8e5f2245",
+    "passes": 7,
+    "details": [
+      "PASS v700-lr29-p1-01-s1 {\"duration\":4.152,\"initial\":0,\"advanced\":0.150834,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr29-p2-01-s1 {\"duration\":3.552,\"initial\":0,\"advanced\":0.207513,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr29-p2-01-s2 {\"duration\":3.456,\"initial\":0,\"advanced\":0.216043,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr29-p3-01-s1 {\"duration\":10.248,\"initial\":4.307,\"advanced\":4.460481,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr29-p4-01-s1 {\"duration\":41.712,\"initial\":3.87,\"advanced\":4.100785,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr29-p3-01-q1 {\"duration\":3.072,\"initial\":0,\"advanced\":0.243473,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr29-p3-04-s4 {\"duration\":4.513958,\"initial\":0.735,\"advanced\":0.886161,\"paused\":true,\"readyState\":4}",
+      "Real HTMLAudio playback and seek sample passed: 7"
+    ]
+  },
+  "independentASR": {
+    "reportSha256": "7f9eb3c0c2e8ec8f1eeb74e2a5188c6ab3ab9bf7c73f815bdcbcbab4e95d4e12",
+    "sampleCount": 28,
+    "matches": 28,
+    "speechMismatchCount": 0,
+    "normalizedRatioMin": 0.8889,
+    "boundaryChecks": {
+      "match": 36
+    },
+    "extractReview": [
+      {
+        "file": "lr29-audio-boundary-review.json",
+        "sha256": "d7a3be65ec2e50999a90b97becd0fa7cd2375790d47b20157e84adb5f8040943",
+        "results": {
+          "exam": "LR29",
+          "flaggedCount": 0,
+          "resolvedCount": 0,
+          "results": []
+        }
+      }
+    ],
+    "resolvedContentReview": {
+      "id": "v700-lr29-p3-11-q1",
+      "sha256": "a816cc0a07e5f1ac2fa278949baa10f0208088f44dd5c431faaf1a825c7d045a",
+      "expected": "Why does the woman want to begin after five fifteen?",
+      "recognized": "Why does the woman want to begin after 5.15?",
+      "rawRatio": 0.8182,
+      "normalizedRatio": 1.0,
+      "resolution": "Same exact independent ASR transcript and audio hash, numeric time notation 5.15 = authored words five fifteen. Deterministic context-bound exact hour+minute token mapping; wrong minute or decimal not accepted. No source/audio changed.",
+      "providerMetadata": [
+        {
+          "type": "SentenceBoundary",
+          "offset": 1000000,
+          "duration": 37515460,
+          "text": "Why does the woman want to begin after five fifteen?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "sourceSha256": "13854ddef0de7af83acdddd6fc55849640301120d0c45f5ed11ea60dff5d645a",
+  "manifestSha256": "2c1ed0c9ce717f5980395e268c990298982b35fc23e25a0e4a6a94aaf87c1731",
+  "cuesSha256": "0dd9f0b5619405afd57e4b3cead0001a11e6cceb28375a5acc5d8124c799a56f",
+  "clips": 255,
+  "bytes": 9479376,
+  "countsByPartAndRole": {
+    "Part 1 source": 24,
+    "Part 2 source": 100,
+    "Part 3 source": 52,
+    "Part 3 question": 39,
+    "Part 4 source": 10,
+    "Part 4 question": 30
+  },
+  "voices": {
+    "en-CA-ClaraNeural": 40,
+    "en-US-GuyNeural": 85,
+    "en-GB-SoniaNeural": 31,
+    "en-AU-WilliamNeural": 30,
+    "en-CA-LiamNeural": 15,
+    "en-US-AriaNeural": 12,
+    "en-GB-RyanNeural": 29,
+    "en-AU-NatashaNeural": 13
+  },
+  "totalSpeechFileDurationSeconds": 1579.896,
+  "sourceCueRecords": 62,
+  "distinctSpeakerGroupsVerified": 13,
+  "threeSpeakerGroupsVerified": 2,
+  "cueSentences": 160,
+  "methods": {
+    "tts-boundary+pause": 58,
+    "tts-single": 4
+  },
+  "perPartSentences": {
+    "3": 105,
+    "4": 55
+  },
+  "individualCueVietnameseCount": 4,
+  "allClipVerification": "Exact final expected text, provider SentenceBoundary metadata reconstruction, ffprobe duration, ffmpeg decoded audible PCM, SHA-256, stable source path and ID. All source and P3/P4 question speech generated from original content only.",
+  "cueVerification": "Interior cue boundaries in independently verified waveform quiet intervals, actual MP3 endpoint. Exact source text reconstruction.",
+  "browserPlayback": {
+    "logSha256": "5b0c5ca7062722f59e464e432813a6548c6cf690326bcc1b2513a03fca95b21f",
+    "passes": 6,
+    "details": [
+      "PASS v700-lr30-p1-01-s1 {\"duration\":4.32,\"initial\":0,\"advanced\":0.225701,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr30-p2-01-s1 {\"duration\":4.536,\"initial\":0,\"advanced\":0.256496,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr30-p2-01-s2 {\"duration\":3.552,\"initial\":0,\"advanced\":0.150191,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr30-p3-01-s1 {\"duration\":10.152,\"initial\":5.525,\"advanced\":5.767099,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr30-p4-01-s1 {\"duration\":39.192,\"initial\":3.628,\"advanced\":3.782975,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr30-p3-01-q1 {\"duration\":3.048,\"initial\":0,\"advanced\":0.242179,\"paused\":true,\"readyState\":4}",
+      "Real HTMLAudio playback and seek sample passed: 6"
+    ]
+  },
+  "independentASR": {
+    "reportSha256": "18773e5ea8eb79633e945fc86a80f01d2528b8119ad0fe5f6c14b81e929b77fd",
+    "sampleCount": 28,
+    "matches": 28,
+    "speechMismatchCount": 0,
+    "normalizedRatioMin": 0.8889,
+    "boundaryChecks": {
+      "match": 25,
+      "review": 3
+    },
+    "extractReview": [
+      {
+        "file": "lr30-audio-boundary-review.json",
+        "sha256": "8169741ea7aec7ba20f2c334440acad85499e46adeecfd1224bed41cd1282266",
+        "results": {
+          "exam": "LR30",
+          "flaggedCount": 3,
+          "resolvedCount": 3,
+          "results": [
+            {
+              "sourceId": "v700-lr30-p3-13-s4",
+              "cut": {
+                "cueEnd": 1.141,
+                "beforeToken": "sure",
+                "afterToken": "i'll",
+                "status": "review",
+                "recognizedBeforeEnd": 0.46,
+                "recognizedAfterStart": 0.9
+              },
+              "adjacentExactRangeASR": [
+                {
+                  "cue": 1,
+                  "start": 0.0,
+                  "end": 1.141,
+                  "expected": "Sure.",
+                  "recognized": "Sure.",
+                  "ratio": 1.0
+                },
+                {
+                  "cue": 2,
+                  "start": 1.141,
+                  "end": 5.352,
+                  "expected": "I'll print a single sheet first and test each code.",
+                  "recognized": "I'll print a single sheet first and test each code.",
+                  "ratio": 1.0
+                }
+              ],
+              "status": "match"
+            },
+            {
+              "sourceId": "v700-lr30-p4-08-s1",
+              "cut": {
+                "cueEnd": 28.895,
+                "beforeToken": "store",
+                "afterToken": "no",
+                "status": "review",
+                "recognizedBeforeEnd": 28.46,
+                "recognizedAfterStart": 28.46
+              },
+              "adjacentExactRangeASR": [
+                {
+                  "cue": 5,
+                  "start": 20.168,
+                  "end": 28.895,
+                  "expected": "All customers using the service will receive a complimentary demonstration of safe knife storage, including the types of protective covers available in our store.",
+                  "recognized": "All customers using the service will receive a complimentary demonstration of safe knife storage, including the types of protective covers available in our store.",
+                  "ratio": 1.0
+                },
+                {
+                  "cue": 6,
+                  "start": 28.895,
+                  "end": 32.592,
+                  "expected": "No appointments are necessary for ordinary kitchen knives.",
+                  "recognized": "No appointments are necessary for ordinary kitchen knives.",
+                  "ratio": 1.0
+                }
+              ],
+              "status": "match"
+            },
+            {
+              "sourceId": "v700-lr30-p4-03-s1",
+              "cut": {
+                "cueEnd": 28.013,
+                "beforeToken": "food",
+                "afterToken": "the",
+                "status": "review",
+                "recognizedBeforeEnd": 27.3,
+                "recognizedAfterStart": 27.3
+              },
+              "adjacentExactRangeASR": [
+                {
+                  "cue": 4,
+                  "start": 19.804,
+                  "end": 28.013,
+                  "expected": "If you have specific dietary questions, speak directly to an employee at the relevant counter before selecting any food.",
+                  "recognized": "If you have specific dietary questions, speak directly to an employee at the relevant counter before selecting any food.",
+                  "ratio": 1.0
+                },
+                {
+                  "cue": 5,
+                  "start": 28.013,
+                  "end": 37.248,
+                  "expected": "The counter closes at one thirty, so please allow sufficient time to reach the exhibition hall after the morning presentations finish.",
+                  "recognized": "The counter closes at 1.30, so please allow sufficient time to reach the exhibition hall after the morning presentations finish.",
+                  "ratio": 0.9302
+                }
+              ],
+              "status": "match"
+            }
+          ]
+        }
+      }
+    ],
+    "additionalTargetedASR": {
+      "sampleCount": 1,
+      "matches": 1,
+      "boundaryChecks": {
+        "match": 5
+      },
+      "record": {
+        "id": "v700-lr30-p4-01-s1",
+        "sha256": "99f21741495cff9a5d0d78ee3f21a3f3502d7a88d65fb830d8b7d89e5824de15",
+        "cueDigest": "4c07d61918c2e3c02347c084d5f7757dda9f9fbe03ad55dfb2289c64ea780a8a",
+        "part": 4,
+        "role": "source",
+        "voice": "en-CA-ClaraNeural",
+        "expected": "Attention, passengers arriving at Fairview Airport. The tourism information desk formerly located beside the baggage reclaim area has moved to the arrivals hall's western entrance. The new desk is considerably larger and will provide information about local transportation, accommodation, and upcoming public events. Staff will also be able to make reservations for passengers who haven't yet arranged accommodation for the night. To reach the new location from the baggage area, follow the yellow signs marked 'Visitor Information.' The desk will be open until the last scheduled international flight has arrived.",
+        "recognized": "Attention, passengers arriving at Fairview Airport. The tourism information desk formerly located beside the baggage reclaim area has moved to the arrivals hall's western entrance. The new desk is considerably larger and will provide information about local transportation, accommodation, and upcoming public events. Staff will also be able to make reservations for passengers who haven't yet arranged accommodation accommodation for the night. To reach the new location from the baggage area, follow the yellow signs marked visitor information. The desk will be open until the last scheduled international flight has arrived.",
+        "ratio": 0.9945,
+        "rawRatio": 0.9945,
+        "status": "match",
+        "boundaryChecks": [
+          {
+            "cueEnd": 3.628,
+            "beforeToken": "airport",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 2.74,
+            "recognizedAfterStart": 4.1
+          },
+          {
+            "cueEnd": 11.875,
+            "beforeToken": "entrance",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 11.02,
+            "recognizedAfterStart": 12.26
+          },
+          {
+            "cueEnd": 20.516,
+            "beforeToken": "events",
+            "afterToken": "staff",
+            "status": "match",
+            "recognizedBeforeEnd": 19.72,
+            "recognizedAfterStart": 20.74
+          },
+          {
+            "cueEnd": 27.292,
+            "beforeToken": "night",
+            "afterToken": "to",
+            "status": "match",
+            "recognizedBeforeEnd": 26.62,
+            "recognizedAfterStart": 27.6
+          },
+          {
+            "cueEnd": 33.699,
+            "beforeToken": "information",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 32.82,
+            "recognizedAfterStart": 34.16
+          }
+        ]
+      },
+      "resolvedASRRepeatWordsByExactCueExtract": true
+    },
+    "boundaryReviewResult": "All 3 automated boundary flags resolved by exact neighboring cue extracts; both quotation-mark talks independently verified with full ASR and exact phrase extracts."
+  },
+  "quoteMetadataNormalizationQA": [
+    {
+      "id": "v700-lr30-p4-01-s1",
+      "exactAuthored": "Attention, passengers arriving at Fairview Airport. The tourism information desk formerly located beside the baggage reclaim area has moved to the arrivals hall's western entrance. The new desk is considerably larger and will provide information about local transportation, accommodation, and upcoming public events. Staff will also be able to make reservations for passengers who haven't yet arranged accommodation for the night. To reach the new location from the baggage area, follow the yellow signs marked 'Visitor Information.' The desk will be open until the last scheduled international flight has arrived.",
+      "providerSentenceMetadata": "Attention, passengers arriving at Fairview Airport. The tourism information desk formerly located beside the baggage reclaim area has moved to the arrivals hall's western entrance. The new desk is considerably larger and will provide information about local transportation, accommodation, and upcoming public events. Staff will also be able to make reservations for passengers who haven't yet arranged accommodation for the night. To reach the new location from the baggage area, follow the yellow signs marked 'Visitor Information. The desk will be open until the last scheduled international flight has arrived.",
+      "reconstructionRule": "provider omitted one silent closing single quotation mark only after sentence-final period; exact authored quote restored in cue text, no spoken word reconstruction",
+      "sourceAudioSha256": "99f21741495cff9a5d0d78ee3f21a3f3502d7a88d65fb830d8b7d89e5824de15",
+      "independentFullASR": {
+        "id": "v700-lr30-p4-01-s1",
+        "sha256": "99f21741495cff9a5d0d78ee3f21a3f3502d7a88d65fb830d8b7d89e5824de15",
+        "cueDigest": "4c07d61918c2e3c02347c084d5f7757dda9f9fbe03ad55dfb2289c64ea780a8a",
+        "part": 4,
+        "role": "source",
+        "voice": "en-CA-ClaraNeural",
+        "expected": "Attention, passengers arriving at Fairview Airport. The tourism information desk formerly located beside the baggage reclaim area has moved to the arrivals hall's western entrance. The new desk is considerably larger and will provide information about local transportation, accommodation, and upcoming public events. Staff will also be able to make reservations for passengers who haven't yet arranged accommodation for the night. To reach the new location from the baggage area, follow the yellow signs marked 'Visitor Information.' The desk will be open until the last scheduled international flight has arrived.",
+        "recognized": "Attention, passengers arriving at Fairview Airport. The tourism information desk formerly located beside the baggage reclaim area has moved to the arrivals hall's western entrance. The new desk is considerably larger and will provide information about local transportation, accommodation, and upcoming public events. Staff will also be able to make reservations for passengers who haven't yet arranged accommodation accommodation for the night. To reach the new location from the baggage area, follow the yellow signs marked visitor information. The desk will be open until the last scheduled international flight has arrived.",
+        "ratio": 0.9945,
+        "rawRatio": 0.9945,
+        "status": "match",
+        "boundaryChecks": [
+          {
+            "cueEnd": 3.628,
+            "beforeToken": "airport",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 2.74,
+            "recognizedAfterStart": 4.1
+          },
+          {
+            "cueEnd": 11.875,
+            "beforeToken": "entrance",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 11.02,
+            "recognizedAfterStart": 12.26
+          },
+          {
+            "cueEnd": 20.516,
+            "beforeToken": "events",
+            "afterToken": "staff",
+            "status": "match",
+            "recognizedBeforeEnd": 19.72,
+            "recognizedAfterStart": 20.74
+          },
+          {
+            "cueEnd": 27.292,
+            "beforeToken": "night",
+            "afterToken": "to",
+            "status": "match",
+            "recognizedBeforeEnd": 26.62,
+            "recognizedAfterStart": 27.6
+          },
+          {
+            "cueEnd": 33.699,
+            "beforeToken": "information",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 32.82,
+            "recognizedAfterStart": 34.16
+          }
+        ]
+      },
+      "repeatWordASRExtractReview": {
+        "sourceId": "v700-lr30-p4-01-s1",
+        "cue": 4,
+        "start": 20.516,
+        "end": 27.292,
+        "expected": "Staff will also be able to make reservations for passengers who haven't yet arranged accommodation for the night.",
+        "recognized": "Staff will also be able to make reservations for passengers who haven't yet arranged accommodation for the night."
+      }
+    },
+    {
+      "id": "v700-lr30-p4-02-s1",
+      "exactAuthored": "Thank you for subscribing to Pathway Project Tools. We have added a new collaboration feature that allows users to mark individual tasks as requiring additional approval before completion. The feature will be included automatically in both professional and team accounts at no additional charge. Users of the basic account must still request approvals through external channels. To learn how to use the new feature, visit the Help Center and follow the short video tutorial labeled 'Approval Workflows.' Please note that the change will not affect your existing project files or task deadlines.",
+      "providerSentenceMetadata": "Thank you for subscribing to Pathway Project Tools. We have added a new collaboration feature that allows users to mark individual tasks as requiring additional approval before completion. The feature will be included automatically in both professional and team accounts at no additional charge. Users of the basic account must still request approvals through external channels. To learn how to use the new feature, visit the Help Center and follow the short video tutorial labeled 'Approval Workflows. Please note that the change will not affect your existing project files or task deadlines.",
+      "reconstructionRule": "provider omitted one silent closing single quotation mark only after sentence-final period; exact authored quote restored in cue text, no spoken word reconstruction",
+      "sourceAudioSha256": "4abd63352893b72a4bc36da8f0ba6a3dab0e50a4e6225b7b158025325902735b",
+      "independentFullASR": {
+        "id": "v700-lr30-p4-02-s1",
+        "sha256": "4abd63352893b72a4bc36da8f0ba6a3dab0e50a4e6225b7b158025325902735b",
+        "cueDigest": "611ba9cd9227cb6de2a2ef0b50e73c10b1649b8d673c9f1d0bbb49d2211a12d6",
+        "part": 4,
+        "role": "source",
+        "voice": "en-US-GuyNeural",
+        "expected": "Thank you for subscribing to Pathway Project Tools. We have added a new collaboration feature that allows users to mark individual tasks as requiring additional approval before completion. The feature will be included automatically in both professional and team accounts at no additional charge. Users of the basic account must still request approvals through external channels. To learn how to use the new feature, visit the Help Center and follow the short video tutorial labeled 'Approval Workflows.' Please note that the change will not affect your existing project files or task deadlines.",
+        "recognized": "Thank you for subscribing to Pathway Project Tools. We have added a new collaboration feature that allows users to mark individual tasks as requiring additional approval before completion. The feature will be included automatically in both professional and team accounts at no additional charge. Users of the basic account must still request approvals through external channels. To learn how to use the new feature, visit the Help Center Enter and follow the short video tutorial labeled Approval Workflows. Please note that the change will not affect your existing project files or task deadlines.",
+        "ratio": 0.9946,
+        "rawRatio": 0.9946,
+        "status": "match",
+        "boundaryChecks": [
+          {
+            "cueEnd": 3.459,
+            "beforeToken": "tools",
+            "afterToken": "we",
+            "status": "match",
+            "recognizedBeforeEnd": 2.7,
+            "recognizedAfterStart": 3.86
+          },
+          {
+            "cueEnd": 11.658,
+            "beforeToken": "completion",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 11.02,
+            "recognizedAfterStart": 11.88
+          },
+          {
+            "cueEnd": 17.99,
+            "beforeToken": "charge",
+            "afterToken": "users",
+            "status": "match",
+            "recognizedBeforeEnd": 17.22,
+            "recognizedAfterStart": 18.4
+          },
+          {
+            "cueEnd": 23.291,
+            "beforeToken": "channels",
+            "afterToken": "to",
+            "status": "match",
+            "recognizedBeforeEnd": 22.58,
+            "recognizedAfterStart": 23.22
+          },
+          {
+            "cueEnd": 30.441,
+            "beforeToken": "workflows",
+            "afterToken": "please",
+            "status": "match",
+            "recognizedBeforeEnd": 29.68,
+            "recognizedAfterStart": 30.66
+          }
+        ]
+      },
+      "repeatWordASRExtractReview": {
+        "sourceId": "v700-lr30-p4-02-s1",
+        "cue": 5,
+        "start": 23.291,
+        "end": 30.441,
+        "expected": "To learn how to use the new feature, visit the Help Center and follow the short video tutorial labeled 'Approval Workflows.'",
+        "recognized": "To learn how to use the new feature, visit the Help Center and follow the short video tutorial labeled Approval Workflows."
+      }
+    }
+  ]
+}

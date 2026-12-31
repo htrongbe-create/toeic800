@@ -115,3 +115,19 @@ v89/v89-audio), the filename must be the original source ID plus .mp3 and
 the resolved file must remain inside the assembled site. This permits the
 original later-version MP3s without permitting arbitrary traversal or URLs.
 All 4,478 original Listening source paths passed this namespace check.
+
+### Third release preparation (LR28–30)
+The existing per-exam media settings remain unchanged for this batch. The
+fully verified 27-exam production site was 734,497,439 bytes; the conservative
+900 MB publication check stays in place. Continue measuring the actual
+assembled size after each expansion. Efficient alternative encodings may be
+tested **only on isolated copies of future unpublished speech** and must
+preserve intelligibility, observed audio timings, exact source text, actual
+browser playback and freshly verified hashes. Never silently re-encode any
+previously released recording or modify its source record.
+
+Original LR08, LR09 and LR10 recordings are in their exact immutable
+v90/v90-audio path namespace, checked against actual original file SHA-256.
+Their verified additional sentence ranges are 126, 110 and 111 respectively;
+unresolved boundaries retain honest full-recording mode rather than fabricated
+timings. All earlier legacy and generated cue records remain unchanged.

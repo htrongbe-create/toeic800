@@ -1,0 +1,108 @@
+{
+  "sourceSha256": "cb94bfbe9c67f6654d5c5ffffb6fe5543f4333eca3a190e814780169e4b0d9aa",
+  "manifestSha256": "a4e4aced8beba93f35afe4116f16acc80f73036700395200c770b1a0c587af97",
+  "cuesSha256": "785de544a860f2e757c851196093bec0c6b4435a920ac85634af921d284973a1",
+  "clips": 255,
+  "bytes": 9338204,
+  "countsByPartAndRole": {
+    "Part 1 source": 24,
+    "Part 2 source": 100,
+    "Part 3 source": 52,
+    "Part 3 question": 39,
+    "Part 4 source": 10,
+    "Part 4 question": 30
+  },
+  "voices": {
+    "en-GB-SoniaNeural": 40,
+    "en-AU-WilliamNeural": 35,
+    "en-CA-ClaraNeural": 30,
+    "en-US-GuyNeural": 84,
+    "en-GB-RyanNeural": 30,
+    "en-AU-NatashaNeural": 11,
+    "en-CA-LiamNeural": 12,
+    "en-US-AriaNeural": 13
+  },
+  "totalSpeechFileDurationSeconds": 1556.328,
+  "sourceCueRecords": 62,
+  "distinctSpeakerGroupsVerified": 13,
+  "threeSpeakerGroupsVerified": 2,
+  "cueSentences": 157,
+  "methods": {
+    "tts-boundary+pause": 54,
+    "tts-concat": 1,
+    "tts-single": 7
+  },
+  "perPartSentences": {
+    "3": 103,
+    "4": 54
+  },
+  "individualCueVietnameseCount": 7,
+  "allClipVerification": "Exact final expected text, provider SentenceBoundary metadata reconstruction, ffprobe duration, ffmpeg decoded audible PCM, SHA-256, stable source path and ID. All source and P3/P4 question speech generated from original content only.",
+  "cueVerification": "Interior cue boundaries in independently verified waveform quiet intervals, actual MP3 endpoint. Exact source text reconstruction.",
+  "browserPlayback": {
+    "logSha256": "13c06bde09fe8d93b6a6e07fd1c67647153eb3274b670ab2af366e8bef6f418a",
+    "passes": 7,
+    "details": [
+      "PASS v700-lr28-p1-01-s1 {\"duration\":3.84,\"initial\":0,\"advanced\":0.164344,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr28-p2-01-s1 {\"duration\":4.056,\"initial\":0,\"advanced\":0.199805,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr28-p2-01-s2 {\"duration\":5.112,\"initial\":0,\"advanced\":0.227218,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr28-p3-01-s1 {\"duration\":12.432,\"initial\":7.628,\"advanced\":7.782754,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr28-p4-01-s1 {\"duration\":34.416,\"initial\":5.27,\"advanced\":5.506868,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr28-p3-01-q1 {\"duration\":3.912,\"initial\":0,\"advanced\":0.156955,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr28-p3-01-s4 {\"duration\":5.311625,\"initial\":0.67,\"advanced\":0.904543,\"paused\":true,\"readyState\":4}",
+      "Real HTMLAudio playback and seek sample passed: 7"
+    ]
+  },
+  "independentASR": {
+    "reportSha256": "bf5be637302c0ba5c46d9355bba7630a4e8e2762b21531bdd282a26e90ac9fd4",
+    "sampleCount": 30,
+    "matches": 30,
+    "speechMismatchCount": 0,
+    "normalizedRatioMin": 0.9,
+    "boundaryChecks": {
+      "match": 26
+    },
+    "extractReview": [
+      {
+        "file": "lr28-audio-boundary-review.json",
+        "sha256": "76f2b0266f4bfb0e155996755ec4a92b80c868d15296543a635ff3b4a61c175b",
+        "results": {
+          "exam": "LR28",
+          "flaggedCount": 0,
+          "resolvedCount": 0,
+          "results": []
+        }
+      }
+    ],
+    "resolvedContentReviews": [
+      {
+        "id": "v700-lr28-p1-04-s1",
+        "oldExpected": "A. A man is pointing at an outdoor map display.",
+        "oldRecognized": "Other man is pointing at an outdoor map display.",
+        "newExpected": "A. The man is pointing at an outdoor map display.",
+        "newRecognized": "Of the man is pointing at an outdoor map display.",
+        "newSha256": "b6f4342250089ed2b36683c9fcf39c9340be79dcbec397df2988c5fcb17f4aba",
+        "normalizedRatio": 0.9
+      },
+      {
+        "id": "v700-lr28-p2-24-s2",
+        "oldExpected": "A. Yes, let's start each filename with the project code.",
+        "oldRecognized": "Ah yes, let's start each file name with the project code.",
+        "newExpected": "A. Yes, let's start each file name with the project code.",
+        "newRecognized": "Ah yes, let's start each file name with the project code.",
+        "newSha256": "2cc28516e10d66b4d6a8be0d29d671adbb440e35448c5393db92ee86d979341b",
+        "normalizedRatio": 0.9091
+      },
+      {
+        "id": "v700-lr28-p3-01-q2",
+        "oldExpected": "Why might specialist assistance be necessary?",
+        "oldRecognized": "Why might specialists assist and be necessary?",
+        "newExpected": "Why might help from a specialist be necessary?",
+        "newRecognized": "Why might help from a specialist be necessary?",
+        "newSha256": "0b11452e2c7f43e73d70c4ed3d1a6ce3fb551840704a5314340baca5552e0aa0",
+        "normalizedRatio": 1.0
+      }
+    ],
+    "boundaryReviewResult": "0 unresolved boundary flags."
+  }
+}
