@@ -21,3 +21,7 @@ Review the branch diff, run a branch build if desired, merge only after review, 
 1. Validate all V700 interactions in a deployed browser. Optimize the actual Listening/Reading practice experience and unify navigation between versions.
 2. Add a verified question-level spaced-repetition/weakness dashboard and LR25 only after exact and semantic similarity checks, independent answer review and listening QA. Do not duplicate DAU English material.
 3. If learning on several devices or sharing publicly becomes a priority, design opt-in authentication, data sync and privacy/security before deploying backend or AI grading.
+
+## Initial V700 release
+
+The `v700-release.yml` workflow smoke-tests V700 in real Chromium on the review branch. The explicit `[deploy-v700]` commit on `main` can release V700 using the verified, unexpired Pages package from successful V600 run #33 (commit `05da444`). It verifies the base, compares every pre-existing file hash, and adds only the three V700 static assets. This is a one-time optimized release: future builds use the existing manual workflow, which now copies V700 as part of normal assembly. No login or server is required for personal study.

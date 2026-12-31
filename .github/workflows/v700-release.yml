@@ -1,0 +1,140 @@
+name: V700 study hub - test and release
+on:
+  push:
+    branches: [v700-study-hub, main]
+    paths:
+      - 'v700/**'
+      - '.github/workflows/v700-release.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: toeic-mp3-pages
+  cancel-in-progress: false
+jobs:
+  smoke:
+    name: Test V700 in Chromium
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v700
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Assemble preview from currently deployed V600 catalog
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/v700-preview/v600" "$RUNNER_TEMP/v700-preview/v700"
+          curl -fsSL --retry 2 https://htrongbe-create.github.io/toeic800/v600/catalog.js -o "$RUNNER_TEMP/v700-preview/v600/catalog.js"
+          echo '6a44967df00b132ecc69b8b0a54270efb5ad59b1876a5fbd9e4c33bffbf5b1bd  catalog.js' | (cd "$RUNNER_TEMP/v700-preview/v600" && sha256sum -c -)
+          cp v700/index.html v700/style.css v700/app.js "$RUNNER_TEMP/v700-preview/v700/"
+      - name: Install browser test dependency
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Browser smoke test
+        run: |
+          node --check v700/app.js
+          NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/smoke.cjs "$RUNNER_TEMP/v700-preview"
+  assemble:
+    name: Reuse verified V600 Pages package and add V700
+    needs: smoke
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && contains(github.event.head_commit.message, '[deploy-v700]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: v700
+      - name: Verify base artifact and release scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_COMMIT: 05da4441f28aae1932e0f292610f8b7fdddcd75c
+        run: |
+          python - <<'PY'
+          import os, subprocess, json
+          changed=subprocess.check_output(['git','diff','--name-only',os.environ['BASE_COMMIT'],'HEAD'],text=True).splitlines()
+          allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
+          assert all(n in allowed or n.startswith('v700/') for n in changed), changed
+          repo=os.environ['GITHUB_REPOSITORY']
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52697813842'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18292729249'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52697813842
+          print('Base package confirmed; only V700 and release workflow files changed.')
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 52697813842
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preserve every existing site file and add only V700
+        run: |
+          python - <<'PY'
+          import hashlib, os, shutil, tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']); site=tmp/'site'
+          site.mkdir()
+          archive=tmp/'base-pages/artifact.tar'
+          assert archive.is_file(), list((tmp/'base-pages').iterdir())
+          with tarfile.open(archive) as t:
+              for m in t.getmembers():
+                  assert m.isfile() or m.isdir(), m.name
+              t.extractall(site,filter='data')
+          assert (site/'v600/index.html').is_file() and (site/'v600/catalog.js').is_file()
+          assert not (site/'v700').exists(), 'V700 already exists in base; do not overwrite.'
+          def digest(p):
+              with p.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
+          def snapshot():
+              return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
+          before=snapshot()
+          (site/'v700').mkdir()
+          names=('index.html','style.css','app.js')
+          for n in names: shutil.copyfile(Path('v700')/n,site/'v700'/n)
+          after=snapshot()
+          assert set(after)-set(before)=={'v700/'+n for n in names}
+          assert all(after.get(n)==d for n,d in before.items()), 'Existing site file changed.'
+          print(f'Preserved all {len(before)} pre-existing files byte-for-byte; added 3 V700 files.')
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify final assembled site in browser
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/smoke.cjs "$RUNNER_TEMP/site"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site
+          retention-days: 1
+  deploy:
+    name: Publish checked V700 alongside unchanged V600
+    needs: assemble
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

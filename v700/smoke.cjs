@@ -1,0 +1,45 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const fs = require('node:fs/promises');
+const path = require('node:path');
+const http = require('node:http');
+const root = path.resolve(process.argv[2]);
+const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8'};
+(async () => {
+ const server=http.createServer(async(req,res)=>{
+  try {
+   const p = path.resolve(root, '.' + new URL(req.url,'http://localhost').pathname);
+   if(!p.startsWith(root+path.sep)) {res.writeHead(403);res.end();return;}
+   const data=await fs.readFile(p);res.setHeader('content-type',types[path.extname(p)]||'application/octet-stream');res.end(data);
+  } catch {res.writeHead(404);res.end();}
+ });
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ let browser;
+ try {
+  browser=await chromium.launch({headless:true});
+  const page=await browser.newPage({viewport:{width:1366,height:900}});
+  const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+  const url='http://127.0.0.1:'+server.address().port+'/v700/index.html';
+  await page.goto(url);await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();
+  assert.deepEqual(await page.locator('.metric strong').allTextContents(),['0/120','0/24','0/4']);
+  await page.evaluate(()=>{localStorage.setItem('english-compass-v120-state-v1',JSON.stringify({course:{1:true,2:true},exams:{LR01:{submitted:123}}}));localStorage.setItem('ec-v600-strict-1',JSON.stringify({LR01:{submitted:456,audioCompleted:true},LR02:{submitted:555,audioCompleted:true},LR03:{submitted:666,audioCompleted:false}}));});
+  const old=await page.evaluate(()=>localStorage.getItem('english-compass-v120-state-v1'));
+  await page.reload();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();assert.deepEqual(await page.locator('.metric strong').allTextContents(),['2/120','2/24','0/4']);
+  await page.locator('#minutes').selectOption('45');await page.locator('#target').selectOption('850');await page.locator('#task-part').check();
+  assert.equal(await page.locator('.metric strong').last().innerText(),'1/4');await page.reload();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();
+  assert.equal(await page.locator('#target').inputValue(),'850');assert.equal(await page.locator('#minutes').inputValue(),'45');assert.ok(await page.locator('#task-part').isChecked());assert.equal(await page.evaluate(()=>localStorage.getItem('english-compass-v120-state-v1')),old);
+  await page.locator('nav a[data-view=listening]').click();await page.getByRole('heading',{name:'Listening · Part 1–4'}).waitFor();assert.equal(await page.locator('.card-link').count(),10);
+  await page.locator('nav a[data-view=reading]').click();await page.getByRole('heading',{name:'Reading · Part 5–7'}).waitFor();assert.equal(await page.locator('.card-link').count(),9);
+  await page.locator('nav a[data-view=exam]').click();await page.getByRole('heading',{name:'Thi thử TOEIC'}).waitFor();assert.equal(await page.locator('.exam-card').count(),24);
+  await page.locator('#examFilter').selectOption('done');assert.equal(await page.locator('.exam-card').count(),2);
+  await page.locator('#examFilter').selectOption('new');assert.equal(await page.locator('.exam-card').count(),22);
+  await page.locator('#examQuery').fill('LR24');assert.equal(await page.locator('.exam-card').count(),1);assert.equal(await page.locator('.exam-card h3').innerText(),'LR24');assert.ok((await page.locator('.exam-card .secondary').getAttribute('href')).endsWith('exam=LR24'));
+  await page.locator('nav a[data-view=library]').click();await page.getByRole('heading',{name:'Thư viện toàn bộ'}).waitFor();assert.ok(await page.locator('.card-link').count()>100);
+  await page.locator('#libQuery').fill('đóng tàu');assert.ok(await page.locator('.card-link').count()>0);await page.locator('#libGroup').selectOption('settings');assert.equal(await page.locator('.card-link').count(),0);
+  await page.locator('#searchButton').click();await page.locator('#searchInput').fill('nghe chép');assert.ok(await page.locator('.result').count()>0);await page.keyboard.press('Escape');assert.ok(!await page.locator('#searchDialog').isVisible());
+  const themeBefore=await page.locator('html').getAttribute('data-theme');await page.locator('#themeButton').click();const themeAfter=await page.locator('html').getAttribute('data-theme');assert.notEqual(themeBefore,themeAfter);await page.reload();await page.getByRole('heading',{name:'Thư viện toàn bộ'}).waitFor();assert.equal(await page.locator('html').getAttribute('data-theme'),themeAfter);
+  await page.locator('nav a[data-view=home]').click();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.locator('nav a[data-view=exam]').click();await page.getByRole('heading',{name:'Thi thử TOEIC'}).waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  assert.deepEqual(errors,[]);console.log('PASS: V700 browser smoke, local progress unchanged, daily goal, search and filters, responsive width and theme.');
+ } finally {if(browser)await browser.close();await new Promise(r=>server.close(r));}
+})().catch(e=>{console.error(e);process.exitCode=1;});
