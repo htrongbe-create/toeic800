@@ -70,3 +70,6 @@ print('Installed V700 canonical entry, original learning modules and verified su
 
 subprocess.run([sys.executable,str(SRC/'install_shadowing.py'),str(SITE)],check=True)
 
+
+subprocess.run([sys.executable,str(SRC/'install_captions.py'),str(SITE)],check=True)
+

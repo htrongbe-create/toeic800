@@ -18,3 +18,7 @@ A static self-study site, no sign-in or cloud-storage requirement. The repositor
 - New video player supports a manual A–B loop and recording even without transcript, plus existing SRT/VTT import and source playback. The old video entry redirects into it (music mode remains original). The old video source inventory and local storage are unchanged.
 - Revised Listening practice item order to eliminate the repeated A/B/C cycle without moving the answer labels within any recording. Stable IDs preserve MP3 and previous progress. Added reviewed exact-sense vocabulary from the user's existing exercise bank, retaining honest missing-field labels.
 
+
+### Official bilingual shadowing captions
+Three NASA SVS GOLD raw interviews provide 54 timed spoken cues and 12 on-screen question prompts, with original official English captions and independently written Vietnamese translations. Videos stream from NASA; no video files are redistributed. [Source](https://science.nasa.gov/svs/gold-resources/) · [NASA SVS usage FAQ](https://science.nasa.gov/svs/svs-faq/). Other videos remain clearly labeled as sample or untimed unless actual timed captions are supplied; no third-party teaching-site scripts are copied.
+

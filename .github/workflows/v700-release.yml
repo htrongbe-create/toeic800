@@ -60,7 +60,7 @@ jobs:
       - name: Verify base artifact and release scope
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_COMMIT: e3b5c8d2d4ac053e94e01e9dadf8469bcb64e2c5
+          BASE_COMMIT: c799736022ad2c73c4ba634e4407de2d35d08dd8
         run: |
           python - <<'PY'
           import os, subprocess, json
@@ -68,16 +68,16 @@ jobs:
           allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
           assert all(n in allowed or n.startswith('v700/') for n in changed), changed
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52889549145'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52892510951'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
-          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18298584456'],text=True))
-          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52889549145
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18299459633'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52892510951
           print('Base package confirmed; only V700 and release workflow files changed.')
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 52889549145
+          run-id: 52892510951
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - uses: actions/setup-python@v5
@@ -103,10 +103,10 @@ jobs:
           def snapshot():
               return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
           before=snapshot()
-          subprocess.run(['python','v700/install_shadowing.py',str(site)],check=True)
+          subprocess.run(['python','v700/install_captions.py',str(site)],check=True)
           after=snapshot()
-          updated={'v700/index.html','v700/app.js','v700/mini-listening.html','v700/mini-listening-data.js','v700/vocab-enrichment.js','v201/v700.html','v120/v700.html','speaking-toeic-v700.html','writing-v700.html','video-v28.html'}
-          added={'v700/shadowing.html','v700/shadowing.css','v700/shadowing.js','video-v700.html','video-v700-app.js'}
+          updated={'v700/index.html','v700/app.js','v700/shadowing.html','v700/shadowing.js','video-v700.html','video-v700-app.js'}
+          added={'v700/nasa-shadowing-data.js'}
           assert set(before)<=set(after), 'A previously published file was deleted.'
           assert set(after)-set(before)==added, (set(after)-set(before),added)
           changed={n for n,d in before.items() if after[n]!=d}
@@ -145,5 +145,6 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
 
 
