@@ -60,7 +60,7 @@ jobs:
       - name: Verify base artifact and release scope
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_COMMIT: c799736022ad2c73c4ba634e4407de2d35d08dd8
+          BASE_COMMIT: e24d2ed22ef2e85ee1bb87d4af1ab0c93abacfc5
         run: |
           python - <<'PY'
           import os, subprocess, json
@@ -68,16 +68,16 @@ jobs:
           allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
           assert all(n in allowed or n.startswith('v700/') for n in changed), changed
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52892510951'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52894676747'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
-          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18299459633'],text=True))
-          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52892510951
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18301201476'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52894676747
           print('Base package confirmed; only V700 and release workflow files changed.')
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 52892510951
+          run-id: 52894676747
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - uses: actions/setup-python@v5
@@ -103,15 +103,15 @@ jobs:
           def snapshot():
               return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
           before=snapshot()
-          subprocess.run(['python','v700/install_captions.py',str(site)],check=True)
+          subprocess.run(['python','v700/install_dictation.py',str(site)],check=True)
           after=snapshot()
-          updated={'v700/index.html','v700/app.js','v700/shadowing.html','v700/shadowing.js','video-v700.html','video-v700-app.js'}
-          added={'v700/nasa-shadowing-data.js'}
+          updated={'v700/index.html','v700/app.js','v201/v700.html','v201/v700-app.js'}
+          added={'v700/dictation.css'}
           assert set(before)<=set(after), 'A previously published file was deleted.'
           assert set(after)-set(before)==added, (set(after)-set(before),added)
           changed={n for n,d in before.items() if after[n]!=d}
           assert changed==updated, (changed,updated)
-          print(f'Preserved {len(before)-len(changed)} existing files; changed only {len(changed)} approved study-entry / presentation files and added {len(added)} shadowing assets. The original exam bank, source video inventory, MP3 files and local progress schema remain unchanged.')
+          print(f'Preserved {len(before)-len(changed)} existing files; changed only {len(changed)} approved study-entry / presentation files and added {len(added)} dictation presentation assets. The original exam bank, source video inventory, MP3 files and local progress schema remain unchanged.')
           PY
       - uses: actions/setup-node@v4
         with:
@@ -124,6 +124,7 @@ jobs:
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/integration.cjs "$RUNNER_TEMP/site"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/shadowing-test.cjs "$RUNNER_TEMP/site"
+          NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/dictation-test.cjs "$RUNNER_TEMP/site"
       - uses: actions/configure-pages@v5
         if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v4

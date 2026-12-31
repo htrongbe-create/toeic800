@@ -22,3 +22,6 @@ A static self-study site, no sign-in or cloud-storage requirement. The repositor
 ### Official bilingual shadowing captions
 Three NASA SVS GOLD raw interviews provide 54 timed spoken cues and 12 on-screen question prompts, with original official English captions and independently written Vietnamese translations. Videos stream from NASA; no video files are redistributed. [Source](https://science.nasa.gov/svs/gold-resources/) · [NASA SVS usage FAQ](https://science.nasa.gov/svs/svs-faq/). Other videos remain clearly labeled as sample or untimed unless actual timed captions are supplied; no third-party teaching-site scripts are copied.
 
+
+### Listening focus practice
+The existing LR01–LR24 bank supplies 4,478 source segments across Parts 1–4. The new mobile-friendly focus player reuses their IDs, MP3 paths, review flags and progress, with three modes: per-word dictation, listening check with clickable concealed words (30/50/70/100%), and full-text listening. A hint is recorded as assisted, not correct input. The vocabulary panel opens after completion and looks up actual entries from the existing dictionary; collected words can be reviewed in the local basket. Full passages retain their original recorded segment boundaries, and no external test or answer bank is copied.
