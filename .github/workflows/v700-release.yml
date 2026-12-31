@@ -61,7 +61,7 @@ jobs:
       - name: Verify base artifact and release scope
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_COMMIT: 305f6ddcb31d22f2f8f00d34a1c09fb856127718
+          BASE_COMMIT: 4e7e08157b7b85f08f641a68d9b0905b0bf2e3fb
         run: |
           python - <<'PY'
           import os, subprocess, json
@@ -69,21 +69,24 @@ jobs:
           allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
           assert all(n in allowed or n.startswith('v700/') for n in changed), changed
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52938539956'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52946579347'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
-          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18317978520'],text=True))
-          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52938539956
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18321488784'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52946579347
           print('Base package confirmed; only V700 and release workflow files changed.')
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 52938539956
+          run-id: 52946579347
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Assemble unified site and verify preserved learning data
         run: |
           python - <<'PY'
@@ -131,11 +134,21 @@ jobs:
           direct={f'v700/{name}':Path('v700')/name for name in ('app.js','grammar-practice.html','dictation.css','listening-library.html','listening-library.css','listening-library.js')}
           direct['v201/v700-app.js']=Path('v700/lr-study.js')
           updated.update(target for target,source in direct.items() if target in before and before[target]!=digest(source))
+          vocab_extra,vocab_modified=expansion.vocabulary_publication_paths()
+          if vocab_extra:
+              previous_vocab=vocab_extra & set(before)
+              assert not previous_vocab or previous_vocab==vocab_extra,'Partial prior vocabulary publication'
+              updated.update(vocab_modified & set(before))
+              updated.update(previous_vocab)
           added=expansion.publication_paths()-set(before)
           assert any(p.startswith(('v86/v86-audio/ec50/','v86/v86-photos/ec50/','v86/v86-audio/revisions/')) for p in added) or registry_changed, 'No verified expansion/revision assets added.'
           assert set(before)<=set(after), 'A previously published file was deleted.'
           assert set(after)-set(before)==added, (set(after)-set(before),added)
           changed={n for n,d in before.items() if after[n]!=d}
+          if vocab_extra:
+              assert vocab_extra<=set(after),'Incomplete generated vocabulary index/shards'
+              if not previous_vocab: assert vocab_modified & set(before)<=changed,'Missing first vocabulary UI publication'
+              subprocess.run(['python','v700/test_vocab_index.py',str(site)],check=True)
           if 'v700/revision-data.js' in after:
               # Known derived overlay files only: deterministic checked source rendering.
               # For revision-only runs the canonical bank must remain byte-for-byte.
@@ -147,7 +160,10 @@ jobs:
               if new_exams and 'v700/revision-data.js' in before and 'v700/part2-option-reasons.js' not in before and 'v700/part2-option-reasons.js' in after:
                   reason_expected={expansion.BANK,'v700/index.html','v700/sentence-cues.js','v201/v700.html','v700/exam-bank.js','v700/listening-availability.json','v201/v700-app.js'}
                   # With legacy cue coverage already complete the cue data also changes for every appended exam.
-                  assert changed==reason_expected,(changed,reason_expected)
+                  assert changed==reason_expected | (vocab_modified & set(before)) | (vocab_extra & set(before) & changed),(changed,reason_expected)
+              if new_exams and 'v700/revision-data.js' in before and 'v700/part2-option-reasons.js' in before and vocab_extra and not previous_vocab:
+                  initial_vocab_expected={expansion.BANK,'v700/index.html','v700/sentence-cues.js','v201/v700.html','v700/exam-bank.js','v700/listening-availability.json','v700/part2-option-reasons.js'} | (vocab_modified & set(before))
+                  assert changed==initial_vocab_expected,(changed,initial_vocab_expected)
               if not new_exams: assert expansion.BANK not in changed,'Revision modified canonical bank'
               else: assert expansion.BANK in changed,'Missing appended exam data'
               if registry_changed:
@@ -158,9 +174,6 @@ jobs:
           assert size<900_000_000, 'Exceeds conservative GitHub Pages size limit'
           print(f'Preserved {len(before)-len(changed)} existing files; changed {len(changed)} exact approved files and added {len(added)} manifest-verified files. Original lesson records and MP3 hashes preserved. Site: {size:,} bytes; headroom: {900_000_000-size:,} bytes.')
           PY
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
       - name: Verify final assembled site in browser
         run: |
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
@@ -177,6 +190,9 @@ jobs:
           done < "$RUNNER_TEMP/new-exams.txt"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
+          if [ -f "$RUNNER_TEMP/site/v700/vocab-search-index.json" ]; then
+            NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
+          fi
           if [ -f "$RUNNER_TEMP/site/v700/revision-data.js" ]; then NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"; fi
           if [ -f "$RUNNER_TEMP/site/v700/part2-option-reasons.js" ]; then
             python v700/option-reasons-unit.py "$RUNNER_TEMP/site"
@@ -205,6 +221,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - name: Install all original source packs and V700
         run: |
           set -euo pipefail
@@ -317,6 +336,7 @@ jobs:
           node --check plan/site/v700/app.js
           node --check plan/site/v700/sentence-cues.js
           if [ -f plan/site/v700/part2-option-reasons.js ]; then node --check plan/site/v700/part2-option-reasons.js; fi
+          if [ -f plan/site/v700/vocab-search-index.json ]; then python v700/test_vocab_index.py plan/site; fi
           echo "Fresh full-source assembly passed without rebuilding original media."
   deploy:
     name: Publish verified English Compass

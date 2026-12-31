@@ -1,0 +1,17 @@
+{
+  "priorVerifiedVisualFixture": {
+    "releasedExams": 38,
+    "indexSha256": "3d39666aab2c84cf95aa4379143116448003094e0a19d92e47a8bbc80767732c",
+    "headwords": 11078,
+    "meanings": 12953,
+    "explicitTypedPairs": 6399
+  },
+  "currentVerifiedFixture": {
+    "releasedExams": 41,
+    "indexSha256": "06986737409151e4ad2d112719f71fade552916d154f945fdcbf262ebb292426",
+    "headwords": 12002,
+    "meanings": 14013
+  },
+  "allPriorMeaningsAndExplicitTypedPairsRetained": true,
+  "note": "Nonpublished source QA: comparison of verified generated visual-sixth dictionary prototype against seventh actual installed source. Unknown POS may merge into matching authored typed sense; all known meanings and explicit types are retained."
+}

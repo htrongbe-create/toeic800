@@ -205,3 +205,18 @@ reviewed revision pristine template match exactly; no answer, audio,
 historical progress or archived record changes. The release browser gate
 tests each active listening photo and graphic, all selected practice modes,
 representative strict mobile/desktop, and controlled image retry.
+
+### Seventh release preparation: complete searchable vocabulary
+Build the vocabulary index from the exact assembled, released LR bank,
+original course (120 days), existing authored bilingual dictionaries and
+practice/skill glossaries, and approved historical revisions. Retain multiple
+meaning/POS entries and source references; never invent a translation for
+an unglossed occurrence. A searchable summary and 32 hash-bound lazy detail
+shards provide exact entries, phrases, examples, pronunciation references,
+and explicit SRS save. Strict and guided tests do not expose the lookup.
+The original vocabulary pool and study/history records remain unchanged.
+The installer runs after visual/revision/Part 2 reason assembly; use
+`test_vocab_index.py` for deterministic all-source/delta checks and
+`test_vocab_search.cjs` for actual mobile lookup, pronunciation, SRS,
+history and strict/guided isolation. Neither generated dictionary shards
+nor the full unpublished author master for future exams are source inputs.

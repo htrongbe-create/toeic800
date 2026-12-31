@@ -316,14 +316,24 @@ def install(site,root=SRC):
     if (root/'option-reasons/manifest.json').is_file():
         from install_option_reasons import install as install_reasons
         install_reasons(site,root)
+    if (root/'install_vocab_search.py').is_file():
+        from install_vocab_search import install as install_vocab_lookup
+        install_vocab_lookup(site)
     size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<900_000_000,'Assembled site exceeds 900 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 900 MB limit:',900_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
+
+def vocabulary_publication_paths(root=SRC):
+    if (root/'install_vocab_search.py').is_file():
+        from install_vocab_search import EXTRA, MODIFIED
+        return set(EXTRA),set(MODIFIED)
+    return set(),set()
 
 def publication_paths(root=SRC):
     # Used by release CI to enforce precise allowlisting. Data/media contents
     # are verified separately by install().
     result=set(PUBLIC_EXTRA)
+    result.update(vocabulary_publication_paths(root)[0])
     for e in get_manifest(root)['exams']:
         meta=json.loads(load_hashed(root,e['media'],e['mediaSha256']))
         result.update('v86/'+asset_path(path,e['id'],'audio' if path.endswith('.mp3') else 'photo') for path in meta)

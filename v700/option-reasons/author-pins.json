@@ -7,8 +7,8 @@
     },
     {
       "name": "part2-lr36-50.json",
-      "sha256": "42c19e1f70dfb3bf039d2cb99a4dc2403461b6a8012f7733675dd83836a316f0",
-      "scope": "reviewed author source hash with LR37 q16/q17/q20 corrected bindings; freeze only published prefix"
+      "sha256": "55b0748e4ce4df0bd7c5cd062d06e9d09815d6c4967768b1007887e7e102eb3a",
+      "scope": "reviewed author source hash with LR37 q16/q17/q20 and LR41 q12 corrected bindings; freeze only published prefix"
     }
   ]
 }

@@ -1,0 +1,431 @@
+{
+  "schema": "ec700-option-reasons-v1",
+  "hashCanonicalization": "SHA-256 UTF-8 JSON sorted keys no ASCII escaping compact separators",
+  "entries": {
+    "v700-lr40-p2-01-q1": {
+      "questionHash": "3d94a65c0183ade50721573fb81e12653624da4df02d134e0c797d8e875c4c44",
+      "optionsHash": "7f0e6134832b056d3f22c9eca0e820da65fe84c12b9e7462fc63ba0df9635db4",
+      "optionHashes": [
+        "a1979c9a8b3645a3d59d9501b09f8c01383447dc79d579faa156afaecc404395",
+        "e2390d533fb53ac768f9661a7acfaf8dd706657b6239ec1435fa6bdc0f3e1ede",
+        "128aef80c2faa41a346f26474e32dd4117098ff74496ae12d2ff409c697ed0e4"
+      ],
+      "whyHash": "18147899c980f8e9f2125b3e4d995240b761c4658619c74a1fa557973eb9f9b7",
+      "originalWhy": "Xác nhận phí được liệt kê dưới phí giao.",
+      "correct": 2,
+      "reasons": [
+        "Giờ kiện tới không xác nhận bao phí đặc biệt.",
+        "Nơi nhân viên chuyển phát đứng không cho biết mục phí.",
+        "Có, phí được ghi riêng dưới phí giao."
+      ]
+    },
+    "v700-lr40-p2-02-q1": {
+      "questionHash": "910665ff82e1862eafb4136c2e6fb48110a9aeabd937e777c74ad36fbe46ed0c",
+      "optionsHash": "f8e424c7ad4dbf8ace16a55d3015233134871b7c2a845637b90abf55f9772cd5",
+      "optionHashes": [
+        "fe7fba35d106572ebd861b8effa17fb6541f0bcad5761bb507e6d41a63d8058f",
+        "e6db44eb140077ee0d709e946e0c2e10483ab17b501610c904716210fc8300fa",
+        "a8ce3e3e2594ea08409d5d8dd01c936f291ab8e90f2e3fb9540ce56e70638e66"
+      ],
+      "whyHash": "d7f9833eac9b9a3633e6bfd7fae821053c893db7c8b6a277f0ab462017749449",
+      "originalWhy": "Hỏi nơi hoàn thành khóa online, chỉ mục trong cổng đào tạo.",
+      "correct": 2,
+      "reasons": [
+        "Nơi đỗ xe nâng không phải nơi học lại online.",
+        "Thời lượng khóa học không chỉ nơi vào học.",
+        "Cổng đào tạo an toàn mục Vận hành thiết bị là nơi học."
+      ]
+    },
+    "v700-lr40-p2-03-q1": {
+      "questionHash": "1c50c809d28cba5b4153450ee2d66df9fee9bafb99d45c9bde3ecce4a3241620",
+      "optionsHash": "d8c0e41adf6b816ad5792dd7a5207976d8617761b42256ef09f5b78b00fc5590",
+      "optionHashes": [
+        "2c4f36619ab08aa10164f9873cee4ed246df2fe1678a96de3b29c3afd7ef8e38",
+        "b7c70e7897b66a2b55c3e7b49a3f60ff51755700859a46ba859c954cfd8780b2",
+        "9b43d78319acd863e815b2ddffe7616607e2f93db492b5dcf31f6f2022e051b8"
+      ],
+      "whyHash": "01bd40c2507464fcebe1b41d561a57998d9a35d93c9399fc830b96a1ae045ca9",
+      "originalWhy": "Đáp yêu cầu bằng nhờ kiểm và chỉnh trước lượt đặt sau.",
+      "correct": 0,
+      "reasons": [
+        "Nhờ bảo trì kiểm cài đặt trước lượt đặt phòng tiếp.",
+        "Ánh nắng qua cửa không đáp lời yêu cầu giảm nhiệt.",
+        "Nội thất phòng không liên quan cài đặt nhiệt độ."
+      ]
+    },
+    "v700-lr40-p2-04-q1": {
+      "questionHash": "aa65266c20dd7f265743569773a21d62a38d98bd4a517e175b3515548f80ddc4",
+      "optionsHash": "b86114ce0a8f85a51e834f2bd764da11aa20b1c8607f29c4004a26b693dca75c",
+      "optionHashes": [
+        "ca46d37fb88b16ceba994558676e1b31b8f43f8d8a8c88c74b6727520c6fb974",
+        "cc658aa6c00762a9c57f9715fa9ab51e09b33c223257db7b92de9c070e1e95fd",
+        "45eec0dad688763aa6ec927ff32a0e311a175228c9d1b941166492a504d2d2a3"
+      ],
+      "whyHash": "8e1e8bc63d673967ddf97f63731876320e3a3d3cd2ac6c136adde235d7eb011e",
+      "originalWhy": "Xác nhận bản ghi đã gửi.",
+      "correct": 0,
+      "reasons": [
+        "Đã gửi link bản ghi, xác nhận người đăng ký có thể truy cập.",
+        "Sức chứa phòng không nói có bản ghi online.",
+        "Giờ đại biểu đến không xác nhận quyền xem lại."
+      ]
+    },
+    "v700-lr40-p2-05-q1": {
+      "questionHash": "0b35c1fc171b2249a84107099255cad28a78d3bdfb9ac02e6a765db64d8ea14c",
+      "optionsHash": "5fae1eaddde606e0a027b9ed3cc931c0f5557a47b14829ed1330f0437ce851b0",
+      "optionHashes": [
+        "82b3d7ed08a1e34a1a5eaa88e51ab084fec35afd9393904c8c7b5fe829dca0c1",
+        "251d33176df1d6b76c88bddfd01660118c5a8036b77d503c228ebe1db15bd6fc",
+        "941a91a714743c4d9daca264b8893c23096be48d42e05aa2c6f98deb8ee6a454"
+      ],
+      "whyHash": "af5d522bfb647b6288bcb1a6d6eab8b956ed830bda098f2099f3b354f214e5c5",
+      "originalWhy": "Chỉ đơn vị tổ chức lấy đồ qua xe đã xếp lịch.",
+      "correct": 2,
+      "reasons": [
+        "Chiều dài bàn không xác định người lấy sau chợ.",
+        "Giờ mở chợ không nói ai lấy đồ lúc đóng.",
+        "Nhà thầu sự kiện đã bố trí xe, là bên phụ trách."
+      ]
+    },
+    "v700-lr40-p2-06-q1": {
+      "questionHash": "9b6a8cfee69a61dd6e0cc0abc842f66b87ddf95bd5e7910ce48eb092e043daad",
+      "optionsHash": "5cb5b58e3ce19459628bfe8303168ccbfd8b5adac8b4f3e10153e84e7ac26161",
+      "optionHashes": [
+        "98e1b15a26728a62577a9799fcf829c1a383afda36da2e0adbe0acc0433aa768",
+        "11793a7fe7669c166faf546e95517618ca6eb7022eaecb600d2b4c723cd15d4f",
+        "a72192b7d4060c2716470bd4b55e7258fb9cd2dc10bcbf414f14d7a88cd9aebf"
+      ],
+      "whyHash": "2c0f67f7afec621dc5b46ae27f0ef4c4aacc27631ff13ac35625eb7fa5344401",
+      "originalWhy": "Đáp cách cập nhật trực tiếp qua portal, không cần mẫu riêng.",
+      "correct": 0,
+      "reasons": [
+        "Cập nhật trực tiếp qua cổng nhân viên, hướng dẫn cách làm thay mẫu giấy.",
+        "Việc giữ mật hồ sơ không cho biết quy trình cập nhật.",
+        "Địa chỉ văn phòng khác địa chỉ nhà nhân viên."
+      ]
+    },
+    "v700-lr40-p2-07-q1": {
+      "questionHash": "c71eed21c1cd156cded01a898f763ec0f96887ac6ee71435622062fca893e0ce",
+      "optionsHash": "40c32a93544378e2179267d851ac60b98f273f84d5bc13408200fc5fd2608e4a",
+      "optionHashes": [
+        "941582a28b1ee84deb72f826b4185ae15e27616df86a81a3cb0e57c3ec7d0dcf",
+        "fb1f38c3ce2635ddc146cdc24fb42c5fddb380d3069991000721d1f9d12061ae",
+        "b0ef1c396f6535c8c0410cb12843ad8aa1ca01d94b40aa0f8bd396c57ddff4dd"
+      ],
+      "whyHash": "5e1311cf767b0db89df8eb79783f1d29087695ff781d60b33f7883a7afef27d5",
+      "originalWhy": "Hỏi thời gian nhận, trong hai ngày làm việc từ đăng ký.",
+      "correct": 1,
+      "reasons": [
+        "Tích điểm mua sắm không xác định ngày nhận phiếu chào mừng.",
+        "Hai ngày làm việc từ đăng ký là mốc nhận.",
+        "Giá trị giảm của phiếu không nói khi nào được cấp."
+      ]
+    },
+    "v700-lr40-p2-08-q1": {
+      "questionHash": "280a376f0c662e4ac25363b185426cfdc237c73e7156a742dab01c6bbe18dda0",
+      "optionsHash": "6626b2c08234c29400e664eafdbd15037177859e688452ae6ab6db0317e76340",
+      "optionHashes": [
+        "2059a1f50b3dba24175695639d3af3e026063bcf88c072edd6114dfe3bdc3d55",
+        "e17abd14da6114f1338256aca58bc52b8069787d5c3e94515315e1434231050b",
+        "aab1df6caa14e744055e7cb2077880d5ce5fabc0f64492209931119643205618"
+      ],
+      "whyHash": "14edfb467f2b405046035ac1b8b6e9282a18c9d00c87ad0e5ebdc24cf6374116",
+      "originalWhy": "Đáp lời vấn đề sắp đóng bằng đề xuất nhờ giữ sách sang sáng mai.",
+      "correct": 2,
+      "reasons": [
+        "Bìa sách không giải quyết khó lấy sách trước đóng.",
+        "Số phòng đọc không khắc phục vấn đề giờ nhận.",
+        "Nhờ giữ sách tới sáng mai để tránh mất lượt lấy."
+      ]
+    },
+    "v700-lr40-p2-09-q1": {
+      "questionHash": "f592738b6b1bdba168b3283891c09cb772415d98e88a095e9d336c5863d0b18d",
+      "optionsHash": "3c5f0a86de9e43a439c99439a649af36e75e1072a391618ee281e6ffcac7c7e6",
+      "optionHashes": [
+        "c6dde60a7ff5d357f95ef1e37ffde593154a6497f71ddc3e43a7516fdbc4c49d",
+        "1752d24e35d5fc8c3a9c03c90748808f0e419e31a82a69710dcb645310744efd",
+        "8d1cd04ec2f9ed60dd9a017f562402de39464e00d2f24ed9d7e7f2fa2b7e2a7a"
+      ],
+      "whyHash": "6c54f08eb2b90ebd5917dbdb449a84cf5cc2d9a50f59d241f5cc2e50187ae02d",
+      "originalWhy": "Chỉ nơi lấy thiết kế đã được duyệt để tránh dùng bản cũ.",
+      "correct": 0,
+      "reasons": [
+        "Dùng mẫu duyệt trong thư mục nhận diện giúp tránh thiết kế cũ.",
+        "Việc giao áp phích trước không hướng dẫn mẫu sử dụng.",
+        "Giờ thông báo không đảm bảo mẫu đúng phiên bản."
+      ]
+    },
+    "v700-lr40-p2-10-q1": {
+      "questionHash": "aa54c7f732ac20ca39971bd8c29eec7efa756f57ef2fc34535b347f5092ccba2",
+      "optionsHash": "c116b58e07680eca8c23996a609f2fa05f0dc48e6ec1828ad2d72d3161b7b5e0",
+      "optionHashes": [
+        "48e25eab3f60b48387c742188f216066f9547c6fa2675eabfd48392509e070b0",
+        "b1d9f663c2339b93664523b19635f6cb77106134afc896ee097c060d4ee9c21f",
+        "c8e9ae72b5f19fb26f0d6c8dbf205e05717f257939cdfdd7da5d6d80fcb25ef0"
+      ],
+      "whyHash": "0db54e13e4b33c1daf3aac69a211c83e661129c28c0f665ae9721817f9d2f955",
+      "originalWhy": "Giải thích các đơn tính chung đoàn nên có phí riêng.",
+      "correct": 0,
+      "reasons": [
+        "Các đơn bị tính cho đoàn thay từng khách nên hóa đơn có khoản riêng.",
+        "Vị trí chỗ ở không giải thích mục phí dịch vụ phòng.",
+        "Nội dung thực đơn không cho biết vì sao tính vào đoàn."
+      ]
+    },
+    "v700-lr40-p2-11-q1": {
+      "questionHash": "94c04e3acd15c17e5b0a99d9e655a4f6cbc0eece2d92378b61f440acb2bdd49b",
+      "optionsHash": "56c7b0ecbb9d1fe487c54573e44bf073a55ff18b449f9e5a4492723a4c24e5ab",
+      "optionHashes": [
+        "27d7b3937466a970f5f6a1e77b256dedf2f5adef0b8f7c4a0d99ebc32c983084",
+        "7c74a6e27613268dca8d2f03de000adabc1be6faec7fff249267cf39af39aed0",
+        "33edc085fc1b58f348b86e96757d8d9036acfafe857a76cdda8ac28aa60aeda2"
+      ],
+      "whyHash": "4754f701c03d99cdb3e1542c3838c1f413ee86d6875947cf0b2c8a700cfb1497",
+      "originalWhy": "Xác nhận người đã học lắp là Oliver.",
+      "correct": 2,
+      "reasons": [
+        "Chất liệu gian phiên dịch không xác định người đã học lắp.",
+        "Số ngôn ngữ không liên quan năng lực lắp thiết bị.",
+        "Oliver đã được đào tạo tại hội nghị trước."
+      ]
+    },
+    "v700-lr40-p2-12-q1": {
+      "questionHash": "d18226436e411a07a4d7eb1b55077be2100ca11bc79454b30d6eaccca3ffeb27",
+      "optionsHash": "056e9855c72b04e5b24047fb6b769d56cb37ba980ca84463ddcf859d435df407",
+      "optionHashes": [
+        "63808da92566e200e2a79ef471e65e99a989df402dbc3c2e0269b9c4f33a5d98",
+        "832099c744c3c555a017762173807c3fb5321f8acfdb37d6cb6a4de9dedc3d31",
+        "c88c97c29dc32b5c430bfc23f2712e7afa739a4501608d9d03bd30be0601f0b3"
+      ],
+      "whyHash": "5b6fd6be1452af3515546afe3a23bff3c1e3ae86a35fc3ce97bfbd4786add3a0",
+      "originalWhy": "Nêu phương án thay khi mưa, chuyển nơi có mái.",
+      "correct": 1,
+      "reasons": [
+        "Màu sơn nhà mái che không xác nhận workshop có diễn ra.",
+        "Chuyển vào mái che nếu mưa, tức là có phương án tiếp tục.",
+        "Thời tiết hôm qua không quyết định kế hoạch thứ Bảy."
+      ]
+    },
+    "v700-lr40-p2-13-q1": {
+      "questionHash": "3ac947e4dcf80817c768472530acd8f5f51e751309cff4b9b44e3b54a00055e9",
+      "optionsHash": "53a7bf1c39d0ca2858640f74192586ce8955d7d0642edf82894e69037edfe63f",
+      "optionHashes": [
+        "b197276b25f6ec7674d1705e390ade7d1fb9a2a0ac1be0a41d0b32894be86995",
+        "0e6864449817440c0b642cf272806372e9ccb4132ae8e8322e4eb351a478980a",
+        "8516186753a36f12947a64808a34daf957f6680e2646cb0b5b3426f386f482fc"
+      ],
+      "whyHash": "af5ff0ebe15bca4939676a38021218cb69ecb98e1548bca4aa321bec6bde3adc",
+      "originalWhy": "Đáp tình trạng hiện đang bổ sung mô tả alt text.",
+      "correct": 0,
+      "reasons": [
+        "Đội web đang thêm tuần này, nghĩa là mô tả đang được cập nhật.",
+        "Nơi chụp ảnh không xác định ảnh có alt text.",
+        "Lượt truy cập web không xác nhận khả năng đọc màn hình."
+      ]
+    },
+    "v700-lr40-p2-14-q1": {
+      "questionHash": "a6de2eaa3e19a5fd3c0ec5d4f18e95ada7206661451b7676162e73f1d5e2244b",
+      "optionsHash": "957ac4f9ceb2db8816dc12b1280d21886d32613cf9ba04dde9fd5e374d89e75e",
+      "optionHashes": [
+        "e8344f35ea747156d97b2623de87fa26582a7be158846004e572fb7878f183a1",
+        "b31898683b35dab951fbd847ea9a71d7325c033b73adc7af5a3c171a54386046",
+        "11abe96b3be526ec9b6dcfd3b93b049c34f0ea5f56f45f0d4e51375253274361"
+      ],
+      "whyHash": "3443cb746704f882d69e03c8a661f4f9706fc80fed439e41d6f7a0c15a9b0212",
+      "originalWhy": "Hỏi thời điểm bổ sung, lô tiếp đầu tuần.",
+      "correct": 1,
+      "reasons": [
+        "Chất liệu hộp không nói khi có hàng.",
+        "Đầu tuần tới là lịch dự kiến lô bổ sung.",
+        "Giờ kho đóng không cho biết ngày hàng đến."
+      ]
+    },
+    "v700-lr40-p2-15-q1": {
+      "questionHash": "8545a7c88aca9330be88b23ac289614804f67b022bdda296f0a2eb2d1a6c3d5a",
+      "optionsHash": "e69849695128bebc8540dbff3eaa8255026b4f81343c69ec9aa6979f0cbc3bc4",
+      "optionHashes": [
+        "358fa21345db19ebf2796263a8574e1dcb637f7112fbb244d663245f6812ab21",
+        "b1b7306f40bb2312354b0e23973dfa3c31ebd1065f29c082f6cd3292ad59aa35",
+        "a597b0787513eb113206ae4ca5b1f98517bfcf1d429be3da683a96f6a04db249"
+      ],
+      "whyHash": "d0c6d1b5446e7b157ed4f78ef06df0baf470072a679e141f7445b8891552bec1",
+      "originalWhy": "Hỏi vị trí, khu đánh dấu cạnh bàn điều phối.",
+      "correct": 0,
+      "reasons": [
+        "Khu đánh dấu cạnh bàn điều phối là nơi đặt thùng.",
+        "Ngày lấy chỉ trả lời khi nào, không phải ở đâu.",
+        "Chất liệu thùng không hướng dẫn vị trí."
+      ]
+    },
+    "v700-lr40-p2-16-q1": {
+      "questionHash": "757eacd310fc61b653e4549be496a091dfdb02ab4f170b2b2af36947997b78d3",
+      "optionsHash": "0819be3729f11ea3d5cfc546cd458d44505e7ed9140e71508858694691ddca2d",
+      "optionHashes": [
+        "2c4100ae6d32aadaaa5a8a952391c619b644613d99d1e644951f67119a14e598",
+        "764a0c43832faeb7a86d37f1574241cc5421eb5ebb6eedc7b2ef1fb37a776f46",
+        "f0313cbf17ea0caeca5d62880bc59de30478e0163000f479309e5fce95fb6f50"
+      ],
+      "whyHash": "9455fb9a3242b8a48127e8b42a886b505db35110f119fd77d96bd369274a7cc8",
+      "originalWhy": "Chỉ nhóm tiếp nhận các vấn đề chưa giải quyết: service quality.",
+      "correct": 1,
+      "reasons": [
+        "Thời lượng họp nhóm không xác định đơn vị xử lý tiếp.",
+        "Chuyển cấp nhóm chất lượng dịch vụ là bước xử lý khiếu nại.",
+        "Ngôn ngữ phản hồi không quyết định nhóm chịu trách nhiệm."
+      ]
+    },
+    "v700-lr40-p2-17-q1": {
+      "questionHash": "7a723a4eb7e7c43f0ca6f0cb3a89572add945a7855ca523bd3dc8307af37a281",
+      "optionsHash": "e851b66c69047396b1c10a35424bf930ee744673a41cdd3d7f3f394c4f3e4268",
+      "optionHashes": [
+        "44f6b86bcf0f4dc7edb1773d5b47773579493f05ff61191312577ec58e8ef414",
+        "605cd358bed5488d0ad8a8f9a4c0398473800852fc33116011b5dbab3fba0205",
+        "29c57cba9fcff230a7d6fb80a7e17213ccffec4d5157cf9d9d542486b4ee34b2"
+      ],
+      "whyHash": "5fdd9df4ae276d51d3abb745af26cc3c584a0f055eaf62e151c14fbbe2dee6db",
+      "originalWhy": "Đáp yêu cầu đổi lịch bằng kiểm lịch chiều.",
+      "correct": 1,
+      "reasons": [
+        "Nơi ăn trưa không giúp đổi lịch khám.",
+        "Kiểm lịch chiều để tìm khung trống sớm nhất.",
+        "Địa chỉ phòng khám không liên quan việc dời giờ hẹn."
+      ]
+    },
+    "v700-lr40-p2-18-q1": {
+      "questionHash": "f2bfb60300a9312f851467abec2ce887378aab89e4cede2c89711d5e28993f39",
+      "optionsHash": "143373fdaba41cdced1bf68bc56f1eb642335f02a78b9bd193c1281b4e0e8cee",
+      "optionHashes": [
+        "71f6686dd0b940015e70a9ed262367a2e3424ce86667958e34ced545d9196c67",
+        "fbfc8de750675ed5c6a906984dd091797e5f953c919422dd0a91924f2b9b6437",
+        "b34358cef2e340ecb13da0c29d01e7732c1943d009f69268a1b0e3a6c271da46"
+      ],
+      "whyHash": "c01284c42ab19e8bdd25b543ed7ae05088cd37401d49a41e953a0f56e03cdcc8",
+      "originalWhy": "Hỏi khoảng thời gian nộp, 5 ngày làm việc sau về.",
+      "correct": 2,
+      "reasons": [
+        "Thời lượng chuyến tàu không xác định hạn nộp chi phí.",
+        "Số phòng khách sạn không liên quan thời hạn hoàn.",
+        "Năm ngày làm việc sau khi về là hạn nộp."
+      ]
+    },
+    "v700-lr40-p2-19-q1": {
+      "questionHash": "1b50ce0ab354a14671d44a2e71a3e5e96ef9a0c6da731bd1a7d2a5e89ed01a14",
+      "optionsHash": "8a70b20af1566ba3cd3c836fbf16392a1a9d1f422f59e210c6c2f1c53e7be487",
+      "optionHashes": [
+        "e51f663cd5251b198e23af028bb89d66124dc7ed2eb14affef839bf2527ea11e",
+        "54458b00638be3a5faa9d810d60245af5f2d75fcde32ca7e497f6aa4e49f510f",
+        "d562e681fa8cbe08551ff722b1ff33daf7eede3b21f43bd4a0911554b5583edf"
+      ],
+      "whyHash": "30dadb792fbbbae21468d81a409de6d292cfc16df1f3b4b41528d3cb0c67e691",
+      "originalWhy": "Đáp lựa chọn loại micro cài, giúp rảnh tay cầm ghi chú.",
+      "correct": 1,
+      "reasons": [
+        "Nơi cất micro không cho biết diễn giả yêu cầu loại nào.",
+        "Chọn micro cài áo để rảnh tay cầm ghi chú.",
+        "Độ dài bài nói không quyết định loại micro ưa thích."
+      ]
+    },
+    "v700-lr40-p2-20-q1": {
+      "questionHash": "b068c3270ab64d995a9bd17b26acc3f6158485708de9ba2fe1f1cbc50e63e493",
+      "optionsHash": "4d43b86a0cce10a88e71ff1e4b19d0aa20914b691d713ae72718f7a44c30c58e",
+      "optionHashes": [
+        "069a50f416d322dc8f6936cebfdd0d305efb57695719fbf5a1c74cb8a7f56810",
+        "7fcbb488b7e63c502c9ae997700e8eb0a2f93df50e4bd7cae5fea36069f9f894",
+        "e41a7485f7323ca50430cc1791e11bd4364b515876cdc8987825112d819842ce"
+      ],
+      "whyHash": "1112136f2ccb23350b4782f356d9a152574e6c6ec727eba80e194e07d14bedb1",
+      "originalWhy": "Đáp điều kiện đủ chở bằng đo vách và khoang xe.",
+      "correct": 2,
+      "reasons": [
+        "Thời lượng hội nghị không xác định kích thước xe cần.",
+        "Độ sáng màn hình không liên quan khoang tải.",
+        "Đo vách và khoang xe để biết có cần thuê thân dài."
+      ]
+    },
+    "v700-lr40-p2-21-q1": {
+      "questionHash": "b245335d15ebd30ca3e7e871e777b4becf7f3f77c8954e7901cf85f7fca9a29d",
+      "optionsHash": "dc80c2100847c1deaef4f17d3b9695170f57fc461294f3b94943c6bc31442819",
+      "optionHashes": [
+        "f512a491c6b368c44aa78bd0499c9af2a629e7561a3b75fca2b07b50e03aa17a",
+        "da0cabb73d81f2544c12d1568f2c06c8a1ffbd5a7c55c4e3eff88074d90e33aa",
+        "152cf0861919aeee86666ec31e3ed2b03c56b3ebaa003d3ce743253305887683"
+      ],
+      "whyHash": "578353029f14f0b386b314f649ba13c11154bf6d7cfdda58d4940adfea1eaa85",
+      "originalWhy": "Đáp lời vấn đề khóa kẹt bằng chỉ người hỗ trợ cơ sở vật chất.",
+      "correct": 2,
+      "reasons": [
+        "Số kệ không hướng dẫn xử lý khóa bị kẹt.",
+        "Năm lưu hồ sơ không giúp mở tủ.",
+        "Trợ lý cơ sở vật chất gần lễ tân là đầu mối hỗ trợ."
+      ]
+    },
+    "v700-lr40-p2-22-q1": {
+      "questionHash": "3641c7da6211c8afe54fc8276ea913f780e398927faffdd541bc60a18f38c316",
+      "optionsHash": "b4dc729c0bb470843b8f1316bd8352c83eee3883626edfd3307a21bede8e81e9",
+      "optionHashes": [
+        "050e402364a5895bfe779a173eb69459c12085ec69ba4f6b865626be80492cc3",
+        "250961d4fd344cfaa8a282facd3891e6fcb2c48d61c0925f24b5f6cf8fb8a0e2",
+        "db560794f4347a3fc5a4972f2cc94ed08f574f735bfe2e260e107ac0c23cef35"
+      ],
+      "whyHash": "88253090fbdc0d5671b28c8e9169d8f47203b55df914fc9d304b97b7290e6625",
+      "originalWhy": "Chưa biết mức phí; cần bảng giá mới nhất.",
+      "correct": 1,
+      "reasons": [
+        "Tần suất người giao tới tòa không cung cấp phí ưu tiên.",
+        "Tra bảng giá hãng mới nhất để biết phí tối thiểu chính xác.",
+        "Phong bì đã chuẩn bị không xác định giá dịch vụ."
+      ]
+    },
+    "v700-lr40-p2-23-q1": {
+      "questionHash": "126a96104a56dcec24b6530d012f0fd2f3a5808641649004d8e510bc69c287c8",
+      "optionsHash": "5f1d1494b5c4571a2485e97d9bda3e09b118ca4036ea0ac993951a6c8cd9f6fb",
+      "optionHashes": [
+        "37b1cbcbf517ce144f084d3ce9a5462bb45b33c90493a57e2bb2fc3b0ea5c00b",
+        "088dc48a3888010400684aeb51a134ebc4faee06cc3096df5a76e543929eabb2",
+        "b6c507618b7b11ffffc43adf78b1ea7a48858ce079d41b4e42072a4a574094c9"
+      ],
+      "whyHash": "69db1b18ea9f14719eba706323aafd74a8b542417d711a9d93bdc0d153259035",
+      "originalWhy": "Mới duyệt phần ngày, chưa toàn yêu cầu.",
+      "correct": 1,
+      "reasons": [
+        "Phương tiện đi không chứng minh yêu cầu đã duyệt toàn bộ.",
+        "Chỉ ngày đi đã duyệt nghĩa là chưa duyệt hết yêu cầu.",
+        "Số câu trong mẫu không nói tình trạng phê duyệt."
+      ]
+    },
+    "v700-lr40-p2-24-q1": {
+      "questionHash": "3ed78d25f6d5a10bb9a06bb39e3aa86f84116a2f4b395340d1c0e756320b20a6",
+      "optionsHash": "f94317700835e947331dde4d3ed302aea2af3348f911b8a7e6c99c53ab3db04f",
+      "optionHashes": [
+        "beb208fb2611f45a8d6b5f601a97f13f552db2fff17a213f985b57febd7ff897",
+        "8cc303e931b1473385d1cf4d03293521f7f1d404e62717d329b7f5e7f56e2580",
+        "de6c547b7076734814920f5d77e2428e885108a081c454039657b08ee549c842"
+      ],
+      "whyHash": "18ab7b1226c3d4b9d2cd0a9c69e51e8a71ff063ebf61a3b506977e5152e37cc9",
+      "originalWhy": "Đáp yêu cầu bằng xác minh lịch đại diện hãng.",
+      "correct": 0,
+      "reasons": [
+        "Kiểm đại diện nhà cung cấp rảnh để xác nhận trình diễn thứ Ba.",
+        "Giờ họp không xác định đại diện có rảnh.",
+        "Tài liệu kèm không đáp yêu cầu trình diễn trực tiếp."
+      ]
+    },
+    "v700-lr40-p2-25-q1": {
+      "questionHash": "e2afbc8cc67bcf3477a346c8cc005bb2a5cabf1438cfe2e35b67d0300520aed1",
+      "optionsHash": "73ef7140b7833f9b54d4d3dd772a70043ed8f632b2aefbc1421ce36a8d4e22cc",
+      "optionHashes": [
+        "7e296d2232f23ab488f164b72e455098270e35d6b96c27859a1a7e6ce5763ae1",
+        "3007eec1735c5509a5c76f6c6da4c1fd143fb62e9a765b6f224cebdc9994aa4e",
+        "dec54afeeda44b443d42dfc0ab8b6f274e2ab3df183abbc903b8ae46cd95cfaf"
+      ],
+      "whyHash": "43356c9d35245f9913b78cc5dd13e1f80a31ec425b4f9c34e85a88ff1b8b441a",
+      "originalWhy": "Đáp vấn đề cuộc gọi nhỡ bằng đề nghị kiểm thư thoại.",
+      "correct": 0,
+      "reasons": [
+        "Kiểm thư thoại để nghe lời nhắn của hãng tuyển dụng.",
+        "Việc hãng đổi nơi không giúp biết nội dung cuộc gọi nhỡ.",
+        "Số ngăn bàn không giải quyết cuộc gọi."
+      ]
+    }
+  }
+}

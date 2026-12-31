@@ -1,0 +1,105 @@
+"""Publish only generated local vocabulary search index/UI after ordinary release assembly."""
+from pathlib import Path
+import argparse,json,re,tempfile,os,hashlib
+from build_vocab_search import build,compact,hash_
+SRC=Path(__file__).resolve().parent
+DETAILS=tuple(f'v700/vocab-search-details-{i:02x}.json' for i in range(32))
+EXTRA={'v700/vocab-search-index.json','v700/vocab-search.js','v700/vocab-search.css',*DETAILS}
+MODIFIED={'v260/assist.js','v240/dictionary.js','v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html'}
+def check(ok,msg):
+    if not ok:raise ValueError(msg)
+def replace(s,a,b):
+    check(s.count(a)==1,'Unexpected patch anchor: '+a[:90]);return s.replace(a,b)
+def bytes_(x):return (compact(x)+'\n').encode()
+def outputs(data):
+    shards={f'{i:02x}':[] for i in range(32)};summary=[]
+    for e in data['entries']:
+        bucket=f'{hashlib.sha256(e["key"].encode()).digest()[0]%32:02x}'
+        shards[bucket].append(e)
+        senses=[{'vi':s['vi'],'pos':s['pos'],'scopes':s['scopes'],**({'viVariants':s['viVariants']} if s.get('viVariants') else {}),**({'course':True} if s.get('course') else {})} for s in e['senses']]
+        summary.append({'key':e['key'],'terms':e['terms'],'senses':senses,'bucket':bucket,**{k:e[k] for k in ('seenIn','seenSkills') if e.get(k)}})
+    detail_files={f'v700/vocab-search-details-{k}.json':bytes_({'schema':1,'bucket':k,'entries':rows}) for k,rows in shards.items()}
+    manifest={k:hash_(detail_files[f'v700/vocab-search-details-{k}.json']) for k in shards}
+    index=bytes_({'schema':1,'stats':data['stats'],'details':manifest,'entries':summary})
+    css=(SRC/'vocab-search.css').read_bytes()
+    js=(SRC/'vocab-search.js').read_text().replace('__INDEX_HASH__',hash_(index)[:12]).replace('__CSS_HASH__',hash_(css)[:12]).encode()
+    return {**detail_files,'v700/vocab-search-index.json':index,'v700/vocab-search.css':css,'v700/vocab-search.js':js}
+STRICT="""const exam=(/^v120\\/(?:index|v700)\\.html$/.test(rel)&&query.get('tab')==='exams')||rel==='v600/strict.html'||(/^pro-v\\d+\\.html$/.test(rel)&&query.get('page')==='exam')||((rel==='program-v86.html'||rel==='v86/program-v86.html')&&query.get('skill')==='exams');"""
+HELPER="""// ec700-full-vocab-search: local, lazy; legacy dialog remains fallback.
+let fullPending=null;
+async function lookup(w,browse=false){
+ try{
+  if(!window.EC700VocabSearch){
+   if(!fullPending)fullPending=load('v700/vocab-search.js?v=__JS_HASH__').catch(e=>{fullPending=null;throw e});
+   await fullPending;
+  }
+  if(!window.EC700VocabSearch)throw Error('Kho từ mới chưa sẵn sàng.');
+  return window.EC700VocabSearch.open({term:w,ensure,legacyLookup,browse});
+ }catch{return legacyLookup(w)}
+}
+"""
+INLINE="""// ec700-full-vocab-inline: click or keyboard lookup uses the same complete index, with legacy fallback.
+let fullLookupPending=null;
+function fullLookup(w){
+ const root=new URL('../',here),rel=location.pathname.startsWith(root.pathname)?location.pathname.slice(root.pathname.length):'',q=new URLSearchParams(location.search);
+ const strict=rel==='v600/strict.html'||(/^v120\\/(?:index|v700)\\.html$/.test(rel)&&q.get('tab')==='exams')||(/^pro-v\\d+\\.html$/.test(rel)&&q.get('page')==='exam')||((rel==='program-v86.html'||rel==='v86/program-v86.html')&&q.get('skill')==='exams');
+ if(strict)return false;
+ if(window.EC260Assist?.lookup){window.EC260Assist.lookup(w);return true}
+ const open=()=>{if(!window.EC700VocabSearch)throw Error();return window.EC700VocabSearch.open({term:w,ensure:async()=>window.EC240Dictionary,legacyLookup:t=>show(t,{legacy:true})})};
+ if(window.EC700VocabSearch){open();return true}
+ if(!fullLookupPending)fullLookupPending=new Promise((resolve,reject)=>{const el=document.createElement('script');el.src=new URL('v700/vocab-search.js?v=__JS_HASH__',root);el.onload=resolve;el.onerror=reject;document.head.append(el)}).catch(e=>{fullLookupPending=null;throw e});
+ fullLookupPending.then(open).catch(()=>show(w,{legacy:true}));return true;
+}
+"""
+def patch_assist(s,js,dic):
+    if 'ec700-full-vocab-search' not in s:
+        old="const exam=(rel==='v120/index.html'&&query.get('tab')==='exams')||(/^pro-v\\d+\\.html$/.test(rel)&&query.get('page')==='exam')||((rel==='program-v86.html'||rel==='v86/program-v86.html')&&query.get('skill')==='exams');"
+        s=replace(s,old,STRICT)
+        s=replace(s,'await lookup(w)};return dialog}', 'await legacyLookup(w)};return dialog}')
+        s=replace(s,'async function lookup(w){','async function legacyLookup(w){')
+        s=replace(s,'d.close();lib.show(w)','d.close();lib.show(w,{legacy:true})')
+        s=replace(s,"let bar=document.getElementById('ec241-global');",HELPER+"let bar=document.getElementById('ec241-global')||(rel==='v700/index.html'?document.querySelector('.top-actions'):null);")
+        s=replace(s,"bar.insertBefore(b,bar.querySelector('#ec241-menu'))","bar.insertBefore(b,bar.querySelector('#ec241-menu,#themeButton'))")
+        s=replace(s,'window.EC260Assist={lookup,ensure};',"document.querySelectorAll('[data-full-vocab]').forEach(b=>b.onclick=()=>lookup('',true));\nwindow.EC260Assist={lookup,ensure};")
+    s,n=re.subn(r'v700/vocab-search\.js\?v=(?:__JS_HASH__|[a-f0-9]{12})','v700/vocab-search.js?v='+js,s);check(n==1,'Bad search loader anchor')
+    s,n=re.subn(r"load\('v240/dictionary\.js(?:\?v=[a-f0-9]{12})?'\)", "load('v240/dictionary.js?v="+dic+"')",s);check(n==1,'Bad dictionary loader anchor')
+    return s
+def patch_dictionary(s,js):
+    if 'ec700-full-vocab-inline' not in s:
+        s=replace(s,'function show(w){',INLINE+'function show(w,options={}){if(!options.legacy&&fullLookup(w))return;')
+        s=replace(s,"el.closest('#ec240-dictionary,button,input,textarea,select,[contenteditable=true]')","el.closest('#ec240-dictionary,#ec700-vocab-search,button,input,textarea,select,[contenteditable=true]')")
+    if 'window.EC240Dictionary={lookup,show,say,save};' in s:s=replace(s,'window.EC240Dictionary={lookup,show,say,save};','window.EC240Dictionary={lookup,show,say,save,stop:stopOwn};')
+    s,n=re.subn(r'v700/vocab-search\.js\?v=(?:__JS_HASH__|[a-f0-9]{12})','v700/vocab-search.js?v='+js,s);check(n==1,'Bad inline module anchor')
+    return s
+def pin_script(s,name,h,append=False):
+    pattern=r'(<script defer src="\.\./'+re.escape(name)+r')(?:\?v=[A-Za-z0-9-]+)?("></script>)'
+    s,n=re.subn(pattern,lambda m:m.group(1)+'?v='+h+m.group(2),s)
+    if n==0 and append:
+        s=replace(s,'</head>','<script defer src="../'+name+'?v='+h+'"></script></head>');n=1
+    check(n==1,'Missing/duplicate entry '+name)
+    return s
+def patch_html(rel,s,assist,dic):
+    s=pin_script(s,'v260/assist.js',assist,append=rel in ('v700/index.html','v700/vocab-study.html'))
+    if rel in ('v201/v700.html','v700/vocab-study.html'):s=pin_script(s,'v240/dictionary.js',dic)
+    if rel=='v700/vocab-study.html' and 'data-full-vocab' not in s:
+        s=replace(s,'<span>Mục từ có nghĩa</span>','<span>Mục trong bộ thẻ hiện tại</span>')
+        s=replace(s,'không cần tài khoản.</p></div>','không cần tài khoản.</p><button type="button" data-full-vocab>Mở Tra từ · toàn bộ kho từ vựng</button></div>')
+    return s
+def atomic(p,raw):
+    with tempfile.NamedTemporaryFile(dir=p.parent,delete=False) as f:f.write(raw);f.flush();tmp=f.name
+    os.chmod(tmp,0o644);os.replace(tmp,p)
+def install(site):
+    # Parse+validate sources and generate all payloads before writing anything.
+    d=build(site);out=outputs(d);js=hash_(out['v700/vocab-search.js'])[:12]
+    dic=patch_dictionary((site/'v240/dictionary.js').read_text(),js).encode();dh=hash_(dic)[:12]
+    assist=patch_assist((site/'v260/assist.js').read_text(),js,dh).encode();ah=hash_(assist)[:12]
+    out.update({'v240/dictionary.js':dic,'v260/assist.js':assist})
+    for rel in ('v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html'):
+        out[rel]=patch_html(rel,(site/rel).read_text(),ah,dh).encode()
+    check(set(out)==EXTRA|MODIFIED,'Unexpected vocabulary output paths')
+    for k,data in out.items():atomic(site/k,data)
+    stats=d['stats'];print('Vocabulary search:',stats['headwords'],'terms/phrases,',stats['senses'],'meaning/POS pairs;',stats['releasedExams'],'released exams;',stats['courseDays'],'course days; summary bytes',len(out['v700/vocab-search-index.json']),'total bytes',sum(len(out[k]) for k in EXTRA))
+    print('Summary SHA',hash_(out['v700/vocab-search-index.json']))
+    return stats
+if __name__=='__main__':
+ a=argparse.ArgumentParser();a.add_argument('site',type=Path);install(a.parse_args().site)

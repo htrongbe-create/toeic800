@@ -1,0 +1,243 @@
+{
+  "sourceSha256": "a2a33d7af939f295f54297529cfa0084e027b9c634d3202cd7290f6c400df41f",
+  "manifestSha256": "9980b0aae2d57cd66c91b4cda8e48b2feb254118a07c6b17c0897ffbec405642",
+  "finalVerifiedRecordSha256": "9047acedaf3435cf443ce5629b0894d5e3cae69af5d6fdb3dba7f32132d18319",
+  "task": {
+    "id": "v700-lr41-p2-12-s3",
+    "path": "v86-audio/ec50/v700-lr41-p2-12-s3.mp3",
+    "text": "There are twenty seats on the shuttle.",
+    "spoken": "B. There are twenty seats on the shuttle.",
+    "voice": "en-GB-RyanNeural",
+    "exam": "LR41",
+    "part": 2,
+    "group": "v700-lr41-p2-12",
+    "role": "source",
+    "vi": "Xe đưa đón có hai mươi chỗ ngồi."
+  },
+  "audio": {
+    "sha256": "bed4f06f1fab7839434c9af817f815ee9e11ee8b3a8fbaed6ae72bf3fa9be0c7",
+    "bytes": 14636,
+    "duration": 2.4,
+    "decodedSeconds": 2.333
+  },
+  "labelPauseQA": {
+    "method": "exact separately voiced label/body with measured contiguous PCM concatenation; no source text change",
+    "providerParts": [
+      {
+        "text": "B.",
+        "rawAudio": {
+          "sha256": "d428c257149d9016da6c6406dc1d3a08a9989ca3448d2df4d681c46f80c235eb",
+          "bytes": 11232,
+          "duration": 1.872,
+          "decodedSeconds": 1.872
+        },
+        "rawPCMCount": 44928,
+        "trimStartSample": 3759,
+        "trimEndSample": 12415,
+        "keptSamples": 8656,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.216625
+          ],
+          [
+            0.447333,
+            1.872
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 12386596,
+            "text": "B."
+          }
+        ]
+      },
+      {
+        "text": "There are twenty seats on the shuttle.",
+        "rawAudio": {
+          "sha256": "eb6349fc509bc5dff7504917a212fd4d06fbaa75dd1ef0d40dac467d12ec03f9",
+          "bytes": 16560,
+          "duration": 2.76,
+          "decodedSeconds": 2.76
+        },
+        "rawPCMCount": 66240,
+        "trimStartSample": 4051,
+        "trimEndSample": 45397,
+        "keptSamples": 41346,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.228792
+          ],
+          [
+            1.821583,
+            2.76
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 26432987,
+            "text": "There are twenty seats on the shuttle."
+          }
+        ]
+      }
+    ],
+    "pauseSamples": 6000,
+    "pauseSeconds": 0.25,
+    "joinStartSample": 8656,
+    "joinEndSample": 14656,
+    "sampleRate": 24000,
+    "combinedSampleCount": 56002,
+    "combinedQuietPauses": [
+      [
+        0.290458,
+        0.670667
+      ],
+      [
+        2.263417,
+        2.333417
+      ]
+    ],
+    "actualAudio": {
+      "sha256": "bed4f06f1fab7839434c9af817f815ee9e11ee8b3a8fbaed6ae72bf3fa9be0c7",
+      "bytes": 14636,
+      "duration": 2.4,
+      "decodedSeconds": 2.333
+    },
+    "sourceSHA256": "a2a33d7af939f295f54297529cfa0084e027b9c634d3202cd7290f6c400df41f",
+    "independentEvidenceSHA256": {
+      "combined-asr.json": "c3fe785f5c37ea52ab1bb0369f264d5739a33339db0fab334901793bb6172862",
+      "combined-tiny-asr.json": "c4fc9107d04598642cc162b0edf4571e9b6ec680c3dc5a4141f15de176ed1ca1",
+      "parts-asr.json": "e243667416102e61dd5fa159bc1de862cb8081351ebdc30598bbb86fb5b057c2",
+      "actual-label-asr.json": "d5d7d7a698b9039f73051247b543dee0849929f458922c13d16de166c5903926",
+      "actual-label-tiny-asr.json": "36775d9f98366c180f35619e0cbf12c74ac2ce830a2ee25231e88795818b8897",
+      "playback.log": "418646cc1612966621d4fdfae258077a8bd4db0e1e032fee30a10a7f7b9ea536",
+      "part-0.boundary.jsonl": "4e801d9d4f804ce71cc11beed56a7fdf7e42cc6709aec9261198bf405af4044e",
+      "part-1.boundary.jsonl": "67513b82391f6202a1ac3a49b4f7417a09e5c24d2308d1eb0494ac483a49b323",
+      "part-0.mp3": "d428c257149d9016da6c6406dc1d3a08a9989ca3448d2df4d681c46f80c235eb",
+      "part-1.mp3": "eb6349fc509bc5dff7504917a212fd4d06fbaa75dd1ef0d40dac467d12ec03f9",
+      "merged.pcm": "3256a776bd81df284f2b68f224bdc9875b686f6c2601d78b2147b091bc798706",
+      "actual-label-component.wav": "97a14c2829f3dde6d6d287b198755d80febc70eb9b983bea90859afd2ed1e172"
+    },
+    "independentEvidenceRelativeDirectory": "lr41-label-pause-candidate",
+    "rootApprovedScope": "Single clip only, dual-model explicit B and exact twenty seats on shuttle; base isolated B, tiny isolated Beep flagged; preserve all evidence and exact speech."
+  },
+  "independentReports": {
+    "combined-asr.json": {
+      "model": "base",
+      "rawReportSha256": "c3fe785f5c37ea52ab1bb0369f264d5739a33339db0fab334901793bb6172862",
+      "results": [
+        {
+          "id": "v700-lr41-p2-12-s3",
+          "sha256": "bed4f06f1fab7839434c9af817f815ee9e11ee8b3a8fbaed6ae72bf3fa9be0c7",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B. There are twenty seats on the shuttle.",
+          "recognized": "B. There are 20 seats on the shuttle.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "combined-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "c4fc9107d04598642cc162b0edf4571e9b6ec680c3dc5a4141f15de176ed1ca1",
+      "results": [
+        {
+          "id": "v700-lr41-p2-12-s3",
+          "sha256": "bed4f06f1fab7839434c9af817f815ee9e11ee8b3a8fbaed6ae72bf3fa9be0c7",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B. There are twenty seats on the shuttle.",
+          "recognized": "B. There are 20 seats on the shuttle.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "parts-asr.json": {
+      "model": "base",
+      "rawReportSha256": "e243667416102e61dd5fa159bc1de862cb8081351ebdc30598bbb86fb5b057c2",
+      "results": [
+        {
+          "id": "v700-lr41-p2-12-s3-component-0",
+          "sha256": "d428c257149d9016da6c6406dc1d3a08a9989ca3448d2df4d681c46f80c235eb",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B.",
+          "recognized": "B",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        },
+        {
+          "id": "v700-lr41-p2-12-s3-component-1",
+          "sha256": "eb6349fc509bc5dff7504917a212fd4d06fbaa75dd1ef0d40dac467d12ec03f9",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "There are twenty seats on the shuttle.",
+          "recognized": "There are 20 seats on the shuttle.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-asr.json": {
+      "model": "base",
+      "rawReportSha256": "d5d7d7a698b9039f73051247b543dee0849929f458922c13d16de166c5903926",
+      "results": [
+        {
+          "id": "v700-lr41-p2-12-s3-actual-label",
+          "sha256": "97a14c2829f3dde6d6d287b198755d80febc70eb9b983bea90859afd2ed1e172",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B.",
+          "recognized": "B",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "36775d9f98366c180f35619e0cbf12c74ac2ce830a2ee25231e88795818b8897",
+      "results": [
+        {
+          "id": "v700-lr41-p2-12-s3-actual-label",
+          "sha256": "97a14c2829f3dde6d6d287b198755d80febc70eb9b983bea90859afd2ed1e172",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B.",
+          "recognized": "Beep.",
+          "ratio": 0.0,
+          "rawRatio": 0.0,
+          "status": "review"
+        }
+      ]
+    }
+  },
+  "playback": {
+    "rawLogSha256": "418646cc1612966621d4fdfae258077a8bd4db0e1e032fee30a10a7f7b9ea536",
+    "observed": "PASS v700-lr41-p2-12-s3 {\"duration\":2.333417,\"initial\":0,\"advanced\":0.1616,\"paused\":true,\"readyState\":4}\nReal HTMLAudio playback and seek sample passed: 1"
+  }
+}
