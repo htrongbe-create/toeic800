@@ -1,0 +1,170 @@
+{
+  "sourceSha256": "38b730ba73c5cbfaa541657c1d2ec1fa775b4d2a71d28ccf4d63b271770d67c8",
+  "manifestSha256": "4045ff8a0921b6c426e6f8c58e767d79086318bbfac2dbec72736e99b0765a17",
+  "cuesSha256": "e65528528bfb3f6a6c1f8fb79f20dfa75924962e2b4bb113a0a74760923f1fcc",
+  "clips": 255,
+  "bytes": 9093836,
+  "countsByPartAndRole": {
+    "Part 1 source": 24,
+    "Part 2 source": 100,
+    "Part 3 source": 52,
+    "Part 3 question": 39,
+    "Part 4 source": 10,
+    "Part 4 question": 30
+  },
+  "voices": {
+    "en-CA-ClaraNeural": 40,
+    "en-US-GuyNeural": 85,
+    "en-GB-SoniaNeural": 29,
+    "en-AU-WilliamNeural": 33,
+    "en-CA-LiamNeural": 15,
+    "en-US-AriaNeural": 12,
+    "en-GB-RyanNeural": 28,
+    "en-AU-NatashaNeural": 13
+  },
+  "totalSpeechFileDurationSeconds": 1515.6,
+  "sourceCueRecords": 62,
+  "cueSentences": 168,
+  "methods": {
+    "tts-boundary+pause": 57,
+    "tts-single": 4,
+    "tts-concat": 1
+  },
+  "perPartSentences": {
+    "3": 111,
+    "4": 57
+  },
+  "individualCueVietnameseCount": 4,
+  "allClipVerification": "Exact final expected text, provider SentenceBoundary metadata reconstruction, ffprobe duration, ffmpeg decoded audible PCM, SHA-256, stable source path and ID. All source and P3/P4 question speech generated from original content only.",
+  "cueVerification": "Interior cue boundaries in independently verified waveform quiet intervals, actual MP3 endpoint. Exact source text reconstruction.",
+  "browserPlayback": {
+    "logSha256": "10b2df965a66564eb3da1cd7f9f5f510a36eacdf528956d3689127702b326abf",
+    "passes": 7,
+    "details": [
+      "PASS v700-lr26-p1-01-s1 {\"duration\":4.152,\"initial\":0,\"advanced\":0.215287,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr26-p2-01-s1 {\"duration\":3.6,\"initial\":0,\"advanced\":0.199896,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr26-p2-01-s2 {\"duration\":3.048,\"initial\":0,\"advanced\":0.200201,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr26-p3-01-s1 {\"duration\":10.776,\"initial\":3.859,\"advanced\":4.09397,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr26-p4-01-s1 {\"duration\":36.6,\"initial\":3.206,\"advanced\":3.426396,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr26-p3-01-q1 {\"duration\":2.376,\"initial\":0,\"advanced\":0.248921,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr26-p3-03-s4 {\"duration\":5.092292,\"initial\":0.67,\"advanced\":0.863917,\"paused\":true,\"readyState\":4}",
+      "Real HTMLAudio playback and seek sample passed: 7"
+    ]
+  },
+  "independentASR": {
+    "reportSha256": "d9a0659180bc036258cb9f3797d52ff93c63be3e5eccf7134b7f8b253302ddc3",
+    "sampleCount": 30,
+    "matches": 30,
+    "speechMismatchCount": 0,
+    "normalizedRatioMin": 0.8571,
+    "boundaryChecks": {
+      "match": 25,
+      "unresolved": 1,
+      "review": 1
+    },
+    "extractReview": [
+      {
+        "file": "lr26-audio-boundary-review.json",
+        "sha256": "4c481c67c94a16bd15b5ff1427814cbd5e365feb4bca9e02ff2ef8c0c8fd0f56",
+        "results": {
+          "exam": "LR26",
+          "flaggedCount": 2,
+          "resolvedCount": 2,
+          "results": [
+            {
+              "sourceId": "v700-lr26-p3-10-s1",
+              "cut": {
+                "cueEnd": 6.092,
+                "beforeToken": "days",
+                "afterToken": "they're",
+                "status": "unresolved"
+              },
+              "adjacentExactRangeASR": [
+                {
+                  "cue": 1,
+                  "start": 0.0,
+                  "end": 6.092,
+                  "expected": "The garage has asked whether we can bring in both company vans on Monday morning instead of on separate days.",
+                  "recognized": "The garage has asked whether we can bring in both company vans on Monday morning instead of on separate days.",
+                  "ratio": 1.0
+                },
+                {
+                  "cue": 2,
+                  "start": 6.092,
+                  "end": 9.312,
+                  "expected": "They're short-staffed later in the week.",
+                  "recognized": "They're short staffed later in the week.",
+                  "ratio": 1.0
+                }
+              ],
+              "status": "match"
+            },
+            {
+              "sourceId": "v700-lr26-p4-09-s1",
+              "cut": {
+                "cueEnd": 26.253,
+                "beforeToken": "unchanged",
+                "afterToken": "we'd",
+                "status": "review",
+                "recognizedBeforeEnd": 25.44,
+                "recognizedAfterStart": 25.44
+              },
+              "adjacentExactRangeASR": [
+                {
+                  "cue": 4,
+                  "start": 22.314,
+                  "end": 26.253,
+                  "expected": "The route sixteen timetable remains unchanged.",
+                  "recognized": "The Route 16 timetable remains unchanged.",
+                  "ratio": 1.0
+                },
+                {
+                  "cue": 5,
+                  "start": 26.253,
+                  "end": 36.936,
+                  "expected": "We'd encourage passengers with mobility difficulties to check our journey-planning website for the walking directions between the stops, including details of step-free crossings.",
+                  "recognized": "We'd encourage passengers with mobility difficulties to check our journey planning website for the walking directions between the stops, including details of step-free crossings.",
+                  "ratio": 1.0
+                }
+              ],
+              "status": "match"
+            }
+          ]
+        }
+      }
+    ],
+    "resolvedContentReview": {
+      "originalHomophoneFlag": {
+        "id": "v700-lr26-p2-06-s1",
+        "sha256": "981dc8d1899eb56e80563bb7f6db5306dd2a74c80e5fdfe6dfa6e409b3445781",
+        "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "part": 2,
+        "role": "source",
+        "voice": "en-US-AriaNeural",
+        "expected": "Was the survey distributed to the whole sales division?",
+        "recognized": "Was the survey distributed to the wholesale's division?",
+        "ratio": 0.8235,
+        "rawRatio": 0.8235,
+        "status": "review",
+        "alternateTinyModelRecognized": "Was the survey distributed to the wholesale's division?",
+        "adjudication": "Whole sales vs wholesale's are homophonic cross-word segmentation, no speech omission. Exact provider text metadata and audible waveform verified. Alternate ASR is recorded independently.",
+        "providerMetadata": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 37902058,
+            "text": "Was the survey distributed to the whole sales division?"
+          }
+        ]
+      },
+      "rewrittenPromptAndRechecked": {
+        "id": "v700-lr26-p2-06-s1",
+        "sha256": "87299d0ce6a0c87dafff73bfbd509d447df202b999fccbd2da2ea6adb33a30fb",
+        "expected": "Was the survey distributed to everyone in the sales division?",
+        "recognized": "Was the survey distributed to everyone in the sales division?"
+      },
+      "resolution": "Same question purpose and answer order, clearer original wording. Final exact provider input, audio hash, and independently recognized verbatim."
+    },
+    "boundaryReviewResult": "2/2 automated flags independently resolved using both exact adjacent cue extracts. All four extracted sentences match."
+  }
+}

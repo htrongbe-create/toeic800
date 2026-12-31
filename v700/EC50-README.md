@@ -99,3 +99,19 @@ prior Pages artifact. Do not silently truncate a live expansion bank in place
 with the normal installer: it refuses to remove published data. Preserve local
 progress and explain which exam IDs are no longer present if rollback requires
 temporarily hiding an invalid new exam.
+
+### Second release notes (LR26)
+The packer can validate media in parallel (default 4 workers, `--workers 1`
+for serial diagnostics); every new MP3/image is still probed/decoded separately.
+The original legacy speaker-label normalization removes single-letter and
+numbered speaker codes such as M1 or W2. The LR04 source recordings beginning
+with the literal word “Speaker” were independently checked and that word is
+audible: retain it as part of the first cue, not as an unsaid metadata prefix.
+The source installer and browser use consistent text normalization.
+
+Legacy cue source paths are also restricted to the exact per-exam original
+namespace from the immutable bank (e.g. LR06 uses v88/v88-audio, LR07 uses
+v89/v89-audio), the filename must be the original source ID plus .mp3 and
+the resolved file must remain inside the assembled site. This permits the
+original later-version MP3s without permitting arbitrary traversal or URLs.
+All 4,478 original Listening source paths passed this namespace check.

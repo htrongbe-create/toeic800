@@ -26,7 +26,7 @@ const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-
  try{
   browser=await chromium.launch({headless:true,args:['--autoplay-policy=no-user-gesture-required']});
   const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
-  const id=ids.at(-1),go=async(p)=>page.goto(base+p),fit=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
+  const id=process.env.EC50_TEST_EXAM||ids.at(-1),go=async(p)=>page.goto(base+p),fit=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);assert.ok(ids.includes(id)&&Number(id.slice(2))>=25,'Requested expansion test exam is not released: '+id);
   await go('/v700/index.html#listening');await page.locator('#practiceExam').waitFor();assert.deepEqual(await page.locator('#practiceExam option').allTextContents(),ids);
   await page.locator('#practiceExam').selectOption(id);await page.locator('#practicePart').selectOption('2');await page.locator('#practiceMode').selectOption('dictation');assert.match(await page.locator('#practiceOpen').getAttribute('href'),new RegExp('exam='+id+'&part=2&mode=dictation'));assert.ok(await fit());
   await page.locator('#practiceOpen').click();await page.locator('[data-blank]').first().waitFor({timeout:45000});assert.ok(await fit());assert.match(await page.getByRole('link',{name:'← Thư viện'}).getAttribute('href'),new RegExp('listening-library.html\\?part=2&mode=dictation&q='+id));await page.locator('[data-blank]').first().click();assert.equal(await page.locator('[data-blank]').first().inputValue(),'');await page.getByRole('button',{name:'Nghe full',exact:true}).click();
@@ -50,6 +50,7 @@ const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-
   await go('/v600/strict.html?exam='+id);await page.waitForFunction(i=>document.querySelector('#exam').value===i,id,{timeout:45000});
   assert.deepEqual(await page.locator('#exam option').allTextContents(),ids);
   const legacy={LR24:{id:'LR24',submitted:123,audioCompleted:true,result:{correct:173}}};
+  for(const prior of ids.slice(24).filter(x=>x!==id))legacy[prior]={id:prior,submitted:124,audioCompleted:true,result:{correct:178}};
   await page.evaluate(v=>localStorage.setItem('ec-v600-strict-1',JSON.stringify(v)),legacy);
   await page.locator('#check').click();await page.waitForFunction(()=>!document.querySelector('#start').disabled,{},{timeout:60000});assert.match(await page.locator('#status').innerText(),/Đã tìm thấy/);
   await page.locator('#start').click();await page.locator('#room').waitFor();assert.equal(await page.locator('#phase').innerText(),'Listening');assert.equal(await page.locator('#answered').innerText(),'0/200 đã trả lời');
@@ -57,8 +58,8 @@ const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-
   await page.locator('[data-q]').first().check();assert.equal(await page.locator('#answered').innerText(),'1/200 đã trả lời');
   await page.locator('#end').click();await page.getByRole('heading',{name:'Kết quả '+id}).waitFor();assert.match(await page.locator('#review').innerText(),/chưa hoàn thành đúng quy trình/);
   const records=await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v600-strict-1')));
-  assert.deepEqual(records.LR24,legacy.LR24);assert.equal(records[id].interrupted,true);assert.equal(Object.keys(records[id].answers).length,1);
+  for(const k of Object.keys(legacy))assert.deepEqual(records[k],legacy[k]);assert.equal(records[id].interrupted,true);assert.equal(Object.keys(records[id].answers).length,1);
   await page.setViewportSize({width:1366,height:900});await go('/v700/index.html#exam');await page.locator('#examGrid').waitFor();assert.ok(await fit());assert.equal(await page.locator('.exam-card').count(),ids.length);
-  assert.deepEqual(errors,[]);console.log('PASS expansion UI: hub/picker, latest Part 1–7, visible real photo and MP3, strict MP3 checks/playback, guided exam, preserved LR24 result, mobile and desktop.');
+  assert.deepEqual(errors,[]);console.log('PASS expansion UI '+id+': hub/picker, Part 1–7, real photo and MP3, strict MP3 checks/playback, guided exam, all other exam results preserved, mobile and desktop.');
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}
 })().catch(e=>{console.error(e);process.exit(1)});

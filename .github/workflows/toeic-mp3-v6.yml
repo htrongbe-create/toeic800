@@ -1956,8 +1956,9 @@ jobs:
         assert r.startswith(pre) and r.endswith(';')
         data=json.loads(r[len(pre):-1])
         for entry in data.values():
-            assert re.fullmatch(r'v86-audio/[\w-]+\.mp3',entry['audio']) or entry['audio'] in extra_files
-            p=site/'v86'/entry['audio']
+            assert (expansion.legacy_audio_ref(entry['exam'],entry['sourceId'],entry['audio']) if entry['exam'] in expansion.BASE_IDS else entry['audio'] in extra_files)
+            p=(site/'v86'/entry['audio']).resolve()
+            assert p.is_relative_to(site.resolve())
             assert p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==entry['sha256'],p
         print('Original MP3s cross-checked against sentence timing manifest:',len(data))
         PY_VERIFY_SITE

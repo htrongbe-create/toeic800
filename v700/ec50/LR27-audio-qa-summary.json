@@ -1,0 +1,78 @@
+{
+  "sourceSha256": "678a6b1e02cf312d9404107c76d7e59af231fa84b728b728101f50b03d196b9a",
+  "manifestSha256": "bfc3c3d8b76123be4febf1da8fda04694cbddcc8acbdbddfff2023940cb3740f",
+  "cuesSha256": "728a7eb30b2e80d263d9cf5ffc6b8393952b899cddd11f38822fef123d62ea4a",
+  "clips": 255,
+  "bytes": 9205580,
+  "countsByPartAndRole": {
+    "Part 1 source": 24,
+    "Part 2 source": 100,
+    "Part 3 source": 52,
+    "Part 3 question": 39,
+    "Part 4 source": 10,
+    "Part 4 question": 30
+  },
+  "voices": {
+    "en-US-AriaNeural": 40,
+    "en-GB-RyanNeural": 46,
+    "en-AU-NatashaNeural": 31,
+    "en-CA-LiamNeural": 30,
+    "en-US-GuyNeural": 72,
+    "en-GB-SoniaNeural": 12,
+    "en-AU-WilliamNeural": 11,
+    "en-CA-ClaraNeural": 13
+  },
+  "totalSpeechFileDurationSeconds": 1534.224,
+  "sourceCueRecords": 62,
+  "distinctSpeakerGroupsVerified": 13,
+  "threeSpeakerGroupsVerified": 2,
+  "cueSentences": 154,
+  "methods": {
+    "tts-boundary+pause": 49,
+    "tts-single": 12,
+    "tts-concat": 1
+  },
+  "perPartSentences": {
+    "3": 97,
+    "4": 57
+  },
+  "individualCueVietnameseCount": 12,
+  "allClipVerification": "Exact final expected text, provider SentenceBoundary metadata reconstruction, ffprobe duration, ffmpeg decoded audible PCM, SHA-256, stable source path and ID. All source and P3/P4 question speech generated from original content only.",
+  "cueVerification": "Interior cue boundaries in independently verified waveform quiet intervals, actual MP3 endpoint. Exact source text reconstruction.",
+  "browserPlayback": {
+    "logSha256": "a8617f87c2ae1d3278073355e5b343ab43e079cc85149fc911175794e923577a",
+    "passes": 7,
+    "details": [
+      "PASS v700-lr27-p1-01-s1 {\"duration\":3.672,\"initial\":0,\"advanced\":0.18404,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr27-p2-01-s1 {\"duration\":4.8,\"initial\":0,\"advanced\":0.156063,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr27-p2-01-s2 {\"duration\":3.96,\"initial\":0,\"advanced\":0.212196,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr27-p3-01-s1 {\"duration\":11.832,\"initial\":6.35,\"advanced\":6.566307,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr27-p4-01-s1 {\"duration\":34.56,\"initial\":2.727,\"advanced\":2.877277,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr27-p3-01-q1 {\"duration\":4.104,\"initial\":0,\"advanced\":0.227222,\"paused\":true,\"readyState\":4}",
+      "PASS v700-lr27-p3-12-s3 {\"duration\":8.217042,\"initial\":0.75,\"advanced\":0.958712,\"paused\":true,\"readyState\":4}",
+      "Real HTMLAudio playback and seek sample passed: 7"
+    ]
+  },
+  "independentASR": {
+    "reportSha256": "5eff9c40775ac918472c5f188593437cd33bb970885acfd3eb4a228968bf5c2f",
+    "sampleCount": 28,
+    "matches": 28,
+    "speechMismatchCount": 0,
+    "normalizedRatioMin": 0.8571,
+    "boundaryChecks": {
+      "match": 26
+    },
+    "extractReview": [
+      {
+        "file": "lr27-audio-boundary-review.json",
+        "sha256": "7b23405b1fdc04d47f685912a78a3cacc3c1794d441fb376b00bbef287de465e",
+        "results": {
+          "exam": "LR27",
+          "flaggedCount": 0,
+          "resolvedCount": 0,
+          "results": []
+        }
+      }
+    ]
+  }
+}

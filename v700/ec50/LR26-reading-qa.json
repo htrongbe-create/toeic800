@@ -1,0 +1,336 @@
+{
+  "sha256": "9b0c56726d1c1bdd88af3c123393c5a4a5d69ee95754345c8ac6054dbaf221ff",
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "3": 8,
+      "1": 8,
+      "2": 7,
+      "0": 7
+    },
+    "6": {
+      "1": 4,
+      "3": 4,
+      "0": 4,
+      "2": 4
+    },
+    "7": {
+      "3": 13,
+      "2": 14,
+      "0": 13,
+      "1": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr26-p5-01-q1",
+      "maximum_sequence_ratio": 0.567,
+      "old_id": "v88-lr06-p5-21-q1",
+      "old_stem": "The maintenance team postponed the elevator inspection _____ replacement parts had not arrived."
+    },
+    {
+      "id": "v700-lr26-p5-02-q1",
+      "maximum_sequence_ratio": 0.4878,
+      "old_id": "v120-lr11-p5-26-q1",
+      "old_stem": "Following the inspection, the technician recommended _____ the worn belt before the equipment was used again."
+    },
+    {
+      "id": "v700-lr26-p5-03-q1",
+      "maximum_sequence_ratio": 0.597,
+      "old_id": "v86-to-lr03-p5-01-q1",
+      "old_stem": "The personnel office will keep the applications on file _____ six months."
+    },
+    {
+      "id": "v700-lr26-p5-04-q1",
+      "maximum_sequence_ratio": 0.4691,
+      "old_id": "v86-to-lr03-p5-07-q1",
+      "old_stem": "The interior of the restaurant was designed to create an _____ atmosphere for families."
+    },
+    {
+      "id": "v700-lr26-p5-05-q1",
+      "maximum_sequence_ratio": 0.436,
+      "old_id": "v340-lr18-p5-22-q1",
+      "old_stem": "The representative promised to ------- the issue to the billing department for further investigation."
+    },
+    {
+      "id": "v700-lr26-p5-06-q1",
+      "maximum_sequence_ratio": 0.4935,
+      "old_id": "v500-lr22-p5-03-q1",
+      "old_stem": "By the time the venue opens next Monday, the decorators _____ the work."
+    },
+    {
+      "id": "v700-lr26-p5-07-q1",
+      "maximum_sequence_ratio": 0.4459,
+      "old_id": "v90-lr09-p5-04-q1",
+      "old_stem": "_____ taxes are already included in the quotation, no extra tax will be added at checkout."
+    },
+    {
+      "id": "v700-lr26-p5-08-q1",
+      "maximum_sequence_ratio": 0.4909,
+      "old_id": "v86-to-pr3-p5-12-q1",
+      "old_stem": "The accountant found the explanation in the monthly statement _____ and asked for a more precise breakdown."
+    },
+    {
+      "id": "v700-lr26-p5-09-q1",
+      "maximum_sequence_ratio": 0.4928,
+      "old_id": "v550-lr23-p5-09-q1",
+      "old_stem": "There is ------- space in the storage cabinet for the additional files."
+    },
+    {
+      "id": "v700-lr26-p5-10-q1",
+      "maximum_sequence_ratio": 0.5263,
+      "old_id": "v86-to-lr02-p5-22-q1",
+      "old_stem": "The insurer will _____ the repair costs once the completed claim form has been received."
+    },
+    {
+      "id": "v700-lr26-p5-11-q1",
+      "maximum_sequence_ratio": 0.4737,
+      "old_id": "v150-lr12-p5-30-q1",
+      "old_stem": "Because the initial survey was inconclusive, the team decided to gather _____ evidence."
+    },
+    {
+      "id": "v700-lr26-p5-12-q1",
+      "maximum_sequence_ratio": 0.5256,
+      "old_id": "v90-lr08-p5-08-q1",
+      "old_stem": "The design committee found the second proposal more _____ than the first."
+    },
+    {
+      "id": "v700-lr26-p5-13-q1",
+      "maximum_sequence_ratio": 0.4969,
+      "old_id": "v500-lr22-p5-11-q1",
+      "old_stem": "The increase in electricity consumption was _____ attributable to extended opening hours."
+    },
+    {
+      "id": "v700-lr26-p5-14-q1",
+      "maximum_sequence_ratio": 0.4675,
+      "old_id": "v86-to-lr03-p5-26-q1",
+      "old_stem": "Only after reviewing all the bids _____ the committee announce its decision."
+    },
+    {
+      "id": "v700-lr26-p5-15-q1",
+      "maximum_sequence_ratio": 0.5078,
+      "old_id": "v86-to-r01-p5-21-q1",
+      "old_stem": "The consultant recommended that the organization _____ its customer feedback procedures."
+    },
+    {
+      "id": "v700-lr26-p5-16-q1",
+      "maximum_sequence_ratio": 0.5904,
+      "old_id": "v90-lr08-p5-29-q1",
+      "old_stem": "The client asked that all future invoices _____ sent directly to the branch office."
+    },
+    {
+      "id": "v700-lr26-p5-17-q1",
+      "maximum_sequence_ratio": 0.5169,
+      "old_id": "v90-lr08-p5-01-q1",
+      "old_stem": "The conference organizers are seeking a venue that can accommodate _____ 350 guests."
+    },
+    {
+      "id": "v700-lr26-p5-18-q1",
+      "maximum_sequence_ratio": 0.4819,
+      "old_id": "v90-lr08-p5-30-q1",
+      "old_stem": "A _____ supply of visitor maps will be kept near the entrance during the festival."
+    },
+    {
+      "id": "v700-lr26-p5-19-q1",
+      "maximum_sequence_ratio": 0.4706,
+      "old_id": "v90-lr10-p5-19-q1",
+      "old_stem": "Interest in the photography class was so high that an additional instructor had to be _____."
+    },
+    {
+      "id": "v700-lr26-p5-20-q1",
+      "maximum_sequence_ratio": 0.5125,
+      "old_id": "v86-to-lr05-p5-10-q1",
+      "old_stem": "The document should be read in its _____ before the consent form is signed."
+    },
+    {
+      "id": "v700-lr26-p5-21-q1",
+      "maximum_sequence_ratio": 0.4842,
+      "old_id": "v180-lr13-p5-19-q1",
+      "old_stem": "There is _____ evidence to conclude that the price reduction led to higher customer retention."
+    },
+    {
+      "id": "v700-lr26-p5-22-q1",
+      "maximum_sequence_ratio": 0.5134,
+      "old_id": "v86-to-r01-p5-22-q1",
+      "old_stem": "The printed brochures are available in the lobby, but digital _____ can be downloaded free of charge."
+    },
+    {
+      "id": "v700-lr26-p5-23-q1",
+      "maximum_sequence_ratio": 0.5076,
+      "old_id": "v90-lr08-p5-02-q1",
+      "old_stem": "Every employee who handles cash must obtain written _____ from a supervisor before issuing a refund."
+    },
+    {
+      "id": "v700-lr26-p5-24-q1",
+      "maximum_sequence_ratio": 0.4712,
+      "old_id": "v120-lr11-p5-21-q1",
+      "old_stem": "The recording is intended for _____ use and must not be distributed outside the company."
+    },
+    {
+      "id": "v700-lr26-p5-25-q1",
+      "maximum_sequence_ratio": 0.5301,
+      "old_id": "v550-lr23-p5-17-q1",
+      "old_stem": "The courier could not ------- the recipient because the phone number was incomplete."
+    },
+    {
+      "id": "v700-lr26-p5-26-q1",
+      "maximum_sequence_ratio": 0.4571,
+      "old_id": "v88-lr06-p5-23-q1",
+      "old_stem": "The consultant recommended _____ the client portal before the system upgrade."
+    },
+    {
+      "id": "v700-lr26-p5-27-q1",
+      "maximum_sequence_ratio": 0.4595,
+      "old_id": "v86-to-lr05-p5-10-q1",
+      "old_stem": "The document should be read in its _____ before the consent form is signed."
+    },
+    {
+      "id": "v700-lr26-p5-28-q1",
+      "maximum_sequence_ratio": 0.4653,
+      "old_id": "v360-lr19-p5-14-q1",
+      "old_stem": "The manager requested a more _____ explanation of the proposed pricing structure."
+    },
+    {
+      "id": "v700-lr26-p5-29-q1",
+      "maximum_sequence_ratio": 0.5429,
+      "old_id": "v550-lr23-p5-28-q1",
+      "old_stem": "A ------- of the survey results will be distributed at the meeting."
+    },
+    {
+      "id": "v700-lr26-p5-30-q1",
+      "maximum_sequence_ratio": 0.4906,
+      "old_id": "v89-lr07-p5-14-q1",
+      "old_stem": "_____ you need technical assistance, contact the help desk before 6 P.M."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr26-p6-01",
+      "maximum_4gram_jaccard": 0.0169,
+      "old_id": "v360-lr19-p6-01"
+    },
+    {
+      "id": "v700-lr26-p6-02",
+      "maximum_4gram_jaccard": 0.0354,
+      "old_id": "v450-lr21-p7-08"
+    },
+    {
+      "id": "v700-lr26-p6-03",
+      "maximum_4gram_jaccard": 0.0059,
+      "old_id": "v86-to-pr3-p7-d"
+    },
+    {
+      "id": "v700-lr26-p6-04",
+      "maximum_4gram_jaccard": 0.0083,
+      "old_id": "v86-to-lr03-p7-j"
+    },
+    {
+      "id": "v700-lr26-p7-01",
+      "maximum_4gram_jaccard": 0.012,
+      "old_id": "v89-lr07-p6-03"
+    },
+    {
+      "id": "v700-lr26-p7-02",
+      "maximum_4gram_jaccard": 0.0127,
+      "old_id": "v200-lr14-p6-04"
+    },
+    {
+      "id": "v700-lr26-p7-03",
+      "maximum_4gram_jaccard": 0.0088,
+      "old_id": "v86-to-lr04-ocean-p7-r47"
+    },
+    {
+      "id": "v700-lr26-p7-04",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr26-p7-05",
+      "maximum_4gram_jaccard": 0.0108,
+      "old_id": "v90-lr10-p6-01"
+    },
+    {
+      "id": "v700-lr26-p7-06",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v86-to-r01-p7-05"
+    },
+    {
+      "id": "v700-lr26-p7-07",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v450-lr21-p7-06"
+    },
+    {
+      "id": "v700-lr26-p7-08",
+      "maximum_4gram_jaccard": 0.0063,
+      "old_id": "v86-to-lr04-ocean-p7-r96"
+    },
+    {
+      "id": "v700-lr26-p7-09",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v700-lr25-p7-10"
+    },
+    {
+      "id": "v700-lr26-p7-10",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr26-p7-11",
+      "maximum_4gram_jaccard": 0.0076,
+      "old_id": "v550-lr23-p7-09"
+    },
+    {
+      "id": "v700-lr26-p7-12",
+      "maximum_4gram_jaccard": 0.007,
+      "old_id": "v90-lr10-p7-10"
+    },
+    {
+      "id": "v700-lr26-p7-13",
+      "maximum_4gram_jaccard": 0.0069,
+      "old_id": "v88-lr06-p7-01"
+    },
+    {
+      "id": "v700-lr26-p7-14",
+      "maximum_4gram_jaccard": 0.0076,
+      "old_id": "v400-lr20-p7-15"
+    },
+    {
+      "id": "v700-lr26-p7-15",
+      "maximum_4gram_jaccard": 0.0054,
+      "old_id": "v120-lr11-p7-06"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr26-p6-01",
+      "filled_passage": "To: Marketing staff\nFrom: Neve Yuen, Information Services\nSubject: Shared-folder permissions\nStarting Monday, files in the shared campaign folder will be accessible only to current members of the relevant project team. The adjustment is being made to restrict access to unfinished advertising materials. Please ask your team leader to submit a list of authorized users by Friday. Our information services team will use that list to update permissions over the weekend. Anyone whose name is missing from the list may experience a temporary interruption in access. If you encounter a problem after Monday, please send a help request with the project name and your employee identification number. Our technicians will respond as quickly as possible."
+    },
+    {
+      "id": "v700-lr26-p6-02",
+      "filled_passage": "Dear Mr. Gorman,\nThank you for contacting Summit Trails about the damaged zipper on your tent. We have reviewed the photographs you sent and determined that the damage is covered under our manufacturer's warranty. Unfortunately, we no longer stock the exact model you purchased. Instead, we would like to offer you a replacement from our current product range. The suggested model has the same dimensions and capacity as your original tent. If you agree, please reply with your current delivery address so that we can arrange shipment. The replacement will be sent at no additional cost to you. We apologize for the inconvenience and appreciate your patience while we resolve this matter.\nCustomer Services"
+    },
+    {
+      "id": "v700-lr26-p6-03",
+      "filled_passage": "Commuter Support Grant\nBeginning next quarter, eligible employees may request a monthly commuting grant. The grant is designed to make public transportation more affordable for those who regularly travel to our offices by bus or train. Employees must complete the online application and upload a copy of their monthly transit pass. There is no need to send the original pass to Human Resources. Please keep the original document in case our payroll department needs to verify the details. Approved grants will be paid together with the employee's regular salary. Employees who work entirely from home are not eligible for this grant. For questions, contact Human Resources rather than calling the transit provider."
+    },
+    {
+      "id": "v700-lr26-p6-04",
+      "filled_passage": "The Eastridge Cultural Trust has launched a short residency scheme for local artists. Selected artists will receive access to a studio in the renovated mill for four weeks. The studio is minimally furnished, so participants must bring their own specialized tools. Work produced during the residency belongs to the artist. The trust will host a small public exhibition at the end of each residency. Visitors to this exhibition will be able to meet the artists and ask about their work. Applications must include a brief description of a proposed project and three images of past work. The selection committee will give preference to projects that can be completed within the residency period. Successful applicants will be notified by email by 15 August."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

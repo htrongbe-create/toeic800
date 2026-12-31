@@ -14,6 +14,7 @@ import json
 from pathlib import Path
 import re
 import sys
+from install_ec50 import LEGACY_AUDIO_PREFIX, legacy_audio_ref
 
 
 def _read_cues(site: Path) -> dict:
@@ -27,9 +28,11 @@ def _read_cues(site: Path) -> dict:
     return json.loads(match.group(1))
 
 
-def _get_audio(site: Path, source: dict) -> Path | None:
+def _get_audio(site: Path, source: dict, exam: str) -> Path | None:
     raw = source.get("plannedAudio") or source.get("audio")
     if not isinstance(raw, str) or not raw.lower().endswith(".mp3") or not re.fullmatch(r"[A-Za-z0-9_./-]+", raw):
+        return None
+    if exam in LEGACY_AUDIO_PREFIX and not legacy_audio_ref(exam, source.get("id"), raw):
         return None
     path = (site / "v86" / raw).resolve()
     if not path.is_relative_to(site) or not path.is_file():
@@ -105,7 +108,7 @@ def build(site: Path, allow_missing: bool = False) -> dict:
             if sid in seen:
                 raise ValueError(f"Duplicate Listening source ID: {sid}")
             seen.add(sid)
-            audio = _get_audio(site, source)
+            audio = _get_audio(site, source, exam)
             if audio is None:
                 missing.append(sid)
             out["lines"].append({

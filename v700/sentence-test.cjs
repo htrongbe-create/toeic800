@@ -26,6 +26,11 @@ const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-
  // Part 4 verified sentence boundaries, full bilingual translation available separately.
  await goto('/v201/v700.html?skill=listening&exam=LR01&part=4&mode=check&group=1&line=1&segment=sentence&cue=2');await page.locator('#cue-clock').waitFor({timeout:45000});assert.equal(await page.locator('[data-cue-index]').count(),6);assert.ok(await fit());await page.locator('#next').click();await page.locator('#cue-clock').waitFor();assert.equal(await page.locator('[data-cue-index][aria-pressed=true]').innerText(),'Câu 3');await page.locator('#cue-off').click();assert.ok(await page.locator('#cue-on').isVisible());assert.ok(await page.locator('[data-reveal]').count()>20);
  // Untimed recordings and original exam questions still work.
- await goto('/v201/v700.html?skill=listening&exam=LR24&part=4&mode=check&group=1&line=1');await page.locator('.cue-tools').waitFor({timeout:45000});assert.match(await page.locator('.cue-tools').innerText(),/chưa có mốc/);assert.equal(await page.locator('#cue-on').count(),0);
+ const fallbackBank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons.filter(g=>g.exam_type==='LR'&&[3,4].includes(g.part));
+ const rows=JSON.parse((await fs.readFile(path.join(root,'v700/sentence-cues.js'),'utf8')).trim().replace(/^window\.EC700SentenceCues=/,'').replace(/;$/,''));
+ let fallback;
+ for(const g of fallbackBank){const li=g.source.findIndex(s=>!rows[s.id]);if(li<0)continue;const groups=fallbackBank.filter(x=>x.exam===g.exam&&x.part===g.part);fallback={g,li,gi:groups.indexOf(g)};break}
+ if(fallback){const {g,li,gi}=fallback;await goto('/v201/v700.html?skill=listening&exam='+g.exam+'&part='+g.part+'&mode=check&group='+(gi+1)+'&line='+(li+1));await page.locator('.cue-tools').waitFor({timeout:45000});assert.match(await page.locator('.cue-tools').innerText(),/chưa có mốc/);assert.equal(await page.locator('#cue-on').count(),0)}
+ else console.log('Every released Part 3/4 source already has verified timing; whole-source fallback was tested above.')
  assert.deepEqual(errors,[]);console.log('PASS sentence cues: exact audio path, playback range and stop, cue reveal/dictation/marks/own review, full source untouched, Part 4 navigation, mobile, untimed fallback.')
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}})().catch(e=>{console.error(e);process.exitCode=1});

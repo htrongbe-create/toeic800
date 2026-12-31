@@ -21,6 +21,22 @@ PUBLIC_EXTRA={'v700/exam-bank.js','v120/v700-app.js','v700/listening-library.htm
 PUBLIC_MODIFIED={BANK,*('v700/'+f for f in UI_FILES),'v120/v700.html','v700/sentence-cues.js','v201/v700-app.js','v201/v700.html'}
 MAX_ARCHIVE=1_000_000
 
+# Exact original source path namespaces observed in the immutable LR01–24 bank.
+# A legacy cue may reference only its own source ID + .mp3 under this prefix.
+LEGACY_AUDIO_PREFIX={
+    **{f'LR{i:02d}':'v86-audio/' for i in range(1,6)},
+    'LR06':'../v88/v88-audio/', 'LR07':'../v89/v89-audio/',
+    **{f'LR{i:02d}':'../v90/v90-audio/' for i in range(8,11)},
+    'LR11':'../v120/v120-audio/', 'LR12':'../v150/v150-audio/',
+    'LR13':'../v180/v180-audio/', 'LR14':'../v200/v200-audio/',
+    **{f'LR{i:02d}':f'../v{v}/audio/' for i,v in enumerate((280,300,320,340,360,400,450,500,550,600),15)}
+}
+def legacy_audio_ref(exam,source_id,ref):
+    return (exam in LEGACY_AUDIO_PREFIX and isinstance(source_id,str)
+            and bool(re.fullmatch(r'[A-Za-z0-9_-]+',source_id))
+            and ref==LEGACY_AUDIO_PREFIX[exam]+source_id+'.mp3')
+
+
 def check(ok,msg):
     if not ok: raise ValueError(msg)
 def digest(raw): return hashlib.sha256(raw).hexdigest()
@@ -213,7 +229,7 @@ def verify_legacy_sentence_rows(site, rows, lessons):
         source,g=expected[sid]
         ref=row.get('audio','')
         check(row.get('sourceId')==sid and row.get('exam')==g['exam'] and row.get('group')==g['id'] and row.get('part')==g['part'] and ref==source['plannedAudio'],'Legacy cue source identity mismatch '+sid)
-        check(re.fullmatch(r'v86-audio/[\w-]+\.mp3',ref) or re.fullmatch(r'\.\./v(?:120|150|180|200|220|240|260|280|300|320|340|360|400|450|500|550|600)/audio/[\w-]+\.mp3',ref),'Unsafe legacy cue audio path '+ref)
+        check(legacy_audio_ref(g['exam'],sid,ref),'Unsafe/unexpected legacy cue audio path '+ref)
         audio=(site/'v86'/ref).resolve()
         check(audio.is_relative_to(site),'Legacy cue outside public site')
         if audio.exists(): check(audio.is_file() and digest(audio.read_bytes())==row['sha256'],'Legacy cue audio mismatch '+sid)

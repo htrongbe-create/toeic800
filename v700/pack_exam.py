@@ -4,10 +4,11 @@ Media root uses repository-relative directory v86-audio/ec50 and v86-photos/ec50
 """
 from pathlib import Path
 import argparse, json, shutil, subprocess, zipfile
+from concurrent.futures import ThreadPoolExecutor
 import install_ec50 as E
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('exam');p.add_argument('listening',type=Path);p.add_argument('reading',type=Path);p.add_argument('media_root',type=Path);p.add_argument('--cues',type=Path,required=True);p.add_argument('--legacy',type=Path,required=True);p.add_argument('--source-root',type=Path,default=E.SRC)
+    p=argparse.ArgumentParser();p.add_argument('exam');p.add_argument('listening',type=Path);p.add_argument('reading',type=Path);p.add_argument('media_root',type=Path);p.add_argument('--cues',type=Path,required=True);p.add_argument('--legacy',type=Path,required=True);p.add_argument('--source-root',type=Path,default=E.SRC);p.add_argument('--workers',type=int,default=4,choices=range(1,9))
     a=p.parse_args();eid=a.exam;root=a.source_root.resolve();d=root/'ec50';d.mkdir(exist_ok=True)
     mpath=d/'manifest.json';m=E.read(mpath) if mpath.is_file() else {'version':1,'exams':[]}
     E.check(eid==f'LR{25+len(m["exams"]):02d}' and len(m['exams'])<26,'Only append next contiguous exam; old packs are immutable')
@@ -18,7 +19,8 @@ def main():
     groups=E.read(a.listening)+E.read(a.reading)
     required=E.validate_groups(eid,groups,seen)
     files={};meta={}
-    for name,kind in required.items():
+    def verify(pair):
+        name,kind=pair
         f=a.media_root/name
         E.check(f.is_file() and not f.is_symlink(),'Missing rendered file '+str(f))
         raw=f.read_bytes();E.file_sanity(raw,kind,name)
@@ -29,10 +31,14 @@ def main():
             report=json.loads(r.stdout)
             E.check(report['streams'][0]['codec_name']=='mp3','Wrong audio format '+name)
             row['duration']=round(float(report['format']['duration']),6)
-            subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(f),'-f','null','-'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+            subprocess.run(['ffmpeg','-v','error','-xerror','-threads','1','-i',str(f),'-f','null','-'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
         else:
-            subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(f),'-frames:v','1','-f','null','-'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
-        files[name]=raw;meta[name]=row
+            subprocess.run(['ffmpeg','-v','error','-xerror','-threads','1','-i',str(f),'-frames:v','1','-f','null','-'],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+        return name,raw,row
+    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+        for i,(name,raw,row) in enumerate(pool.map(verify,required.items()),1):
+            files[name]=raw;meta[name]=row
+            if i%50==0 or i==len(required):print('Independent media decode',i,'/',len(required),flush=True)
     # Deterministic chunks below 0.8 MB; never publish ZIPs to the site.
     chunk=[];chunks=[];size=0
     for name,raw in sorted(files.items()):

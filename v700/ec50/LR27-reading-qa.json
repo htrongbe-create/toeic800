@@ -1,0 +1,336 @@
+{
+  "sha256": "d33cd8e778cd3dc7e994e3ddedbad9b3ee4b92279b10529eb8719214d2d4d6c0",
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "0": 7,
+      "2": 7,
+      "1": 8,
+      "3": 8
+    },
+    "6": {
+      "1": 4,
+      "0": 4,
+      "2": 4,
+      "3": 4
+    },
+    "7": {
+      "3": 13,
+      "1": 14,
+      "2": 13,
+      "0": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr27-p5-01-q1",
+      "maximum_sequence_ratio": 0.4886,
+      "old_id": "v150-lr12-p5-10-q1",
+      "old_stem": "The museum's new audio guide is designed to _____ visitors with limited mobility."
+    },
+    {
+      "id": "v700-lr27-p5-02-q1",
+      "maximum_sequence_ratio": 0.4972,
+      "old_id": "v90-lr09-p5-14-q1",
+      "old_stem": "The new ID cards will be distributed _____ the employee orientation."
+    },
+    {
+      "id": "v700-lr27-p5-03-q1",
+      "maximum_sequence_ratio": 0.478,
+      "old_id": "v320-lr17-p5-26-q1",
+      "old_stem": "The programme includes a guided tour, a short presentation and ------- on local transport options."
+    },
+    {
+      "id": "v700-lr27-p5-04-q1",
+      "maximum_sequence_ratio": 0.4868,
+      "old_id": "v90-lr10-p5-28-q1",
+      "old_stem": "The manager was impressed with the _____ of the new employee's written reports."
+    },
+    {
+      "id": "v700-lr27-p5-05-q1",
+      "maximum_sequence_ratio": 0.5076,
+      "old_id": "v280-lr15-p5-11-q1",
+      "old_stem": "Because the road is narrow, large delivery vehicles must use the _____ entrance at the rear of the building."
+    },
+    {
+      "id": "v700-lr27-p5-06-q1",
+      "maximum_sequence_ratio": 0.4674,
+      "old_id": "v88-lr06-p5-08-q1",
+      "old_stem": "The office _____ the remote-support team uses on Tuesdays has been upgraded with new cameras."
+    },
+    {
+      "id": "v700-lr27-p5-07-q1",
+      "maximum_sequence_ratio": 0.458,
+      "old_id": "v550-lr23-p5-21-q1",
+      "old_stem": "The invoice must be settled ------- thirty days of the date of issue."
+    },
+    {
+      "id": "v700-lr27-p5-08-q1",
+      "maximum_sequence_ratio": 0.4751,
+      "old_id": "v86-to-lr02-p5-23-q1",
+      "old_stem": "The receptionist placed a sign on the counter _____ visitors where to leave their keys."
+    },
+    {
+      "id": "v700-lr27-p5-09-q1",
+      "maximum_sequence_ratio": 0.4804,
+      "old_id": "v400-lr20-p5-21-q1",
+      "old_stem": "Neither the branch manager nor the assistants _____ available at the moment."
+    },
+    {
+      "id": "v700-lr27-p5-10-q1",
+      "maximum_sequence_ratio": 0.4751,
+      "old_id": "v200-lr14-p5-25-q1",
+      "old_stem": "Applications _____ after the closing date will be considered for the next intake."
+    },
+    {
+      "id": "v700-lr27-p5-11-q1",
+      "maximum_sequence_ratio": 0.4912,
+      "old_id": "v340-lr18-p5-25-q1",
+      "old_stem": "The company is considering ------- its weekend opening hours during the holiday period."
+    },
+    {
+      "id": "v700-lr27-p5-12-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v150-lr12-p5-24-q1",
+      "old_stem": "The training session was so _____ that most participants stayed afterward to ask additional questions."
+    },
+    {
+      "id": "v700-lr27-p5-13-q1",
+      "maximum_sequence_ratio": 0.5761,
+      "old_id": "v300-lr16-p5-04-q1",
+      "old_stem": "The software licence will renew automatically _____ the subscription is cancelled before June 1."
+    },
+    {
+      "id": "v700-lr27-p5-14-q1",
+      "maximum_sequence_ratio": 0.4485,
+      "old_id": "v90-lr09-p5-13-q1",
+      "old_stem": "One of the proposed changes _____ a reduction in weekend staffing."
+    },
+    {
+      "id": "v700-lr27-p5-15-q1",
+      "maximum_sequence_ratio": 0.5253,
+      "old_id": "v200-lr14-p5-07-q1",
+      "old_stem": "The two departments have _____ agreed to share the cost of maintaining the common reception area."
+    },
+    {
+      "id": "v700-lr27-p5-16-q1",
+      "maximum_sequence_ratio": 0.622,
+      "old_id": "v500-lr22-p5-06-q1",
+      "old_stem": "Participants are encouraged to familiarise _____ with the online training platform."
+    },
+    {
+      "id": "v700-lr27-p5-17-q1",
+      "maximum_sequence_ratio": 0.5306,
+      "old_id": "v86-to-lr02-p5-23-q1",
+      "old_stem": "The receptionist placed a sign on the counter _____ visitors where to leave their keys."
+    },
+    {
+      "id": "v700-lr27-p5-18-q1",
+      "maximum_sequence_ratio": 0.4683,
+      "old_id": "v180-lr13-p5-27-q1",
+      "old_stem": "The revised invoice includes _____ the original service charge and the agreed delivery surcharge."
+    },
+    {
+      "id": "v700-lr27-p5-19-q1",
+      "maximum_sequence_ratio": 0.4608,
+      "old_id": "v180-lr13-p5-18-q1",
+      "old_stem": "The project manager will determine _____ the proposed timetable is feasible after consulting both teams."
+    },
+    {
+      "id": "v700-lr27-p5-20-q1",
+      "maximum_sequence_ratio": 0.4831,
+      "old_id": "v90-lr09-p5-09-q1",
+      "old_stem": "During the audit, the supervisor discovered that several records had been filed _____."
+    },
+    {
+      "id": "v700-lr27-p5-21-q1",
+      "maximum_sequence_ratio": 0.4444,
+      "old_id": "v90-lr08-p5-20-q1",
+      "old_stem": "Please leave the packaging intact; otherwise, the return may be _____."
+    },
+    {
+      "id": "v700-lr27-p5-22-q1",
+      "maximum_sequence_ratio": 0.5455,
+      "old_id": "v550-lr23-p5-06-q1",
+      "old_stem": "Customers are advised to ------- the label before washing the new fabric."
+    },
+    {
+      "id": "v700-lr27-p5-23-q1",
+      "maximum_sequence_ratio": 0.4859,
+      "old_id": "v86-to-lr05-p5-05-q1",
+      "old_stem": "The installation fee is waived for customers _____ equipment orders exceed $500."
+    },
+    {
+      "id": "v700-lr27-p5-24-q1",
+      "maximum_sequence_ratio": 0.5172,
+      "old_id": "v700-lr26-p5-04-q1",
+      "old_stem": "The training room, ------- overlooks the courtyard, can accommodate up to forty participants."
+    },
+    {
+      "id": "v700-lr27-p5-25-q1",
+      "maximum_sequence_ratio": 0.5134,
+      "old_id": "v550-lr23-p5-02-q1",
+      "old_stem": "By the time the replacement parts arrived, the technician ------- the faulty unit from the system."
+    },
+    {
+      "id": "v700-lr27-p5-26-q1",
+      "maximum_sequence_ratio": 0.5146,
+      "old_id": "v90-lr10-p5-12-q1",
+      "old_stem": "_____ all necessary materials in advance, the trainer was able to begin on time."
+    },
+    {
+      "id": "v700-lr27-p5-27-q1",
+      "maximum_sequence_ratio": 0.4916,
+      "old_id": "v300-lr16-p5-17-q1",
+      "old_stem": "Ever since the new bridge opened, travel times between the two suburbs _____ considerably."
+    },
+    {
+      "id": "v700-lr27-p5-28-q1",
+      "maximum_sequence_ratio": 0.4957,
+      "old_id": "v280-lr15-p5-03-q1",
+      "old_stem": "The accounting department needs to _____ the difference between the two totals before issuing the statement."
+    },
+    {
+      "id": "v700-lr27-p5-29-q1",
+      "maximum_sequence_ratio": 0.4413,
+      "old_id": "v90-lr10-p5-23-q1",
+      "old_stem": "The project leader presented the estimates _____, allowing participants to compare them easily."
+    },
+    {
+      "id": "v700-lr27-p5-30-q1",
+      "maximum_sequence_ratio": 0.4808,
+      "old_id": "v86-to-pr3-p5-01-q1",
+      "old_stem": "The auditor asked the store manager to _____ the discrepancy between the cash total and the receipt records."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr27-p6-01",
+      "maximum_4gram_jaccard": 0.0063,
+      "old_id": "v86-to-lr03-p7-a"
+    },
+    {
+      "id": "v700-lr27-p6-02",
+      "maximum_4gram_jaccard": 0.011,
+      "old_id": "v89-lr07-p6-04"
+    },
+    {
+      "id": "v700-lr27-p6-03",
+      "maximum_4gram_jaccard": 0.0051,
+      "old_id": "v90-lr10-p7-08"
+    },
+    {
+      "id": "v700-lr27-p6-04",
+      "maximum_4gram_jaccard": 0.0098,
+      "old_id": "v86-to-lr05-sup-p7-b"
+    },
+    {
+      "id": "v700-lr27-p7-01",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v300-lr16-p7-07"
+    },
+    {
+      "id": "v700-lr27-p7-02",
+      "maximum_4gram_jaccard": 0.011,
+      "old_id": "v89-lr07-p7-09"
+    },
+    {
+      "id": "v700-lr27-p7-03",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr27-p7-04",
+      "maximum_4gram_jaccard": 0.0049,
+      "old_id": "v89-lr07-p7-08"
+    },
+    {
+      "id": "v700-lr27-p7-05",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr27-p7-06",
+      "maximum_4gram_jaccard": 0.0062,
+      "old_id": "v120-lr11-p7-10"
+    },
+    {
+      "id": "v700-lr27-p7-07",
+      "maximum_4gram_jaccard": 0.0062,
+      "old_id": "v500-lr22-p6-01"
+    },
+    {
+      "id": "v700-lr27-p7-08",
+      "maximum_4gram_jaccard": 0.0169,
+      "old_id": "v86-to-lr05-ocean-p7-r71"
+    },
+    {
+      "id": "v700-lr27-p7-09",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v90-lr08-p6-01"
+    },
+    {
+      "id": "v700-lr27-p7-10",
+      "maximum_4gram_jaccard": 0.0262,
+      "old_id": "v600-lr24-p7-12"
+    },
+    {
+      "id": "v700-lr27-p7-11",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v200-lr14-p7-11"
+    },
+    {
+      "id": "v700-lr27-p7-12",
+      "maximum_4gram_jaccard": 0.0083,
+      "old_id": "v320-lr17-p7-12"
+    },
+    {
+      "id": "v700-lr27-p7-13",
+      "maximum_4gram_jaccard": 0.0068,
+      "old_id": "v89-lr07-p7-01"
+    },
+    {
+      "id": "v700-lr27-p7-14",
+      "maximum_4gram_jaccard": 0.0034,
+      "old_id": "v88-lr06-p7-04"
+    },
+    {
+      "id": "v700-lr27-p7-15",
+      "maximum_4gram_jaccard": 0.0034,
+      "old_id": "v400-lr20-p7-10"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr27-p6-01",
+      "filled_passage": "VOLUNTEER ACCOUNT UPDATE\nTo streamline the registration process, the community association is introducing a single volunteer account for all its programs. Volunteers no longer need to complete a separate profile for each program. Those already registered with multiple programs will receive a message inviting them to combine their profiles. This message will contain a secure link to a page showing the existing profiles. Once a volunteer confirms the linked details, the system will provide access to the new common schedule. Existing training records will be maintained throughout the transition. Volunteers who have questions about the accuracy of their records should contact our office promptly to prevent processing delays."
+    },
+    {
+      "id": "v700-lr27-p6-02",
+      "filled_passage": "To: Shop owners, Lantern Walk\nFrom: Siv Batra, Property Coordinator\nSubject: Signboard restoration\nWe have secured funding to restore the wooden signboards along Lantern Walk. Work is scheduled to start on 12 September and will proceed northward from the town hall. During restoration, each shop's existing signboard will be temporarily removed. A temporary notice will be displayed in each storefront window. These notices will show that businesses remain open as usual. We ask shop owners to leave a clear area in front of their premises so that workers can lift the signboards safely. The restoration is free of charge and will not affect your rent. Thank you for your patience while the improvement work takes place."
+    },
+    {
+      "id": "v700-lr27-p6-03",
+      "filled_passage": "The Seabright Terminal Authority has approved a revised taxi queue system outside the arrivals hall. From next month, passengers will join one common line rather than wait beside a specific taxi company’s sign. The system is intended to reduce waiting times during busy periods. The authority will position an attendant near the exit to explain the arrangement to passengers. Each passenger will be directed to the next available taxi, regardless of company. The fee for the journey, however, will continue to be determined by each taxi company's standard tariff. During the first two weeks, staff will collect data on average waiting times. If significant problems are detected, the system will be adjusted accordingly. A report summarizing the results will be made available to the public."
+    },
+    {
+      "id": "v700-lr27-p6-04",
+      "filled_passage": "Dear Editorial Board,\nI am writing to request an extension of the deadline for my article on community kitchens. The draft is nearly complete, but one interview subject has asked to check the quotations attributed to her. I would prefer not to submit the article before she has had an opportunity to read them. She is currently traveling for work and cannot reply until Tuesday. I therefore request an additional five days. This would enable me to complete the revisions without compromising the accuracy of the published material. If the new deadline presents a problem for your printing schedule, please let me know whether a shorter extension could be arranged.\nWarm regards,\nMaya Kelm"
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}
