@@ -30,7 +30,20 @@ const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript;
   assert.equal(await page.locator('#target').inputValue(),'850');assert.equal(await page.locator('#minutes').inputValue(),'45');assert.ok(await page.locator('#task-part').isChecked());assert.equal(await page.evaluate(()=>localStorage.getItem('english-compass-v120-state-v1')),old);
   await page.locator('nav a[data-view=listening]').click();await page.getByRole('heading',{name:'Listening · Part 1–4'}).waitFor();assert.equal(await page.locator('.card-link').count(),10);
   await page.locator('nav a[data-view=reading]').click();await page.getByRole('heading',{name:'Reading · Part 5–7'}).waitFor();assert.equal(await page.locator('.card-link').count(),9);
-  await page.locator('nav a[data-view=exam]').click();await page.getByRole('heading',{name:'Thi thử TOEIC'}).waitFor();assert.equal(await page.locator('.exam-card').count(),24);
+  assert.equal(await page.locator('nav a[data-view]').count(),8);
+  await page.locator('nav a[data-view=home]').click();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();assert.equal(await page.locator('.four-skills a').count(),4);
+  for(const [route,heading,ids,paths] of [
+   ['speaking','Speaking · Part 1–5',['sp1','sp2','sp3','sp4','sp5'],Array.from({length:5},(_,i)=>'../speaking-toeic-v25.html?part='+(i+1))],
+   ['writing','Writing · Part 1–3',['wr1','wr2','wr3'],Array.from({length:3},(_,i)=>'../writing-v24.html?part='+(i+1))]
+  ]){
+   await page.locator('.four-skills a[href="#'+route+'"]').click(); await page.getByRole('heading',{name:heading}).waitFor();
+   assert.equal(await page.locator('nav a[data-view='+route+']').getAttribute('aria-current'),'page');
+   for(let i=0;i<ids.length;i++){assert.equal(await page.locator('[data-destination="'+ids[i]+'"]').getAttribute('href'),paths[i]);}
+   assert.equal(await page.locator('[data-destination]').count(),route==='speaking'?13:7);
+   await page.reload();await page.getByRole('heading',{name:heading}).waitFor();
+   await page.locator('nav a[data-view=home]').click();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();
+  }
+  await page.locator('nav a[data-view=exam]').click();await page.getByRole('heading',{name:'Thi thử TOEIC'}).waitFor();assert.equal(await page.locator('.exam-card').count(),24);assert.equal(await page.locator('[data-destination=sp-format]').count(),1);assert.equal(await page.locator('[data-destination=wr-format]').count(),1);
   await page.locator('#examFilter').selectOption('done');assert.equal(await page.locator('.exam-card').count(),2);
   await page.locator('#examFilter').selectOption('new');assert.equal(await page.locator('.exam-card').count(),22);
   await page.locator('#examQuery').fill('LR24');assert.equal(await page.locator('.exam-card').count(),1);assert.equal(await page.locator('.exam-card h3').innerText(),'LR24');assert.ok((await page.locator('.exam-card .secondary').getAttribute('href')).endsWith('exam=LR24'));
@@ -40,6 +53,7 @@ const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript;
   const themeBefore=await page.locator('html').getAttribute('data-theme');await page.locator('#themeButton').click();const themeAfter=await page.locator('html').getAttribute('data-theme');assert.notEqual(themeBefore,themeAfter);await page.reload();await page.getByRole('heading',{name:'Thư viện toàn bộ'}).waitFor();assert.equal(await page.locator('html').getAttribute('data-theme'),themeAfter);
   await page.locator('nav a[data-view=home]').click();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.locator('nav a[data-view=exam]').click();await page.getByRole('heading',{name:'Thi thử TOEIC'}).waitFor();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  for(const route of ['speaking','writing']){await page.locator('nav a[data-view='+route+']').click();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
   assert.deepEqual(errors,[]);console.log('PASS: V700 browser smoke, local progress unchanged, daily goal, search and filters, responsive width and theme.');
  } finally {if(browser)await browser.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
