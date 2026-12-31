@@ -25,3 +25,5 @@ Three NASA SVS GOLD raw interviews provide 54 timed spoken cues and 12 on-screen
 
 ### Listening focus practice
 The existing LR01–LR24 bank supplies 4,478 source segments across Parts 1–4. The new mobile-friendly focus player reuses their IDs, MP3 paths, review flags and progress, with three modes: per-word dictation, listening check with clickable concealed words (30/50/70/100%), and full-text listening. A hint is recorded as assisted, not correct input. The vocabulary panel opens after completion and looks up actual entries from the existing dictionary; collected words can be reviewed in the local basket. Full passages retain their original recorded segment boundaries, and no external test or answer bank is copied.
+
+Dictation input fields never disclose answers on focus/click, even with an older saved setting. Suggestions are explicit via a hint button or Tab; Nghe check alone reveals a hidden word on click.
