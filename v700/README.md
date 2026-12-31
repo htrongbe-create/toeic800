@@ -1,27 +1,14 @@
-# English Compass V700 — Study Hub (phase 1)
+# English Compass – V700 unified learning hub
 
-**Hướng dẫn nhanh:** V700 là trang học mới dùng chung kho V600; không thay thế V600. Sau khi nhánh được duyệt và gộp vào `main`, chạy workflow hiện có rồi mở `/v700/index.html`. Dữ liệu học cũ được đọc lại trên cùng trình duyệt. Mục tiêu và checklist V700 lưu riêng trên thiết bị.
+A static self-study site, no sign-in or cloud-storage requirement. The repository root and old V600 landing page route to the unified hub, preserving deep links to existing tools and the original study data. Legacy module source archives, questions, progress keys, audio, and strict exam mode are not replaced.
 
-This is an additive, original V700 dashboard inspired by common study-platform workflows, not a copy of another website. It reuses the existing V600 catalog and question/MP3 banks rather than duplicating material.
+## What changed
+- Seven primary learning areas: Nghe, Đọc, Nói, Viết, Từ vựng, Thi thử, Giáo trình; daily plan and full library remain.
+- Opening a Listening/Reading practice item from the hub uses the versioned V201 entry, original bank and MP3. Review flags and wrong questions are stored separately, using stable question IDs. Hint controls and bilingual explanation layers are explicit; old study progress remains compatible.
+- Responsive vocabulary renders as full-width cards in a narrow container, or expanded table when wide enough. Six screenshot words have newly authored enrichment; exact-sense entries may reuse existing validated vocabulary. Honest missing markers remain where enrichment is not available.
+- Speaking/Writing use original task banks, guided preparation and review without AI-scoring claims. Course uses original 120-session plan and a separate step checklist.
+- Supplemental independent mini-tests: 10 original Listening Part 2 questions; 50 verified neural English audio files (US, UK, AU voices); 20 original Reading Part 5–7 questions. These are not full 200-question LR exams or official ETS items. Exact normalized matching against the live authorized original V86 bank (4,875 question records) found no duplicate new stems/contexts. All 40 newly spoken lines checked against 22,590 existing normalized lines; no exact matches. Similarity screening does not certify absence of all semantic overlap.
+- Each supplementary answer includes explanations, Vietnamese translations, vocabulary, and grammar or reading/listening rationale.
 
-- `v700/index.html` is a separate entry point. V600 and all previous routes remain unchanged.
-- Today: real course-completion count, deduplicated submitted-exam count, a daily checklist, user-selected goal/time, resume last activity, links to existing diagnostics.
-- Listening and Reading: direct Part 1–7 navigation plus dictation/weak-point/speed practice; no new questions are introduced.
-- Exam room: 24 existing tests, search and submitted/unsubmitted filter, links to practice and strict mode. No unvalidated scaled TOEIC score.
-- Vocabulary: direct links to the existing SRS, word bank and error review. Full library: search and filter existing catalog.
-- Data: read-only access to existing course/exam history. New dashboard preferences/checklist are stored under `ec-v700-dashboard-1` in localStorage; existing theme and recent activity keys are reused. No account, backend, cloud sync or API secrets are added. Clearing browser storage still removes local data; use the existing backup feature for old learning data. New V700 preferences are device-local.
-- The existing manually dispatched Actions workflow copies only the three V700 static files to the assembled site and whitelists only those files; it still deploys from main only. No existing build/audio validation is removed or bypassed.
-
-## Release
-
-Review the branch diff, run a branch build if desired, merge only after review, then run the existing workflow from `main`. Check the existing V600 address and `/v700/index.html` after deployment. Do not start another workflow until the previous one completes. No change is required to legacy archives.
-
-## Next milestones
-
-1. Validate all V700 interactions in a deployed browser. Optimize the actual Listening/Reading practice experience and unify navigation between versions.
-2. Add a verified question-level spaced-repetition/weakness dashboard and LR25 only after exact and semantic similarity checks, independent answer review and listening QA. Do not duplicate DAU English material.
-3. If learning on several devices or sharing publicly becomes a priority, design opt-in authentication, data sync and privacy/security before deploying backend or AI grading.
-
-## Initial V700 release
-
-The `v700-release.yml` workflow smoke-tests V700 in real Chromium on the review branch. The explicit `[deploy-v700]` commit on `main` can release V700 using the verified, unexpired Pages package from successful V600 run #33 (commit `05da444`). It verifies the base, compares every pre-existing file hash, and adds only the three V700 static assets. This is a one-time optimized release: future builds use the existing manual workflow, which now copies V700 as part of normal assembly. No login or server is required for personal study.
+## Deployment
+`python v700/install.py PATH_TO_ASSEMBLED_SITE` builds versioned entry pages from the repository's original generated files and installs the unified landing redirects. The installer checks original LR source fingerprints and all 50 audio byte counts and SHA-256 hashes, and does not overwrite old question/audio assets. Keep the five MP3 ZIP archives and manifest in source control, not on public Pages; only checked regular MP3s are extracted. Release workflow verifies exact allowed modifications and additions, no deletion and byte-for-byte preservation of all other published files. Browser smoke tests exercise the hub, original practice, both mini-tests, mobile vocabulary, Speaking/Writing and the Course. No copying from third-party question banks.

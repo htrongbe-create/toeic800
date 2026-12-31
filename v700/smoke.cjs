@@ -28,13 +28,16 @@ const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript;
   await page.locator('#minutes').selectOption('45');await page.locator('#target').selectOption('850');await page.locator('#task-part').check();
   assert.equal(await page.locator('.metric strong').last().innerText(),'1/4');await page.reload();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();
   assert.equal(await page.locator('#target').inputValue(),'850');assert.equal(await page.locator('#minutes').inputValue(),'45');assert.ok(await page.locator('#task-part').isChecked());assert.equal(await page.evaluate(()=>localStorage.getItem('english-compass-v120-state-v1')),old);
-  await page.locator('nav a[data-view=listening]').click();await page.getByRole('heading',{name:'Listening · Part 1–4'}).waitFor();assert.equal(await page.locator('.card-link').count(),10);
-  await page.locator('nav a[data-view=reading]').click();await page.getByRole('heading',{name:'Reading · Part 5–7'}).waitFor();assert.equal(await page.locator('.card-link').count(),9);
-  assert.equal(await page.locator('nav a[data-view]').count(),8);
+  await page.locator('nav a[data-view=listening]').click();await page.getByRole('heading',{name:'Listening · Part 1–4',exact:true}).waitFor();assert.equal(await page.locator('.card-link').count(),15);
+  await page.locator('#practiceExam').selectOption('LR24');await page.locator('#practicePart').selectOption('2');await page.locator('#practiceMode').selectOption('dictation');assert.ok((await page.locator('#practiceOpen').getAttribute('href')).endsWith('skill=listening&exam=LR24&part=2&mode=dictation'));
+  await page.locator('nav a[data-view=reading]').click();await page.getByRole('heading',{name:'Reading · Part 5–7',exact:true}).waitFor();assert.equal(await page.locator('.card-link').count(),14);
+  await page.locator('#practiceExam').selectOption('LR03');await page.locator('#practicePart').selectOption('7');assert.ok((await page.locator('#practiceOpen').getAttribute('href')).endsWith('skill=reading&exam=LR03&part=7&mode=questions'));
+  await page.locator('nav a[data-view=course]').click();await page.getByRole('heading',{name:'Lộ trình 120 buổi'}).waitFor();assert.equal(await page.locator('[data-destination=course]').getAttribute('href'),'../v700/course.html');
+  assert.equal(await page.locator('nav a[data-view]').count(),9);
   await page.locator('nav a[data-view=home]').click();await page.getByRole('heading',{name:'Hôm nay học gì?'}).waitFor();assert.equal(await page.locator('.four-skills a').count(),4);
   for(const [route,heading,ids,paths] of [
-   ['speaking','Speaking · Part 1–5',['sp1','sp2','sp3','sp4','sp5'],Array.from({length:5},(_,i)=>'../speaking-toeic-v25.html?part='+(i+1))],
-   ['writing','Writing · Part 1–3',['wr1','wr2','wr3'],Array.from({length:3},(_,i)=>'../writing-v24.html?part='+(i+1))]
+   ['speaking','Speaking · Part 1–5',['sp1','sp2','sp3','sp4','sp5'],Array.from({length:5},(_,i)=>'../speaking-toeic-v700.html?part='+(i+1))],
+   ['writing','Writing · Part 1–3',['wr1','wr2','wr3'],Array.from({length:3},(_,i)=>'../writing-v700.html?part='+(i+1))]
   ]){
    await page.locator('.four-skills a[href="#'+route+'"]').click(); await page.getByRole('heading',{name:heading}).waitFor();
    assert.equal(await page.locator('nav a[data-view='+route+']').getAttribute('aria-current'),'page');
@@ -57,3 +60,4 @@ const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript;
   assert.deepEqual(errors,[]);console.log('PASS: V700 browser smoke, local progress unchanged, daily goal, search and filters, responsive width and theme.');
  } finally {if(browser)await browser.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
+

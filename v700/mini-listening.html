@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luyện bổ sung Listening Part 2 · V700</title>
+  <link rel="stylesheet" href="mini-listening.css">
+  <script defer src="mini-listening-data.js"></script>
+  <script defer src="mini-listening.js"></script>
+</head>
+<body>
+  <header class="top"><a href="./index.html#listening">← Luyện Nghe V700</a><span>English Compass 990</span></header>
+  <main>
+    <h1>Listening Part 2 · Luyện phản xạ</h1>
+    <p class="intro">10 câu hỏi bổ sung tự biên soạn với đối thoại ngắn, đáp án gây nhiễu theo ngữ cảnh và lời giải Anh–Việt. Không phải đề thi ETS hoặc đề LR đầy đủ. Bản ghi dùng giọng tổng hợp neural Mỹ, Anh, Úc.</p>
+    <div id="stats" role="status" aria-live="polite"></div>
+    <nav class="tabs" aria-label="Chế độ"><button id="all-mode" type="button" aria-pressed="true">Tất cả 10 câu</button><button id="review-mode" type="button" aria-pressed="false">Ôn câu sai</button></nav>
+    <section class="card" id="exercise">
+      <div class="topline"><strong id="position"></strong><span id="record-note"></span></div>
+      <div class="player">
+        <p>Nghe câu hỏi và ba lựa chọn trên MP3. Chưa có transcript để tránh lộ đáp án.</p>
+        <audio id="audio" controls preload="none"></audio>
+        <div class="audiobtn"><button id="replay" type="button">↻ Nghe lại từ đầu</button><label for="rate">Tốc độ <select id="rate"><option value=".8">0,8×</option><option value="1" selected>1×</option><option value="1.15">1,15×</option></select></label></div>
+        <p id="audio-note" role="status" aria-live="polite"></p>
+      </div>
+      <h2>Chọn đáp án phù hợp nhất</h2>
+      <fieldset><legend class="sr">Đáp án</legend><div class="choices">
+        <label><input type="radio" name="option" value="0"> A</label>
+        <label><input type="radio" name="option" value="1"> B</label>
+        <label><input type="radio" name="option" value="2"> C</label>
+      </div></fieldset>
+      <div class="controls"><button id="check" type="button" disabled>Kiểm tra đáp án</button><button id="retry" type="button" hidden>Làm lại câu</button></div>
+      <section id="solution" aria-live="polite" hidden></section>
+      <div class="questionnav"><button id="prev" type="button">← Câu trước</button><select id="jump" aria-label="Chuyển đến câu"></select><button id="next" type="button">Câu sau →</button></div>
+      <p class="foot">Có thể nghe lại tự do; chỉ xem lời giải sau khi bấm kiểm tra. Kết quả luyện lưu trên thiết bị, không thay đổi tiến độ các đề cũ.</p>
+    </section>
+    <section id="empty" class="card" hidden><h2>Chưa có câu sai cần ôn</h2><p>Chuyển về tất cả để tiếp tục luyện.</p></section>
+    <noscript>Hãy bật JavaScript để luyện bài và hiển thị lời giải.</noscript>
+  </main>
+  <footer><a href="./index.html#listening">Về Listening V700</a><span>·</span><a href="./index.html#exam">Thư viện đề</a></footer>
+</body>
+</html>

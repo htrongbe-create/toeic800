@@ -1,4 +1,4 @@
-name: V700 study hub - test and release
+name: English Compass - test and release
 on:
   push:
     branches: [v700-study-hub, main]
@@ -43,11 +43,11 @@ jobs:
           node --check v700/app.js
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/smoke.cjs "$RUNNER_TEMP/v700-preview"
   assemble:
-    name: Reuse current verified Pages package and update V700
+    name: Assemble and test unified English Compass
     needs: smoke
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push' && contains(github.event.head_commit.message, '[deploy-v700]')
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 40
     permissions:
       contents: read
       actions: read
@@ -60,7 +60,7 @@ jobs:
       - name: Verify base artifact and release scope
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_COMMIT: 4857d252ddef5266cf3d2a92824b46b974b3ddf3
+          BASE_COMMIT: 4741f5835e44097b593131fc052e36712113cde0
         run: |
           python - <<'PY'
           import os, subprocess, json
@@ -68,25 +68,25 @@ jobs:
           allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
           assert all(n in allowed or n.startswith('v700/') for n in changed), changed
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52882036785'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52885173004'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
-          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18296230675'],text=True))
-          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52882036785
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18297431133'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52885173004
           print('Base package confirmed; only V700 and release workflow files changed.')
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 52882036785
+          run-id: 52885173004
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Preserve every old site file; update three V700 files
+      - name: Assemble unified site and verify preserved learning data
         run: |
           python - <<'PY'
-          import hashlib, os, shutil, tarfile
+          import hashlib, os, subprocess, tarfile, json
           from pathlib import Path
           tmp=Path(os.environ['RUNNER_TEMP']); site=tmp/'site'
           site.mkdir()
@@ -97,19 +97,23 @@ jobs:
                   assert m.isfile() or m.isdir(), m.name
               t.extractall(site,filter='data')
           assert (site/'v600/index.html').is_file() and (site/'v600/catalog.js').is_file()
-          assert (site/'v700/index.html').is_file(), 'Expected published V700 baseline.'
+          assert (site/'v700/index.html').is_file(), 'Expected published baseline.'
           def digest(p):
               with p.open('rb') as f: return hashlib.file_digest(f,'sha256').hexdigest()
           def snapshot():
               return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
           before=snapshot()
-          names=('index.html','style.css','app.js')
-          for n in names: shutil.copyfile(Path('v700')/n,site/'v700'/n)
+          subprocess.run(['python','v700/install.py',str(site)],check=True)
           after=snapshot()
-          assert set(after)==set(before), 'Site file inventory changed.'
+          updated={'v700/index.html','v700/style.css','v700/app.js','index.html','v600/index.html'}
+          added={'v700/'+name for name in ('vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css')}
+          added.update(('v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','speaking-toeic-v700.html','writing-v700.html'))
+          added.update('v700/'+row['file'] for row in json.loads(Path('v700/mini-audio-manifest.json').read_text()))
+          assert set(before)<=set(after), 'A previously published file was deleted.'
+          assert set(after)-set(before)==added, (set(after)-set(before), added)
           changed={n for n,d in before.items() if after[n]!=d}
-          assert changed=={'v700/'+n for n in names}, changed
-          print(f'Preserved {len(before)-len(changed)} existing files byte-for-byte; updated only 3 V700 files.')
+          assert changed==updated, changed
+          print(f'Preserved {len(before)-len(changed)} pre-existing files byte-for-byte; updated {len(changed)} entry/dashboard files, added {len(added)} versioned learning assets. No original questions, data, or MP3 changed.')
           PY
       - uses: actions/setup-node@v4
         with:
@@ -119,13 +123,17 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/smoke.cjs "$RUNNER_TEMP/site"
+          NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
+          NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/integration.cjs "$RUNNER_TEMP/site"
       - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
         with:
           path: ${{ runner.temp }}/site
           retention-days: 1
   deploy:
-    name: Publish checked V700 alongside unchanged V600
+    name: Publish verified English Compass
     needs: assemble
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
@@ -138,3 +146,4 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+

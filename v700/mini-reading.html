@@ -1,0 +1,863 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#124c41"><title>V700 · Mini-test Reading 01</title>
+<style>
+:root{color-scheme:light;--bg:#f3f8f5;--paper:#fff;--ink:#172d26;--muted:#53665d;--edge:#d4e3db;--accent:#13604c;--soft:#e4f3e9;--right:#17673c;--red:#963126;--wrong:#fef0ed;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6}a{color:var(--accent);font-weight:700}header{border-bottom:1px solid var(--edge);background:var(--paper);padding:14px max(16px,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}header strong{color:var(--accent)}main{max-width:1120px;margin:auto;padding:20px 14px 44px}h1{font-size:clamp(22px,4vw,31px);margin:0}h2{font-size:21px;line-height:1.4;margin:0 0 8px}h3{font-size:17px;margin:0 0 8px}.muted{color:var(--muted);font-size:14px}.top{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;justify-content:space-between}.progress{height:9px;border-radius:8px;overflow:hidden;background:var(--edge);margin:10px 0}.progress span{display:block;height:100%;background:var(--accent);transition:width .2s}.buttons{display:flex;flex-wrap:wrap;gap:8px}.buttons button{flex:1 1 auto;min-width:0}.nav{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 16px}.nav button{width:38px;min-height:38px;padding:2px;font-size:15px}.nav button.current{outline:2px solid var(--accent);outline-offset:2px}.nav button.correct{background:var(--soft);color:var(--right);border-color:#a6d3b4}.nav button.incorrect{background:var(--wrong);color:var(--red);border-color:#ecc6be}.layout{display:grid;grid-template-columns:1fr;gap:14px}.layout.has-doc{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.panel{background:var(--paper);border:1px solid var(--edge);border-radius:14px;padding:clamp(14px,2.5vw,24px);min-width:0}.document{white-space:pre-wrap;overflow-wrap:break-word;line-height:1.7;color:var(--ink);font-size:16px}.label{background:var(--soft);color:var(--accent);border-radius:20px;padding:4px 9px;display:inline-block;font-weight:700;font-size:13px;margin-bottom:8px}.question{font-weight:700;font-size:18px;margin:0 0 14px;overflow-wrap:break-word}.option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--edge);border-radius:11px;padding:12px;margin:8px 0;cursor:pointer}.option input{accent-color:var(--accent);width:19px;height:19px;margin:4px 0 0;flex:none}.option:has(input:checked){outline:2px solid var(--accent);outline-offset:-1px}.option.right{border-color:#85bc96;background:var(--soft)}.option.wrong{border-color:#db9182;background:var(--wrong)}.option span{min-width:0;overflow-wrap:break-word}button{font:inherit;font-weight:650;padding:10px 14px;border:1px solid var(--edge);border-radius:9px;color:var(--ink);background:var(--paper);cursor:pointer;min-height:44px;max-width:100%}button:disabled{cursor:not-allowed;opacity:.5}button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #bb8e25;outline-offset:2px}.solution{margin-top:18px;border-top:2px solid var(--edge);padding-top:15px}.outcome{font-weight:800;color:var(--right)}.outcome.bad{color:var(--red)}.block{background:var(--soft);padding:12px;border-radius:10px;margin:12px 0}.reason{padding:8px 0;border-bottom:1px solid var(--edge);overflow-wrap:break-word}.vocab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}.term{border:1px solid var(--edge);border-radius:10px;padding:12px;overflow-wrap:anywhere}.term strong{font-size:17px;color:var(--accent)}.term p{font-size:14px;margin:3px 0}.term small{color:var(--muted);font-size:14px}.summary{margin:8px 0}details{margin:10px 0;border:1px solid var(--edge);border-radius:9px;padding:10px}summary{font-weight:700;cursor:pointer}.footnote{color:var(--muted);font-size:13px;margin:12px 2px}#notice{min-height:20px;color:var(--muted);font-size:13px}#docPanel[hidden]{display:none}@media(max-width:780px){header{padding:12px}.layout.has-doc{grid-template-columns:1fr}.nav{gap:8px}.panel{padding:14px}.document{font-size:15px}.question{font-size:17px}button{padding:9px 12px}.option{padding:10px}.top{display:block}}
+</style></head><body>
+<header><strong>English Compass · V700</strong><a href="./index.html#reading">← V700</a></header><main>
+<div class="top"><div><span class="label">BÀI LUYỆN BỔ SUNG</span><h1>Reading · Mini-test 01</h1></div><div id="stats" class="muted" aria-live="polite"></div></div>
+<p class="muted">20 câu tự biên soạn theo cấu trúc Part 5–7, không phải đề thi 200 câu hay đề chính thức của ETS. Làm từng câu, đọc giải thích và ôn lại câu sai; không tính điểm TOEIC quy đổi.</p>
+<div class="progress" role="progressbar" aria-label="Tiến độ mini-test" aria-valuemin="0" aria-valuemax="20"><span></span></div>
+<nav id="nav" class="nav" aria-label="Chọn câu"></nav>
+<div class="layout" id="layout">
+<article class="panel" id="docPanel" hidden><h2 id="docTitle"></h2><div class="document" id="docText"></div><div id="docTranslation"></div></article>
+<article class="panel" id="quiz" aria-live="polite"></article>
+</div><p id="notice" role="status"></p>
+<p class="footnote">Tiến độ lưu riêng trên thiết bị, không thay đổi đề LR01–LR24, giáo trình hoặc dữ liệu V600. Bài đọc gốc vẫn có thể mở trên V700.</p>
+<noscript>Bật JavaScript để làm bài.</noscript></main>
+<script type="application/json" id="dataset">{
+  "version": 1,
+  "title": "Reading V700 · Mini-test 01",
+  "docs": {
+    "P6-A": {
+      "title": "Part 6 · Email nội bộ",
+      "en": "To: All showroom staff\nFrom: Oliver Reed, Operations Manager\nSubject: Delivery entrance during repairs\n\nBeginning on Monday, contractors will replace the tiles at our main entrance. [11] _____, visitors will be directed to the entrance beside the parking lot until the work is complete. A temporary sign has been [12] _____ at the main entrance to guide customers.\n\nThe loading bay will remain open, and deliveries can proceed as [13] _____. Staff should collect deliveries from the warehouse desk rather than the showroom floor. [14] _____\n\nWe expect the work to end on Friday. Thank you for your cooperation.",
+      "vi": "Từ thứ Hai, nhà thầu sẽ thay gạch ở cửa chính. Do đó, khách sẽ được hướng sang lối cạnh bãi đậu xe cho đến khi hoàn tất. Một biển tạm đã được đặt ở cửa chính. Khu bốc dỡ vẫn mở; hàng giao vẫn diễn ra như bình thường. Nhân viên nên nhận hàng ở bàn kho thay vì khu trưng bày. Điều này giúp khu vực trưng bày không bị ùn tắc trong thời gian sửa chữa. Dự kiến công việc kết thúc thứ Sáu."
+    },
+    "P7-A": {
+      "title": "Part 7 · Thông báo",
+      "en": "Rivermere Office Campus\nEVENING ACCESS NOTICE\n\nTo reduce electricity use, the east parking gate will be locked at 7:30 P.M. from June 3 through June 14. Employees who finish work later may leave through the west gate, which will remain open until 10 P.M. During the same period, the shuttle between the main building and the west gate will depart every 15 minutes instead of every 30 minutes.\n\nAnyone who needs to park overnight must first obtain a temporary permit from reception by 4 P.M. on the day of parking. Existing monthly parking permits do not cover overnight parking.",
+      "vi": "Từ ngày 3 đến 14/6, cổng bãi xe phía đông sẽ khóa lúc 19:30 để giảm điện năng tiêu thụ. Người tan làm muộn có thể ra qua cổng phía tây (mở đến 22:00). Xe đưa đón từ tòa nhà chính đến cổng tây chạy mỗi 15 phút thay vì 30 phút. Ai cần đỗ xe qua đêm phải xin giấy phép tạm ở lễ tân trước 16:00 ngày hôm đó; giấy phép tháng không áp dụng cho qua đêm."
+    },
+    "P7-B": {
+      "title": "Part 7 · Hai văn bản: Yêu cầu in và phản hồi từ nhà in",
+      "en": "To: Linden Printworks\nFrom: Serena Price, Marlowe Museum\nSubject: Adapted visitor maps for Saturday\n\nOur museum is running a community open day this Saturday. We need 180 visitor maps, including 40 large-print copies. Last month we approved the attached standard map for printing, but the route to Gallery 4 has since changed. Please wait for my revised file tomorrow morning before printing either version. We can collect the standard maps on Friday afternoon. If the large-print maps are not ready by then, we can collect those separately before 9 A.M. on Saturday.\n\n---\nTo: Serena Price\nFrom: Daniel Wu, Linden Printworks\nSubject: Re: Adapted visitor maps for Saturday\n\nThank you for your request. We can print the standard maps by Friday at 3 P.M. provided we receive the revised file by 10 A.M. tomorrow. Our large-format printer is being serviced on Friday. However, it will be operating again on Saturday, and the 40 large-print maps will be available for pickup at 8 A.M. There will be no extra charge for collecting the order in two visits. Please email the updated file as a PDF, as our design team cannot open the editable file type you sent last month.",
+      "vi": "Bảo tàng tổ chức ngày mở cửa cộng đồng vào thứ Bảy, cần 180 bản sơ đồ tham quan, gồm 40 bản chữ lớn. Tháng trước đã duyệt sơ đồ chuẩn nhưng tuyến đến Phòng trưng bày số 4 đã đổi, nên chờ tệp sửa vào sáng mai rồi mới in cả hai loại. Có thể nhận bản chuẩn chiều thứ Sáu và nếu cần nhận bản chữ lớn riêng trước 9 giờ sáng thứ Bảy. Nhà in đáp rằng bản chuẩn sẵn sàng 15:00 thứ Sáu nếu nhận tệp sửa trước 10 giờ sáng mai. Máy in khổ lớn được bảo dưỡng thứ Sáu, hoạt động lại thứ Bảy; bản chữ lớn sẵn sàng lúc 8:00, không tính phụ phí khi nhận hai lần. Hãy gửi tệp PDF vì nhóm thiết kế không mở được định dạng chỉnh sửa đã gửi tháng trước."
+    }
+  },
+  "questions": [
+    {
+      "id": "V700-MR-01",
+      "part": 5,
+      "stem": "The revised maintenance schedule is now _____ on the staff portal.",
+      "vi": "Lịch bảo trì sửa đổi hiện đã có trên cổng thông tin nhân viên.",
+      "options": [
+        "availability",
+        "available",
+        "availably",
+        "avail"
+      ],
+      "correct": 1,
+      "why": "Sau động từ nối is cần tính từ diễn tả trạng thái; available nghĩa là có sẵn.",
+      "reasons": [
+        "Danh từ: sự sẵn có, không phù hợp vị trí vị ngữ chỉ trạng thái.",
+        "Tính từ: có sẵn, là đáp án đúng.",
+        "Trạng từ, không dùng sau is để diễn tả lịch có sẵn.",
+        "Động từ/danh từ hiếm dùng dạng này; không thể làm bổ ngữ cho is."
+      ],
+      "grammar": "S + be + tính từ. Phân biệt available (adj) và availability (n).",
+      "vocab": [
+        {
+          "word": "available",
+          "vi": "có sẵn",
+          "coll": "be available on",
+          "example": "The form is available on the portal.",
+          "ipa": "/əˈveɪ.lə.bəl/"
+        },
+        {
+          "word": "maintenance",
+          "vi": "bảo trì",
+          "coll": "maintenance schedule",
+          "example": "We updated the maintenance schedule.",
+          "ipa": "/ˈmeɪn.tən.əns/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-02",
+      "part": 5,
+      "stem": "The courier will contact Ms. Holden _____ the replacement parts arrive at the depot.",
+      "vi": "Nhân viên giao hàng sẽ liên hệ bà Holden ngay khi linh kiện thay thế đến kho trung chuyển.",
+      "options": [
+        "in case of",
+        "despite",
+        "as soon as",
+        "due to"
+      ],
+      "correct": 2,
+      "why": "As soon as nối mệnh đề thời gian và diễn tả sự việc sẽ xảy ra ngay khi linh kiện đến.",
+      "reasons": [
+        "In case of đi trước danh từ, chỉ tình huống phòng khi.",
+        "Despite đi trước danh từ hoặc V-ing, chỉ nhượng bộ.",
+        "As soon as đi với mệnh đề, đúng cả cấu trúc lẫn ý.",
+        "Due to chỉ nguyên nhân và cần danh từ/cụm danh từ."
+      ],
+      "grammar": "Mệnh đề thời gian chỉ tương lai dùng hiện tại đơn: will contact ... as soon as parts arrive.",
+      "vocab": [
+        {
+          "word": "replacement part",
+          "vi": "linh kiện thay thế",
+          "coll": "order replacement parts",
+          "example": "Please order the replacement parts.",
+          "ipa": ""
+        },
+        {
+          "word": "depot",
+          "vi": "kho trung chuyển",
+          "coll": "arrive at the depot",
+          "example": "The boxes arrived at the depot.",
+          "ipa": "/ˈdep.əʊ/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-03",
+      "part": 5,
+      "stem": "Only employees who have completed the safety briefing _____ to operate the packaging machine.",
+      "vi": "Chỉ nhân viên đã hoàn thành buổi phổ biến an toàn mới được phép vận hành máy đóng gói.",
+      "options": [
+        "are permitted",
+        "permitting",
+        "has permitted",
+        "permits"
+      ],
+      "correct": 0,
+      "why": "Chủ ngữ chính là employees số nhiều; người lao động được cho phép nên dùng bị động are permitted.",
+      "reasons": [
+        "Bị động hiện tại, hòa hợp số nhiều và nghĩa đúng.",
+        "Phân từ không làm vị ngữ hữu hạn; thiếu be.",
+        "Chủ động hiện tại hoàn thành, sai chủ ngữ số nhiều và sai vai nghĩa.",
+        "Chủ động ngôi ba số ít, không phù hợp employees."
+      ],
+      "grammar": "Mệnh đề quan hệ who ... không đổi chủ ngữ chính; be permitted to + V.",
+      "vocab": [
+        {
+          "word": "briefing",
+          "vi": "buổi phổ biến thông tin",
+          "coll": "safety briefing",
+          "example": "Attend the safety briefing before work.",
+          "ipa": "/ˈbriː.fɪŋ/"
+        },
+        {
+          "word": "permit",
+          "vi": "cho phép",
+          "coll": "be permitted to enter",
+          "example": "Visitors are not permitted to enter here.",
+          "ipa": "/pəˈmɪt/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-04",
+      "part": 5,
+      "stem": "Please place the signed receipt in the blue folder, and return the unsigned one to _____ accounting clerk.",
+      "vi": "Hãy đặt biên nhận đã ký vào bìa xanh và trả biên nhận chưa ký cho nhân viên kế toán của chúng ta.",
+      "options": [
+        "we",
+        "ours",
+        "us",
+        "our"
+      ],
+      "correct": 3,
+      "why": "Our là từ hạn định sở hữu đứng trước cụm danh từ accounting clerk.",
+      "reasons": [
+        "We là đại từ chủ ngữ; không bổ nghĩa danh từ.",
+        "Ours là đại từ sở hữu đứng độc lập; không có danh từ theo sau.",
+        "Us là đại từ tân ngữ; không thể xác định clerk.",
+        "Our là từ hạn định chỉ sở hữu và đi trước danh từ."
+      ],
+      "grammar": "Our + N; ours đứng độc lập (This desk is ours).",
+      "vocab": [
+        {
+          "word": "receipt",
+          "vi": "biên nhận",
+          "coll": "signed receipt",
+          "example": "Keep the signed receipt for your records.",
+          "ipa": "/rɪˈsiːt/"
+        },
+        {
+          "word": "clerk",
+          "vi": "nhân viên hành chính",
+          "coll": "accounting clerk",
+          "example": "Ask the accounting clerk for help.",
+          "ipa": "/klɑːk/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-05",
+      "part": 5,
+      "stem": "The display case was moved _____ from the sun to prevent the leather samples from fading.",
+      "vi": "Tủ trưng bày được chuyển ra xa ánh nắng để tránh các mẫu da bị phai màu.",
+      "options": [
+        "away",
+        "absent",
+        "apart",
+        "aside"
+      ],
+      "correct": 0,
+      "why": "Move away from = di chuyển ra xa khỏi một nguồn tác động.",
+      "reasons": [
+        "Away from là kết hợp tự nhiên chỉ rời xa.",
+        "Absent thường dùng be absent from chỉ vắng mặt.",
+        "Apart from nghĩa ngoài ra/trừ ra; không chỉ hướng di chuyển ra xa ánh nắng.",
+        "Aside thường là sang một bên; aside from thường chỉ ngoại trừ/ngoài ra, không phù hợp mục đích."
+      ],
+      "grammar": "Cụm động từ và giới từ: move away from + nguồn tác động.",
+      "vocab": [
+        {
+          "word": "fade",
+          "vi": "phai màu",
+          "coll": "prevent ... from fading",
+          "example": "Keep the fabric out of direct sunlight to prevent fading.",
+          "ipa": "/feɪd/"
+        },
+        {
+          "word": "display case",
+          "vi": "tủ trưng bày",
+          "coll": "glass display case",
+          "example": "The watch is in a glass display case.",
+          "ipa": ""
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-06",
+      "part": 5,
+      "stem": "When comparing proposals, the purchasing team was especially interested in suppliers that offered _____ warranties.",
+      "vi": "Khi so sánh các đề xuất, đội mua hàng đặc biệt quan tâm đến các nhà cung cấp đưa ra chế độ bảo hành toàn diện.",
+      "options": [
+        "comprehensively",
+        "comprehend",
+        "comprehensive",
+        "comprehension"
+      ],
+      "correct": 2,
+      "why": "Warranties là danh từ số nhiều; comprehensive là tính từ mô tả phạm vi bảo hành.",
+      "reasons": [
+        "Trạng từ không trực tiếp bổ nghĩa danh từ warranties.",
+        "Động từ nguyên mẫu, không tạo cụm danh từ đúng ở đây.",
+        "Tính từ nghĩa toàn diện, đứng trước danh từ.",
+        "Danh từ nghĩa sự hiểu biết, không phù hợp kết hợp nghĩa."
+      ],
+      "grammar": "Tính từ + danh từ: comprehensive warranty; trạng từ comprehensively bổ nghĩa động từ/tính từ.",
+      "vocab": [
+        {
+          "word": "warranty",
+          "vi": "bảo hành",
+          "coll": "offer a warranty",
+          "example": "The manufacturer offers a two-year warranty.",
+          "ipa": "/ˈwɒr.ən.ti/"
+        },
+        {
+          "word": "proposal",
+          "vi": "đề xuất",
+          "coll": "compare proposals",
+          "example": "We will compare the proposals tomorrow.",
+          "ipa": "/prəˈpəʊ.zəl/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-07",
+      "part": 5,
+      "stem": "Neither the loading instructions nor the delivery address _____ changed since the order was placed.",
+      "vi": "Cả hướng dẫn bốc dỡ lẫn địa chỉ giao hàng đều chưa thay đổi kể từ lúc đặt đơn.",
+      "options": [
+        "have",
+        "has",
+        "having",
+        "were"
+      ],
+      "correct": 1,
+      "why": "Neither ... nor thường hòa hợp với chủ ngữ gần động từ; delivery address số ít, và since phù hợp hiện tại hoàn thành has changed.",
+      "reasons": [
+        "Have không hòa hợp với chủ ngữ gần nhất address số ít.",
+        "Has changed là hiện tại hoàn thành với chủ ngữ số ít; đúng.",
+        "Having không phải động từ hữu hạn.",
+        "Were changed là bị động quá khứ, sai hòa hợp với address và không phù hợp since trong câu."
+      ],
+      "grammar": "Neither A nor B: động từ theo B; since + mốc quá khứ thường đi với present perfect.",
+      "vocab": [
+        {
+          "word": "loading instructions",
+          "vi": "hướng dẫn bốc dỡ",
+          "coll": "follow loading instructions",
+          "example": "Drivers must follow the loading instructions.",
+          "ipa": ""
+        },
+        {
+          "word": "place an order",
+          "vi": "đặt hàng",
+          "coll": "place an order online",
+          "example": "I placed an order online yesterday.",
+          "ipa": ""
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-08",
+      "part": 5,
+      "stem": "The finance department requested that each expense claim _____ submitted by noon on Wednesday.",
+      "vi": "Bộ phận tài chính yêu cầu mỗi đề nghị thanh toán chi phí được nộp trước trưa thứ Tư.",
+      "options": [
+        "being",
+        "to be",
+        "having been",
+        "be"
+      ],
+      "correct": 3,
+      "why": "Request that + S + V nguyên thể (giả định); vì claim được nộp, dùng be submitted.",
+      "reasons": [
+        "Being submitted không phải vị ngữ hữu hạn cần thiết sau that.",
+        "To be submitted không đi trực tiếp sau that each expense claim trong cấu trúc này.",
+        "Having been submitted là phân từ hoàn thành, không tạo mệnh đề hữu hạn.",
+        "Be submitted = dạng giả định bị động sau requested that."
+      ],
+      "grammar": "Mandative subjunctive: request/recommend/require that + S + (should) + V nguyên thể.",
+      "vocab": [
+        {
+          "word": "expense claim",
+          "vi": "đề nghị hoàn trả chi phí",
+          "coll": "submit an expense claim",
+          "example": "Submit your expense claim before noon.",
+          "ipa": ""
+        },
+        {
+          "word": "by noon",
+          "vi": "muộn nhất vào buổi trưa",
+          "coll": "finish by noon",
+          "example": "We must finish by noon.",
+          "ipa": ""
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-09",
+      "part": 5,
+      "stem": "Visitors are asked to leave bulky bags in lockers so that the narrow aisles remain _____ of obstructions.",
+      "vi": "Khách được yêu cầu để túi cồng kềnh trong tủ để lối đi hẹp không bị chướng ngại.",
+      "options": [
+        "short",
+        "free",
+        "safe",
+        "clearance"
+      ],
+      "correct": 1,
+      "why": "Free of obstructions là cụm tự nhiên nghĩa không có vật cản.",
+      "reasons": [
+        "Short of nghĩa thiếu; không diễn tả lối đi thông thoáng.",
+        "Free of nghĩa không có; đúng cụm và nghĩa.",
+        "Safe of không phải kết hợp chuẩn; thường safe from.",
+        "Clearance là danh từ, không dùng sau remain để chỉ trạng thái trong cụm này."
+      ],
+      "grammar": "Remain + adjective; fixed expression free of + N. Clear of cũng đúng nghĩa nhưng không phải clearance.",
+      "vocab": [
+        {
+          "word": "obstruction",
+          "vi": "vật cản",
+          "coll": "free of obstructions",
+          "example": "Keep the exit free of obstructions.",
+          "ipa": "/əbˈstrʌk.ʃən/"
+        },
+        {
+          "word": "aisle",
+          "vi": "lối đi giữa các dãy",
+          "coll": "narrow aisle",
+          "example": "Do not block the narrow aisle.",
+          "ipa": "/aɪl/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-10",
+      "part": 5,
+      "stem": "The technician recorded the serial numbers of all the devices before returning _____ to the storeroom.",
+      "vi": "Kỹ thuật viên ghi lại số sê-ri của tất cả thiết bị trước khi đưa chúng về kho.",
+      "options": [
+        "it",
+        "its",
+        "them",
+        "their"
+      ],
+      "correct": 2,
+      "why": "Return là ngoại động từ cần tân ngữ; devices số nhiều nên dùng them.",
+      "reasons": [
+        "It chỉ vật số ít, không phù hợp devices.",
+        "Its là tính từ/đại từ sở hữu; không phù hợp tân ngữ này.",
+        "Them là đại từ tân ngữ số nhiều; đúng.",
+        "Their là từ hạn định sở hữu, cần danh từ sau nó."
+      ],
+      "grammar": "Personal pronouns: they (subject), them (object), their (possessive determiner), theirs (possessive pronoun).",
+      "vocab": [
+        {
+          "word": "serial number",
+          "vi": "số sê-ri",
+          "coll": "record the serial number",
+          "example": "Record the serial number before returning the device.",
+          "ipa": ""
+        },
+        {
+          "word": "storeroom",
+          "vi": "phòng kho",
+          "coll": "return to the storeroom",
+          "example": "Return unused items to the storeroom.",
+          "ipa": "/ˈstɔː.ruːm/"
+        }
+      ],
+      "doc": null,
+      "evidence": "",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-11",
+      "part": 6,
+      "stem": "[11] Choose the best connective.",
+      "vi": "Chọn từ nối thích hợp.",
+      "options": [
+        "Nevertheless",
+        "For instance",
+        "Otherwise",
+        "Consequently"
+      ],
+      "correct": 3,
+      "why": "Vì cửa chính được sửa gạch, khách sẽ được hướng sang cửa khác. Consequently thể hiện kết quả.",
+      "reasons": [
+        "Nevertheless chỉ nhượng bộ, không phù hợp quan hệ nhân quả.",
+        "For instance đưa ví dụ, nhưng câu sau là kết quả của việc sửa.",
+        "Otherwise chỉ hệ quả nếu không làm điều kiện nào đó; không phù hợp.",
+        "Consequently = do đó; nối nguyên nhân và kết quả."
+      ],
+      "grammar": "Linking adverbs: consequently (kết quả), nevertheless (nhượng bộ), for instance (ví dụ), otherwise (nếu không).",
+      "vocab": [
+        {
+          "word": "consequently",
+          "vi": "do đó",
+          "coll": "Consequently, ...",
+          "example": "The entrance was blocked. Consequently, we used another door.",
+          "ipa": "/ˈkɒn.sɪ.kwənt.li/"
+        }
+      ],
+      "doc": "P6-A",
+      "evidence": "Contractors will replace the tiles at our main entrance → visitors will be directed to the entrance beside the parking lot.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-12",
+      "part": 6,
+      "stem": "[12] Choose the correct verb form.",
+      "vi": "Chọn dạng động từ đúng.",
+      "options": [
+        "posting",
+        "posted",
+        "post",
+        "posts"
+      ],
+      "correct": 1,
+      "why": "Has been posted là hiện tại hoàn thành bị động: biển đã được đặt.",
+      "reasons": [
+        "Posting sẽ tạo has been posting (chủ động tiếp diễn), chủ ngữ sign không tự đặt biển.",
+        "Posted là V3, đúng bị động.",
+        "Post là nguyên thể; thiếu dạng V3 sau has been.",
+        "Posts là dạng hiện tại ngôi ba số ít, không theo sau has been."
+      ],
+      "grammar": "Present perfect passive: has/have been + past participle.",
+      "vocab": [
+        {
+          "word": "post",
+          "vi": "dán/đặt thông báo",
+          "coll": "post a sign",
+          "example": "A notice has been posted at reception.",
+          "ipa": "/pəʊst/"
+        }
+      ],
+      "doc": "P6-A",
+      "evidence": "A temporary sign has been _____ at the main entrance.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-13",
+      "part": 6,
+      "stem": "[13] Choose the best word.",
+      "vi": "Chọn từ phù hợp nhất.",
+      "options": [
+        "usual",
+        "usually",
+        "useful",
+        "using"
+      ],
+      "correct": 0,
+      "why": "As usual là thành ngữ nghĩa như bình thường, phù hợp với việc cửa bốc hàng vẫn mở.",
+      "reasons": [
+        "As usual là cụm cố định.",
+        "Usually là trạng từ tần suất; không dùng as usually trong cấu trúc này.",
+        "Useful nghĩa hữu ích, không chỉ quy trình bình thường.",
+        "Using là V-ing nghĩa sử dụng; as using không có nghĩa cần thiết."
+      ],
+      "grammar": "Fixed expression: as usual = as normally happens.",
+      "vocab": [
+        {
+          "word": "loading bay",
+          "vi": "khu bốc dỡ hàng",
+          "coll": "keep the loading bay open",
+          "example": "The loading bay is open until six.",
+          "ipa": ""
+        },
+        {
+          "word": "proceed",
+          "vi": "tiếp tục",
+          "coll": "proceed as usual",
+          "example": "Deliveries will proceed as usual.",
+          "ipa": "/prəˈsiːd/"
+        }
+      ],
+      "doc": "P6-A",
+      "evidence": "The loading bay will remain open, and deliveries can proceed as _____.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-14",
+      "part": 6,
+      "stem": "[14] Choose the sentence that best fits the passage.",
+      "vi": "Chọn câu thích hợp nhất với đoạn văn.",
+      "options": [
+        "The entrance will be widened by two metres next year.",
+        "All deliveries are currently handled by a different courier.",
+        "This will help keep the showroom clear during the repairs.",
+        "Several customers asked for a refund yesterday."
+      ],
+      "correct": 2,
+      "why": "Câu trước yêu cầu nhận hàng ở kho thay vì showroom; câu C giải thích lý do đúng mạch văn, tránh tắc nghẽn.",
+      "reasons": [
+        "Đưa kế hoạch năm sau, không liên quan hướng dẫn hiện tại.",
+        "Tự thêm thông tin về đổi hãng giao mà bài không nêu.",
+        "This quy chiếu trực tiếp đến việc nhận hàng ở bàn kho; giải thích mục đích.",
+        "Thông tin hoàn tiền không liên quan đến sửa cửa hay nhận hàng."
+      ],
+      "grammar": "Câu chèn: đại từ this quy chiếu đến ý ngay trước; kiểm tra quan hệ mục đích/kết quả.",
+      "vocab": [
+        {
+          "word": "clear",
+          "vi": "thông thoáng",
+          "coll": "keep the showroom clear",
+          "example": "Keep the emergency exit clear.",
+          "ipa": "/klɪə/"
+        },
+        {
+          "word": "repair",
+          "vi": "sửa chữa",
+          "coll": "during repairs",
+          "example": "The office is closed during repairs.",
+          "ipa": "/rɪˈpeə/"
+        }
+      ],
+      "doc": "P6-A",
+      "evidence": "Staff should collect deliveries from the warehouse desk rather than the showroom floor.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-15",
+      "part": 7,
+      "stem": "What is stated about the parking gates during the specified period?",
+      "vi": "Điều gì được nêu về cổng bãi xe trong thời gian trên?",
+      "options": [
+        "Both gates will close at the same time.",
+        "The east gate will not open in the morning.",
+        "The west gate will close earlier than usual.",
+        "The east gate will be locked at 7:30 P.M."
+      ],
+      "correct": 3,
+      "why": "Notice nói cổng đông khóa lúc 19:30 trong thời gian cụ thể để tiết kiệm điện; cổng tây mở đến 22:00.",
+      "reasons": [
+        "Hai cổng có giờ đóng khác nhau: 19:30 và 22:00.",
+        "Không có thông tin cổng đông đóng buổi sáng.",
+        "Không có thông tin nói cổng tây sẽ đóng sớm hơn thường lệ.",
+        "Đúng: thông báo ghi trực tiếp thời điểm khóa cổng đông là 19:30."
+      ],
+      "grammar": "Đọc giờ và đối chiếu đối tượng; 'may leave through' ≈ có thể đi ra qua.",
+      "vocab": [
+        {
+          "word": "lock",
+          "vi": "khóa",
+          "coll": "be locked at",
+          "example": "The gate will be locked at night.",
+          "ipa": "/lɒk/"
+        },
+        {
+          "word": "remain open",
+          "vi": "vẫn mở",
+          "coll": "remain open until",
+          "example": "Reception will remain open until eight.",
+          "ipa": ""
+        }
+      ],
+      "doc": "P7-A",
+      "evidence": "The east parking gate will be locked at 7:30 P.M. ... west gate, which will remain open until 10 P.M.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-16",
+      "part": 7,
+      "stem": "How will the campus shuttle service change?",
+      "vi": "Dịch vụ xe đưa đón trong khuôn viên sẽ thay đổi thế nào?",
+      "options": [
+        "It will operate more frequently.",
+        "It will depart from the east parking gate.",
+        "It will stop running at 7:30 P.M.",
+        "It will no longer serve the main building."
+      ],
+      "correct": 0,
+      "why": "Xe chạy mỗi 15 phút thay vì mỗi 30 phút, tức tần suất tăng.",
+      "reasons": [
+        "Đúng: every 15 ... instead of every 30 = more frequently.",
+        "Đoạn nêu tuyến tòa nhà chính–cổng tây, không phải cổng đông.",
+        "19:30 là giờ khóa cổng đông, không phải giờ ngừng xe.",
+        "Xe vẫn chạy giữa tòa nhà chính và cổng tây."
+      ],
+      "grammar": "Every + khoảng thời gian thể hiện tần suất; khoảng thời gian giảm thì số chuyến/giờ tăng.",
+      "vocab": [
+        {
+          "word": "shuttle",
+          "vi": "xe đưa đón",
+          "coll": "shuttle service",
+          "example": "The shuttle service runs every 20 minutes.",
+          "ipa": "/ˈʃʌt.əl/"
+        },
+        {
+          "word": "frequently",
+          "vi": "thường xuyên",
+          "coll": "operate more frequently",
+          "example": "Buses will operate more frequently.",
+          "ipa": "/ˈfriː.kwənt.li/"
+        }
+      ],
+      "doc": "P7-A",
+      "evidence": "The shuttle ... will depart every 15 minutes instead of every 30 minutes.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-17",
+      "part": 7,
+      "stem": "What must an employee who plans to leave a vehicle overnight do?",
+      "vi": "Nhân viên dự định để xe qua đêm phải làm gì?",
+      "options": [
+        "Buy a monthly parking permit.",
+        "Register the vehicle with the shuttle driver.",
+        "Request a temporary permit before the daily deadline.",
+        "Leave the vehicle at the west gate."
+      ],
+      "correct": 2,
+      "why": "Người muốn đỗ qua đêm phải lấy giấy phép tạm từ lễ tân trước 16:00 ngày đỗ.",
+      "reasons": [
+        "Giấy phép tháng không áp dụng qua đêm.",
+        "Tài xế xe đưa đón không được nhắc đến với giấy phép.",
+        "Đúng: obtain a temporary permit ... by 4 P.M. tương đương request a permit before the daily deadline.",
+        "Thông báo không yêu cầu để xe ở cổng tây."
+      ],
+      "grammar": "Phân biệt must (bắt buộc), may (được phép); by + thời điểm là hạn chót.",
+      "vocab": [
+        {
+          "word": "overnight",
+          "vi": "qua đêm",
+          "coll": "park overnight",
+          "example": "Staff may park overnight with permission.",
+          "ipa": "/ˌəʊ.vəˈnaɪt/"
+        },
+        {
+          "word": "obtain",
+          "vi": "xin/có được",
+          "coll": "obtain a permit",
+          "example": "You must obtain a permit first.",
+          "ipa": "/əbˈteɪn/"
+        }
+      ],
+      "doc": "P7-A",
+      "evidence": "Anyone who needs to park overnight must first obtain a temporary permit from reception by 4 P.M.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-18",
+      "part": 7,
+      "stem": "Why does Serena ask Linden Printworks to delay printing the maps?",
+      "vi": "Tại sao Serena đề nghị Linden Printworks trì hoãn việc in sơ đồ?",
+      "options": [
+        "The museum's event date has been postponed.",
+        "One of the routes shown on the map has changed.",
+        "The number of visitors has decreased.",
+        "The printer will be serviced on Friday."
+      ],
+      "correct": 1,
+      "why": "Serena nói tuyến đến Gallery 4 đã thay đổi so với lần duyệt tháng trước; cô yêu cầu chờ bản sửa.",
+      "reasons": [
+        "Sự kiện vẫn thứ Bảy; không có trì hoãn.",
+        "Đúng: route to Gallery 4 has since changed.",
+        "Không có thông tin về giảm khách.",
+        "Bảo dưỡng máy là vấn đề ở thư phản hồi, không phải lý do Serena yêu cầu chờ."
+      ],
+      "grammar": "Purpose/reason questions: tìm 'but' hoặc lý do trước yêu cầu; since ở đây nghĩa kể từ lúc duyệt.",
+      "vocab": [
+        {
+          "word": "route",
+          "vi": "tuyến đường",
+          "coll": "change the route",
+          "example": "The bus route has changed.",
+          "ipa": "/ruːt/"
+        },
+        {
+          "word": "revised file",
+          "vi": "tệp đã sửa",
+          "coll": "submit the revised file",
+          "example": "Submit the revised file before ten.",
+          "ipa": ""
+        }
+      ],
+      "doc": "P7-B",
+      "evidence": "Last month we approved ... but the route to Gallery 4 has since changed. Please wait for my revised file.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-19",
+      "part": 7,
+      "stem": "What does Daniel indicate about the large-print maps?",
+      "vi": "Daniel cho biết gì về các bản đồ chữ lớn?",
+      "options": [
+        "They will cost more if collected separately.",
+        "They can be collected on Friday at 3 P.M.",
+        "They will be ready in time for the museum's preferred Saturday pickup.",
+        "They must be picked up at a different printer."
+      ],
+      "correct": 2,
+      "why": "Daniel nói bản chữ lớn có thể nhận lúc 8 A.M. thứ Bảy, trước hạn Serena nêu là 9 A.M.",
+      "reasons": [
+        "Daniel nói no extra charge for collecting the order in two visits.",
+        "15:00 thứ Sáu áp dụng bản chuẩn, không phải chữ lớn.",
+        "Đúng: 8 A.M. trước 9 A.M., đúng mong muốn.",
+        "Không đề cập đổi địa điểm in."
+      ],
+      "grammar": "Đọc hai văn bản: đối chiếu thời hạn người đặt với giờ nhà cung cấp cam kết; 'by' là muộn nhất.",
+      "vocab": [
+        {
+          "word": "large-print",
+          "vi": "chữ cỡ lớn",
+          "coll": "large-print copies",
+          "example": "We prepared large-print copies for visitors.",
+          "ipa": ""
+        },
+        {
+          "word": "pickup",
+          "vi": "việc đến nhận hàng",
+          "coll": "available for pickup",
+          "example": "The order is available for pickup.",
+          "ipa": "/ˈpɪk.ʌp/"
+        }
+      ],
+      "doc": "P7-B",
+      "evidence": "Serena: separately before 9 A.M. on Saturday. Daniel: available for pickup at 8 A.M.",
+      "optionVi": null
+    },
+    {
+      "id": "V700-MR-20",
+      "part": 7,
+      "stem": "What is Serena asked to do before the printing can begin?",
+      "vi": "Serena được yêu cầu làm gì trước khi việc in bắt đầu?",
+      "options": [
+        "Collect the previous version of the map.",
+        "Increase the number of copies in the order.",
+        "Send the revised map in last month's editable file format.",
+        "E-mail a PDF version of the updated map by the time specified."
+      ],
+      "correct": 3,
+      "why": "Nhà in cần tệp sửa trước 10 A.M. hôm sau và định dạng PDF vì nhóm thiết kế không mở được định dạng trước.",
+      "reasons": [
+        "Không yêu cầu lấy bản sơ đồ cũ.",
+        "Số lượng giữ nguyên như trong yêu cầu ban đầu.",
+        "Nhà in không mở được loại tệp chỉnh sửa tháng trước.",
+        "Đúng: gửi PDF bản cập nhật, đến trước mốc 10 A.M. để kịp in bản chuẩn."
+      ],
+      "grammar": "provided + clause diễn tả điều kiện; as + clause có thể giải thích lý do.",
+      "vocab": [
+        {
+          "word": "editable",
+          "vi": "có thể chỉnh sửa",
+          "coll": "editable file format",
+          "example": "Please do not send an editable file format.",
+          "ipa": "/ˈed.ɪ.tə.bəl/"
+        },
+        {
+          "word": "provided",
+          "vi": "miễn là",
+          "coll": "provided we receive",
+          "example": "We can deliver the order provided we receive it today.",
+          "ipa": "/prəˈvaɪ.dɪd/"
+        }
+      ],
+      "doc": "P7-B",
+      "evidence": "provided we receive the revised file by 10 A.M. tomorrow ... Please email the updated file as a PDF.",
+      "optionVi": null
+    }
+  ]
+}</script>
+<script>
+(()=>{'use strict';
+const data=JSON.parse(document.getElementById('dataset').textContent),Q=data.questions,D=data.docs,KEY='ec-v700-mini-reading-01-v1';
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let state={answers:{},index:0};
+try{let p=JSON.parse(localStorage.getItem(KEY)||'null');if(p&&p.answers&&typeof p.answers==='object'){Q.forEach(q=>{let a=p.answers[q.id];if(Number.isInteger(a)&&a>=0&&a<4)state.answers[q.id]=a});if(Number.isInteger(p.index)&&p.index>=0&&p.index<Q.length)state.index=p.index}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));$('notice').textContent='Đã lưu tiến độ mini-test riêng trên thiết bị.'}catch{$('notice').textContent='Không lưu được trên thiết bị; bài hiện tại vẫn sử dụng được.'}};
+let chosen=null;
+const letter=n=>'ABCD'[n], answered=q=>Object.hasOwn(state.answers,q.id),right=q=>answered(q)&&state.answers[q.id]===q.correct;
+function jump(i,focus=true){state.index=Math.max(0,Math.min(Q.length-1,i));chosen=null;save();render(focus)}
+function render(focus=false){const q=Q[state.index],done=Q.filter(answered).length,correct=Q.filter(right).length;
+$('stats').textContent=done+'/'+Q.length+' đã làm · '+correct+'/'+done+' đúng'+(done===Q.length?' · Hoàn thành':'');
+document.querySelector('.progress span').style.width=(done/Q.length*100)+'%';document.querySelector('.progress').setAttribute('aria-valuenow',done);
+$('nav').innerHTML=Q.map((item,i)=>'<button type="button" data-i="'+i+'" '+(i===state.index?'aria-current="step" ':'')+'aria-label="Câu '+(i+1)+(answered(item)?(right(item)?', đúng':', sai'):', chưa làm')+'" class="'+(i===state.index?'current ':'')+(answered(item)?(right(item)?'correct':'incorrect'):'')+'">'+(i+1)+'</button>').join('');
+$('nav').querySelectorAll('button').forEach(b=>b.onclick=()=>jump(+b.dataset.i));
+$('layout').classList.toggle('has-doc',!!q.doc);$('docPanel').hidden=!q.doc;
+if(q.doc){const d=D[q.doc];$('docTitle').textContent=d.title;$('docText').textContent=d.en;
+const group=Q.filter(x=>x.doc===q.doc),allDone=group.every(answered);
+$('docTranslation').innerHTML=allDone?'<details><summary>Bản dịch tham khảo toàn bài</summary><p>'+esc(d.vi)+'</p></details>':'<p class="muted">Bản dịch toàn bài sẽ mở khi đã kiểm tra mọi câu thuộc bài này, tránh lộ đáp án trước.</p>';
+}else{$('docTranslation').textContent=''}
+const checked=answered(q),selection=checked?state.answers[q.id]:chosen;
+const wrongCount=Q.filter(x=>answered(x)&&!right(x)).length;
+let mark='<span class="label">Part '+q.part+' · Câu '+(state.index+1)+'/'+Q.length+'</span><h2 class="question" id="stem" tabindex="-1">'+esc(q.stem)+'</h2>';
+mark+='<fieldset style="padding:0;border:0;margin:0"><legend class="muted">Chọn một đáp án</legend>'+q.options.map((s,i)=>'<label class="option '+(checked?(q.correct===i?'right':selection===i?'wrong':''):'')+'"><input type="radio" name="choice" value="'+i+'" '+(selection===i?'checked ':'')+(checked?'disabled ':'')+'><span><b>'+letter(i)+'.</b> '+esc(s)+(checked&&q.correct===i?' <b>✓ Đúng</b>':'')+(checked&&selection===i&&q.correct!==i?' <b>✗ Anh đã chọn</b>':'')+'</span></label>').join('')+'</fieldset>';
+if(!checked)mark+='<div class="buttons"><button class="primary" id="submit" type="button" '+(chosen===null?'disabled':'')+'>Kiểm tra đáp án</button></div>';
+else {mark+='<section class="solution"><p class="outcome '+(!right(q)?'bad':'')+'" role="status">'+(right(q)?'✓ Chính xác!':'✗ Chưa đúng. Hãy xem cách phân tích.')+' Đáp án: '+letter(q.correct)+'.</p><div class="block"><h3>1. Dịch &amp; vì sao đúng</h3><p>'+esc(q.vi)+'</p><p>'+esc(q.why)+'</p>'+(q.evidence?'<p><b>Dẫn chứng / paraphrase:</b> '+esc(q.evidence)+'</p>':'')+'</div><h3>2. Phân tích từng lựa chọn</h3>'+q.reasons.map((r,i)=>'<div class="reason"><b>'+letter(i)+'. '+(i===q.correct?'✓':'')+'</b> '+esc(r)+'</div>').join('')+'<div class="block"><h3>3. Điểm ngữ pháp / kỹ thuật cần nhớ</h3>'+esc(q.grammar)+'</div><h3>Từ vựng theo câu</h3><div class="vocab">'+q.vocab.map(v=>'<div class="term"><strong>'+esc(v.word)+'</strong>'+(v.ipa?'<br><small>'+esc(v.ipa)+'</small>':'')+'<p><b>Nghĩa:</b> '+esc(v.vi)+'</p><p><b>Cụm:</b> '+esc(v.coll)+'</p><p><b>Ví dụ:</b> '+esc(v.example)+'</p></div>').join('')+'</div><p><button type="button" id="retry">Làm lại câu này</button></p></section>'}
+mark+='<div class="buttons"><button id="prev" type="button" '+(state.index===0?'disabled':'')+'>← Câu trước</button><button id="next" type="button" '+(state.index===Q.length-1?'disabled':'')+'>Câu tiếp →</button>'+(wrongCount?'<button id="wrong" type="button">Ôn câu sai ('+wrongCount+')</button>':'')+'</div>';
+if(done===Q.length)mark+='<p class="block">Đã hoàn thành: '+correct+'/'+Q.length+' đúng. Hãy dùng nút Ôn câu sai nếu cần luyện lại.</p>';
+$('quiz').innerHTML=mark;
+$('quiz').querySelectorAll('input[name=choice]').forEach(r=>r.onchange=()=>{chosen=+r.value;$('submit').disabled=false});
+if($('submit'))$('submit').onclick=()=>{if(chosen===null)return;state.answers[q.id]=chosen;chosen=null;save();render(false);document.querySelector('.solution').scrollIntoView({block:'nearest'})};
+if($('retry'))$('retry').onclick=()=>{delete state.answers[q.id];chosen=null;save();render(true)};
+$('prev').onclick=()=>jump(state.index-1);$('next').onclick=()=>jump(state.index+1);
+if($('wrong'))$('wrong').onclick=()=>{let idx=Q.findIndex((x,i)=>i>state.index&&answered(x)&&!right(x));if(idx<0)idx=Q.findIndex(x=>answered(x)&&!right(x));jump(idx)};
+if(focus)$('stem').focus({preventScroll:false});
+}
+render();
+})();
+</script></body></html>

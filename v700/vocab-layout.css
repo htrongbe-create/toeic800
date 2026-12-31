@@ -1,0 +1,67 @@
+/* V700 responsive vocabulary: section container, not viewport width. */
+.v25-study,.ec-glossary{min-width:0;max-width:100%}
+.v25-study .v25-scroll,.ec-glossary .glossary-wrap{
+  container-type:inline-size;container-name:v700-vocab;
+  min-width:0;max-width:100%;width:100%;overflow:visible;
+}
+.v25-study .v25-table,.ec-glossary .glossary-wrap table{
+  width:100%;min-width:0;max-width:100%;display:block;
+  border-collapse:separate;border-spacing:0;font-size:14px;
+  text-align:left;line-height:1.5;
+}
+.v25-study .v25-table thead,.ec-glossary .glossary-wrap table thead{
+  display:table-header-group!important;position:absolute;inline-size:1px;block-size:1px;
+  overflow:hidden;clip-path:inset(50%);white-space:nowrap;
+}
+.v25-study .v25-table tbody,.ec-glossary .glossary-wrap table tbody{display:block;width:100%}
+.v25-study .v25-table tr,.ec-glossary .glossary-wrap table tr{
+  display:block;width:100%;min-width:0;max-width:100%;margin:12px 0;
+  padding:0;border:1px solid var(--line,#d9e3de);border-radius:12px;
+}
+.v25-study .v25-table tbody td,.ec-glossary .glossary-wrap tbody td,.ec-glossary .glossary-wrap th[scope=row]{
+  display:block;box-sizing:border-box;width:100%;min-width:0!important;max-width:100%;
+  padding:11px 13px;border:0;border-bottom:1px solid var(--line,#d9e3de);
+  vertical-align:top;white-space:normal;word-break:normal;overflow-wrap:break-word;hyphens:none;
+}
+.v25-study .v25-table tbody td:first-child,.ec-glossary .glossary-wrap th[scope=row]{
+  background:var(--soft,#edf5f0);border-radius:11px 11px 0 0;
+}
+.v25-study .v25-table tbody td:last-child,.ec-glossary .glossary-wrap tbody td:last-child{
+  border:0;border-radius:0 0 11px 11px;
+}
+.v25-study .v25-table tbody td::before,.ec-glossary .glossary-wrap tbody td::before{
+  display:block;margin:0 0 5px;font:700 11px/1.4 system-ui,sans-serif;
+  letter-spacing:.045em;text-transform:uppercase;color:var(--muted,#55716a)
+}
+.v25-study .v25-table tbody td:nth-child(1)::before{content:"Từ / cụm từ"}
+.v25-study .v25-table tbody td:nth-child(2)::before{content:"Nghĩa & ví dụ song ngữ"}
+.v25-study .v25-table tbody td:nth-child(3)::before{content:"Cụm từ thường dùng"}
+.v25-study .v25-table tbody td:nth-child(4)::before{content:"Đồng nghĩa / gần nghĩa"}
+.v25-study .v25-table tbody td:nth-child(5)::before{content:"Trái nghĩa / đối lập"}
+.v25-study .v25-table tbody td:nth-child(6)::before{content:"Họ từ / từ liên quan"}
+.ec-glossary .glossary-wrap tbody td::before{content:attr(data-label)}
+.v25-study .v25-term,.ec-glossary .glossary-head{
+  display:block;font-size:1.1rem;font-weight:750;line-height:1.35;
+  white-space:normal;word-break:normal;overflow-wrap:break-word
+}
+.v25-study .v25-pair b,.ec-glossary .glossary-term b{white-space:normal;word-break:normal;overflow-wrap:break-word}
+.v25-study .v25-table td p,.ec-glossary .glossary-wrap td p{margin:.4rem 0}
+.v25-study .v25-table td button,.ec-glossary .glossary-term button{min-height:38px}
+.v25-study .v700-vocab-missing,.ec-glossary .v700-vocab-missing{font-size:.82rem;color:var(--muted,#60716c);font-style:italic}
+.v25-study .v700-vocab-label,.ec-glossary .v700-vocab-label{font-size:.8rem;color:var(--muted,#60716c);display:block;margin:.5rem 0}
+@container v700-vocab (min-width:1050px){
+  .v25-study .v25-table,.ec-glossary .glossary-wrap table{display:table;table-layout:fixed;border-collapse:collapse}
+  .v25-study .v25-table thead,.ec-glossary .glossary-wrap table thead{display:table-header-group!important;position:static;inline-size:auto;block-size:auto;overflow:visible;clip-path:none;white-space:normal}
+  .v25-study .v25-table tbody,.ec-glossary .glossary-wrap table tbody{display:table-row-group}
+  .v25-study .v25-table tr,.ec-glossary .glossary-wrap table tr{display:table-row;border:0;margin:0}
+  .v25-study .v25-table th,.v25-study .v25-table tbody td,.ec-glossary .glossary-wrap table th,.ec-glossary .glossary-wrap table td{
+    display:table-cell;vertical-align:top;width:auto;min-width:0!important;
+    border:1px solid var(--line,#d9e3de);padding:11px;border-radius:0!important;
+  }
+  .v25-study .v25-table th:nth-child(1),.ec-glossary .glossary-wrap thead th:nth-child(1){width:17%}
+  .v25-study .v25-table th:nth-child(2),.ec-glossary .glossary-wrap thead th:nth-child(2){width:26%}
+  .v25-study .v25-table th:nth-child(3),.ec-glossary .glossary-wrap thead th:nth-child(3){width:21%}
+  .v25-study .v25-table th:nth-child(n+4),.ec-glossary .glossary-wrap thead th:nth-child(n+4){width:12%}
+  .v25-study .v25-table tbody td::before,.ec-glossary .glossary-wrap tbody td::before{content:none;display:none}
+}
+

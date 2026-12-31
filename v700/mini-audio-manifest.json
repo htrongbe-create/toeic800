@@ -1,0 +1,432 @@
+[
+  {
+    "file": "mini-audio/l01-a.mp3",
+    "sha256": "c657457b86aa97a0b830a33cee230af8cd77b53d1e38332bb4602cc4616b7c55",
+    "duration": 3.984,
+    "bytes": 23904,
+    "sourceId": "l01",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l01-all.mp3",
+    "sha256": "fe7a97fdd315cd650dfdadcaf8d286bcab944a3c52f2103144f20f9218d375b2",
+    "duration": 17.088,
+    "bytes": 102764,
+    "sourceId": "l01",
+    "voice": [
+      "en-US-GuyNeural",
+      "en-US-AriaNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l01-b.mp3",
+    "sha256": "cce0df0afa6367da2970cc2511f6ddfe8b86eaa9d5d2d57787f5d2d9997e4153",
+    "duration": 3.408,
+    "bytes": 20448,
+    "sourceId": "l01",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l01-c.mp3",
+    "sha256": "701f7de1f305c8dca2456b16b209bd547285bf1ffa4af0d8c062ad1406d01f92",
+    "duration": 3.888,
+    "bytes": 23328,
+    "sourceId": "l01",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l01-q.mp3",
+    "sha256": "77a0cab34ef2d3f7607a46190e029c5144cddb77fc5fcb1fa28d032756ade75b",
+    "duration": 3.696,
+    "bytes": 22176,
+    "sourceId": "l01",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l02-a.mp3",
+    "sha256": "b0ddbab16d40bfe8820ef66050073bbac81069872c1225edf04c27ca4d1ddee3",
+    "duration": 3.84,
+    "bytes": 23040,
+    "sourceId": "l02",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l02-all.mp3",
+    "sha256": "8bf5661a626f69e564c2579d94668507f42400a0dc49dc2f34e08148604e34c0",
+    "duration": 17.976,
+    "bytes": 108092,
+    "sourceId": "l02",
+    "voice": [
+      "en-GB-SoniaNeural",
+      "en-US-GuyNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l02-b.mp3",
+    "sha256": "307d9a76ee09fcab7729ce6cb81771fc0194b9bc225e25b494a84080960151c1",
+    "duration": 3.672,
+    "bytes": 22032,
+    "sourceId": "l02",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l02-c.mp3",
+    "sha256": "50f39a55205a3f497a11a4515d2959baf7aa67838af86aceec0fa4b21120a9bc",
+    "duration": 3.696,
+    "bytes": 22176,
+    "sourceId": "l02",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l02-q.mp3",
+    "sha256": "4f520bb9803f65a96531f9801297e8f952ba34d1069a4c6449ee625f13e6cc69",
+    "duration": 4.656,
+    "bytes": 27936,
+    "sourceId": "l02",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l03-a.mp3",
+    "sha256": "82d6415330567d3503077f1d9e20fc0bcec24466de606e78b13f18fe92c773ba",
+    "duration": 3.288,
+    "bytes": 19728,
+    "sourceId": "l03",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l03-all.mp3",
+    "sha256": "81fef894f4ce2b06070201f892c1ad0151f6c8344a0cd15c93e82bf94e87ed45",
+    "duration": 15.768,
+    "bytes": 94844,
+    "sourceId": "l03",
+    "voice": [
+      "en-AU-WilliamNeural",
+      "en-GB-SoniaNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l03-b.mp3",
+    "sha256": "11defad6f412865b767ba124bc60d255b20ebf89cefae15710ce3b0f3c7d16d0",
+    "duration": 3.504,
+    "bytes": 21024,
+    "sourceId": "l03",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l03-c.mp3",
+    "sha256": "d87d10e316618ebe8af7ad26a809785314a13874b1cfdc267d92b369d0adaf10",
+    "duration": 4.008,
+    "bytes": 24048,
+    "sourceId": "l03",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l03-q.mp3",
+    "sha256": "2dc1cd2e6d3b5b84192dc4dc2701239dec0f19dc27b3e41d0eb8267bbdab10c8",
+    "duration": 2.856,
+    "bytes": 17136,
+    "sourceId": "l03",
+    "voice": "en-AU-WilliamNeural"
+  },
+  {
+    "file": "mini-audio/l04-a.mp3",
+    "sha256": "1080d5fb41e31805a8d0efd3531c8b7b90649956cc52fcc93176f419dc9d8ba7",
+    "duration": 3.24,
+    "bytes": 19440,
+    "sourceId": "l04",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l04-all.mp3",
+    "sha256": "48a4897a118ff520b8d7ee264edf5975e26c7e7e0a126c8dec7480e390ac4260",
+    "duration": 14.88,
+    "bytes": 89516,
+    "sourceId": "l04",
+    "voice": [
+      "en-US-AriaNeural",
+      "en-GB-RyanNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l04-b.mp3",
+    "sha256": "b4664d48b5c51776f03c7ce31d696bffa5aed53ed8476e633c4b523dd61b8b03",
+    "duration": 2.64,
+    "bytes": 15840,
+    "sourceId": "l04",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l04-c.mp3",
+    "sha256": "eca75665f4b99514c8ead3aebced36da9602a51aebf9795129458b0c19f7d2da",
+    "duration": 3.144,
+    "bytes": 18864,
+    "sourceId": "l04",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l04-q.mp3",
+    "sha256": "1fa8ddba73868ef356f872fde606bfe99e12c224f293b8609a79949c7fff0ac1",
+    "duration": 3.744,
+    "bytes": 22464,
+    "sourceId": "l04",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l05-a.mp3",
+    "sha256": "c41c5ec1ff55a69499e312c10cc61a6bbc3f11e35417fb3641c89c8af2473532",
+    "duration": 3.912,
+    "bytes": 23472,
+    "sourceId": "l05",
+    "voice": "en-AU-NatashaNeural"
+  },
+  {
+    "file": "mini-audio/l05-all.mp3",
+    "sha256": "80cca5128405b45e227ac4516696715689605d98171a2cd76664340b1865a62d",
+    "duration": 18.024,
+    "bytes": 108380,
+    "sourceId": "l05",
+    "voice": [
+      "en-GB-RyanNeural",
+      "en-AU-NatashaNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l05-b.mp3",
+    "sha256": "142d1212e5cd3424081a811aa43524b40a03f40fa0faa50efd445e2dc4b24cf0",
+    "duration": 4.128,
+    "bytes": 24768,
+    "sourceId": "l05",
+    "voice": "en-AU-NatashaNeural"
+  },
+  {
+    "file": "mini-audio/l05-c.mp3",
+    "sha256": "d78e28705fc2813def135f75bcf743e902819297b06af0f0bfb257c517df1801",
+    "duration": 3.864,
+    "bytes": 23184,
+    "sourceId": "l05",
+    "voice": "en-AU-NatashaNeural"
+  },
+  {
+    "file": "mini-audio/l05-q.mp3",
+    "sha256": "adccf30b076802e28e0610217dfb336a2cdee8e4ad9dea2a10595f7e83ba8407",
+    "duration": 4.008,
+    "bytes": 24048,
+    "sourceId": "l05",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l06-a.mp3",
+    "sha256": "00e32a840fc2d29ad4fddafcacf1900d9cc41b1a4d3128445ec0e95004fc9205",
+    "duration": 2.952,
+    "bytes": 17712,
+    "sourceId": "l06",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l06-all.mp3",
+    "sha256": "90ee91f706315f895c56aadc199c04d3333b57854f43407da7bed867d1b659f1",
+    "duration": 15.936,
+    "bytes": 95852,
+    "sourceId": "l06",
+    "voice": [
+      "en-AU-NatashaNeural",
+      "en-US-GuyNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l06-b.mp3",
+    "sha256": "dda0e507a5feef92e8cf1e66519f9a91e92b2e1d15e7e3c7f7bb60abd44a6740",
+    "duration": 3.84,
+    "bytes": 23040,
+    "sourceId": "l06",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l06-c.mp3",
+    "sha256": "37b6c0460a3189c5552833203365b1230b34316e6615dc523e3b1ceb644182e4",
+    "duration": 3.312,
+    "bytes": 19872,
+    "sourceId": "l06",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l06-q.mp3",
+    "sha256": "950d6553157ca01e68b833ae2a797f4c1465767d274226878afb7e237d8646e3",
+    "duration": 3.72,
+    "bytes": 22320,
+    "sourceId": "l06",
+    "voice": "en-AU-NatashaNeural"
+  },
+  {
+    "file": "mini-audio/l07-a.mp3",
+    "sha256": "c9ecf980e0b6e96076d2a049cd7a94abb4a1f0bd5aad6fbe8faaafdac0b6840b",
+    "duration": 4.536,
+    "bytes": 27216,
+    "sourceId": "l07",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l07-all.mp3",
+    "sha256": "0f3b8a78aff2ab48f6a27b6358d1c7d5bfa39895969e6f66437e9929d0366c8f",
+    "duration": 17.256,
+    "bytes": 103772,
+    "sourceId": "l07",
+    "voice": [
+      "en-US-GuyNeural",
+      "en-US-AriaNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l07-b.mp3",
+    "sha256": "609492673d52a3c7af9bc87ce63a81c55babe823d0bb84653a777685cd058e25",
+    "duration": 3.36,
+    "bytes": 20160,
+    "sourceId": "l07",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l07-c.mp3",
+    "sha256": "b9cef7d919d50305e024304b5a2ef959400b08881e2364508edc97ff2126c1e5",
+    "duration": 3.432,
+    "bytes": 20592,
+    "sourceId": "l07",
+    "voice": "en-US-AriaNeural"
+  },
+  {
+    "file": "mini-audio/l07-q.mp3",
+    "sha256": "128d945ad5a5aba444b4ac2c87dbf3a1d2ce43e2198c0c00797a996386a8da46",
+    "duration": 3.816,
+    "bytes": 22896,
+    "sourceId": "l07",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l08-a.mp3",
+    "sha256": "28905ca29c834251c035c61dd6a3945afde9bfa1c6ebd0adb6d2b31a9c8f17cd",
+    "duration": 3.48,
+    "bytes": 20880,
+    "sourceId": "l08",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l08-all.mp3",
+    "sha256": "20e0904c13aa9ca645c7ee8ee367233a776b1fe5727663ac08423750d52eb8fd",
+    "duration": 17.28,
+    "bytes": 103916,
+    "sourceId": "l08",
+    "voice": [
+      "en-GB-SoniaNeural",
+      "en-US-GuyNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l08-b.mp3",
+    "sha256": "fb3fd6f21171785c60c9820af14f01f0bd402d18436a06d0eae0871a05f90772",
+    "duration": 3.84,
+    "bytes": 23040,
+    "sourceId": "l08",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l08-c.mp3",
+    "sha256": "552351e0210e2d9bbbc232cef29dd90d73c7bfcea1538e39df495aa466a4afc8",
+    "duration": 3.504,
+    "bytes": 21024,
+    "sourceId": "l08",
+    "voice": "en-US-GuyNeural"
+  },
+  {
+    "file": "mini-audio/l08-q.mp3",
+    "sha256": "3e0b1ea12fc55ba037dae0a5413415dacf8701af142f0f732ea486d15781bc2a",
+    "duration": 4.344,
+    "bytes": 26064,
+    "sourceId": "l08",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l09-a.mp3",
+    "sha256": "08c3449adc7de903a4231331cadf57855f07a412ad8fb00e31888fcda14d979c",
+    "duration": 3.096,
+    "bytes": 18576,
+    "sourceId": "l09",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l09-all.mp3",
+    "sha256": "3291933eaf5aacafcfb5ab739e079e2ebe507a6a8daee1ac6dd61b8a267e5d94",
+    "duration": 15.864,
+    "bytes": 95420,
+    "sourceId": "l09",
+    "voice": [
+      "en-AU-WilliamNeural",
+      "en-GB-SoniaNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l09-b.mp3",
+    "sha256": "cc83447416427c9a25539f74bff38b894d2cace8d71a5a159e6356085584e046",
+    "duration": 3.336,
+    "bytes": 20016,
+    "sourceId": "l09",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l09-c.mp3",
+    "sha256": "3a0f44f38f6a7d74a1f38b01a3494beda53e4c60b3b600f97021c72e6c642024",
+    "duration": 3.624,
+    "bytes": 21744,
+    "sourceId": "l09",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
+    "file": "mini-audio/l09-q.mp3",
+    "sha256": "c52f0d565cf84b52640b4bc5671c113ab33385bfd3f339d06bbb1693d8ab42ab",
+    "duration": 3.696,
+    "bytes": 22176,
+    "sourceId": "l09",
+    "voice": "en-AU-WilliamNeural"
+  },
+  {
+    "file": "mini-audio/l10-a.mp3",
+    "sha256": "5e6b4932f7375f5155760a99f3a654e3633c6c82c50145c112b9f168f1d0fe85",
+    "duration": 3.288,
+    "bytes": 19728,
+    "sourceId": "l10",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l10-all.mp3",
+    "sha256": "01e1ce29d1207aa4de30617af7b041b5bdfd8c1ee77b670e3b744ed0ec52ea1f",
+    "duration": 16.584,
+    "bytes": 99740,
+    "sourceId": "l10",
+    "voice": [
+      "en-US-AriaNeural",
+      "en-GB-RyanNeural"
+    ]
+  },
+  {
+    "file": "mini-audio/l10-b.mp3",
+    "sha256": "d07961ab4811a02159ad8c6fd4c2f57307e6eaabf221110e1787af079cee2ada",
+    "duration": 3.672,
+    "bytes": 22032,
+    "sourceId": "l10",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l10-c.mp3",
+    "sha256": "4a106b9df2f934995ed2b12eaf7edbf91dfa436ea4164711148f692eae2bf186",
+    "duration": 3.408,
+    "bytes": 20448,
+    "sourceId": "l10",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
+    "file": "mini-audio/l10-q.mp3",
+    "sha256": "a1ac5e6c8fd73f163b09e0f7419e2c26631b4c1de6cbdc0af2bd78199900d404",
+    "duration": 4.104,
+    "bytes": 24624,
+    "sourceId": "l10",
+    "voice": "en-US-AriaNeural"
+  }
+]

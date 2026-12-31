@@ -161,9 +161,8 @@ jobs:
         test -f compass-v600-addon.zip
         python -m zipfile -e compass-v600-addon.zip .compass-v600
         python .compass-v600/install-v600.py
-        # V700 is a lightweight study dashboard; it reuses all V600 learning data.
-        mkdir -p plan/site/v700
-        cp v700/index.html v700/style.css v700/app.js plan/site/v700/
+        # Install the unified English Compass site once the legacy tree has been assembled.
+        python v700/install.py plan/site
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -1926,8 +1925,11 @@ jobs:
                 else: allowed=False
             if parts[0]=='v700':
                 if len(parts)==1: allowed=p.is_dir()
-                elif len(parts)==2: allowed=p.is_file() and p.name in {'index.html','style.css','app.js'}
+                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css'})
+                elif len(parts)==3: allowed=p.is_file() and parts[1]=='mini-audio' and p.name in {f'l{i:02d}-{suffix}.mp3' for i in range(1,11) for suffix in ('q','a','b','c','all')} and p.stat().st_size>500
                 else: allowed=False
+            if '/'.join(parts) in {'v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','speaking-toeic-v700.html','writing-v700.html'}:
+                allowed=p.is_file()
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
         size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
@@ -1953,3 +1955,4 @@ jobs:
     steps:
     - uses: actions/deploy-pages@v4
       id: deployment
+
