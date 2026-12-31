@@ -1,0 +1,244 @@
+{
+  "sourceSha256": "e3c894146cb0b3b5fb4fb72db24e22136ffe4753e3cd29ff8ce6f633299970a5",
+  "manifestSha256": "ec005393f13108eba1dfa9db482a266eef79d44db652c26e0c8fe860ccc8da9a",
+  "finalVerifiedRecordSha256": "5c62e2db37c5b9f7a77ebf49b27daf523325041f67c8174ba2ba158b31164a4c",
+  "task": {
+    "id": "v700-lr49-p2-20-s3",
+    "path": "v86-audio/ec50/v700-lr49-p2-20-s3.mp3",
+    "text": "Coins and payment cards can be used in the machines.",
+    "spoken": "B. Coins and payment cards can be used in the machines.",
+    "voice": "en-GB-RyanNeural",
+    "exam": "LR49",
+    "part": 2,
+    "group": "v700-lr49-p2-20",
+    "role": "source",
+    "vi": "Có thể dùng tiền xu và thẻ thanh toán ở các máy này."
+  },
+  "audio": {
+    "sha256": "27521ae2acc0088aaf02a696bbb183367e3aafd30d9fb746f5b36b25f2e3f3b7",
+    "bytes": 21116,
+    "duration": 3.48,
+    "decodedSeconds": 3.41
+  },
+  "labelPauseQA": {
+    "method": "exact separately voiced label/body with measured contiguous PCM concatenation; no source text change",
+    "providerParts": [
+      {
+        "text": "B.",
+        "rawAudio": {
+          "sha256": "a1329e00ba37c8caa455aec1f288e5d5e7eae8d522920033c81ba9fe3b5a62f3",
+          "bytes": 11232,
+          "duration": 1.872,
+          "decodedSeconds": 1.872
+        },
+        "rawPCMCount": 44928,
+        "trimStartSample": 3759,
+        "trimEndSample": 12415,
+        "keptSamples": 8656,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.216625
+          ],
+          [
+            0.447333,
+            1.872
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 12386596,
+            "text": "B."
+          }
+        ]
+      },
+      {
+        "text": "Coins and payment cards can be used in the machines.",
+        "rawAudio": {
+          "sha256": "517ed1a166a56d189559aad36b6e2f2b93b11ae517d0e46a9c50936bdafd6c18",
+          "bytes": 22752,
+          "duration": 3.792,
+          "decodedSeconds": 3.792
+        },
+        "rawPCMCount": 91008,
+        "trimStartSample": 3858,
+        "trimEndSample": 71023,
+        "keptSamples": 67165,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.22075
+          ],
+          [
+            2.889292,
+            3.792
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 36742264,
+            "text": "Coins and payment cards can be used in the machines."
+          }
+        ]
+      }
+    ],
+    "pauseSamples": 6000,
+    "pauseSeconds": 0.25,
+    "joinStartSample": 8656,
+    "joinEndSample": 14656,
+    "sampleRate": 24000,
+    "combinedSampleCount": 81839,
+    "extraVerifiedExteriorZeroPaddingSamples": 18,
+    "combinedQuietPauses": [
+      [
+        0.290458,
+        0.670667
+      ],
+      [
+        3.339208,
+        3.409958
+      ]
+    ],
+    "actualAudio": {
+      "sha256": "27521ae2acc0088aaf02a696bbb183367e3aafd30d9fb746f5b36b25f2e3f3b7",
+      "bytes": 21116,
+      "duration": 3.48,
+      "decodedSeconds": 3.41
+    },
+    "sourceSHA256": "e3c894146cb0b3b5fb4fb72db24e22136ffe4753e3cd29ff8ce6f633299970a5",
+    "independentEvidenceSHA256": {
+      "combined-asr.json": "2d3ce80e12e23047b9c5ba88850cc30e05dbebf7dd1584468123e59e0e835c63",
+      "combined-tiny-asr.json": "2cd5acb2a5b46d5e7d2c31bf75c2e5139d351df608df97123526768ea4cb124b",
+      "parts-asr.json": "f30d30b1a28b8c8eef23f056590a8afa8be6f8a6fc9b9ebfd1c368721b082cd0",
+      "actual-label-asr.json": "7c43d91f099eaf38eafcb1fe3cb9711401645821b5c0ce8a58cba30d26b1b0e1",
+      "actual-label-tiny-asr.json": "909134811b487fcac06387e51a45ce3b5fabf0a7e747d4b0b5d84844ed0b8c2f",
+      "playback.log": "fba6a685bcd658926d18e8d0dee78a62337d3332ed04969de98213e27c2aad6a",
+      "part-0.boundary.jsonl": "4e801d9d4f804ce71cc11beed56a7fdf7e42cc6709aec9261198bf405af4044e",
+      "part-1.boundary.jsonl": "bd289e0d92d6a85fccb160cacc7061c31a617a5a2ba106a31ff865bec268fb51",
+      "part-0.mp3": "a1329e00ba37c8caa455aec1f288e5d5e7eae8d522920033c81ba9fe3b5a62f3",
+      "part-1.mp3": "517ed1a166a56d189559aad36b6e2f2b93b11ae517d0e46a9c50936bdafd6c18",
+      "merged.pcm": "b23c43d0979a538af5444fb7e6d37c5acae16a479eb1b4e05901d9afae71eead",
+      "actual-label-component.wav": "97a14c2829f3dde6d6d287b198755d80febc70eb9b983bea90859afd2ed1e172"
+    },
+    "independentEvidenceRelativeDirectory": "lr49-label-pause-candidate",
+    "rootApprovedScope": "Single clip only, combined base/tiny explicit B and exact body 1.0; isolated base B, isolated tiny Beep flagged. Preserve all measured/raw evidence and exact source speech."
+  },
+  "independentReports": {
+    "combined-asr.json": {
+      "model": "base",
+      "rawReportSha256": "2d3ce80e12e23047b9c5ba88850cc30e05dbebf7dd1584468123e59e0e835c63",
+      "results": [
+        {
+          "id": "v700-lr49-p2-20-s3",
+          "sha256": "27521ae2acc0088aaf02a696bbb183367e3aafd30d9fb746f5b36b25f2e3f3b7",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B. Coins and payment cards can be used in the machines.",
+          "recognized": "b. coins and payment cards can be used in the machines",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "combined-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "2cd5acb2a5b46d5e7d2c31bf75c2e5139d351df608df97123526768ea4cb124b",
+      "results": [
+        {
+          "id": "v700-lr49-p2-20-s3",
+          "sha256": "27521ae2acc0088aaf02a696bbb183367e3aafd30d9fb746f5b36b25f2e3f3b7",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B. Coins and payment cards can be used in the machines.",
+          "recognized": "B. Coins and payment cards can be used in the machines.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "parts-asr.json": {
+      "model": "base",
+      "rawReportSha256": "f30d30b1a28b8c8eef23f056590a8afa8be6f8a6fc9b9ebfd1c368721b082cd0",
+      "results": [
+        {
+          "id": "v700-lr49-p2-20-s3-component-0",
+          "sha256": "a1329e00ba37c8caa455aec1f288e5d5e7eae8d522920033c81ba9fe3b5a62f3",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B.",
+          "recognized": "B",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        },
+        {
+          "id": "v700-lr49-p2-20-s3-component-1",
+          "sha256": "517ed1a166a56d189559aad36b6e2f2b93b11ae517d0e46a9c50936bdafd6c18",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "Coins and payment cards can be used in the machines.",
+          "recognized": "Coins and payment cards can be used in the machines.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-asr.json": {
+      "model": "base",
+      "rawReportSha256": "7c43d91f099eaf38eafcb1fe3cb9711401645821b5c0ce8a58cba30d26b1b0e1",
+      "results": [
+        {
+          "id": "v700-lr49-p2-20-s3-actual-label",
+          "sha256": "97a14c2829f3dde6d6d287b198755d80febc70eb9b983bea90859afd2ed1e172",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B.",
+          "recognized": "B",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "909134811b487fcac06387e51a45ce3b5fabf0a7e747d4b0b5d84844ed0b8c2f",
+      "results": [
+        {
+          "id": "v700-lr49-p2-20-s3-actual-label",
+          "sha256": "97a14c2829f3dde6d6d287b198755d80febc70eb9b983bea90859afd2ed1e172",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "B.",
+          "recognized": "Beep.",
+          "ratio": 0.0,
+          "rawRatio": 0.0,
+          "status": "review"
+        }
+      ]
+    }
+  },
+  "playback": {
+    "rawLogSha256": "fba6a685bcd658926d18e8d0dee78a62337d3332ed04969de98213e27c2aad6a",
+    "observed": "PASS v700-lr49-p2-20-s3 {\"duration\":3.409958,\"initial\":0,\"advanced\":0.21202,\"paused\":true,\"readyState\":4}\nReal HTMLAudio playback and seek sample passed: 1"
+  }
+}

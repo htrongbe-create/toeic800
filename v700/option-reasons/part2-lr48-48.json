@@ -1,0 +1,431 @@
+{
+  "schema": "ec700-option-reasons-v1",
+  "hashCanonicalization": "SHA-256 UTF-8 JSON sorted keys no ASCII escaping compact separators",
+  "entries": {
+    "v700-lr48-p2-01-q1": {
+      "questionHash": "1f7ccf939802533b9840a82fdd3ee158083771f7dafa504802234b534c4d06ca",
+      "optionsHash": "7b4f65c67fc94f2c97e3175704bd2960264bfb7dd2ac2c607cc6120a092f1b57",
+      "optionHashes": [
+        "cb18c5fe2308e4a2b0326da53383596cc57753d165504a7446c243ab54747fac",
+        "29e1fa38d4631fd133a2f4fc0b4e4781c1d363e7b60e61fe202a1cc147d3cb55",
+        "eeaacb5d2bab29d1638155e3ae9b8bc65185ed1dbd36baf2afaf1b72a638eeb7"
+      ],
+      "whyHash": "b513bb30022e3aada68a0b004d9e4e4ee1c548c15841e3f8af2e4f439409e14f",
+      "originalWhy": "Trả lời loại vật liệu phù hợp ngoài trời.",
+      "correct": 2,
+      "reasons": [
+        "Nơi làm thiết kế không cho biết vật liệu bảng.",
+        "Ngày cập nhật thông tin không quyết định vật liệu.",
+        "Nhôm phủ chịu thời tiết thích hợp bảng đặt ngoài trời."
+      ]
+    },
+    "v700-lr48-p2-02-q1": {
+      "questionHash": "c7b087c0096e1333c1fbaaabfbd1a77f9adfaab6682a479bd37fcb3d11aeeb93",
+      "optionsHash": "da92f3ff458461fc7b64bd10f47f1f22087c5987e873fac2afa9f2db3add2662",
+      "optionHashes": [
+        "d4b9faa83a6f60f177d55d91edb2cc8a1c5b07021d6c08f03be1aa8091aae97f",
+        "56d3983c679dd6228266470a3245e7b1fc7f5bfb512040971cec794457ec59af",
+        "6f1a79a30819aa5b01cb829b5fde6b3c86ffc789d8da61646f83a3af6450980c"
+      ],
+      "whyHash": "98c36fc6e4d2ce727a3a754888d99287f451ba44a61a235491cf87c17e54726e",
+      "originalWhy": "Đồng ý vì thẻ vừa giá giữ.",
+      "correct": 2,
+      "reasons": [
+        "Tầng trưng không cho biết thẻ cỡ mới đã phù hợp.",
+        "Cách giao thẻ không phản hồi độ hài lòng.",
+        "Có, cỡ mới vừa giá giữ, xác nhận chỉnh đúng."
+      ]
+    },
+    "v700-lr48-p2-03-q1": {
+      "questionHash": "81addf7e9f81598bcc42d56728dabcf4176e8a2c605efbb8328f5f14179dc8f4",
+      "optionsHash": "76574e80c85405d298da728f8cf113c36366dc1b80e87ed13cbc73ee6c48b782",
+      "optionHashes": [
+        "cf4006cd552e7bcb82287613cbc7605f54720646fb873cf36158797a0b5cd5dc",
+        "6a173d11afad5675e0bc5f6eb503e6f5dabee0a7798943ea689ddca1a1119151",
+        "17c164e76813571866b7f6301bb0ae7ac6adb53181762e5657dde54a0b547cae"
+      ],
+      "whyHash": "b5809b420dc2624ba4fdc77cea150144c6a29d93a6121d0a52d9d9600c3cc0ce",
+      "originalWhy": "Đề xuất cách xử lý đồ nứt an toàn.",
+      "correct": 1,
+      "reasons": [
+        "Chất liệu kính không xử lý nguy cơ tô nứt.",
+        "Để riêng chờ quản lý thiết bị kiểm trước khi dùng.",
+        "Việc học xong của trợ lý không khắc phục vết nứt."
+      ]
+    },
+    "v700-lr48-p2-04-q1": {
+      "questionHash": "0114aeb0251bee0d736612984e84a1e76e2b758bb0084d5412a60deeee91ffcb",
+      "optionsHash": "eedf29537d79fc857884646eab483767e9e764927188e3ea157249d8ed88781d",
+      "optionHashes": [
+        "74afb0c828177a7c7dffe1c4b4bae116b1f055053d2b9076b1b7efe942ec9ece",
+        "f52a8aad1b8f3b971448cb1d0b112d89a8b5ce3161cdf25952f098472da1a157",
+        "f9e9e7c1b1d61353d7118ffd02a49fda08c59da5f3459baa31e110372dbaa105"
+      ],
+      "whyHash": "641767997e07356ebb94259ca2e0655113f5774b7ae024155ec865c4890ad9f4",
+      "originalWhy": "Chỉ cách ghi riêng chi phí có thể hoàn.",
+      "correct": 1,
+      "reasons": [
+        "Số mục biểu mẫu không nói cách ghi vé không dùng.",
+        "Liệt kê vé riêng trong chi phí được hoàn là hướng dẫn ghi.",
+        "Vị trí ga không liên quan báo cáo chi phí."
+      ]
+    },
+    "v700-lr48-p2-05-q1": {
+      "questionHash": "f06042d54e0c1cbd66dfeebcf63d975aa907bbb011a34b1b034dc5abac231ba3",
+      "optionsHash": "6de17bf3423fb64f6933439b2b8152eac9fc66e170de6a099d05797a8b74a989",
+      "optionHashes": [
+        "d01423ca8613f9e32fc5f35944dce64f51b6949e04bceed9f948d79d0fe1bc0f",
+        "f4ced716bb7493f22d2ad42f0cd41c0b3460f9d8e41e88d17432b3d2000a1b81",
+        "0a48daa8b76b16895866fce470420065fa4be1122cba8577804aea696196efb7"
+      ],
+      "whyHash": "f09702c7d67a1b617fcaa7a01d79e0625e2675d2563ebd61c49c192f4e057d44",
+      "originalWhy": "Đồng ý với điều kiện vị trí quan sát an toàn.",
+      "correct": 2,
+      "reasons": [
+        "Ngày giao máy không phản hồi đề nghị chụp lúc hoạt động.",
+        "Mức tính phí nhiếp ảnh không xác định được phép chụp đâu.",
+        "Đồng ý nhưng chụp từ khu quan sát chỉ định."
+      ]
+    },
+    "v700-lr48-p2-06-q1": {
+      "questionHash": "6023ab49008956a4f9f52264e18cac9c5956be0a6a142d579b98baaedf8af793",
+      "optionsHash": "9e2e54a51ec3813aa148d815e4be446483cf846fdadae6feead0e8d87d21ac40",
+      "optionHashes": [
+        "db7ab2dcd3c65e8790e63b7bc3f3f586a5ccc2629ccfdc9e6653857577699a4c",
+        "a73da181a5cd54e421697e96099e4c82f562d164495dd690ce1e69a66160e223",
+        "18e30cef2fd65337808a2b235923926d57a62c901561b72a582786ff26fd911a"
+      ],
+      "whyHash": "18056be2d8839eecbd45383f435f01148231df741dfbc08771a795c469e6599b",
+      "originalWhy": "Lý do ẩn để cập nhật công cụ kiểm duyệt.",
+      "correct": 2,
+      "reasons": [
+        "Thứ tự hiển thị sản phẩm không giải thích ẩn đánh giá.",
+        "Việc khảo sát người đánh giá không xác định lý do ẩn.",
+        "Đội web đang cài công cụ kiểm duyệt mới nên tạm ẩn."
+      ]
+    },
+    "v700-lr48-p2-07-q1": {
+      "questionHash": "1287cb88daf93dc9ffbbe034a891de4ffe78cd38e6a44660ea2b30bf0095aa5f",
+      "optionsHash": "c04cde7e2d15ea97260b9cd6e7e23bafa8250d0aa55950e03bde65d5c7f8d8c4",
+      "optionHashes": [
+        "48b77b5d158bdc3add9264d14aba073ac611cf2a4bdcd91fbcf9aab7201014ca",
+        "4c6540b05cbbb2f21c03e39c184e41b41cee52167150065aa3fa2eb9a08c996a",
+        "d0e2eae2468a63cc358947953953c81f1395045bc2c4a0b891e3dc9c158cb59e"
+      ],
+      "whyHash": "8ab736558603b93d1b7840c0054f52857966e151d9564ca57d7dc42411824475",
+      "originalWhy": "Xác nhận có bản chữ lớn tại bàn thông tin.",
+      "correct": 0,
+      "reasons": [
+        "Có bản chữ lớn tại bàn thông tin, hướng dẫn lấy.",
+        "Ngày xuất bản không xác nhận có bản chữ lớn.",
+        "Giờ khách đến không cho biết định dạng cẩm nang."
+      ]
+    },
+    "v700-lr48-p2-08-q1": {
+      "questionHash": "813011b58dbdcc5c6ed6d2be2f58424222fd94b50be098f00c833dbbfa6e8194",
+      "optionsHash": "98b3574f5ce1158fd8152b7462c824c31e51830f93d79ef4107301290270afae",
+      "optionHashes": [
+        "ee7d14640e970c0b4c8567923889a6a24e764e256a2aa05cb87b260cf51c6c8b",
+        "ce332eeab120928de2cbcf8cd1741bd2d95b2a776c545788409f0daa5c599dd9",
+        "861324e662dcc16e86dd54878f41d4ae84ca6db1464557ff2453319c101600ac"
+      ],
+      "whyHash": "8383be4c266c7d5a770c0c12a7015e182cfde33891cd3ab38d265bfdc98a6376",
+      "originalWhy": "Chọn bảng bán lẻ cho lượng nhỏ.",
+      "correct": 0,
+      "reasons": [
+        "Bảng bán lẻ áp dụng đơn nhỏ thay bảng bán sỉ.",
+        "Ngày giao đơn không xác định bảng giá phù hợp.",
+        "Cách đóng thùng không cho biết mức giá dưới 10 món."
+      ]
+    },
+    "v700-lr48-p2-09-q1": {
+      "questionHash": "c4feeac24cecee88c0b86a88c40838537c5f653e92c987fd3717db8e028d2278",
+      "optionsHash": "1601e12df8742af3edf9b4bfdab27003a4b587dec7c6858dbafc42c42cb9f34b",
+      "optionHashes": [
+        "0a310f2759d1cb52c4bc30752700e878bba1059efe79d829208383d4968112de",
+        "ad2ba148ab0bf6d8c3a40601b726121c236e3ff597cc7cfce783d1eada249b5b",
+        "fca85e6e1ce4c996dda92a70273a872a8dc0fb4274901a1d2894dec989477d25"
+      ],
+      "whyHash": "4e311da882457ca187789bf04541dd6b42a771007d78fa84ac5aafc737c52d54",
+      "originalWhy": "Đề xuất lối thay trong lúc lối sau bị chắn.",
+      "correct": 1,
+      "reasons": [
+        "Sức chứa địa điểm không giúp đi qua lối bị chắn.",
+        "Dùng lối bên tạm cho đến khi xe chuyển đi.",
+        "Đồng phục tài xế không giải quyết vật cản."
+      ]
+    },
+    "v700-lr48-p2-10-q1": {
+      "questionHash": "6557b442b572b25d7c03cf8ac057b5f4549cee35c9487852db8efb44eea2a451",
+      "optionsHash": "facc40d10c2b39b658793d66159584d27d610acc1ad6600e319fc2607a4c104c",
+      "optionHashes": [
+        "6fc86a2717e9cca4bcb8849e74c1a1d8ec116fef5748c9dd14cee5cf76ec1d10",
+        "c4cc82eaa84fb6d84c4290ae4542fa6c3134337fd4847b03c77d6a649461ecb6",
+        "d18db91085ebc081f6e5ad9eb54ce2b18274d912921a29a1a099c1e92e940a86"
+      ],
+      "whyHash": "1228cd5f1b68ff5de17551d109ffcbd475fe9e5c6736e27065dc7496b5769d63",
+      "originalWhy": "Chưa xác nhận, cần thông tin bề mặt.",
+      "correct": 1,
+      "reasons": [
+        "Phương tiện giao sân khấu không xác nhận phù hợp ngoài trời.",
+        "Hãng đang chờ dữ liệu mặt đất để quyết định phù hợp.",
+        "Hạn đóng phí không cho biết kết quả xác nhận ngoài trời."
+      ]
+    },
+    "v700-lr48-p2-11-q1": {
+      "questionHash": "61d9c37774f254ca4c71da1a665a9265cf25b39da890179928f95847411c484f",
+      "optionsHash": "5c1337549de18e016f615c3fc33ebfeee1d8160ca7eeba407fff062e85a5b023",
+      "optionHashes": [
+        "7e82415596d16e4c583e441bfc976578e4c34218641195a17d584961b4aa8a67",
+        "c81f93b8c3b0df9f28edc1dc69b7e7a00603bea37bab0027401a5e1e948aa793",
+        "a861f8756c2819746f60fe7ee38e9a22102f2834ec676f82709d467f8c95ff00"
+      ],
+      "whyHash": "f5d4861f1ac2db2424f69394fba4f77a16e31e70d823a6fe7fb4b2349e5b65d0",
+      "originalWhy": "Xác định người được phân Elena.",
+      "correct": 0,
+      "reasons": [
+        "Elena trợ lý quản lý ca là người được phân giám sát.",
+        "Ngày nhân viên vào không xác định người kèm.",
+        "Nội dung tuần đầu không cho biết ai chịu trách nhiệm."
+      ]
+    },
+    "v700-lr48-p2-12-q1": {
+      "questionHash": "6aedd96afdd20b9c0cc657c019a4a0eabd97e8e999d9504bb94b713e326f048e",
+      "optionsHash": "de978195c10a709deaa72697351ff45ba63f9ea704a7afa24e379c36958dc53f",
+      "optionHashes": [
+        "caef3eac934c16c90e45645a4d582b522fb8d68ab8d6cf711f5d683c81aeca03",
+        "74fff431a337697cb82ecf12a05b2371c063f285be52b674cc44cdae8abcf1ca",
+        "fdfee4f232c5b3a72e8fda3d56aec5aac950f1d6abeabc5d915db3e242a57960"
+      ],
+      "whyHash": "9dfaa94502a4e569814a2b6e47a6f3fcce24d4d2df96877860a639b59f75385e",
+      "originalWhy": "Nêu điều kiện đủ số bản giấy nếu thêm bản số.",
+      "correct": 1,
+      "reasons": [
+        "Nơi bắt đầu không đánh giá số lượng tờ rơi đủ.",
+        "Có thể đủ nếu bổ sung chia sẻ bản số để tăng tiếp cận.",
+        "Số màu in không quyết định đủ số bản."
+      ]
+    },
+    "v700-lr48-p2-13-q1": {
+      "questionHash": "fdc7bc551baa2eed80d6c0b8f91bd532c7a70345cf8eef03fb2dd4f4375132c3",
+      "optionsHash": "371657b7a991a195ba88e7a5c2055be49cbfa67dea984e3472b438c03e4c0ecd",
+      "optionHashes": [
+        "73907762b1a4e86a25a87de1d3010193ac760e0dda9b97164acb34131bdbe4f7",
+        "d4340aece08d5ff58df6af720d37c9c6880bca7961faa517cc87b6b6cc3288c0",
+        "bc7eccf1638450b65b96d189206df825ded0d66229bc42635010dc1f76cd5d08"
+      ],
+      "whyHash": "bd00378c0d4edb24f1ed3179f84af608a3559838147a40b36b8eff5c78a1ccdf",
+      "originalWhy": "Chỉ thao tác gia hạn nhanh qua liên kết.",
+      "correct": 1,
+      "reasons": [
+        "Cấu trúc làn ra không hướng dẫn gia hạn.",
+        "Link gia hạn trong email nhắc là cách nhanh nhất.",
+        "Chất liệu giấy phép không liên quan thủ tục."
+      ]
+    },
+    "v700-lr48-p2-14-q1": {
+      "questionHash": "5f8d3ce1f92524268b98a1d177afa0f5c9a36c4a84d98ca105044b99748e2bac",
+      "optionsHash": "8fa689685a9becf8c16313bebc834b43e84d922b6ddf56ffa4a217d399e3c360",
+      "optionHashes": [
+        "8c9b62c3f22d736abf4b8f64fe7d12f7edf40305961a0f50a25e8cd3ac0ba239",
+        "8115ff3d51f1a6e3a352df9940969c85c9b7a216b3fae41ba11716e776901b3d",
+        "6ca36d540f34767689b23dbdbff72fd0f568070bd418c257a6428621d1690fc2"
+      ],
+      "whyHash": "27b913a28f19fc4f866656b719029746efbaaff34c2f6779b6a32d7b398a4646",
+      "originalWhy": "Xác nhận nên ngắt điện trước rời.",
+      "correct": 0,
+      "reasons": [
+        "Xác nhận phải rút điện trước khi rời, không để qua đêm.",
+        "Giờ trình diễn không nêu yêu cầu ngắt điện.",
+        "Cỡ màn không xác nhận có được để cắm qua đêm."
+      ]
+    },
+    "v700-lr48-p2-15-q1": {
+      "questionHash": "80a786696fce3ff6b5a1fcdbba27d71f44dd46573ca53b40b0b50d10bdff5abb",
+      "optionsHash": "e91b62263935639670842e5b5a3c32f045ba1dd39c15ce730fc5e865e6827e80",
+      "optionHashes": [
+        "01d6881ede25d48e306141373de2ee9a2586b038d7a5d26ec85a3b5316b842b0",
+        "a2924e4041931352a15a1e9275fac4f868539e0f53fb74b8cf13c5834ecca097",
+        "d768be1e3b66557818776f70d898a53138edffa60f58583b0702ff5dd607178e"
+      ],
+      "whyHash": "df421e3320a919e16b49d255da59be85393f9980215c4f4d79acbe1902c0ace3",
+      "originalWhy": "Chỉ nguồn hình trong kho quảng cáo cũ.",
+      "correct": 0,
+      "reasons": [
+        "Kho tư liệu quảng cáo đầu tiên là nơi tìm ảnh tham khảo.",
+        "Ngày quản lý xem thiết kế không chỉ nơi ảnh.",
+        "Màu bìa sẽ in không xác định vị trí tư liệu."
+      ]
+    },
+    "v700-lr48-p2-16-q1": {
+      "questionHash": "cdfe02535a8b4c9c8c3934c06b79c0c515d283874c05ed17769ed6d8d388e8a9",
+      "optionsHash": "35334b3b51c389fc616e91d19163cda82f25bd28074bf2658fd6b38ae04ecfaa",
+      "optionHashes": [
+        "bd90f121f5331285a030b31460b9bbb1fbe9d525f49b28200ee84c84c146e96d",
+        "5e18d9ab355a11710e97f75d30a23d8c1ab1a9ee1e15e97e114e13e9f174c6fb",
+        "5cdc48025f8a18167c9aaab982dbd2816ea41a7290986960c55b0bd6061f974e"
+      ],
+      "whyHash": "0b6cde402d4b17e6721782686a505061e8d34117358ce88914c91ad480e34eb1",
+      "originalWhy": "Hứa nhờ ghi số lúc lấy vào phiếu.",
+      "correct": 1,
+      "reasons": [
+        "Nơi cất pallet không đáp yêu cầu đếm lúc nhận.",
+        "Nhờ tài xế ghi số trên phiếu lấy để có số đếm lúc nhận.",
+        "Số ngày dịch vụ hoạt động không xác nhận cách đếm."
+      ]
+    },
+    "v700-lr48-p2-17-q1": {
+      "questionHash": "93cfddddc4616376c65516af4aaa52c2da47bab152b21b4ca2d5581720b12aa0",
+      "optionsHash": "62e7a5ad5b34a9804794043b118f39d62d5719bcc82b2ab434b9d1160f29dd0d",
+      "optionHashes": [
+        "7a5ab6f58dfce05d0ac20260a03f8e593a2e86a1bca210ac1082e535bf556e24",
+        "783d870802eb29835ef9f7032da16ac314e5c20677d1d5ff1c3a74411e83769c",
+        "e42722c3cff4b3566010a79b4c41c8d1bd5edbe580c30da523592526fce8baa6"
+      ],
+      "whyHash": "dd2bf4f0c7aee554145eeb5222d3f3db3ef7c86384e0b7dc698efec140a792cd",
+      "originalWhy": "Hỏi thời điểm kiểm hạn, trong kiểm tồn thứ Ba.",
+      "correct": 2,
+      "reasons": [
+        "Số khăn mỗi hộp không nói ngày kiểm hạn.",
+        "Mùi khăn không xác định lần kiểm cuối.",
+        "Trong đợt kiểm tồn thứ Ba là thời điểm kiểm."
+      ]
+    },
+    "v700-lr48-p2-18-q1": {
+      "questionHash": "447bbc21fadbe1015d874bdc12d3f44c0c4c835fbaf48fced8e65a7b359b2fcc",
+      "optionsHash": "9f8859b829af670dca7f499506ab2d9faa42c1735249e65ca9df57162c9abb73",
+      "optionHashes": [
+        "3af9a32c81777bf5e63c4dda9483efba70eebbfefa0f3e47195a1ff9f53679ef",
+        "26b52b022d5e733058600f4349fdd3612f2ae9b804910459e002bc1e704d54d8",
+        "41e8b63792deeec32795f33b52d76f174f5b82eaa5711754991bac8cdbf53dc4"
+      ],
+      "whyHash": "c8c991bddac486ac5aebfe5b50f67bbf05e124ca365ecf0c366cbe4fb0762de7",
+      "originalWhy": "Đề xuất kiểm tra xem cáp được đóng trong hộp riêng hay không.",
+      "correct": 2,
+      "reasons": [
+        "Ngày đặt đồ thay không giải quyết thiếu cáp hiện tại.",
+        "Khả năng tương thích tai nghe không tìm ra cáp.",
+        "Kiểm tra xem cáp được đóng trong hộp riêng không để tìm phụ kiện thiếu."
+      ]
+    },
+    "v700-lr48-p2-19-q1": {
+      "questionHash": "daf87aeee259db8d0b99de4d14d47db792f75de3e765592be34e44daf2e9895d",
+      "optionsHash": "12a9a72f76ecb7b56edf3f48b69cb123e57d0749c15a565c8afae0bc0db670ab",
+      "optionHashes": [
+        "ea178f357b2d3398b81d82804732a148849eaf052e13de62e2c7cf5f4c335000",
+        "ee4cd523d275bc2261073e6cf4e9a9d712e6201a7ce4951378e42c50f8353c3b",
+        "ab670c8ff8298deda22de1399813f083d2c70caa874c3775dcb21f2f4b25e26c"
+      ],
+      "whyHash": "a828550bd15922d8ce8dda8c19228ad694dc2ff6a73ef19e2ad885fb1d1bb905",
+      "originalWhy": "Xác nhận bảo hành vẫn như hàng thường.",
+      "correct": 0,
+      "reasons": [
+        "Có bảo hành một năm giống hàng thường.",
+        "Màu đèn không xác định có bảo hành.",
+        "Hạn đợt thanh lý không trả lời chính sách bảo hành."
+      ]
+    },
+    "v700-lr48-p2-20-q1": {
+      "questionHash": "3410ed510843bab642e62ee00c431a634ce3584b753ac5b33b85c6c75083b025",
+      "optionsHash": "e13e775eace31b5e605253c1d9a2cbbb3077e47fc4c80b490125e5ee7072d0c5",
+      "optionHashes": [
+        "8ca7dbf553f2063551dff21c42f8da41d411a75bc58b605bf70a4ac5083ff88d",
+        "4b29d237c3f93dbbdd7ebf63a7b64420103288f3f2faef289e87e28496bedab6",
+        "14213421566b0ba9a80d5d91aa634522def17d0f3c472ea95f79a5d8afc54176"
+      ],
+      "whyHash": "c5ce1d6cd1cca8318371139ec6e77debbb5f243f93bf4e98f7e69c3c6d0583c7",
+      "originalWhy": "Hỏi khoảng thời gian tới sớm, 40 phút trước mở.",
+      "correct": 0,
+      "reasons": [
+        "Ít nhất 40 phút trước mở cổng là khoảng tới sớm để dựng.",
+        "Loại mái lều không xác định thời gian cần đến.",
+        "Số khách hàng năm không nêu khoảng chuẩn bị."
+      ]
+    },
+    "v700-lr48-p2-21-q1": {
+      "questionHash": "8efa4a4a8c9f118bac26180cfa371becd36bfeb98219223a9f654f709e6dbbb9",
+      "optionsHash": "bae7157eeee3a981c39b88a53dbc6e85ba39d9c0ee5be1e7b61568f187084e9e",
+      "optionHashes": [
+        "94aa1ae010c653d09147c89eb4fa4c313d0d2bb9c1d5ea72831c5ae40e99cd09",
+        "34f48d302234b80f087a0fd27eeac247196a10bcdf14cc483658c817c4ca9158",
+        "f1dc19d9cafd59cca1f39009ded50fb0e732ea0fac367bfa7fd663b28061e90e"
+      ],
+      "whyHash": "2c20bfb2bb3c7c937e6c03b689db3b37ddfa0b1e6d018ed361529d65584557f9",
+      "originalWhy": "Xác nhận kiểm với thiết bị chuẩn hiệu chuẩn.",
+      "correct": 2,
+      "reasons": [
+        "Nơi cất dụng cụ không trả lời có cần kiểm theo chuẩn.",
+        "Phí giao chuẩn là mức giá, không phải chuẩn đo.",
+        "Có, dùng thiết bị tham chiếu đã hiệu chuẩn để đối chiếu."
+      ]
+    },
+    "v700-lr48-p2-22-q1": {
+      "questionHash": "440c8a139cc27fed61723648c44a5518fa0e8de21534fca34d03ce6164c95471",
+      "optionsHash": "0b938b5877d5ccad957f3121a9dc70cb491e37d55b5edd39766ea3e0f69cad7a",
+      "optionHashes": [
+        "9644b4ecf70920080f2cac397d2f5fe1781ee7665d7058bc588e21f5f2c80471",
+        "e4b16e8b595ab16f00c6d36fdb1ac47bd229b4f7b499f83465c3bd8b19ace16e",
+        "1308b43db6a8d88117230759f13dff17acc14ea1a39a7aed4d465747b7008528"
+      ],
+      "whyHash": "6ddd8de713586318b57f831622f2635fcc9cbca07f04273ca494f7f38da7496b",
+      "originalWhy": "Yêu cầu sửa sai mã trước xử lý điều chỉnh.",
+      "correct": 0,
+      "reasons": [
+        "Yêu cầu sửa mã đơn trước xử lý credit note tránh hạch toán nhầm.",
+        "Việc hãng đổi kho không xử lý mã sai.",
+        "Ngày đặt đơn không xác định mã đúng."
+      ]
+    },
+    "v700-lr48-p2-23-q1": {
+      "questionHash": "d8c43043ab295517977625294cc94474ab7d016e4c4b250de45d7d4c27dfd430",
+      "optionsHash": "148e8737b10868886045156bcdf2275ed0e774d9ba6fc11e38b75bdca0ef3e4f",
+      "optionHashes": [
+        "9d36f58203c1e0052228f07595174b8e2913b9b57d5bc37948e24cb43fe116b4",
+        "b7e3cc1cbc293174fa1d48cf098ce08af8e02c8ed2ab68e0653ec6c935fc96a6",
+        "067072f83beb598f6e41d6f77080979b9c0b000c27c913fa2223b68089b86177"
+      ],
+      "whyHash": "f604f2e8daa737f3a7dfd5d7b5f53e9cdaa2be1a7a8f80296dd86d3695596efc",
+      "originalWhy": "Chọn nhiều hàng vì thể hiện đa dạng.",
+      "correct": 0,
+      "reasons": [
+        "Chọn nhiều món nhỏ để thể hiện đa dạng dòng.",
+        "Ngày lau kính không chọn loại đồ trưng.",
+        "Chất liệu hộp đóng món nhỏ không đánh giá cách trưng."
+      ]
+    },
+    "v700-lr48-p2-24-q1": {
+      "questionHash": "7baa54da6ae7095ff14f302ac8eaa317eae44dece1af5d93b38b26d59a8d2dbf",
+      "optionsHash": "3b516c0abd88703135cdd21d67aebdcbdeee265222bb8a41a9c428ce8e2718e9",
+      "optionHashes": [
+        "60e97b35442237b1c9f55f1ed30ed6cc63ff8589dfa6684ce646a42b0fbfcffb",
+        "7166f0dbab3f04ac9a457788a8e8f428a69f37ea80bd5f5badac2f0f6478ee16",
+        "5c00e5d6c83fe229bff8584085095b0adf02df6c9aa513cd068658222cd2ccba"
+      ],
+      "whyHash": "187ff2b80b90c8b7697df746e597f12ea4943aa69515ac7dc0ff5e8ee8b9e392",
+      "originalWhy": "Chưa gửi tới, mẫu trong chuyến giao mai.",
+      "correct": 1,
+      "reasons": [
+        "Thành phần tái chế không xác nhận mẫu đã gửi.",
+        "Chưa gửi, mẫu nằm trong lô ngày mai.",
+        "Vị trí nhà cung cấp không nói tiến độ gửi."
+      ]
+    },
+    "v700-lr48-p2-25-q1": {
+      "questionHash": "22bf9b0b7766fe4b63324f37b079ed5e557ada91c13f613cbef1192500af5a3d",
+      "optionsHash": "6af9b6002a014ad900b5bbd14744735a6e47c41c0945bbcccd33f75d2fd0248d",
+      "optionHashes": [
+        "3d1365079e8554f47c25bb6325350ae7cadc6c4bfda82d4eca1447bbb6e9635a",
+        "b7e24ce245166041e430d53b8357f732784e35caf95d01169727f96723858ce7",
+        "80c0860ce575dd86bc53ec39eb3b27bcf3586deeffbe661531a0b1869293f444"
+      ],
+      "whyHash": "bffe319b69b0400adb0af2a7f0958c16a2528fb761aa68ecbaf3826fe601af5e",
+      "originalWhy": "Giải pháp in nhãn rộng hơn đủ che.",
+      "correct": 2,
+      "reasons": [
+        "Máy in còn cuộn dự phòng không giải quyết nhãn nhỏ.",
+        "Chênh giá cũ và mới không xử lý tem cũ lộ.",
+        "In bản rộng hơn để che hết tem cũ."
+      ]
+    }
+  }
+}

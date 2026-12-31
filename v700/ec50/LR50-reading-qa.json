@@ -1,0 +1,481 @@
+{
+  "sha256": "df139eb5ef2f41ad151d1f15a567b8b7cd9bb37778ddf9f5091ab7cf8038d2ad",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 15689,
+  "full_repeated_source_char_count": 50712,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "2": 8,
+      "0": 7,
+      "3": 7,
+      "1": 8
+    },
+    "6": {
+      "3": 4,
+      "2": 4,
+      "1": 4,
+      "0": 4
+    },
+    "7": {
+      "2": 14,
+      "3": 14,
+      "1": 13,
+      "0": 13
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr50-p5-01-q1",
+      "maximum_sequence_ratio": 0.4623,
+      "old_id": "v700-lr49-p5-08-q1",
+      "old_stem": "A member of the maintenance crew will ------- the loose hinge before returning the cabinet to the reception area."
+    },
+    {
+      "id": "v700-lr50-p5-02-q1",
+      "maximum_sequence_ratio": 0.586,
+      "old_id": "v550-lr23-p5-10-q1",
+      "old_stem": "The new schedule will come ------- effect at the beginning of the next quarter."
+    },
+    {
+      "id": "v700-lr50-p5-03-q1",
+      "maximum_sequence_ratio": 0.5238,
+      "old_id": "v700-lr40-p5-29-q1",
+      "old_stem": "------- in the archive’s digital collection, the letters can now be read without handling the original documents."
+    },
+    {
+      "id": "v700-lr50-p5-04-q1",
+      "maximum_sequence_ratio": 0.5495,
+      "old_id": "v700-lr49-p5-01-q1",
+      "old_stem": "The museum director expressed her ------- for the volunteers who cataloged the donated photographs."
+    },
+    {
+      "id": "v700-lr50-p5-05-q1",
+      "maximum_sequence_ratio": 0.5181,
+      "old_id": "v400-lr20-p5-02-q1",
+      "old_stem": "_____ the main entrance is being repaired, visitors should use the side door."
+    },
+    {
+      "id": "v700-lr50-p5-06-q1",
+      "maximum_sequence_ratio": 0.4808,
+      "old_id": "v700-lr34-p5-06-q1",
+      "old_stem": "The completed sculpture will be transported ------- to the exhibition hall in a specially padded container."
+    },
+    {
+      "id": "v700-lr50-p5-07-q1",
+      "maximum_sequence_ratio": 0.5089,
+      "old_id": "v600-lr24-p5-16-q1",
+      "old_stem": "The consultant ------- report was cited in the announcement will speak at the conference."
+    },
+    {
+      "id": "v700-lr50-p5-08-q1",
+      "maximum_sequence_ratio": 0.5714,
+      "old_id": "v700-lr34-p5-19-q1",
+      "old_stem": "The committee agreed ------- principle to the proposal but postponed its final vote until the costs were known."
+    },
+    {
+      "id": "v700-lr50-p5-09-q1",
+      "maximum_sequence_ratio": 0.487,
+      "old_id": "v700-lr49-p5-17-q1",
+      "old_stem": "The conservation team must ------- the temperature inside the display cases to protect the fragile textiles."
+    },
+    {
+      "id": "v700-lr50-p5-10-q1",
+      "maximum_sequence_ratio": 0.5579,
+      "old_id": "v86-to-r01-p5-21-q1",
+      "old_stem": "The consultant recommended that the organization _____ its customer feedback procedures."
+    },
+    {
+      "id": "v700-lr50-p5-11-q1",
+      "maximum_sequence_ratio": 0.5697,
+      "old_id": "v340-lr18-p5-09-q1",
+      "old_stem": "The replacement batteries last considerably ------- than the original ones."
+    },
+    {
+      "id": "v700-lr50-p5-12-q1",
+      "maximum_sequence_ratio": 0.5029,
+      "old_id": "v340-lr18-p5-06-q1",
+      "old_stem": "------- the delivery was delayed, the organisers managed to open the exhibition on schedule."
+    },
+    {
+      "id": "v700-lr50-p5-13-q1",
+      "maximum_sequence_ratio": 0.4898,
+      "old_id": "v86-to-lr02-p5-28-q1",
+      "old_stem": "The finance director requested that the revised figures _____ circulated to all department heads."
+    },
+    {
+      "id": "v700-lr50-p5-14-q1",
+      "maximum_sequence_ratio": 0.5503,
+      "old_id": "v700-lr33-p5-19-q1",
+      "old_stem": "The museum’s redesigned entrance provides much greater ------- for visitors using wheelchairs."
+    },
+    {
+      "id": "v700-lr50-p5-15-q1",
+      "maximum_sequence_ratio": 0.47,
+      "old_id": "v360-lr19-p5-05-q1",
+      "old_stem": "The conference will proceed as planned _____ the guest speaker is unable to attend in person."
+    },
+    {
+      "id": "v700-lr50-p5-16-q1",
+      "maximum_sequence_ratio": 0.4952,
+      "old_id": "v700-lr36-p5-15-q1",
+      "old_stem": "The photographer is accustomed to ------- under low-light conditions and has recommended shooting the interior without flash."
+    },
+    {
+      "id": "v700-lr50-p5-17-q1",
+      "maximum_sequence_ratio": 0.47,
+      "old_id": "v700-lr49-p5-08-q1",
+      "old_stem": "A member of the maintenance crew will ------- the loose hinge before returning the cabinet to the reception area."
+    },
+    {
+      "id": "v700-lr50-p5-18-q1",
+      "maximum_sequence_ratio": 0.5465,
+      "old_id": "v360-lr19-p5-13-q1",
+      "old_stem": "The new glass panels were installed _____ accordance with the approved design."
+    },
+    {
+      "id": "v700-lr50-p5-19-q1",
+      "maximum_sequence_ratio": 0.5031,
+      "old_id": "v500-lr22-p5-07-q1",
+      "old_stem": "The _____ of the new ordering system will take place in stages."
+    },
+    {
+      "id": "v700-lr50-p5-20-q1",
+      "maximum_sequence_ratio": 0.5773,
+      "old_id": "v700-lr35-p5-26-q1",
+      "old_stem": "The appliance manufacturer has agreed to ------- the warranty on the affected units by an additional six months."
+    },
+    {
+      "id": "v700-lr50-p5-21-q1",
+      "maximum_sequence_ratio": 0.4949,
+      "old_id": "v700-lr32-p5-23-q1",
+      "old_stem": "Every item of safety equipment listed on the inspection form ------- been accounted for and checked for visible damage."
+    },
+    {
+      "id": "v700-lr50-p5-22-q1",
+      "maximum_sequence_ratio": 0.5446,
+      "old_id": "v700-lr46-p5-17-q1",
+      "old_stem": "The new signage is intended primarily ------- visitors who are unfamiliar with the layout of the building."
+    },
+    {
+      "id": "v700-lr50-p5-23-q1",
+      "maximum_sequence_ratio": 0.5176,
+      "old_id": "v300-lr16-p5-11-q1",
+      "old_stem": "The site manager apologised for _____ the delivery without notifying the drivers."
+    },
+    {
+      "id": "v700-lr50-p5-24-q1",
+      "maximum_sequence_ratio": 0.5325,
+      "old_id": "v700-lr49-p5-09-q1",
+      "old_stem": "The proposed alterations to the building cannot begin until a construction permit is -------."
+    },
+    {
+      "id": "v700-lr50-p5-25-q1",
+      "maximum_sequence_ratio": 0.5189,
+      "old_id": "v86-to-pr3-p5-03-q1",
+      "old_stem": "The new appointment system makes it easier for patients _____ their visits without calling the clinic."
+    },
+    {
+      "id": "v700-lr50-p5-26-q1",
+      "maximum_sequence_ratio": 0.519,
+      "old_id": "v86-to-lr02-p5-21-q1",
+      "old_stem": "The marketing campaign generated a larger number of inquiries than we had _____."
+    },
+    {
+      "id": "v700-lr50-p5-27-q1",
+      "maximum_sequence_ratio": 0.52,
+      "old_id": "v340-lr18-p5-09-q1",
+      "old_stem": "The replacement batteries last considerably ------- than the original ones."
+    },
+    {
+      "id": "v700-lr50-p5-28-q1",
+      "maximum_sequence_ratio": 0.4848,
+      "old_id": "v86-to-lr05-p5-06-q1",
+      "old_stem": "The operator carefully _____ the two sections of the display before securing them together."
+    },
+    {
+      "id": "v700-lr50-p5-29-q1",
+      "maximum_sequence_ratio": 0.4624,
+      "old_id": "v700-lr27-p5-08-q1",
+      "old_stem": "To avoid interruptions during rehearsals, the theater has asked performers to keep their mobile phones -------."
+    },
+    {
+      "id": "v700-lr50-p5-30-q1",
+      "maximum_sequence_ratio": 0.5674,
+      "old_id": "v700-lr39-p5-14-q1",
+      "old_stem": "The committee requested a more detailed financial ------- of the proposed renovation before voting on the motion."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr50-p6-01",
+      "maximum_4gram_jaccard": 0.0292,
+      "old_id": "v86-to-r01-p6-b"
+    },
+    {
+      "id": "v700-lr50-p6-02",
+      "maximum_4gram_jaccard": 0.0147,
+      "old_id": "v340-lr18-p7-15"
+    },
+    {
+      "id": "v700-lr50-p6-03",
+      "maximum_4gram_jaccard": 0.0074,
+      "old_id": "v86-to-lr05-ocean-p7-r15"
+    },
+    {
+      "id": "v700-lr50-p6-04",
+      "maximum_4gram_jaccard": 0.0118,
+      "old_id": "v500-lr22-p7-02"
+    },
+    {
+      "id": "v700-lr50-p7-01",
+      "maximum_4gram_jaccard": 0.0093,
+      "old_id": "v700-lr44-p7-10"
+    },
+    {
+      "id": "v700-lr50-p7-02",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr50-p7-03",
+      "maximum_4gram_jaccard": 0.0163,
+      "old_id": "v86-to-lr05-ocean-p6-g36"
+    },
+    {
+      "id": "v700-lr50-p7-04",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr50-p7-05",
+      "maximum_4gram_jaccard": 0.0095,
+      "old_id": "v88-lr06-p7-06"
+    },
+    {
+      "id": "v700-lr50-p7-06",
+      "maximum_4gram_jaccard": 0.009,
+      "old_id": "v150-lr12-p6-03"
+    },
+    {
+      "id": "v700-lr50-p7-07",
+      "maximum_4gram_jaccard": 0.0068,
+      "old_id": "v90-lr08-p7-06"
+    },
+    {
+      "id": "v700-lr50-p7-08",
+      "maximum_4gram_jaccard": 0.0169,
+      "old_id": "v700-lr39-p7-09"
+    },
+    {
+      "id": "v700-lr50-p7-09",
+      "maximum_4gram_jaccard": 0.0071,
+      "old_id": "v600-lr24-p7-01"
+    },
+    {
+      "id": "v700-lr50-p7-10",
+      "maximum_4gram_jaccard": 0.0183,
+      "old_id": "v700-lr45-p7-09"
+    },
+    {
+      "id": "v700-lr50-p7-11",
+      "maximum_4gram_jaccard": 0.0108,
+      "old_id": "v700-lr34-p7-11"
+    },
+    {
+      "id": "v700-lr50-p7-12",
+      "maximum_4gram_jaccard": 0.0062,
+      "old_id": "v700-lr49-p7-12"
+    },
+    {
+      "id": "v700-lr50-p7-13",
+      "maximum_4gram_jaccard": 0.011,
+      "old_id": "v700-lr45-p7-01"
+    },
+    {
+      "id": "v700-lr50-p7-14",
+      "maximum_4gram_jaccard": 0.0057,
+      "old_id": "v700-lr43-p7-05"
+    },
+    {
+      "id": "v700-lr50-p7-15",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v700-lr29-p7-13"
+    }
+  ],
+  "individual_document_nearest_previous_or_self": [
+    {
+      "id": "v700-lr50-p6-01-s1",
+      "maximum_document_4gram_jaccard": 0.0225,
+      "nearest_id": "v86-to-r01-p6-b-s2"
+    },
+    {
+      "id": "v700-lr50-p6-02-s1",
+      "maximum_document_4gram_jaccard": 0.0274,
+      "nearest_id": "v340-lr18-p7-15-s2"
+    },
+    {
+      "id": "v700-lr50-p6-03-s1",
+      "maximum_document_4gram_jaccard": 0.0074,
+      "nearest_id": "v86-to-lr05-ocean-p7-r15-s1"
+    },
+    {
+      "id": "v700-lr50-p6-04-s1",
+      "maximum_document_4gram_jaccard": 0.0118,
+      "nearest_id": "v500-lr22-p7-02-s1"
+    },
+    {
+      "id": "v700-lr50-p7-01-s1",
+      "maximum_document_4gram_jaccard": 0.0093,
+      "nearest_id": "v700-lr44-p7-10-s1"
+    },
+    {
+      "id": "v700-lr50-p7-02-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr50-p7-03-s1",
+      "maximum_document_4gram_jaccard": 0.0227,
+      "nearest_id": "v700-lr30-p7-12-s2"
+    },
+    {
+      "id": "v700-lr50-p7-04-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr50-p7-05-s1",
+      "maximum_document_4gram_jaccard": 0.0095,
+      "nearest_id": "v88-lr06-p7-06-s1"
+    },
+    {
+      "id": "v700-lr50-p7-06-s1",
+      "maximum_document_4gram_jaccard": 0.013,
+      "nearest_id": "v86-to-r01-p6-a-s1"
+    },
+    {
+      "id": "v700-lr50-p7-07-s1",
+      "maximum_document_4gram_jaccard": 0.0089,
+      "nearest_id": "v86-to-r01-p7-13-s3"
+    },
+    {
+      "id": "v700-lr50-p7-08-s1",
+      "maximum_document_4gram_jaccard": 0.0169,
+      "nearest_id": "v700-lr39-p7-09-s1"
+    },
+    {
+      "id": "v700-lr50-p7-09-s1",
+      "maximum_document_4gram_jaccard": 0.0071,
+      "nearest_id": "v600-lr24-p7-01-s1"
+    },
+    {
+      "id": "v700-lr50-p7-10-s1",
+      "maximum_document_4gram_jaccard": 0.0183,
+      "nearest_id": "v700-lr45-p7-09-s1"
+    },
+    {
+      "id": "v700-lr50-p7-11-s1",
+      "maximum_document_4gram_jaccard": 0.0111,
+      "nearest_id": "v700-lr34-p7-11-s1"
+    },
+    {
+      "id": "v700-lr50-p7-11-s2",
+      "maximum_document_4gram_jaccard": 0.0111,
+      "nearest_id": "v700-lr34-p7-11-s2"
+    },
+    {
+      "id": "v700-lr50-p7-12-s1",
+      "maximum_document_4gram_jaccard": 0.0135,
+      "nearest_id": "v700-lr49-p7-14-s1"
+    },
+    {
+      "id": "v700-lr50-p7-12-s2",
+      "maximum_document_4gram_jaccard": 0.0083,
+      "nearest_id": "v88-lr06-p7-10-s1"
+    },
+    {
+      "id": "v700-lr50-p7-13-s1",
+      "maximum_document_4gram_jaccard": 0.0076,
+      "nearest_id": "v360-lr19-p7-03-s1"
+    },
+    {
+      "id": "v700-lr50-p7-13-s2",
+      "maximum_document_4gram_jaccard": 0.0247,
+      "nearest_id": "v86-to-pr3-p7-a-s2"
+    },
+    {
+      "id": "v700-lr50-p7-13-s3",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr50-p7-14-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr50-p7-14-s2",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr50-p7-14-s3",
+      "maximum_document_4gram_jaccard": 0.0114,
+      "nearest_id": "v300-lr16-p7-14-s2"
+    },
+    {
+      "id": "v700-lr50-p7-15-s1",
+      "maximum_document_4gram_jaccard": 0.018,
+      "nearest_id": "v700-lr29-p7-13-s1"
+    },
+    {
+      "id": "v700-lr50-p7-15-s2",
+      "maximum_document_4gram_jaccard": 0.0091,
+      "nearest_id": "v700-lr41-p7-01-s1"
+    },
+    {
+      "id": "v700-lr50-p7-15-s3",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    }
+  ],
+  "thresholds": {
+    "part5_sequence_ratio": 0.68,
+    "context_4gram_jaccard": 0.1,
+    "individual_document_4gram_jaccard": 0.12
+  },
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr50-p6-01",
+      "filled_passage": "To all staff at Kevington Print Works\nThe paper cutting machine in the finishing area will be serviced tomorrow morning. The work is expected to take approximately two hours. During that time, staff should use the smaller machine in the adjoining room. However, that machine can handle only sheets up to 30 centimeters wide. Orders requiring wider sheets should therefore be set aside until the main machine is available again. The supervisor will notify staff once the servicing is complete. Thank you for your cooperation."
+    },
+    {
+      "id": "v700-lr50-p6-02",
+      "filled_passage": "Dear Ms. Nerren,\nThank you for providing the revised sample of the insulated lunch bag. We found that the new lining retains heat more effectively than the previous material. The zipper also operates more smoothly. Nevertheless, we would like to conduct a final test using a filled bag before approving the design. Please send three additional units with the same lining and fastening system. We would appreciate having the samples delivered by the end of the week. Our purchasing decision will depend on the results of the final test."
+    },
+    {
+      "id": "v700-lr50-p6-03",
+      "filled_passage": "The Seaburn Trail Association has opened a short accessible trail near the harbor. Its surface has been specifically designed to accommodate visitors who use wheelchairs or walking aids. The entire route has a gentle gradient and no steps. Benches have been placed at regular intervals for visitors who need to rest. A map showing the trail’s entrance and facilities is now available at the visitor center. The association invites users to provide feedback to help identify any further improvements."
+    },
+    {
+      "id": "v700-lr50-p6-04",
+      "filled_passage": "The Alderwick Furniture Cooperative is inviting its members to participate in a new product photography workshop. The session will focus on how to present small handmade objects using simple lighting. Participants should bring one or two completed items to photograph. Cameras and tripods will be available to borrow if necessary. No prior photography experience is required. The workshop will be limited to eight participants to ensure that everyone receives individual attention. Those interested should register early, as seats will be assigned in the order applications are received."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

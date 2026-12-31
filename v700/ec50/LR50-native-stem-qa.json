@@ -1,0 +1,105 @@
+{
+  "sourceSha256": "c0aec13329cd815028febd31d751eea7b0c5016e85fedf411fcee170bb1b896c",
+  "manifestSha256": "13b03b2436a6fb5d04bc3c7659685ebc1756358e14d0221bd8051a0733e32880",
+  "exactNativeReference": {
+    "id": "v700-lr50-p2-02-s1",
+    "path": "v86-audio/ec50/v700-lr50-p2-02-s1.mp3",
+    "text": "Why are the handwritten receipts filed separately from the printed ones?",
+    "spoken": "Why are the handwritten receipts filed separately from the printed ones?",
+    "voice": "en-US-AriaNeural",
+    "exam": "LR50",
+    "part": 2,
+    "group": "v700-lr50-p2-02",
+    "role": "source",
+    "vi": "Vì sao biên lai viết tay lưu riêng bản in?",
+    "sha256": "eb1c302a488b6e327f194ad57774b6238182e28038b50317a5fbd5a1a4f1a3de",
+    "bytes": 27936,
+    "duration": 4.656,
+    "decodedSeconds": 4.656
+  },
+  "nativeManifestSha256": "622ece9a3c66f3fbf3779e01b6a88430f1249defbd579523851954450414ec45",
+  "nativeIndependentReports": {
+    "lr50-targeted-native-asr.json": {
+      "model": "base",
+      "rawReportSha256": "7906382281b48349ea217ed9101cd81c2ffae03d6d7ffd2e10d711d2a74989b3",
+      "rawLogSha256": "feac723e75c13f1412f32509c56cb038587b7d678843d1c1d08d6e6d5c64b47b",
+      "results": [
+        {
+          "id": "v700-lr50-p2-02-s1",
+          "sha256": "eb1c302a488b6e327f194ad57774b6238182e28038b50317a5fbd5a1a4f1a3de",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-US-AriaNeural",
+          "expected": "Why are the handwritten receipts filed separately from the printed ones?",
+          "recognized": "Why are the handwritten receipts filed separately from the printed ones?",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "lr50-targeted-native-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "d83e7fb3b3416a694577ff63b77adc52f8dac9ca2d330e961b818c8bfaa01f09",
+      "rawLogSha256": "309eba5137c9ee95db34fdcf586e0c84f8d8b3d4f28ee841aac8814d68397ed0",
+      "results": [
+        {
+          "id": "v700-lr50-p2-02-s1",
+          "sha256": "eb1c302a488b6e327f194ad57774b6238182e28038b50317a5fbd5a1a4f1a3de",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-US-AriaNeural",
+          "expected": "Why are the handwritten receipts filed separately from the printed ones?",
+          "recognized": "Why are the handwritten receipts filed separately from the printed ones?",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    }
+  },
+  "nativeFallbackReasons": {
+    "v700-lr50-p2-07-s2": "Acoustic quality gate (voiced correlation 0.957513 < .970)",
+    "v700-lr50-p2-02-s1": "40kbps candidate ASR failed fused Why are and handwritten (.7273); exact native independent base and tiny both verbatim full stem1.0. Exact native retained, no source edit; prior encoded/raw dual reports archived.",
+    "v700-lr50-p3-09-s4": "40kbps candidate rejected by independent paired ASR: score 1.0000 native to 0.8750 encoded (delta -0.1250, threshold -0.030); exact native retained"
+  },
+  "rejectedEncodedProof": [
+    {
+      "actions": [
+        {
+          "id": "v700-lr50-p2-07-s2",
+          "reason": "Acoustic quality gate (voiced correlation 0.957513 < .970)",
+          "action": "Existing automatic acoustic exception retained exact native; normalized explicit fallback task identity",
+          "nativeSha256": "9b79daf0d0b35877172555263704266a8d01261bea1ae44e24d3c286b720fb4f"
+        },
+        {
+          "id": "v700-lr50-p2-02-s1",
+          "reason": "40kbps candidate ASR failed fused Why are and handwritten (.7273); exact native independent base and tiny both verbatim full stem1.0. Exact native retained, no source edit; prior encoded/raw dual reports archived.",
+          "action": "Exact verified precompression original retained",
+          "nativeSha256": "eb1c302a488b6e327f194ad57774b6238182e28038b50317a5fbd5a1a4f1a3de"
+        }
+      ],
+      "actionsSha256": "f7042ecf244e8a4275335d9396fea85a0b27f171da3c2dcbb9a7faea410fa93d",
+      "rejectedEncoded": {
+        "v700-lr50-p2-02-s1.mp3": "c9ec455733e19b4c7520299d1c4bb21393823803a70605393900776200b24812"
+      }
+    },
+    {
+      "actions": [
+        {
+          "id": "v700-lr50-p3-09-s4",
+          "reason": "40kbps candidate rejected by independent paired ASR: score 1.0000 native to 0.8750 encoded (delta -0.1250, threshold -0.030); exact native retained",
+          "action": "Exact verified precompression original retained",
+          "nativeSha256": "45754274f65f8e10762fd186840bd2e42355b867f24e4bd3e636c76dea11cb5c"
+        }
+      ],
+      "actionsSha256": "174b969fa43d4ea57337a72a60878ac5cdb204b9b7981827eb9769a1b3c64804",
+      "rejectedEncoded": {
+        "v700-lr50-p3-09-s4.mp3": "7c288a6a85c120842de077f1022f0732451cfc0b98b227346bb96e5558851abd"
+      }
+    }
+  ],
+  "note": "Original native restored after candidate speech gate failed stem/handwritten. Both independent native models exact verbatim 1.0. Separate paired sample failed compression regression and retains exact native too. No source text, answer, or cue change."
+}

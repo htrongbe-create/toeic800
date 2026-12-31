@@ -248,3 +248,31 @@ term, authored meaning and explicit POS, and source-scope evidence. The
 verified LR44 production measured 904,566,182 installer bytes and 904,601,048
 full wrapper bytes. The branch and main builds measure their actual size
 independently; reject publication at or above 970,000,000 bytes.
+
+### Final 50-exam release preparation (LR48–50)
+The contiguous active bank now contains LR01–LR50, exactly 200 questions
+per exam, 10,000 questions overall. Every exam is an original TOEIC-style
+practice test, not a claim of official ETS material. The independent
+authored-bank and packed-active duplicate audits agree exactly: no complete
+question, source context or Part 2/5 stem duplicated across active exams.
+Two reviewed generic question forms use substantively different topics;
+the eight previous revised slots retain original archived questions and
+historical scores. All 26 added exam packs are hash-pinned.
+
+Source-only aggregate audio QA reports all 6,630 new original speech clips,
+4,073 exact timed sentence cues, 794/794 independently sampled speech
+matches, 706 direct and 27 resolved timing checks, 178 actual browser
+playback checks, and all 20 mixed-encoding exams strict paired quality
+checks passed. Original recordings remain immutable; source/audio proofs
+including narrow native fallback remain auditable. Public practice
+availability remains honest: unsupported historical sentence ranges keep
+whole-source playback, rather than guessed timing.
+
+The final generated dictionary includes 14,435 known terms/phrases, 16,874
+meaning/POS pairs and the existing 120-day curriculum. All previous
+authored meanings and explicit types survive. LR25–50 Part 2 has 650
+questions with 1,950 individual reviewed answer-choice explanations.
+Every existing source/audio archive retains its exact bytes and stored
+progress/archived results remain unchanged. The release installer and
+Pages workflow retain the 970,000,000-byte cap; actual full wrapper size
+is checked before publication. No source-only QA files are published.

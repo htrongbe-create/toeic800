@@ -1,0 +1,234 @@
+{
+  "sourceSha256": "e3c894146cb0b3b5fb4fb72db24e22136ffe4753e3cd29ff8ce6f633299970a5",
+  "manifestSha256": "ec005393f13108eba1dfa9db482a266eef79d44db652c26e0c8fe860ccc8da9a",
+  "exactNativeReference": {
+    "id": "v700-lr49-p4-08-s1",
+    "path": "v86-audio/ec50/v700-lr49-p4-08-s1.mp3",
+    "text": "This is an update from the Hillcrest Neighborhood Association about the refurbishment of our community center. The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting. We expect the center to reopen for regular activities next Monday. However, the small meeting room will remain unavailable for another week while the ceiling is repainted. Groups with meeting room reservations for next week will be contacted individually and offered an alternative room at the nearby library. We appreciate your patience. Updated photographs of the work are available on the association website if you would like to see the progress.",
+    "spoken": "This is an update from the Hillcrest Neighborhood Association about the refurbishment of our community center. The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting. We expect the center to reopen for regular activities next Monday. However, the small meeting room will remain unavailable for another week while the ceiling is repainted. Groups with meeting room reservations for next week will be contacted individually and offered an alternative room at the nearby library. We appreciate your patience. Updated photographs of the work are available on the association website if you would like to see the progress.",
+    "voice": "en-GB-RyanNeural",
+    "exam": "LR49",
+    "part": 4,
+    "group": "v700-lr49-p4-08",
+    "role": "source",
+    "vi": "Cập nhật hội dân cư Hillcrest về cải tạo nhà cộng đồng. Lắp sàn mới hoàn thành ở sảnh chính, nhà thầu đang thay đèn cửa. Dự kiến mở hoạt động thường thứ Hai tới. Nhưng phòng họp nhỏ chưa dùng thêm tuần khi sơn lại trần. Nhóm đặt phòng họp tuần tới sẽ liên hệ riêng và đề nghị phòng thay tại thư viện gần. Cảm ơn kiên nhẫn. Ảnh cập nhật có web hội nếu muốn xem tiến độ.",
+    "sha256": "a3329c015d14728ece30afd5953a6ed63d68d62e8ee56709d573d287676dc457",
+    "bytes": 244944,
+    "duration": 40.824,
+    "decodedSeconds": 40.824
+  },
+  "nativeCueMap": {
+    "sourceId": "v700-lr49-p4-08-s1",
+    "exam": "LR49",
+    "part": 4,
+    "group": "v700-lr49-p4-08",
+    "audio": "v86-audio/ec50/v700-lr49-p4-08-s1.mp3",
+    "sha256": "a3329c015d14728ece30afd5953a6ed63d68d62e8ee56709d573d287676dc457",
+    "duration": 40.824,
+    "match": 1.0,
+    "method": "tts-boundary+pause",
+    "cues": [
+      {
+        "en": "This is an update from the Hillcrest Neighborhood Association about the refurbishment of our community center.",
+        "start": 0.0,
+        "end": 5.921
+      },
+      {
+        "en": "The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting.",
+        "start": 5.921,
+        "end": 13.018
+      },
+      {
+        "en": "We expect the center to reopen for regular activities next Monday.",
+        "start": 13.018,
+        "end": 17.63
+      },
+      {
+        "en": "However, the small meeting room will remain unavailable for another week while the ceiling is repainted.",
+        "start": 17.63,
+        "end": 23.769
+      },
+      {
+        "en": "Groups with meeting room reservations for next week will be contacted individually and offered an alternative room at the nearby library.",
+        "start": 23.769,
+        "end": 31.52
+      },
+      {
+        "en": "We appreciate your patience.",
+        "start": 31.52,
+        "end": 34.034
+      },
+      {
+        "en": "Updated photographs of the work are available on the association website if you would like to see the progress.",
+        "start": 34.034,
+        "end": 40.824
+      }
+    ]
+  },
+  "nativeIndependentReports": [
+    {
+      "model": "base",
+      "rawReportSha256": "3127a433b4c910d8b3871ebc0c77b9a6431f9f8c69d79b5036fb39da066136db",
+      "rawLogSha256": "6b15c0a542f79c9ee608369b1f5dfbb6f67d2dc42e4dcdf3541b5759b5be2a4b",
+      "result": {
+        "id": "v700-lr49-p4-08-s1",
+        "sha256": "a3329c015d14728ece30afd5953a6ed63d68d62e8ee56709d573d287676dc457",
+        "cueDigest": "589f74b59abaf75fd573b43161491ddb9b7c8dd6f7738272c1473be00283a41a",
+        "part": 4,
+        "role": "source",
+        "voice": "en-GB-RyanNeural",
+        "expected": "This is an update from the Hillcrest Neighborhood Association about the refurbishment of our community center. The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting. We expect the center to reopen for regular activities next Monday. However, the small meeting room will remain unavailable for another week while the ceiling is repainted. Groups with meeting room reservations for next week will be contacted individually and offered an alternative room at the nearby library. We appreciate your patience. Updated photographs of the work are available on the association website if you would like to see the progress.",
+        "recognized": "This is an update from the Hillcrest Neighborhood Association about the refurbishment of our community center. The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting. We expect the center to reopen for regular activities next Monday. However, the small meeting room will remain unavailable for another week while the ceiling is repainted. Groups with meeting room reservations for next week will be contacted individually digitally and offered an alternative room at the nearby library. We appreciate your patience. Updated photographs of the work are available on the Association website if you would like to see the progress.",
+        "ratio": 0.9954,
+        "rawRatio": 0.9954,
+        "status": "match",
+        "boundaryChecks": [
+          {
+            "cueEnd": 5.921,
+            "beforeToken": "center",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 5.2,
+            "recognizedAfterStart": 6.22
+          },
+          {
+            "cueEnd": 13.018,
+            "beforeToken": "lighting",
+            "afterToken": "we",
+            "status": "match",
+            "recognizedBeforeEnd": 12.24,
+            "recognizedAfterStart": 13.24
+          },
+          {
+            "cueEnd": 17.63,
+            "beforeToken": "monday",
+            "afterToken": "however",
+            "status": "match",
+            "recognizedBeforeEnd": 17.0,
+            "recognizedAfterStart": 18.08
+          },
+          {
+            "cueEnd": 23.769,
+            "beforeToken": "repainted",
+            "afterToken": "groups",
+            "status": "match",
+            "recognizedBeforeEnd": 23.12,
+            "recognizedAfterStart": 24.06
+          },
+          {
+            "cueEnd": 31.52,
+            "beforeToken": "library",
+            "afterToken": "we",
+            "status": "match",
+            "recognizedBeforeEnd": 30.9,
+            "recognizedAfterStart": 31.98
+          },
+          {
+            "cueEnd": 34.034,
+            "beforeToken": "patience",
+            "afterToken": "updated",
+            "status": "match",
+            "recognizedBeforeEnd": 33.38,
+            "recognizedAfterStart": 34.4
+          }
+        ]
+      }
+    },
+    {
+      "model": "tiny",
+      "rawReportSha256": "effbec89dd03ac79c7fb755eb82a73bce122ecbc3a7d0282e70874bf9afc425c",
+      "rawLogSha256": "63b61c59113993dd8e564fc87d9cb71ae4b841b50951e43e51cf0c39a706ec8d",
+      "result": {
+        "id": "v700-lr49-p4-08-s1",
+        "sha256": "a3329c015d14728ece30afd5953a6ed63d68d62e8ee56709d573d287676dc457",
+        "cueDigest": "589f74b59abaf75fd573b43161491ddb9b7c8dd6f7738272c1473be00283a41a",
+        "part": 4,
+        "role": "source",
+        "voice": "en-GB-RyanNeural",
+        "expected": "This is an update from the Hillcrest Neighborhood Association about the refurbishment of our community center. The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting. We expect the center to reopen for regular activities next Monday. However, the small meeting room will remain unavailable for another week while the ceiling is repainted. Groups with meeting room reservations for next week will be contacted individually and offered an alternative room at the nearby library. We appreciate your patience. Updated photographs of the work are available on the association website if you would like to see the progress.",
+        "recognized": "This is an update from the Hillcrest neighborhood association about the refurbishment of our community center. The installation of new flooring has been completed in the main hall, and the contractor is now replacing the entrance lighting. We expect the center to reopen for regular activities next Monday. However, the small meeting room will remain unavailable for another week while the ceiling is repainted. Groups with meeting room reservations for next week will be contacted individually and offered an alternative room at the nearby library. We appreciate your patience. Updated photographs of the work are available on the Association website if you would like to see the progress.",
+        "ratio": 1.0,
+        "rawRatio": 1.0,
+        "status": "match",
+        "boundaryChecks": [
+          {
+            "cueEnd": 5.921,
+            "beforeToken": "center",
+            "afterToken": "the",
+            "status": "match",
+            "recognizedBeforeEnd": 5.6,
+            "recognizedAfterStart": 6.46
+          },
+          {
+            "cueEnd": 13.018,
+            "beforeToken": "lighting",
+            "afterToken": "we",
+            "status": "match",
+            "recognizedBeforeEnd": 12.54,
+            "recognizedAfterStart": 13.64
+          },
+          {
+            "cueEnd": 17.63,
+            "beforeToken": "monday",
+            "afterToken": "however",
+            "status": "match",
+            "recognizedBeforeEnd": 17.14,
+            "recognizedAfterStart": 18.24
+          },
+          {
+            "cueEnd": 23.769,
+            "beforeToken": "repainted",
+            "afterToken": "groups",
+            "status": "match",
+            "recognizedBeforeEnd": 23.42,
+            "recognizedAfterStart": 24.34
+          },
+          {
+            "cueEnd": 31.52,
+            "beforeToken": "library",
+            "afterToken": "we",
+            "status": "match",
+            "recognizedBeforeEnd": 31.2,
+            "recognizedAfterStart": 32.2
+          },
+          {
+            "cueEnd": 34.034,
+            "beforeToken": "patience",
+            "afterToken": "updated",
+            "status": "match",
+            "recognizedBeforeEnd": 33.82,
+            "recognizedAfterStart": 34.72
+          }
+        ]
+      }
+    }
+  ],
+  "rejectedEncodedProof": [
+    {
+      "actions": [
+        {
+          "id": "v700-lr49-p2-20-s4",
+          "reason": "Acoustic quality gate (voiced correlation 0.966936 < .970)",
+          "action": "Existing automatic acoustic exception retained exact native; normalized explicit fallback task identity",
+          "nativeSha256": "80a545e643f6977a6181b3c8ee4eb424b34233c90d8c15aa3e75d0d4829dd37b"
+        },
+        {
+          "id": "v700-lr49-p2-24-s4",
+          "reason": "Acoustic quality gate (voiced correlation 0.961733 < .970)",
+          "action": "Existing automatic acoustic exception retained exact native; normalized explicit fallback task identity",
+          "nativeSha256": "0fee4b1dbf84e4b9169a724a77196c997305ed10d8d2559bba5e046721bdad9c"
+        },
+        {
+          "id": "v700-lr49-p4-08-s1",
+          "reason": "Encoded candidate exact boundary ASR failed raw US/British written forms (.875); exact native 48k independently base .9954 and tiny full transcript 1.0, both all 6 measured direct boundaries match, exact US spelling in both. Retain verified native source/cue reference; no orthography normalization. Raw native/encoded proof archived.",
+          "action": "Exact verified precompression original retained",
+          "nativeSha256": "a3329c015d14728ece30afd5953a6ed63d68d62e8ee56709d573d287676dc457"
+        }
+      ],
+      "actionsSha256": "3e10688a89a7618dfabcec6b9160f8dd54f40cf5d7aacd6be65f8ec86c9edd6b",
+      "rejectedEncodedSha256": "b92f4058a2b40e66e0f6064ed39b8b2e6235b2dca0a59123ee0d2cf3f90a0827"
+    }
+  ],
+  "reason": "Encoded candidate exact boundary ASR failed raw US/British written forms (.875); exact native 48k independently base .9954 and tiny full transcript 1.0, both all 6 measured direct boundaries match, exact US spelling in both. Retain verified native source/cue reference; no orthography normalization. Raw native/encoded proof archived.",
+  "note": "Exact original native restored; both models direct6/6 boundaries, tiny full exact, base .9954 raw extra ASR digitally retained. No spelling normalization or source/cue reconstruction."
+}
