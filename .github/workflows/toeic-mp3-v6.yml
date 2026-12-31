@@ -161,6 +161,9 @@ jobs:
         test -f compass-v600-addon.zip
         python -m zipfile -e compass-v600-addon.zip .compass-v600
         python .compass-v600/install-v600.py
+        # V700 is a lightweight study dashboard; it reuses all V600 learning data.
+        mkdir -p plan/site/v700
+        cp v700/index.html v700/style.css v700/app.js plan/site/v700/
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -1920,6 +1923,10 @@ jobs:
                 if len(parts)==1: allowed=p.is_dir()
                 elif len(parts)==2: allowed=(p.is_dir() and p.name in {'audio','photos','media'}) or (p.is_file() and p.name in {'index.html','style.css','app.js','catalog.js','coach.html','coach.js','coach.css','pronunciation.json','quality.html','quality.js','content.json','bank-lr24.json','vocab-data.js','audio-manifest.json','qa-report.json','audio-render-report.json','media-render-report.json','listen-exam.html','listen-exam.js','listen-exam.css','diagnostics.html','diagnostics.js','diagnostics.css','diagnostics-core.js','strict.html','strict.js','strict-core.js','strict.css'})
                 elif len(parts)==3: allowed=p.is_file() and (('/'.join(parts[1:]) in allowed600audio and p.stat().st_size>500) or (parts[1]=='photos' and p.name in {f'{prefix}-{i}.jpg' for prefix in ('lr24',) for i in range(1,7)}) or (parts[1]=='media' and p.name in allowed600media))
+                else: allowed=False
+            if parts[0]=='v700':
+                if len(parts)==1: allowed=p.is_dir()
+                elif len(parts)==2: allowed=p.is_file() and p.name in {'index.html','style.css','app.js'}
                 else: allowed=False
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
