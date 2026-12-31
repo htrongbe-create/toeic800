@@ -319,7 +319,7 @@ def install(site,root=SRC):
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
-    size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<900_000_000,'Assembled site exceeds 900 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 900 MB limit:',900_000_000-size)
+    size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<970_000_000,'Assembled site exceeds 970 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 970 MB limit:',970_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
 

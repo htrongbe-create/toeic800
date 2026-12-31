@@ -1,0 +1,19 @@
+{
+  "previousVerifiedProductionIndex": {
+    "releasedExams": 41,
+    "sha256": "06986737409151e4ad2d112719f71fade552916d154f945fdcbf262ebb292426",
+    "headwords": 12002,
+    "meanings": 14013,
+    "explicitTypedPairs": 6889
+  },
+  "newVerifiedFixtureIndex": {
+    "releasedExams": 44,
+    "sha256": "aa43a50bf8d4e5b53faf7796b1990d586ed5a989e78a3dff5bc54af6c77f92d7",
+    "headwords": 12914,
+    "meanings": 15055
+  },
+  "allPriorTermsMeaningsExplicitTypesScopesAndVariantsRetained": true,
+  "originalDictionaryCourseSkillSourcesIdentical": true,
+  "negativeScopeDeletionRejected": true,
+  "notes": "Source QA only. The same appendix verifier runs against actual prior production artifact and final generated index. Untyped relationship evidence can move from formerly unambiguous typed sense to its correct untyped record when a new authored POS makes inference ambiguous."
+}

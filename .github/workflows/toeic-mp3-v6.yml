@@ -1967,7 +1967,7 @@ jobs:
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
         size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
-        assert size<900_000_000,'Site too large'
+        assert size<970_000_000,'Site too large'
         print(f'All {len(clips)} neural MP3 files validated. Site size: {size/1e6:.1f} MB')
         # Verify the original files match the sentence timing manifest byte-for-byte.
         import hashlib,re

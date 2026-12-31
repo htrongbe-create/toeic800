@@ -220,3 +220,22 @@ The installer runs after visual/revision/Part 2 reason assembly; use
 `test_vocab_search.cjs` for actual mobile lookup, pronunciation, SRS,
 history and strict/guided isolation. Neither generated dictionary shards
 nor the full unpublished author master for future exams are source inputs.
+
+### Eighth release preparation: vocabulary append preservation
+The incremental release now compares the actual preceding published
+dictionary index with its regenerated successor. It proves every previous
+term/form, bilingual meaning, explicit part-of-speech pair and source scope
+remains available, while permitting an untyped matching sense to acquire an
+authored part of speech. Original dictionary, course, pronunciation and skill
+source hashes remain identical; only the canonical bank's appended groups and
+the released exam catalog are expected data-input changes. Dictionary output
+paths alone may update deterministically, alongside the exact standard exam
+append list. No legacy MP3/image replacement or recompression.
+
+The verified LR41 full deployed artifact contained 877,148,842 bytes. The
+release guard is now 970,000,000 bytes (decimal), retaining a 30 MB margin
+below the documented 1 GB GitHub Pages limit and room for the remaining
+nine original exams. Every build measures all actual assembled files before
+publication. Original verified audio/photos and all prior archives remain
+immutable; the increased guard avoids unnecessary quality reductions. If
+the assembled site reaches the guard, the build fails closed.

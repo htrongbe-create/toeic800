@@ -1,0 +1,87 @@
+{
+  "sourceSha256": "d3d4783393955606ddd0d94528604f559817881a54b3c1a96f93248d99099441",
+  "manifestSha256": "3f770fe00dc5af050d99283f404ad9a0b1cb9bd3531bea36f188754f46549a06",
+  "task": {
+    "id": "v700-lr44-p2-12-s3",
+    "path": "v86-audio/ec50/v700-lr44-p2-12-s3.mp3",
+    "text": "The purchase price includes shipping.",
+    "spoken": "B. The purchase price includes shipping.",
+    "voice": "en-US-GuyNeural",
+    "exam": "LR44",
+    "part": 2,
+    "group": "v700-lr44-p2-12",
+    "role": "source",
+    "vi": "Giá mua gồm vận chuyển.",
+    "sha256": "ed33250cc69edaa885a8bbfaf9d9f8761761f603d32ca405078b836bfa77df6d",
+    "bytes": 19152,
+    "duration": 3.192,
+    "decodedSeconds": 3.192
+  },
+  "reason": "40kbps candidate speech ASR failed label B→V (.8333); exact native independent base explicit B and tiny exact B homophone/body both 1.0, exact native retained. Prior encoded candidate and raw native reports archived.",
+  "exactNativeSha256": "ed33250cc69edaa885a8bbfaf9d9f8761761f603d32ca405078b836bfa77df6d",
+  "priorEncodedSha256": "8cac38ced87df09e9ad17bbff365448ff24a28c494d4037b091a167499bcfbfb",
+  "priorEncodedVerificationSha256": "503cabf3eb8704aec4e2373f922bf00414bfb90df7f502aa5ffd666ab343f0c2",
+  "nativeFallbackActions": [
+    {
+      "id": "v700-lr44-p2-13-s4",
+      "reason": "Acoustic quality gate (voiced correlation 0.968936 < .970)",
+      "action": "Existing automatic acoustic exception retained exact native; normalized explicit fallback task identity",
+      "nativeSha256": "6a15ae26c0deb5201b22dbc05cfdfd8bee29b33118d9a7e506d01f9c061cfce0"
+    },
+    {
+      "id": "v700-lr44-p3-09-s2",
+      "reason": "Acoustic quality gate (voiced correlation 0.968671 < .970)",
+      "action": "Existing automatic acoustic exception retained exact native; normalized explicit fallback task identity",
+      "nativeSha256": "7331327e528390ce63510adb7749fb9a9b23d1438d07e28ddc1946992a8b3f8f"
+    },
+    {
+      "id": "v700-lr44-p2-12-s3",
+      "reason": "40kbps candidate speech ASR failed label B→V (.8333); exact native independent base explicit B and tiny exact B homophone/body both 1.0, exact native retained. Prior encoded candidate and raw native reports archived.",
+      "action": "Exact verified precompression original retained",
+      "nativeSha256": "ed33250cc69edaa885a8bbfaf9d9f8761761f603d32ca405078b836bfa77df6d"
+    }
+  ],
+  "nativeFallbackActionsSha256": "2a29a15a4ed21c7ef7a2f084293fdc0b47202674c0aa2e55b9ff337f59572f16",
+  "targetedNativeManifestSha256": "648defe37a9f63c77bcb8c7cf1503ae4ba00cbfede0de38885a0f9867a198e44",
+  "targetedIndependentReports": {
+    "lr44-targeted-native-asr.json": {
+      "model": "base",
+      "rawReportSha256": "d144e2e1b7941c7d3a3e903cc1b74804ecac4e9d21092ff8bafb354a27d0f934",
+      "results": [
+        {
+          "id": "v700-lr44-p2-12-s3",
+          "sha256": "ed33250cc69edaa885a8bbfaf9d9f8761761f603d32ca405078b836bfa77df6d",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "B. The purchase price includes shipping.",
+          "recognized": "B. The purchase price includes shipping.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "lr44-targeted-native-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "c76bacfc290de706f3d29eef806c891ba77ecb0c6fc37941083d4876573c9f21",
+      "results": [
+        {
+          "id": "v700-lr44-p2-12-s3",
+          "sha256": "ed33250cc69edaa885a8bbfaf9d9f8761761f603d32ca405078b836bfa77df6d",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "B. The purchase price includes shipping.",
+          "recognized": "Be the purchase price includes shipping.",
+          "ratio": 1.0,
+          "rawRatio": 0.8333,
+          "status": "match"
+        }
+      ]
+    }
+  },
+  "note": "Base ASR exact explicit B; tiny Be is an exact spoken letter homophone and raw text/ratio retained. Original native file was restored, not a new synthesis."
+}
