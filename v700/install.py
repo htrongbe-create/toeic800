@@ -67,3 +67,6 @@ p=SITE/'index.html';raw=p.read_text(encoding='utf-8');assert 'location.replace(p
 raw=raw.replace('href="./v600/index.html"','href="./v700/index.html"').replace('Mở English Compass 990 · V600','Mở English Compass 990').replace('English Compass 990 · V600','English Compass 990').replace('q.has("tab")?"./v120/index.html"','q.has("tab")?"./v120/v700.html"').replace('q.has("skill")?"./v201/index.html":"./v600/index.html"','q.has("skill")?"./v201/v700.html":"./v700/index.html"')
 p.write_text(raw,encoding='utf-8')
 print('Installed V700 canonical entry, original learning modules and verified supplementary MP3s.')
+
+subprocess.run([sys.executable,str(SRC/'install_shadowing.py'),str(SITE)],check=True)
+

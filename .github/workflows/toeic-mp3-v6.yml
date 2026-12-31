@@ -1925,10 +1925,10 @@ jobs:
                 else: allowed=False
             if parts[0]=='v700':
                 if len(parts)==1: allowed=p.is_dir()
-                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css'})
+                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css','shadowing.html','shadowing.css','shadowing.js'})
                 elif len(parts)==3: allowed=p.is_file() and parts[1]=='mini-audio' and p.name in {f'l{i:02d}-{suffix}.mp3' for i in range(1,11) for suffix in ('q','a','b','c','all')} and p.stat().st_size>500
                 else: allowed=False
-            if '/'.join(parts) in {'v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','speaking-toeic-v700.html','writing-v700.html'}:
+            if '/'.join(parts) in {'v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','speaking-toeic-v700.html','writing-v700.html','video-v700.html','video-v700-app.js'}:
                 allowed=p.is_file()
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
@@ -1955,4 +1955,5 @@ jobs:
     steps:
     - uses: actions/deploy-pages@v4
       id: deployment
+
 

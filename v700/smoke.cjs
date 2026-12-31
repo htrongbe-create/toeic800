@@ -42,7 +42,7 @@ const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript;
    await page.locator('.four-skills a[href="#'+route+'"]').click(); await page.getByRole('heading',{name:heading,level:1,exact:true}).waitFor();
    assert.equal(await page.locator('nav a[data-view='+route+']').getAttribute('aria-current'),'page');
    for(let i=0;i<ids.length;i++){assert.equal(await page.locator('[data-destination="'+ids[i]+'"]').getAttribute('href'),paths[i]);}
-   assert.equal(await page.locator('[data-destination]').count(),route==='speaking'?13:7);
+   assert.equal(await page.locator('[data-destination]').count(),route==='speaking'?13:7);if(route==='speaking'){assert.equal(await page.locator('a[href="shadowing.html"]').count(),1);assert.equal(await page.locator('a[href="../video-v700.html?mode=custom"]').count(),1);}
    await page.reload();await page.getByRole('heading',{name:heading,level:1,exact:true}).waitFor();
    await page.locator('nav a[data-view=home]').click();await page.getByRole('heading',{name:'Hôm nay học gì?',level:1,exact:true}).waitFor();
   }
@@ -60,3 +60,4 @@ const types = {'.html':'text/html; charset=utf-8','.js':'application/javascript;
   assert.deepEqual(errors,[]);console.log('PASS: V700 browser smoke, local progress unchanged, daily goal, search and filters, responsive width and theme.');
  } finally {if(browser)await browser.close();await new Promise(r=>server.close(r));}
 })().catch(e=>{console.error(e);process.exitCode=1;});
+

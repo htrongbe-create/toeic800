@@ -1,0 +1,24 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),http=require('node:http'),os=require('node:os'),{execFileSync}=require('node:child_process');
+const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.json':'application/json','.css':'text/css; charset=utf-8','.mp4':'video/mp4','.jpg':'image/jpeg','.png':'image/png','.mp3':'audio/mpeg'};
+(async()=>{
+const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(!p.startsWith(root+path.sep))throw Error();const b=await fs.readFile(p);res.setHeader('content-type',types[path.extname(p)]||'application/octet-stream');res.end(b)}catch{res.writeHead(404);res.end()}});await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser,tmp;
+try{
+const base='http://127.0.0.1:'+server.address().port;
+browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto(base+'/v700/index.html#speaking');await page.getByRole('link',{name:/Mở 261 video/}).click();await page.getByRole('heading',{name:'Luyện nói theo video'}).waitFor();
+assert.match(await page.locator('#result-count').innerText(),/66 video phù hợp · 261 video nguồn/);assert.equal(await page.locator('.tile').count(),24);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+await page.getByRole('button',{name:/Celebrity · Phỏng vấn/}).click();assert.match(await page.locator('#result-count').innerText(),/15 video phù hợp/);
+await page.getByRole('button',{name:/Business · Công việc/}).click();assert.match(await page.locator('#result-count').innerText(),/6 video phù hợp/);
+await page.locator('#search').fill('Meetings');assert.equal(await page.locator('.tile').count(),1);await page.locator('.tile').first().click();await page.getByRole('heading',{name:/Meetings: Office English episode 2/}).waitFor();
+assert.equal(await page.locator('a[href="./v700/shadowing.html"]').count(),1);await page.getByRole('button',{name:'Đặt A'}).waitFor();assert.ok(await page.getByRole('button',{name:/Ghi âm luyện nói/}).isVisible());assert.ok(await page.getByRole('button',{name:'Lặp A–B',exact:false}).count());
+await page.goto(base+'/video-v28.html?mode=media');await page.getByRole('heading',{name:'Luyện nói theo video'}).waitFor();
+await page.getByRole('button',{name:'Video học tiếng Anh'}).click();assert.match(await page.locator('#result-count').innerText(),/195 video phù hợp/);await page.getByRole('button',{name:'A1',exact:true}).click();assert.match(await page.locator('#result-count').innerText(),/42 video phù hợp/);
+await page.locator('#search').fill('https://www.youtube.com/watch?v=m2UD0-IC7iY');assert.match(await page.locator('#link-result').innerText(),/Mở video này/);assert.equal(await page.locator('.tile').count(),1);
+await page.locator('#search').fill('https://youtu.be/abcdefghijk');await page.getByRole('link',{name:/Thêm link này/}).click();await page.locator('#v28-url').waitFor();assert.match(await page.locator('#v28-url').inputValue(),/abcdefghijk/);
+const input=await page.locator('#v28-url').isVisible();assert.ok(input);assert.ok(await page.getByRole('button',{name:'Thêm link'}).isVisible());
+tmp=await fs.mkdtemp(path.join(os.tmpdir(),'shadow-test-'));const f=path.join(tmp,'silent-test.mp4');execFileSync('ffmpeg',['-hide_banner','-loglevel','error','-y','-f','lavfi','-i','color=c=black:s=320x180:d=5','-c:v','libx264','-pix_fmt','yuv420p','-an',f]);
+await page.locator('#v28-local').setInputFiles(f);const video=page.locator('#v28-player video');await video.waitFor();await video.evaluate(async v=>{if(v.readyState<1)await new Promise(r=>v.addEventListener('loadedmetadata',r,{once:true}));v.currentTime=.5});
+await page.getByRole('button',{name:'Đặt A'}).click();await video.evaluate(v=>v.currentTime=2.5);await page.getByRole('button',{name:'Đặt B'}).click();assert.match(await page.locator('#v700-manual-range').innerText(),/A: 00:00 · B: 00:02/);await page.getByRole('button',{name:/Lặp A–B/}).click();await page.locator('#v700-manual-range').filter({hasText:'Đang lặp'}).waitFor({timeout:8000});assert.match(await page.locator('#v700-manual-range').innerText(),/Đang lặp/);await page.getByRole('button',{name:'Dừng lặp'}).click();assert.ok(!(await page.locator('#v700-manual-range').innerText()).includes('Đang lặp'));
+assert.deepEqual(errors,[]);console.log('PASS Shadowing route, 261 sources, category/level/search, pasted link, local video controls and manual A–B repeat.');
+}finally{if(browser)await browser.close();await new Promise(r=>server.close(r));if(tmp)await fs.rm(tmp,{recursive:true,force:true})}
+})().catch(e=>{console.error(e);process.exitCode=1});

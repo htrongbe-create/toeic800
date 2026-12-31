@@ -12,3 +12,9 @@ A static self-study site, no sign-in or cloud-storage requirement. The repositor
 
 ## Deployment
 `python v700/install.py PATH_TO_ASSEMBLED_SITE` builds versioned entry pages from the repository's original generated files and installs the unified landing redirects. The installer checks original LR source fingerprints and all 50 audio byte counts and SHA-256 hashes, and does not overwrite old question/audio assets. Keep the five MP3 ZIP archives and manifest in source control, not on public Pages; only checked regular MP3s are extracted. Release workflow verifies exact allowed modifications and additions, no deletion and byte-for-byte preservation of all other published files. Browser smoke tests exercise the hub, original practice, both mini-tests, mobile vocabulary, Speaking/Writing and the Course. No copying from third-party question banks.
+
+## Shadowing and quality follow-up
+- The Speaking hub opens a dedicated responsive gallery built from the user's existing 261 video sources. Media includes 66 YouTube references; 195 learning videos have assigned CEFR levels. Search/filter by topic, known level, script availability, favorites, and recent items. Paste a valid YouTube/Vimeo link to open the player's existing custom-video form. No copied video/transcripts or false level, duration, subtitle claims.
+- New video player supports a manual A–B loop and recording even without transcript, plus existing SRT/VTT import and source playback. The old video entry redirects into it (music mode remains original). The old video source inventory and local storage are unchanged.
+- Revised Listening practice item order to eliminate the repeated A/B/C cycle without moving the answer labels within any recording. Stable IDs preserve MP3 and previous progress. Added reviewed exact-sense vocabulary from the user's existing exercise bank, retaining honest missing-field labels.
+

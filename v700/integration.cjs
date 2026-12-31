@@ -42,7 +42,7 @@ try{
  assert.match(await page.locator('#stats').innerText(),/20\/20 đã làm/);await page.reload();assert.match(await page.locator('#stats').innerText(),/20\/20 đã làm/);assert.ok(await fit());
  // Supplemental Listening has 50 original MP3s validated in installer.
  await goto('/v700/mini-listening.html');await heading('Listening Part 2 · Luyện phản xạ').waitFor();
- const qs=await page.evaluate(()=>window.MINI_LISTENING);assert.equal(qs.length,10);assert.equal(await page.locator('#solution').innerText(),'');
+ const qs=await page.evaluate(()=>window.MINI_LISTENING);assert.equal(qs.length,10);const ids=qs.map(q=>q.id),keys=qs.map(q=>q.correct);assert.equal(new Set(ids).size,10);assert.ok(!keys.slice(0,9).every((v,i)=>v===keys[i%3]));assert.ok([0,1,2].every(k=>keys.filter(x=>x===k).length>=3));assert.equal(await page.locator('#solution').innerText(),'');
  await page.locator('#audio').evaluate(async a=>{await new Promise((resolve,reject)=>{a.addEventListener('loadedmetadata',resolve,{once:true});a.addEventListener('error',()=>reject(Error('MP3 load failed')),{once:true});a.load();setTimeout(()=>reject(Error('MP3 timeout')),12000)})});
  assert.ok(await page.locator('#audio').evaluate(a=>a.duration>5));
  await page.locator('input[name=option]').nth((qs[0].correct+1)%3).check();await page.locator('#check').click();assert.match(await page.locator('.result').innerText(),/Chưa đúng/);assert.equal(await page.locator('.reason').count(),3);assert.ok(await fit());
@@ -53,3 +53,4 @@ try{
  assert.deepEqual(errors,[]);console.log('PASS unified old URLs, V700 exact review/retry, mobile vocabulary, 20 original reading items, 10 original listening items & MP3 metadata.');
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}
 })().catch(e=>{console.error(e);process.exitCode=1});
+
