@@ -5,3 +5,11 @@
 .cue-tools{margin-bottom:14px}.cue-title{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.cue-navigation{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}.cue-navigation button{min-height:37px;padding:6px 10px}.cue-navigation button[aria-pressed=true],.cue-navigation button.active{background:#176d5a;color:white;border-color:#176d5a}.cue-tools .muted{font-size:13px;margin:5px 0}.cue-player audio{display:none}.cue-translation{padding:9px 12px;border:1px solid #a9c4b9;border-radius:9px;margin:10px 0}.cue-translation summary{cursor:pointer;font-weight:650;font-size:14px}.cue-translation p{line-height:1.6}.cue-player .player-card .voice-options{margin:3px 0}
 
 .v700-cue-review-panel summary{cursor:pointer;padding:.35rem .1rem}.v700-cue-review-panel li{margin:.35rem 0}.v700-cue-review-panel li .btn{white-space:normal;text-align:left}
+
+/* Expansion: long original passage titles must not enlarge the page on phones. */
+.study-head,.study-head > .toolbar,.study-head > .toolbar > label,.study-head select{min-width:0;max-width:100%}
+.study-head > .toolbar > label{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem}
+.study-head select{flex:1 1 12rem;width:100%}
+.study-head > div:first-child,.question,.choice > div,.source{min-width:0;overflow-wrap:anywhere}
+.graphic{max-width:100%;overflow-x:auto}
+@media(max-width:520px){.study-head > .toolbar{width:100%}.study-head > .toolbar > label{width:100%}.study-head select{width:auto;max-width:100%;flex:1}}

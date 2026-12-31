@@ -1,0 +1,95 @@
+{
+  "sourceSha256": "7739af198c6ba40d460e7b1366fe34411e93c05321b9673dafce77317a12dfbb",
+  "manifestSha256": "5cdca9d08a28616efdfedb4ed5146f63703d97ba95aea521eaa97b9b6783a89a",
+  "cuesSha256": "2ae072ae6d86ea2d6a2074ecc71fa940bc05a57d187458b1621a55baf40b51de",
+  "clips": 255,
+  "bytes": 8663040,
+  "countsByPartAndRole": {
+    "Part 1 source": 24,
+    "Part 2 source": 100,
+    "Part 3 source": 52,
+    "Part 3 question": 39,
+    "Part 4 source": 10,
+    "Part 4 question": 30
+  },
+  "voices": {
+    "en-AU-NatashaNeural": 40,
+    "en-CA-LiamNeural": 34,
+    "en-US-AriaNeural": 31,
+    "en-GB-RyanNeural": 37,
+    "en-AU-WilliamNeural": 18,
+    "en-CA-ClaraNeural": 12,
+    "en-US-GuyNeural": 71,
+    "en-GB-SoniaNeural": 12
+  },
+  "totalSpeechFileDurationSeconds": 1443.84,
+  "sourceCueRecords": 62,
+  "cueSentences": 165,
+  "methods": {
+    "tts-single": 5,
+    "tts-boundary+pause": 57
+  },
+  "perPartSentences": {
+    "3": 108,
+    "4": 57
+  },
+  "individualCueVietnameseCount": 5,
+  "browserPlayback": "6 actual HTMLAudio P1/P2/P3/P4 samples and spoken question passed, range seek and audio timeline confirmed",
+  "allClipVerification": "Exact final expected text, provider SentenceBoundary metadata reconstruction, ffprobe duration, ffmpeg decoded audible PCM, SHA-256, stable source path and ID. All source and P3/P4 question speech generated from original content only. No source transcript copied or music.",
+  "cueVerification": "Each interior cue boundary comes from a matched provider SentenceBoundary next onset, chosen inside independently measured PCM silence; final endpoint actual MP3 container duration. Source cue text joins exactly to untagged source text.",
+  "independentASR": {
+    "sampleCount": 28,
+    "matches": 28,
+    "speechMismatchCount": 0,
+    "normalizedRatioMin": 0.9,
+    "boundaryChecks": {
+      "match": 26,
+      "review": 1,
+      "unresolved": 1
+    },
+    "followUp": "Two automated boundary flags resolved by extracting both adjacent exact cue ranges and re-running independent ASR: both sentence texts fully present with only orthographic numeric/café/punctuation variation. Original waveform cut is within verified acoustic silence. No change to verified cue timing necessary.",
+    "extractReview": [
+      {
+        "file": "lr25-p4-09-s1-cue-extract-review.json",
+        "sha256": "59b01ed08b50e3aeaaf3a8b4f486745dfcba3b46c1939686726ca16cfb701709",
+        "results": [
+          {
+            "cue": 3,
+            "start": 16.897,
+            "end": 25.374,
+            "expected": "Rather than build another facility immediately, management plans to use the existing production line for more hours each day.",
+            "recognized": "Rather than build another facility immediately, management plans to use the existing production line for more hours each day."
+          },
+          {
+            "cue": 4,
+            "start": 25.374,
+            "end": 31.683,
+            "expected": "The change will create twenty-eight positions, most of which involve checking and packing products.",
+            "recognized": "The change will create 28 positions, most of which involve checking and packing products."
+          }
+        ]
+      },
+      {
+        "file": "lr25-p4-04-s1-cue-extract-review.json",
+        "sha256": "cc8e48bd2ccca29f6276f5527c80d0c876d53bce2a9304338ecc3fa34964be94",
+        "results": [
+          {
+            "cue": 1,
+            "start": 0.0,
+            "end": 4.576,
+            "expected": "Welcome, everyone, to the opening session of our neighborhood repair café.",
+            "recognized": "Welcome, everyone, to the opening session of our Neighborhood Repair Cafe."
+          },
+          {
+            "cue": 2,
+            "start": 4.576,
+            "end": 13.111,
+            "expected": "Our volunteers can help residents learn how to mend clothing, tighten loose bicycle parts, and carry out simple repairs to household items.",
+            "recognized": "Our volunteers can help residents learn how to mend clothing, tighten loose bicycle parts and carry out simple repairs to household items."
+          }
+        ]
+      }
+    ],
+    "reportSha256": "d7bbafc5765cb2526c49d4a5463873fa1278d809ba9b1475db95033505e8e701"
+  }
+}

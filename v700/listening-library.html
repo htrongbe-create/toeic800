@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#15564b">
+<title>Kho Listening · English Compass</title>
+<link rel="stylesheet" href="style.css?v=7005">
+<link rel="stylesheet" href="listening-library.css?v=1">
+<script defer src="listening-library.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#main">Đến nội dung chính</a>
+<header class="top listening-top">
+  <a class="brand" href="index.html"><span class="logo" aria-hidden="true">✦</span><span>English Compass<small>TOEIC · Tự học</small></span></a>
+  <nav aria-label="Điều hướng"><a href="index.html">Trang chủ</a><a href="index.html#listening" aria-current="page">Nghe</a><a href="index.html#reading">Đọc</a><a href="index.html#speaking">Nói</a><a href="index.html#writing">Viết</a><a href="index.html#vocab">Từ vựng</a><a href="index.html#exam">Thi thử</a></nav>
+  <div class="top-actions"><button type="button" id="themeButton" aria-label="Chuyển giao diện sáng tối" aria-pressed="false">◐</button></div>
+</header>
+<main id="main">
+  <p class="eyebrow"><a href="index.html#listening">← Trung tâm Listening</a></p>
+  <section class="listening-intro">
+    <div class="intro">
+      <p class="eyebrow">Luyện nghe từng đề · Part 1–4</p>
+      <h1>Kho luyện TOEIC Listening</h1>
+      <p class="muted">Nghe chép, kiểm tra từ còn thiếu, luyện nghe đầy đủ hoặc trả lời câu hỏi. Chọn đề, Part và cách luyện; tiến độ được dùng chung với bài học V700 trên thiết bị này.</p>
+    </div>
+    <aside class="listening-tip"><span aria-hidden="true">✎</span><div><b>Cách luyện hiệu quả</b><p>Nghe không nhìn chữ → tự điền → kiểm tra → nhại lại. Chọn luyện từng câu khi phần đó có mốc MP3 đã kiểm tra.</p></div></aside>
+  </section>
+  <section class="listening-overview" aria-label="Thống kê kho nghe">
+    <div class="metric"><small>Đề LR có Listening</small><strong id="total-exams">—</strong></div>
+    <div class="metric"><small>Đoạn có MP3</small><strong id="total-recordings">—</strong><small id="recording-progress"></small></div>
+    <div class="metric"><small>Câu tách có mốc MP3</small><strong id="total-cues">—</strong><small id="cue-progress"></small></div>
+    <div class="metric"><small>Câu hỏi trắc nghiệm</small><strong id="total-questions">—</strong></div>
+  </section>
+  <section class="panel listening-controls" aria-label="Lọc kho Listening">
+    <div class="filter-block">
+      <span class="filter-label">Cách luyện</span>
+      <div class="filter-buttons" id="mode-buttons" role="group" aria-label="Cách luyện">
+        <button type="button" data-mode="dictation" aria-pressed="true">Nghe chép</button>
+        <button type="button" data-mode="check" aria-pressed="false">Nghe check</button>
+        <button type="button" data-mode="full" aria-pressed="false">Nghe full</button>
+        <button type="button" data-mode="questions" aria-pressed="false">Chọn đáp án</button>
+      </div>
+    </div>
+    <div class="filter-block">
+      <span class="filter-label">Part</span>
+      <div class="filter-buttons" id="part-buttons" role="group" aria-label="Chọn Part">
+        <button type="button" data-part="0" aria-pressed="true">Tất cả</button>
+        <button type="button" data-part="1" aria-pressed="false">Part 1</button>
+        <button type="button" data-part="2" aria-pressed="false">Part 2</button>
+        <button type="button" data-part="3" aria-pressed="false">Part 3</button>
+        <button type="button" data-part="4" aria-pressed="false">Part 4</button>
+      </div>
+    </div>
+    <div class="controls listening-search">
+      <label>Nhóm đề<select id="collection"><option value="all">Tất cả đề</option></select></label>
+      <label>Tìm mã đề<input id="query" type="search" placeholder="LR01, Test 25…" autocomplete="off"></label>
+      <label>Tiến độ<select id="progress-filter"><option value="all">Tất cả</option><option value="new">Chưa bắt đầu</option><option value="active">Đang luyện</option><option value="done">Đã hoàn thành</option></select></label>
+    </div>
+    <p class="tiny muted">Đoạn gốc và câu tách là hai loại bài luyện trên cùng MP3, không cộng hai số thành số file. Câu hỏi trắc nghiệm tính riêng.</p>
+  </section>
+  <p role="status" id="catalog-status" class="muted" aria-live="polite">Đang đọc danh sách đề và MP3 đã kiểm tra…</p>
+  <div id="catalog-rows"></div>
+  <div class="pagination" aria-label="Phân trang đề" hidden id="pagination"><button type="button" id="previous-page">← Trước</button><span id="page-number"></span><button type="button" id="next-page">Tiếp theo →</button></div>
+  <section class="supplementary">
+    <h2>Kho nghe bổ sung</h2>
+    <div class="grid">
+      <a class="card-link" href="mini-listening.html"><span class="tag">MP3 tự biên soạn</span><h3>Part 2 · phản xạ hỏi đáp →</h3><p>Bài nghe bổ sung, không tính vào đề LR đầy đủ.</p></a>
+      <a class="card-link" href="../v201/v700.html?skill=listening&review=1"><span class="tag">Ôn lỗi</span><h3>Câu sai & đánh dấu →</h3><p>Mở lại câu gốc hoặc câu tách đã lưu trong quá trình học.</p></a>
+      <a class="card-link" href="../v201/v700.html?skill=listening"><span class="tag">Tiện ích</span><h3>Kho luyện Listening & nghe riêng →</h3><p>Mở thư viện cũ, phòng nghe US/UK và bài chuyên đề độc lập.</p></a>
+    </div>
+  </section>
+</main>
+<footer><span>English Compass · Học liệu tự biên soạn; không phải đề thi ETS chính thức.</span><a href="index.html#library">Kho học liệu</a></footer>
+</body>
+</html>

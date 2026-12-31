@@ -162,7 +162,7 @@ jobs:
         python -m zipfile -e compass-v600-addon.zip .compass-v600
         python .compass-v600/install-v600.py
         # Install the unified English Compass site once the legacy tree has been assembled.
-        python v700/install.py plan/site
+        python v700/install.py plan/site --defer-expansion
     - name: Khoi phuc MP3 V25 neu co
       id: v25cache
       uses: actions/cache/restore@v4
@@ -1414,6 +1414,10 @@ jobs:
         pattern: toeic-v17-tech-audio-*
         path: plan/site/audio-tech-v17
         merge-multiple: true
+    - name: Install verified expansion after legacy cache assembly
+      run: |
+        python v700/install_ec50.py plan/site
+        python v700/build_listening_manifest.py plan/site
     - name: Kiem tra du tat ca file
       run: |
         python - <<'PY_VERIFY_SITE'
@@ -1521,7 +1525,16 @@ jobs:
         print('V84 MP3s present:',len(list((site/'audio-v84').glob('*.mp3'))),'of 178; other clips use device fallback')
         v86=site/'v86'
         vb=json.loads((v86/'v86-toeic.json').read_text())
-        ex=[g for g in vb['lessons'] if g.get('exam_type')=='LR']
+        import sys
+        sys.path.insert(0,'v700')
+        import install_ec50 as expansion
+        # Keep every original assertion intact for LR01–24.
+        legacy=vb['lessons'][:expansion.LEGACY_RECORDS]
+        assert expansion.digest(expansion.canonical(legacy))==expansion.LEGACY_CANON_SHA
+        extra_groups,extra_files,_=expansion.validate_source(expansion.SRC,legacy)
+        assert vb['lessons'][expansion.LEGACY_RECORDS:]==extra_groups
+        assert all((v86/f).is_file() and expansion.digest((v86/f).read_bytes())==expansion.digest(raw) for f,raw in extra_files.items())
+        ex=[g for g in legacy if g.get('exam_type')=='LR']
         assert len(ex)==2472 and sum(len(g['questions']) for g in ex)==4800
         assert {g['exam'] for g in ex}=={f'LR{i:02}' for i in range(1,25)}
         assert all((v86/g['image']).is_file() for g in vb['lessons'] if g.get('image'))
@@ -1803,7 +1816,8 @@ jobs:
             if parts[0]=='v86':
                 if len(parts)==1: allowed=p.is_dir()
                 elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v86-audio','v86-photos','licenses'}) or (p.is_file() and p.suffix in {'.html','.js','.css','.json'})
-                elif len(parts)==3: allowed=p.is_file() and ((parts[1]=='v86-audio' and p.name in allowed86audio and p.stat().st_size>500) or (parts[1]=='v86-photos' and p.suffix=='.jpg') or (parts[1]=='licenses' and p.suffix in {'.md','.txt','.json'}))
+                elif len(parts)==3: allowed=(p.is_dir() and parts[1] in {'v86-audio','v86-photos'} and parts[2]=='ec50') or (p.is_file() and ((parts[1]=='v86-audio' and p.name in allowed86audio and p.stat().st_size>500) or (parts[1]=='v86-photos' and p.suffix=='.jpg') or (parts[1]=='licenses' and p.suffix in {'.md','.txt','.json'})))
+                elif len(parts)==4: allowed=p.is_file() and '/'.join(parts[1:]) in extra_files and p.stat().st_size>500
                 else: allowed=False
             if parts[0]=='v87':
                 if len(parts)==1: allowed=p.is_dir()
@@ -1925,10 +1939,10 @@ jobs:
                 else: allowed=False
             if parts[0]=='v700':
                 if len(parts)==1: allowed=p.is_dir()
-                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css','shadowing.html','shadowing.css','shadowing.js','nasa-shadowing-data.js','dictation.css','study-lab.css','vocab-study.html','vocab-study.js','grammar-practice.html','grammar-practice.js','sentence-cues.js'})
+                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css','shadowing.html','shadowing.css','shadowing.js','nasa-shadowing-data.js','dictation.css','study-lab.css','vocab-study.html','vocab-study.js','grammar-practice.html','grammar-practice.js','sentence-cues.js','exam-bank.js','listening-library.html','listening-library.js','listening-library.css','listening-availability.json'})
                 elif len(parts)==3: allowed=p.is_file() and parts[1]=='mini-audio' and p.name in {f'l{i:02d}-{suffix}.mp3' for i in range(1,11) for suffix in ('q','a','b','c','all')} and p.stat().st_size>500
                 else: allowed=False
-            if '/'.join(parts) in {'v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','speaking-toeic-v700.html','writing-v700.html','video-v700.html','video-v700-app.js'}:
+            if '/'.join(parts) in {'v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','v120/v700-app.js','speaking-toeic-v700.html','writing-v700.html','video-v700.html','video-v700-app.js'}:
                 allowed=p.is_file()
             assert allowed and not p.is_symlink(), 'Unexpected public file: '+str(p)
         print('Validated',len(vocab_ids),'vocabulary pronunciation MP3s')
@@ -1942,11 +1956,22 @@ jobs:
         assert r.startswith(pre) and r.endswith(';')
         data=json.loads(r[len(pre):-1])
         for entry in data.values():
-            assert re.fullmatch(r'v86-audio/[\w-]+\.mp3',entry['audio'])
+            assert re.fullmatch(r'v86-audio/[\w-]+\.mp3',entry['audio']) or entry['audio'] in extra_files
             p=site/'v86'/entry['audio']
             assert p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest()==entry['sha256'],p
         print('Original MP3s cross-checked against sentence timing manifest:',len(data))
         PY_VERIFY_SITE
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+    - name: Verify all V700 browser functions before full-source deployment
+      run: |
+        npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+        "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+        export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+        for test in smoke sw-course-smoke integration shadowing-test dictation-test study-upgrade-test sentence-test ec50-test listening-catalog-test; do
+          node "v700/$test.cjs" plan/site
+        done
     - uses: actions/configure-pages@v5
     - uses: actions/upload-pages-artifact@v4
       with:

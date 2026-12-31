@@ -1,0 +1,101 @@
+# Original LR expansion (24 → 50)
+
+The published English Compass is still one GitHub Pages site. The 2,563 legacy
+lesson records (including the original 24 full LR examinations) are held
+immutable, with a checked canonical SHA-256. Each new, independently authored
+full examination is appended, not inserted into or rewritten over an old
+examination. Existing group/question/source IDs and localStorage keys are
+unchanged. No materials are represented as ETS-authored tests.
+
+## Per-exam source and media
+
+1. Author a new Listening (6/25/39/30) and Reading (30/16/54) examination in
+   native V86 schema. Use the next contiguous ID (LR25 through LR50),
+   `v700-lr25-...` unique stable group/question/source IDs, bilingual question
+   and source text, explicit answer index, reviewed option rationale and
+   vocabulary, 103 groups and 200 questions. Part 7 is ten single passages
+   (29 questions) plus five multiple sets (five questions each; two double and
+   three triple). Part 2 spoken choices must match answer order. New material
+   needs independent review for answer accuracy, ambiguity, level and semantic
+   similarity; exact normalized duplicate detection is not proof of semantic
+   originality. Never copy protected external question banks or recordings.
+2. Keep original photographs, generated speech-only MP3s and validated cue
+   data in the staging tree. Audio paths are
+   `v86-audio/ec50/<exam-unique-name>.mp3`, image paths are
+   `v86-photos/ec50/<exam-unique-name>.jpg` (JPEG/PNG/WebP supported).
+   Generate actual audio for every P1–4 source and P3/P4 spoken question.
+   TTS timing cues cover each P3/4 source, with text join, measured end points,
+   SHA-256 identity, contiguous ranges and validated boundary method
+   (`tts-boundary+pause`, `tts-concat`, or `tts-single` for single sentences).
+   Label original-source TTS accurately; these are not ETS recordings.
+3. Run:
+
+   ```sh
+   python v700/pack_exam.py LR25 /path/listening.json /path/reading.json \
+       /path/staged-media --cues /path/sentence-cues.json \
+       --legacy /path/assembled/v86/v86-toeic.json
+   ```
+
+   The source manifest `v700/ec50/manifest.json` records the resulting
+   `LR25.json`, `LR25-media.json`, `LR25-cues.json` and media ZIP chunks (each
+   no more than 0.8 MB when possible) with their SHA-256 values. The packer
+   probes and decodes each MP3 and image via ffprobe/ffmpeg; no missing or
+   fake placeholder media are accepted. Hashes, exact paths, sizes, all
+   question counts, the listening playback budget, and all cross-bank IDs are
+   verified. Previous packed exams and their archives are not rewritten.
+4. Commit the reviewed source files and binary archive chunks. The archive
+   chunks are repository inputs only, never public Pages files.
+
+## Assembly and release
+
+`v700/install.py` assembles the ordinary source packs and then runs
+`v700/install_ec50.py` to append full verified exams and media. Legacy workflow
+calls `install.py --defer-expansion` before old audio cache restore/save, then
+runs the expansion installer after cache operations. This prevents media from
+new examinations entering the immutable legacy cache. The incremental release
+workflow uses a pinned prior successful Pages artifact and performs the same
+installer on that assembled tree. Original records are compared by canonical
+hash and existing expansion records must be an exact prefix of the manifest.
+Already-published new media, and earlier legacy / TTS sentence cues, may not
+silently change. New files must be exactly manifest-approved media and
+allowlisted UI outputs; old files are not removed.
+
+Run `python v700/build_listening_manifest.py SITE` only when **all** legacy
+and expansion audio files have been hydrated, after install_ec50. Its strict
+mode requires every LR source to have actual MP3 and verifies cue source hashes.
+Never use the sparse-fixture mode in production. The final publication retains
+a conservative 900,000,000-byte limit and prints actual headroom.
+
+The dedicated V700 hub lists exactly the versioned manifest IDs; the older
+practice, strict room and grammar routes also read the same appended bank.
+The updated V120 entry has its own derived app script and correct dynamic
+labels, but original V120 scripts and storage remain intact. Listening drills
+and question views link back to the dedicated library with filter/mode retained.
+
+## Testing and safe rollout
+
+- Run existing smoke, integration, shadowing, dictation, study-upgrade and
+  legacy sentence-range Playwright tests on the fully assembled site.
+- Run `v700/ec50-test.cjs SITE` for exact parser/grade of every exam, complete
+  new strict audio/photo plan, actual MP3 in browser (not speech fallback),
+  each Part, guided and strict entry, latest exam sentence-cue playback,
+  preflight checks, response save/interrupted submission, old LR24 result
+  preservation and mobile/desktop layout.
+- Run `v700/listening-catalog-test.cjs SITE` for the actual complete catalog.
+- Keep the branch test-only until CI passes. For each next release, pin the
+  new confirmed artifact run/ID/head SHA. The workflow computes the exact
+  expected updated file set from mandatory generated bank/metadata changes
+  plus independently checked direct UI source-byte differences (initial
+  expansion has nine changed files; later releases change generated bank,
+  catalog, index cache tag, cue file, V201 entry cache tag and listening availability). Verify exact
+  additions against the manifest and no deletion or unrelated modification.
+  Main fast-forward only after branch and source-rebuild tests pass; confirm
+  actual deployed site before reporting. Never report 50 before 50 full exams
+  are checked and available.
+
+Rollback is a reviewed later source commit restoring the prior **complete
+manifest and UI version**, followed by fresh source assembly or a verified
+prior Pages artifact. Do not silently truncate a live expansion bank in place
+with the normal installer: it refuses to remove published data. Preserve local
+progress and explain which exam IDs are no longer present if rollback requires
+temporarily hiding an invalid new exam.

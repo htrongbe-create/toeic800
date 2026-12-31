@@ -80,3 +80,7 @@ subprocess.run([sys.executable,str(SRC/'install_study_upgrade.py'),str(SITE)],ch
 
 subprocess.run([sys.executable,str(SRC/'install_sentence_cues.py'),str(SITE)],check=True)
 
+
+# Verified append-only expansion; installs media independently of legacy synthesis.
+if '--defer-expansion' not in sys.argv:
+    subprocess.run([sys.executable,str(SRC/'install_ec50.py'),str(SITE)],check=True)
