@@ -1,0 +1,192 @@
+[
+  {
+    "id": "v700-repair-r1-lr12-p2-17",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Thiết bị phòng thí nghiệm",
+    "topic": "Thiết bị phòng thí nghiệm",
+    "level": "B1-B2",
+    "source": [
+      {
+        "id": "v700-repair-r1-lr12-p2-17-s1",
+        "en": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+        "vi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr12-p2-17-s2",
+        "en": "The cabinet is made of stainless steel.",
+        "vi": "Tủ được làm bằng thép không gỉ.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr12-p2-17-s3",
+        "en": "The temperature dropped overnight.",
+        "vi": "Nhiệt độ đã giảm qua đêm.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr12-p2-17-s4",
+        "en": "The installer is bringing one after lunch.",
+        "vi": "Thợ lắp đặt sẽ mang một chiếc đến sau bữa trưa.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s4.mp3"
+      }
+    ],
+    "questions": [
+      {
+        "id": "v700-repair-r1-lr12-p2-17-q1",
+        "en": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+        "vi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?",
+        "options": [
+          {
+            "en": "The cabinet is made of stainless steel.",
+            "vi": "Tủ được làm bằng thép không gỉ.",
+            "why": "Nêu vật liệu, không nói đã lắp nhiệt kế dự phòng chưa."
+          },
+          {
+            "en": "The temperature dropped overnight.",
+            "vi": "Nhiệt độ đã giảm qua đêm.",
+            "why": "Nói tới biến động nhiệt độ, không xác nhận việc lắp nhiệt kế."
+          },
+          {
+            "en": "The installer is bringing one after lunch.",
+            "vi": "Thợ lắp đặt sẽ mang một chiếc đến sau bữa trưa.",
+            "why": "Cho biết dự kiến mang nhiệt kế đến, hàm ý chưa lắp."
+          }
+        ],
+        "correct": 2,
+        "why": "Câu hỏi Yes/No về việc đã lắp thiết bị dự phòng; người đáp dùng one thay cho thermometer và nêu thời điểm sẽ mang tới, tức là chưa lắp.",
+        "evidence": "Has the refrigerated cabinet been fitted with a backup thermometer?\nThe installer is bringing one after lunch.",
+        "evidenceVi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?\nThợ lắp đặt sẽ mang một chiếc đến sau bữa trưa.",
+        "part": 2,
+        "focus": "Indirect response · hàm ý chưa hoàn thành"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "fit with",
+        "pos": "v. phrase",
+        "vi": "lắp/trang bị với",
+        "collocations": "fit a cabinet with a thermometer — trang bị nhiệt kế cho tủ",
+        "example": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+        "exampleVi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?"
+      },
+      {
+        "en": "backup",
+        "pos": "adj.",
+        "vi": "dự phòng",
+        "collocations": "backup thermometer — nhiệt kế dự phòng",
+        "example": "A backup thermometer is useful during an inspection.",
+        "exampleVi": "Nhiệt kế dự phòng hữu ích khi kiểm tra."
+      }
+    ],
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "provenance": {
+      "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+      "replaces": "v150-lr12-p2-17"
+    },
+    "contentReview": "independent review pending",
+    "releaseApproved": false
+  },
+  {
+    "id": "v700-repair-r1-lr18-p2-09",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Đổi phụ kiện nhạc cụ",
+    "topic": "Đổi phụ kiện nhạc cụ",
+    "level": "B1-B2",
+    "source": [
+      {
+        "id": "v700-repair-r1-lr18-p2-09-s1",
+        "en": "May I exchange this cracked clarinet stand for a new one?",
+        "vi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr18-p2-09-s2",
+        "en": "The recital begins at seven.",
+        "vi": "Buổi biểu diễn bắt đầu lúc bảy giờ.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr18-p2-09-s3",
+        "en": "Of course. Let me check if we have another in stock.",
+        "vi": "Được chứ. Để tôi kiểm tra xem còn chiếc khác trong kho không.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr18-p2-09-s4",
+        "en": "The instrument case is on the shelf.",
+        "vi": "Hộp đựng nhạc cụ nằm trên kệ.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s4.mp3"
+      }
+    ],
+    "questions": [
+      {
+        "id": "v700-repair-r1-lr18-p2-09-q1",
+        "en": "May I exchange this cracked clarinet stand for a new one?",
+        "vi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?",
+        "options": [
+          {
+            "en": "The recital begins at seven.",
+            "vi": "Buổi biểu diễn bắt đầu lúc bảy giờ.",
+            "why": "Nói giờ biểu diễn, không trả lời việc đổi phụ kiện."
+          },
+          {
+            "en": "Of course. Let me check if we have another in stock.",
+            "vi": "Được chứ. Để tôi kiểm tra xem còn chiếc khác trong kho không.",
+            "why": "Đồng ý với yêu cầu đổi và kiểm tra hàng thay thế."
+          },
+          {
+            "en": "The instrument case is on the shelf.",
+            "vi": "Hộp đựng nhạc cụ nằm trên kệ.",
+            "why": "Nêu vị trí hộp đựng, không trả lời đề nghị đổi giá đỡ."
+          }
+        ],
+        "correct": 1,
+        "why": "Người hỏi xin đổi phụ kiện bị nứt. Lời đáp đồng ý và kiểm tra xem có chiếc khác để đổi, đúng mục đích giao tiếp.",
+        "evidence": "May I exchange this cracked clarinet stand for a new one?\nOf course. Let me check if we have another in stock.",
+        "evidenceVi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?\nĐược chứ. Để tôi kiểm tra xem còn chiếc khác trong kho không.",
+        "part": 2,
+        "focus": "Polite request · đổi hàng"
+      }
+    ],
+    "vocab": [
+      {
+        "en": "exchange",
+        "pos": "v.",
+        "vi": "đổi hàng",
+        "collocations": "exchange a damaged item — đổi món hàng bị hỏng",
+        "example": "May I exchange this cracked clarinet stand for a new one?",
+        "exampleVi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?"
+      },
+      {
+        "en": "in stock",
+        "pos": "phrase",
+        "vi": "còn hàng trong kho",
+        "collocations": "have another in stock — còn một chiếc khác",
+        "example": "Let me check if we have another in stock.",
+        "exampleVi": "Để tôi kiểm tra xem còn chiếc khác trong kho không."
+      }
+    ],
+    "part": 2,
+    "exam": "LR18",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "provenance": {
+      "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+      "replaces": "v340-lr18-p2-09"
+    },
+    "contentReview": "independent review pending",
+    "releaseApproved": false
+  }
+]

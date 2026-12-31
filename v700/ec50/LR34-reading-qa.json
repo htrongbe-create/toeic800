@@ -1,0 +1,339 @@
+{
+  "sha256": "3edd8983f92c456c4426747f1c851cce77d4b6199172e783980cf9a4dea33742",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 19162,
+  "full_repeated_source_char_count": 73701,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "1": 8,
+      "2": 8,
+      "3": 7,
+      "0": 7
+    },
+    "6": {
+      "1": 4,
+      "2": 4,
+      "3": 4,
+      "0": 4
+    },
+    "7": {
+      "1": 14,
+      "0": 13,
+      "3": 13,
+      "2": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr34-p5-01-q1",
+      "maximum_sequence_ratio": 0.5714,
+      "old_id": "v340-lr18-p5-29-q1",
+      "old_stem": "The accountant requested a detailed ------- of the travel expenses before processing the claim."
+    },
+    {
+      "id": "v700-lr34-p5-02-q1",
+      "maximum_sequence_ratio": 0.4648,
+      "old_id": "v280-lr15-p5-04-q1",
+      "old_stem": "Neither of the two proposals _____ the additional storage requirements."
+    },
+    {
+      "id": "v700-lr34-p5-03-q1",
+      "maximum_sequence_ratio": 0.4711,
+      "old_id": "v700-lr30-p5-28-q1",
+      "old_stem": "The security team will ------- the maintenance contractor with a temporary pass that expires at the end of the work period."
+    },
+    {
+      "id": "v700-lr34-p5-04-q1",
+      "maximum_sequence_ratio": 0.4607,
+      "old_id": "v89-lr07-p5-06-q1",
+      "old_stem": "The customer satisfaction survey is conducted _____ to track service trends."
+    },
+    {
+      "id": "v700-lr34-p5-05-q1",
+      "maximum_sequence_ratio": 0.4744,
+      "old_id": "v200-lr14-p5-02-q1",
+      "old_stem": "The courier left the documents _____ the concierge during the tenant's absence."
+    },
+    {
+      "id": "v700-lr34-p5-06-q1",
+      "maximum_sequence_ratio": 0.5155,
+      "old_id": "v700-lr30-p5-09-q1",
+      "old_stem": "The sample will be released for testing only ------- the laboratory has received the signed consent form."
+    },
+    {
+      "id": "v700-lr34-p5-07-q1",
+      "maximum_sequence_ratio": 0.5726,
+      "old_id": "v700-lr31-p5-20-q1",
+      "old_stem": "The supplier offered to replace the defective components. -------, it agreed to reimburse the customer for the cost of removing them."
+    },
+    {
+      "id": "v700-lr34-p5-08-q1",
+      "maximum_sequence_ratio": 0.495,
+      "old_id": "v700-lr31-p5-10-q1",
+      "old_stem": "All receipts associated with the grant-funded activities ------- electronically before the original documents are archived."
+    },
+    {
+      "id": "v700-lr34-p5-09-q1",
+      "maximum_sequence_ratio": 0.5193,
+      "old_id": "v200-lr14-p5-07-q1",
+      "old_stem": "The two departments have _____ agreed to share the cost of maintaining the common reception area."
+    },
+    {
+      "id": "v700-lr34-p5-10-q1",
+      "maximum_sequence_ratio": 0.5263,
+      "old_id": "v700-lr26-p5-22-q1",
+      "old_stem": "Compared with printed brochures, the interactive catalog can be revised much ------- when prices change."
+    },
+    {
+      "id": "v700-lr34-p5-11-q1",
+      "maximum_sequence_ratio": 0.4675,
+      "old_id": "v700-lr31-p5-07-q1",
+      "old_stem": "To encourage visitors to return, the sculpture garden has introduced a ticket that is ------- for several visits over a three-month period."
+    },
+    {
+      "id": "v700-lr34-p5-12-q1",
+      "maximum_sequence_ratio": 0.6882,
+      "old_id": "v360-lr19-p5-07-q1",
+      "old_stem": "The conference organisers prepared the information packs _____ rather than hiring an agency."
+    },
+    {
+      "id": "v700-lr34-p5-13-q1",
+      "maximum_sequence_ratio": 0.6328,
+      "old_id": "v86-to-lr03-p5-08-q1",
+      "old_stem": "The report includes a detailed _____ of the expenses incurred during the relocation."
+    },
+    {
+      "id": "v700-lr34-p5-14-q1",
+      "maximum_sequence_ratio": 0.4607,
+      "old_id": "v300-lr16-p5-23-q1",
+      "old_stem": "The contractor agreed to _____ the additional cost of replacing the damaged tiles."
+    },
+    {
+      "id": "v700-lr34-p5-15-q1",
+      "maximum_sequence_ratio": 0.5073,
+      "old_id": "v88-lr06-p5-27-q1",
+      "old_stem": "The outdoor concert will proceed as scheduled _____ the weather service issues a severe storm warning."
+    },
+    {
+      "id": "v700-lr34-p5-16-q1",
+      "maximum_sequence_ratio": 0.4974,
+      "old_id": "v700-lr27-p5-13-q1",
+      "old_stem": "The reservation will be canceled automatically ------- the deposit is received within forty-eight hours."
+    },
+    {
+      "id": "v700-lr34-p5-17-q1",
+      "maximum_sequence_ratio": 0.4369,
+      "old_id": "v700-lr30-p5-15-q1",
+      "old_stem": "Several participants lost ------- copies of the workbook, so the instructor printed replacement pages for them."
+    },
+    {
+      "id": "v700-lr34-p5-18-q1",
+      "maximum_sequence_ratio": 0.5217,
+      "old_id": "v700-lr33-p5-07-q1",
+      "old_stem": "The scheduled upgrade will ------- the manual data-entry process by transferring information automatically between the two systems."
+    },
+    {
+      "id": "v700-lr34-p5-19-q1",
+      "maximum_sequence_ratio": 0.515,
+      "old_id": "v150-lr12-p5-05-q1",
+      "old_stem": "The committee reached a _____ decision to postpone the outdoor ceremony."
+    },
+    {
+      "id": "v700-lr34-p5-20-q1",
+      "maximum_sequence_ratio": 0.433,
+      "old_id": "v700-lr25-p5-19-q1",
+      "old_stem": "------- in recyclable cardboard, the new lamps are less likely to be damaged during delivery."
+    },
+    {
+      "id": "v700-lr34-p5-21-q1",
+      "maximum_sequence_ratio": 0.5025,
+      "old_id": "v86-to-lr02-p5-18-q1",
+      "old_stem": "The hotel provides complimentary shuttle service to guests _____ rooms are located in the annex."
+    },
+    {
+      "id": "v700-lr34-p5-22-q1",
+      "maximum_sequence_ratio": 0.4969,
+      "old_id": "v86-to-r01-p5-18-q1",
+      "old_stem": "The catering company charges a flat fee, irrespective _____ the number of dishes selected."
+    },
+    {
+      "id": "v700-lr34-p5-23-q1",
+      "maximum_sequence_ratio": 0.494,
+      "old_id": "v450-lr21-p5-27-q1",
+      "old_stem": "The supplier sent us a sample _____ we could examine the material before ordering."
+    },
+    {
+      "id": "v700-lr34-p5-24-q1",
+      "maximum_sequence_ratio": 0.4751,
+      "old_id": "v300-lr16-p5-14-q1",
+      "old_stem": "The hotel reduced its rates in January _____ demand is generally low during the winter months."
+    },
+    {
+      "id": "v700-lr34-p5-25-q1",
+      "maximum_sequence_ratio": 0.5771,
+      "old_id": "v700-lr28-p5-18-q1",
+      "old_stem": "The monthly report must be submitted ------- the last working day of each month without exception."
+    },
+    {
+      "id": "v700-lr34-p5-26-q1",
+      "maximum_sequence_ratio": 0.5806,
+      "old_id": "v700-lr27-p5-08-q1",
+      "old_stem": "To avoid interruptions during rehearsals, the theater has asked performers to keep their mobile phones -------."
+    },
+    {
+      "id": "v700-lr34-p5-27-q1",
+      "maximum_sequence_ratio": 0.4737,
+      "old_id": "v700-lr31-p5-28-q1",
+      "old_stem": "The workshop facilitator will demonstrate several techniques for increasing the ------- of routine workplace messages."
+    },
+    {
+      "id": "v700-lr34-p5-28-q1",
+      "maximum_sequence_ratio": 0.4751,
+      "old_id": "v320-lr17-p5-08-q1",
+      "old_stem": "The revised route is ------- than the original one, so it should reduce travel time."
+    },
+    {
+      "id": "v700-lr34-p5-29-q1",
+      "maximum_sequence_ratio": 0.4629,
+      "old_id": "v700-lr33-p5-24-q1",
+      "old_stem": "After reviewing the candidates’ portfolios, the panel noted that their approaches to the sample task differed -------."
+    },
+    {
+      "id": "v700-lr34-p5-30-q1",
+      "maximum_sequence_ratio": 0.5238,
+      "old_id": "v320-lr17-p5-29-q1",
+      "old_stem": "Visitors ------- display a valid pass while working in the restricted area; this is a condition of entry."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr34-p6-01",
+      "maximum_4gram_jaccard": 0.0055,
+      "old_id": "v400-lr20-p7-06"
+    },
+    {
+      "id": "v700-lr34-p6-02",
+      "maximum_4gram_jaccard": 0.0145,
+      "old_id": "v500-lr22-p7-10"
+    },
+    {
+      "id": "v700-lr34-p6-03",
+      "maximum_4gram_jaccard": 0.0146,
+      "old_id": "v500-lr22-p7-10"
+    },
+    {
+      "id": "v700-lr34-p6-04",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr34-p7-01",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v360-lr19-p7-09"
+    },
+    {
+      "id": "v700-lr34-p7-02",
+      "maximum_4gram_jaccard": 0.0118,
+      "old_id": "v300-lr16-p6-02"
+    },
+    {
+      "id": "v700-lr34-p7-03",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr34-p7-04",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr34-p7-05",
+      "maximum_4gram_jaccard": 0.0133,
+      "old_id": "v400-lr20-p7-11"
+    },
+    {
+      "id": "v700-lr34-p7-06",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr34-p7-07",
+      "maximum_4gram_jaccard": 0.0355,
+      "old_id": "v400-lr20-p7-04"
+    },
+    {
+      "id": "v700-lr34-p7-08",
+      "maximum_4gram_jaccard": 0.0214,
+      "old_id": "v200-lr14-p7-07"
+    },
+    {
+      "id": "v700-lr34-p7-09",
+      "maximum_4gram_jaccard": 0.0208,
+      "old_id": "v180-lr13-p6-01"
+    },
+    {
+      "id": "v700-lr34-p7-10",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr34-p7-11",
+      "maximum_4gram_jaccard": 0.012,
+      "old_id": "v450-lr21-p7-12"
+    },
+    {
+      "id": "v700-lr34-p7-12",
+      "maximum_4gram_jaccard": 0.0061,
+      "old_id": "v700-lr29-p7-12"
+    },
+    {
+      "id": "v700-lr34-p7-13",
+      "maximum_4gram_jaccard": 0.0049,
+      "old_id": "v88-lr06-p7-04"
+    },
+    {
+      "id": "v700-lr34-p7-14",
+      "maximum_4gram_jaccard": 0.0084,
+      "old_id": "v86-to-lr02-p7-f"
+    },
+    {
+      "id": "v700-lr34-p7-15",
+      "maximum_4gram_jaccard": 0.0066,
+      "old_id": "v360-lr19-p7-12"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr34-p6-01",
+      "filled_passage": "Notice to pottery studio members\nStarting May 7, the studio will introduce a new shelf-labeling system. Each member will be assigned one numbered shelf for unfinished work. Previously, items were left wherever space was available. Some pieces lacked name tags altogether. This made it difficult to identify the owner of an unmarked piece. The new labels will display member names and expiration dates. Items left after the date on the label will be moved to a collection cabinet. Members must collect them within seven days of receiving a reminder. The studio assistant will be available on Tuesday afternoons to explain the procedure."
+    },
+    {
+      "id": "v700-lr34-p6-02",
+      "filled_passage": "Subject: Review samples\nDear Ms. Fenwick, Thank you for sending the material swatches for our new notebook covers. Our designer has selected two of the colors for the first production run. Before we place an order, however, we would like to test the covers under normal use. The swatches alone cannot show how well folded edges withstand wear. Could you therefore supply ten finished notebooks in each selected color by June 12? We will provide feedback promptly after the trial concludes. If the results are satisfactory, we expect to confirm our order during the following week. Please let me know whether there is a separate fee for sample production."
+    },
+    {
+      "id": "v700-lr34-p6-03",
+      "filled_passage": "Staff bulletin\nThe payroll office is consolidating its paper files in preparation for an external review. Some older forms exist only as printed copies, so the office has hired a temporary clerk to scan them. Records will be scanned in chronological order, beginning with the oldest. The clerk needs to keep the original folders in sequence while scanning them. Department heads are asked not to remove folders from the payroll office until they have been checked. If access is urgent, the clerk can provide a digital copy upon request. The project is on schedule and should be completed by the end of August, at which point normal access will resume."
+    },
+    {
+      "id": "v700-lr34-p6-04",
+      "filled_passage": "A new lease of life for old aprons\nLarktail Café has launched a partnership with a neighborhood sewing group. Instead of throwing away worn staff aprons, the café now donates them to the group, which turns usable fabric into small shopping bags. Each bag bears a label with the café’s name. The sewing group uses these labels to promote the origin of the recycled material. The bags are sold at the café counter, and the proceeds will pay for sewing classes for beginners. The initial batch sold so quickly that the group is preparing a second batch. Customers can also bring their own clean cotton garments, as long as they contain no metal decorations."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

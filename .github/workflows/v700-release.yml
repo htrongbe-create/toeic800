@@ -61,7 +61,7 @@ jobs:
       - name: Verify base artifact and release scope
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_COMMIT: 71ce782e24e8e41a84f98010e73db9f7fcbee79d
+          BASE_COMMIT: 4b2bbdb0a59d99e84fbd4a9523ab98c49f06fc9a
         run: |
           python - <<'PY'
           import os, subprocess, json
@@ -69,16 +69,16 @@ jobs:
           allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
           assert all(n in allowed or n.startswith('v700/') for n in changed), changed
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52928737811'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52932518475'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
-          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18314822120'],text=True))
-          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52928737811
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18316881271'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52932518475
           print('Base package confirmed; only V700 and release workflow files changed.')
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 52928737811
+          run-id: 52932518475
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - uses: actions/setup-python@v5
@@ -112,7 +112,9 @@ jobs:
           subprocess.run(['python','v700/build_listening_manifest.py',str(site)],check=True)
           after=snapshot()
           released_exams=exam_ids()
-          assert released_exams[:len(former_exams)]==former_exams and len(released_exams)>len(former_exams)
+          assert released_exams[:len(former_exams)]==former_exams
+          registry_changed=before.get('v700/revision-data.js')!=after.get('v700/revision-data.js')
+          assert len(released_exams)>len(former_exams) or registry_changed,'No new exams or approved revisions'
           new_exams=released_exams[len(former_exams):]
           (tmp/'new-exams.txt').write_text('\n'.join(new_exams)+'\n')
           print('Browser strict regression will exercise every new exam:',new_exams)
@@ -130,11 +132,24 @@ jobs:
           direct['v201/v700-app.js']=Path('v700/lr-study.js')
           updated.update(target for target,source in direct.items() if target in before and before[target]!=digest(source))
           added=expansion.publication_paths()-set(before)
-          assert any(p.startswith(('v86/v86-audio/ec50/','v86/v86-photos/ec50/')) for p in added), 'No actual expansion media added.'
+          assert any(p.startswith(('v86/v86-audio/ec50/','v86/v86-photos/ec50/','v86/v86-audio/revisions/')) for p in added) or registry_changed, 'No verified expansion/revision assets added.'
           assert set(before)<=set(after), 'A previously published file was deleted.'
           assert set(after)-set(before)==added, (set(after)-set(before),added)
           changed={n for n,d in before.items() if after[n]!=d}
-          assert changed==updated, (changed,updated)
+          if 'v700/revision-data.js' in after:
+              # Known derived overlay files only: deterministic checked source rendering.
+              # For revision-only runs the canonical bank must remain byte-for-byte.
+              route_files={'v600/diagnostics.js','v600/diagnostics.html','v600/strict.js','v600/strict.html','v120/v700-app.js','v120/v700.html','v201/v700-app.js','v201/v700.html','v700/grammar-practice.js','v700/grammar-practice.html','v700/app.js','v700/index.html','v700/revision-core.js','v700/revision-data.js'}
+              allowed_updates=updated|route_files
+              assert changed<=allowed_updates,(changed-allowed_updates,allowed_updates)
+              if new_exams and 'v700/revision-data.js' not in before:
+                  assert changed==allowed_updates & set(before),(changed,allowed_updates & set(before))
+              if not new_exams: assert expansion.BANK not in changed,'Revision modified canonical bank'
+              else: assert expansion.BANK in changed,'Missing appended exam data'
+              if registry_changed:
+                  assert all(p in added or p in changed for p in ('v700/revision-data.js','v700/revision-core.js') if p not in before), 'Missing overlay'
+          else:
+              assert changed==updated, (changed,updated)
           size=sum(p.stat().st_size for p in site.rglob('*') if p.is_file())
           assert size<900_000_000, 'Exceeds conservative GitHub Pages size limit'
           print(f'Preserved {len(before)-len(changed)} existing files; changed {len(changed)} exact approved files and added {len(added)} manifest-verified files. Original lesson records and MP3 hashes preserved. Site: {size:,} bytes; headroom: {900_000_000-size:,} bytes.')
@@ -157,6 +172,7 @@ jobs:
             EC50_TEST_EXAM="$exam" NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           done < "$RUNNER_TEMP/new-exams.txt"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
+          if [ -f "$RUNNER_TEMP/site/v700/revision-data.js" ]; then NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"; fi
       - uses: actions/configure-pages@v5
         if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v4

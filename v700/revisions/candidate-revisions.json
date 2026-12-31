@@ -1,0 +1,705 @@
+{
+  "schema": 1,
+  "revisions": [
+    {
+      "exam": "LR08",
+      "id": "r1",
+      "parent": "base",
+      "replacements": [
+        {
+          "baseGroupId": "v90-lr08-p5-15",
+          "replacesId": "v90-lr08-p5-15",
+          "oldGroupSha256": "55267e00b48fbe1ce241ab67830630ea01639282c26e103cfebaf84d41991c8e",
+          "newGroupSha256": "82264875ef5f141d7994ed593fe38f465a6450826eabf8b7256450d8d0f21f79",
+          "group": {
+            "id": "v700-repair-r1-lr08-p5-15",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Mệnh đề rút gọn",
+            "topic": "Mệnh đề rút gọn",
+            "level": "B1-B2",
+            "source": [],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr08-p5-15-q1",
+                "en": "All meters ------- at the training facility are now marked with a blue inspection sticker.",
+                "vi": "Tất cả đồng hồ đo được hiệu chuẩn tại cơ sở đào tạo hiện đã được dán tem kiểm tra màu xanh.",
+                "options": [
+                  {
+                    "en": "calibrating",
+                    "vi": "đang hiệu chuẩn",
+                    "why": "Dạng V-ing thể hiện chủ động; đồng hồ đo không tự thực hiện việc hiệu chuẩn."
+                  },
+                  {
+                    "en": "calibrate",
+                    "vi": "hiệu chuẩn",
+                    "why": "Động từ nguyên mẫu không tạo mệnh đề bổ nghĩa sau meters trong câu này."
+                  },
+                  {
+                    "en": "calibrated",
+                    "vi": "được hiệu chuẩn",
+                    "why": "V-ed rút gọn mệnh đề bị động meters that were calibrated."
+                  },
+                  {
+                    "en": "calibrates",
+                    "vi": "hiệu chuẩn",
+                    "why": "Động từ chia số ít không phù hợp với meters số nhiều; cũng không tạo mệnh đề quan hệ."
+                  }
+                ],
+                "correct": 2,
+                "why": "Đây là mệnh đề quan hệ bị động rút gọn: meters (that were) calibrated at the training facility. Động từ chính are now marked.",
+                "evidence": "All meters calibrated at the training facility are now marked with a blue inspection sticker.",
+                "evidenceVi": "Tất cả đồng hồ đo được hiệu chuẩn tại cơ sở đào tạo hiện đã được dán tem kiểm tra màu xanh.",
+                "part": 5,
+                "focus": "Reduced relative clause · bị động",
+                "questionKind": "Grammar",
+                "completed": "All meters calibrated at the training facility are now marked with a blue inspection sticker.",
+                "explanationMode": "per_option"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "calibrate",
+                "pos": "v.",
+                "vi": "hiệu chuẩn",
+                "collocations": "calibrate a meter — hiệu chuẩn đồng hồ đo",
+                "example": "All meters calibrated at the training facility are marked with a blue sticker.",
+                "exampleVi": "Tất cả đồng hồ đo được hiệu chuẩn tại cơ sở đào tạo đều được dán tem màu xanh."
+              }
+            ],
+            "part": 5,
+            "exam": "LR08",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v90-lr08-p5-15"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        }
+      ]
+    },
+    {
+      "exam": "LR12",
+      "id": "r1",
+      "parent": "base",
+      "replacements": [
+        {
+          "baseGroupId": "v150-lr12-p2-17",
+          "replacesId": "v150-lr12-p2-17",
+          "oldGroupSha256": "c728dafc9de735d2386704e81d3c5b7c44497021d3d6fde20df91c61b71a58ed",
+          "newGroupSha256": "a67e67368a052d82563cf285174f94b1664f359ebb2b522235721939843351dc",
+          "group": {
+            "id": "v700-repair-r1-lr12-p2-17",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thiết bị phòng thí nghiệm",
+            "topic": "Thiết bị phòng thí nghiệm",
+            "level": "B1-B2",
+            "source": [
+              {
+                "id": "v700-repair-r1-lr12-p2-17-s1",
+                "en": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+                "vi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r1-lr12-p2-17-s2",
+                "en": "The cabinet is made of stainless steel.",
+                "vi": "Tủ được làm bằng thép không gỉ.",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r1-lr12-p2-17-s3",
+                "en": "The temperature dropped overnight.",
+                "vi": "Nhiệt độ đã giảm qua đêm.",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r1-lr12-p2-17-s4",
+                "en": "The installer is bringing one after lunch.",
+                "vi": "Thợ lắp đặt sẽ mang một chiếc đến sau bữa trưa.",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr12-p2-17-q1",
+                "en": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+                "vi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?",
+                "options": [
+                  {
+                    "en": "The cabinet is made of stainless steel.",
+                    "vi": "Tủ được làm bằng thép không gỉ.",
+                    "why": "Nêu vật liệu, không nói đã lắp nhiệt kế dự phòng chưa."
+                  },
+                  {
+                    "en": "The temperature dropped overnight.",
+                    "vi": "Nhiệt độ đã giảm qua đêm.",
+                    "why": "Nói tới biến động nhiệt độ, không xác nhận việc lắp nhiệt kế."
+                  },
+                  {
+                    "en": "The installer is bringing one after lunch.",
+                    "vi": "Thợ lắp đặt sẽ mang một chiếc đến sau bữa trưa.",
+                    "why": "Cho biết dự kiến mang nhiệt kế đến, hàm ý chưa lắp."
+                  }
+                ],
+                "correct": 2,
+                "why": "Câu hỏi Yes/No về việc đã lắp thiết bị dự phòng; người đáp dùng one thay cho thermometer và nêu thời điểm sẽ mang tới, tức là chưa lắp.",
+                "evidence": "Has the refrigerated cabinet been fitted with a backup thermometer?\nThe installer is bringing one after lunch.",
+                "evidenceVi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?\nThợ lắp đặt sẽ mang một chiếc đến sau bữa trưa.",
+                "part": 2,
+                "focus": "Indirect response · hàm ý chưa hoàn thành"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "fit with",
+                "pos": "v. phrase",
+                "vi": "lắp/trang bị với",
+                "collocations": "fit a cabinet with a thermometer — trang bị nhiệt kế cho tủ",
+                "example": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+                "exampleVi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?"
+              },
+              {
+                "en": "backup",
+                "pos": "adj.",
+                "vi": "dự phòng",
+                "collocations": "backup thermometer — nhiệt kế dự phòng",
+                "example": "A backup thermometer is useful during an inspection.",
+                "exampleVi": "Nhiệt kế dự phòng hữu ích khi kiểm tra."
+              }
+            ],
+            "part": 2,
+            "exam": "LR12",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v150-lr12-p2-17"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        }
+      ]
+    },
+    {
+      "exam": "LR18",
+      "id": "r1",
+      "parent": "base",
+      "replacements": [
+        {
+          "baseGroupId": "v340-lr18-p2-09",
+          "replacesId": "v340-lr18-p2-09",
+          "oldGroupSha256": "54b5722c63276cfe9f56ef926c3cbecbf15f822c2ae9b4e9d5c221abfb20bda5",
+          "newGroupSha256": "9b8ef3e497bc50e8e6f162ff0c529bf4f0003a6b9a44cf7901a23d83d1feb5bd",
+          "group": {
+            "id": "v700-repair-r1-lr18-p2-09",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đổi phụ kiện nhạc cụ",
+            "topic": "Đổi phụ kiện nhạc cụ",
+            "level": "B1-B2",
+            "source": [
+              {
+                "id": "v700-repair-r1-lr18-p2-09-s1",
+                "en": "May I exchange this cracked clarinet stand for a new one?",
+                "vi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r1-lr18-p2-09-s2",
+                "en": "The recital begins at seven.",
+                "vi": "Buổi biểu diễn bắt đầu lúc bảy giờ.",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r1-lr18-p2-09-s3",
+                "en": "Of course. Let me check if we have another in stock.",
+                "vi": "Được chứ. Để tôi kiểm tra xem còn chiếc khác trong kho không.",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r1-lr18-p2-09-s4",
+                "en": "The instrument case is on the shelf.",
+                "vi": "Hộp đựng nhạc cụ nằm trên kệ.",
+                "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr18-p2-09-q1",
+                "en": "May I exchange this cracked clarinet stand for a new one?",
+                "vi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?",
+                "options": [
+                  {
+                    "en": "The recital begins at seven.",
+                    "vi": "Buổi biểu diễn bắt đầu lúc bảy giờ.",
+                    "why": "Nói giờ biểu diễn, không trả lời việc đổi phụ kiện."
+                  },
+                  {
+                    "en": "Of course. Let me check if we have another in stock.",
+                    "vi": "Được chứ. Để tôi kiểm tra xem còn chiếc khác trong kho không.",
+                    "why": "Đồng ý với yêu cầu đổi và kiểm tra hàng thay thế."
+                  },
+                  {
+                    "en": "The instrument case is on the shelf.",
+                    "vi": "Hộp đựng nhạc cụ nằm trên kệ.",
+                    "why": "Nêu vị trí hộp đựng, không trả lời đề nghị đổi giá đỡ."
+                  }
+                ],
+                "correct": 1,
+                "why": "Người hỏi xin đổi phụ kiện bị nứt. Lời đáp đồng ý và kiểm tra xem có chiếc khác để đổi, đúng mục đích giao tiếp.",
+                "evidence": "May I exchange this cracked clarinet stand for a new one?\nOf course. Let me check if we have another in stock.",
+                "evidenceVi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?\nĐược chứ. Để tôi kiểm tra xem còn chiếc khác trong kho không.",
+                "part": 2,
+                "focus": "Polite request · đổi hàng"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "exchange",
+                "pos": "v.",
+                "vi": "đổi hàng",
+                "collocations": "exchange a damaged item — đổi món hàng bị hỏng",
+                "example": "May I exchange this cracked clarinet stand for a new one?",
+                "exampleVi": "Tôi có thể đổi giá đỡ kèn clarinet bị nứt này lấy một chiếc mới không?"
+              },
+              {
+                "en": "in stock",
+                "pos": "phrase",
+                "vi": "còn hàng trong kho",
+                "collocations": "have another in stock — còn một chiếc khác",
+                "example": "Let me check if we have another in stock.",
+                "exampleVi": "Để tôi kiểm tra xem còn chiếc khác trong kho không."
+              }
+            ],
+            "part": 2,
+            "exam": "LR18",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v340-lr18-p2-09"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        }
+      ]
+    },
+    {
+      "exam": "LR23",
+      "id": "r1",
+      "parent": "base",
+      "replacements": [
+        {
+          "baseGroupId": "v550-lr23-p5-26",
+          "replacesId": "v550-lr23-p5-26",
+          "oldGroupSha256": "ff10105447227d1d9ebb6909d9a2142bbcd5c374f4b573d442eb4cfbc37e15a0",
+          "newGroupSha256": "1ccb4f4fd81b8cf831d735b4efad8c7dc6009a17907fa219ccfcbe8ef446a2ae",
+          "group": {
+            "id": "v700-repair-r1-lr23-p5-26",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Từ vựng kế toán",
+            "topic": "Từ vựng kế toán",
+            "level": "B1-B2",
+            "source": [],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr23-p5-26-q1",
+                "en": "Before the annual audit, the finance team must ------- the deposits listed on bank statements with the corresponding ledger entries.",
+                "vi": "Trước đợt kiểm toán hằng năm, nhóm tài chính phải đối chiếu các khoản tiền gửi trên sao kê ngân hàng với các bút toán tương ứng trong sổ cái.",
+                "options": [
+                  {
+                    "en": "reconcile",
+                    "vi": "đối chiếu, đối soát",
+                    "why": "reconcile A with B = đối chiếu A với B để đảm bảo số liệu khớp."
+                  },
+                  {
+                    "en": "replenish",
+                    "vi": "bổ sung cho đầy",
+                    "why": "Chỉ việc bổ sung lượng đã thiếu, không đối chiếu số liệu."
+                  },
+                  {
+                    "en": "rehearse",
+                    "vi": "diễn tập",
+                    "why": "Dùng cho diễn tập, không phù hợp với chứng từ."
+                  },
+                  {
+                    "en": "relocate",
+                    "vi": "di dời",
+                    "why": "Chỉ việc chuyển địa điểm, không liên quan đối soát."
+                  }
+                ],
+                "correct": 0,
+                "why": "Sau must dùng động từ nguyên mẫu; reconcile deposits with ledger entries là đối chiếu khoản tiền gửi với bút toán.",
+                "evidence": "Before the annual audit, the finance team must reconcile the deposits listed on bank statements with the corresponding ledger entries.",
+                "evidenceVi": "Trước đợt kiểm toán hằng năm, nhóm tài chính phải đối chiếu các khoản tiền gửi trên sao kê ngân hàng với các bút toán tương ứng trong sổ cái.",
+                "part": 5,
+                "focus": "Vocabulary · cụm động từ kế toán",
+                "questionKind": "Vocabulary",
+                "completed": "Before the annual audit, the finance team must reconcile the deposits listed on bank statements with the corresponding ledger entries.",
+                "explanationMode": "per_option"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "reconcile",
+                "pos": "v.",
+                "vi": "đối chiếu, đối soát",
+                "collocations": "reconcile accounts — đối chiếu tài khoản",
+                "example": "The finance team must reconcile the deposits with the ledger entries.",
+                "exampleVi": "Nhóm tài chính phải đối chiếu tiền gửi với các bút toán sổ cái."
+              }
+            ],
+            "part": 5,
+            "exam": "LR23",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v550-lr23-p5-26"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        },
+        {
+          "baseGroupId": "v550-lr23-p5-15",
+          "replacesId": "v550-lr23-p5-15",
+          "oldGroupSha256": "6c408b65791cb8cbcf51e799e4079e252aa478ec8920a1e6b0348d31741b2fb2",
+          "newGroupSha256": "ebf21ea47a266d9ba09de92682cdc1148cfb3b5aa57cebc2366c7fc66b282a40",
+          "group": {
+            "id": "v700-repair-r1-lr23-p5-15",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Mệnh đề quan hệ",
+            "topic": "Mệnh đề quan hệ",
+            "level": "B1-B2",
+            "source": [],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr23-p5-15-q1",
+                "en": "The tenant ------- storefront is being renovated has requested permission to sell goods from a temporary stall.",
+                "vi": "Người thuê có mặt tiền cửa hàng đang được cải tạo đã xin phép bán hàng tại một quầy tạm thời.",
+                "options": [
+                  {
+                    "en": "who",
+                    "vi": "người mà",
+                    "why": "Who không biểu thị sở hữu trước danh từ storefront."
+                  },
+                  {
+                    "en": "whom",
+                    "vi": "người mà",
+                    "why": "Whom làm tân ngữ, không thể bổ nghĩa sở hữu cho storefront."
+                  },
+                  {
+                    "en": "where",
+                    "vi": "nơi mà",
+                    "why": "Where chỉ nơi chốn, không nối quan hệ sở hữu của người thuê."
+                  },
+                  {
+                    "en": "whose",
+                    "vi": "của người mà",
+                    "why": "Whose + danh từ storefront biểu thị sở hữu, khớp chủ ngữ tenant."
+                  }
+                ],
+                "correct": 3,
+                "why": "Danh từ storefront cần đại từ quan hệ sở hữu whose đứng trước; whose storefront is being renovated bổ nghĩa cho tenant.",
+                "evidence": "The tenant whose storefront is being renovated has requested permission to sell goods from a temporary stall.",
+                "evidenceVi": "Người thuê có mặt tiền cửa hàng đang được cải tạo đã xin phép bán hàng tại một quầy tạm thời.",
+                "part": 5,
+                "focus": "Relative pronoun · đại từ sở hữu",
+                "questionKind": "Grammar",
+                "completed": "The tenant whose storefront is being renovated has requested permission to sell goods from a temporary stall.",
+                "explanationMode": "per_option"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "storefront",
+                "pos": "n.",
+                "vi": "mặt tiền cửa hàng",
+                "collocations": "renovate a storefront — cải tạo mặt tiền cửa hàng",
+                "example": "The tenant whose storefront is being renovated has requested permission.",
+                "exampleVi": "Người thuê có mặt tiền cửa hàng đang được cải tạo đã xin phép."
+              }
+            ],
+            "part": 5,
+            "exam": "LR23",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v550-lr23-p5-15"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        },
+        {
+          "baseGroupId": "v550-lr23-p5-01",
+          "replacesId": "v550-lr23-p5-01",
+          "oldGroupSha256": "74cfe7a2daf2d1df67a7500e35160f0867b2c7024698918b8ef5f6ec6a616b9a",
+          "newGroupSha256": "b4495195f5294a9017da544b9dcd3b3be2febf7d6320c0f5b73d808e15f674ea",
+          "group": {
+            "id": "v700-repair-r1-lr23-p5-01",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Từ loại tính từ",
+            "topic": "Từ loại tính từ",
+            "level": "B1-B2",
+            "source": [],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr23-p5-01-q1",
+                "en": "The waterproof pouch is surprisingly ------- given its lightweight construction.",
+                "vi": "Chiếc túi chống nước bền đến mức đáng ngạc nhiên khi xét đến kết cấu nhẹ của nó.",
+                "options": [
+                  {
+                    "en": "durable",
+                    "vi": "bền",
+                    "why": "Tính từ sau is, được surprisingly bổ nghĩa, phù hợp nghĩa trong ngữ cảnh."
+                  },
+                  {
+                    "en": "durability",
+                    "vi": "độ bền",
+                    "why": "Danh từ; is surprisingly durability không tạo cụm bổ ngữ đúng."
+                  },
+                  {
+                    "en": "durably",
+                    "vi": "một cách bền bỉ",
+                    "why": "Trạng từ không làm bổ ngữ tính chất trực tiếp của pouch sau is trong cấu trúc này."
+                  },
+                  {
+                    "en": "endure",
+                    "vi": "chịu đựng",
+                    "why": "Động từ nguyên mẫu không phù hợp vị trí sau is surprisingly."
+                  }
+                ],
+                "correct": 0,
+                "why": "Cần tính từ làm bổ ngữ chủ ngữ sau is; surprisingly bổ nghĩa tính từ durable.",
+                "evidence": "The waterproof pouch is surprisingly durable given its lightweight construction.",
+                "evidenceVi": "Chiếc túi chống nước bền đến mức đáng ngạc nhiên khi xét đến kết cấu nhẹ của nó.",
+                "part": 5,
+                "focus": "Word form · tính từ",
+                "questionKind": "Word form",
+                "completed": "The waterproof pouch is surprisingly durable given its lightweight construction.",
+                "explanationMode": "per_option"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "durable",
+                "pos": "adj.",
+                "vi": "bền",
+                "collocations": "durable material — vật liệu bền",
+                "example": "The waterproof pouch is surprisingly durable.",
+                "exampleVi": "Chiếc túi chống nước bền đến mức đáng ngạc nhiên."
+              }
+            ],
+            "part": 5,
+            "exam": "LR23",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v550-lr23-p5-01"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        }
+      ]
+    },
+    {
+      "exam": "LR24",
+      "id": "r1",
+      "parent": "base",
+      "replacements": [
+        {
+          "baseGroupId": "v600-lr24-p5-06",
+          "replacesId": "v600-lr24-p5-06",
+          "oldGroupSha256": "1c934924aba9d70fc8aeca676faca876ad8c7cb1e27d03411af3a3f3d76bf030",
+          "newGroupSha256": "43d7e9d340bf5fd240f9b03c20f04fbce081aebd55fd167e4396e29a295d9143",
+          "group": {
+            "id": "v700-repair-r1-lr24-p5-06",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Danh từ theo ngữ cảnh",
+            "topic": "Danh từ theo ngữ cảnh",
+            "level": "B1-B2",
+            "source": [],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr24-p5-06-q1",
+                "en": "Before replacing the battery, follow the ------- of steps shown on the troubleshooting label.",
+                "vi": "Trước khi thay pin, hãy thực hiện đúng trình tự các bước ghi trên nhãn hướng dẫn khắc phục lỗi.",
+                "options": [
+                  {
+                    "en": "destination",
+                    "vi": "đích đến",
+                    "why": "Chỉ địa điểm đến, không diễn tả thứ tự các bước."
+                  },
+                  {
+                    "en": "shortage",
+                    "vi": "sự thiếu hụt",
+                    "why": "Chỉ tình trạng thiếu, không dùng để nói chuỗi bước hướng dẫn."
+                  },
+                  {
+                    "en": "subscription",
+                    "vi": "đăng ký thuê bao",
+                    "why": "Chỉ dịch vụ đăng ký định kỳ, không hợp ngữ cảnh."
+                  },
+                  {
+                    "en": "sequence",
+                    "vi": "trình tự",
+                    "why": "sequence of steps là cụm chỉ trình tự các bước cần thực hiện."
+                  }
+                ],
+                "correct": 3,
+                "why": "Sau the cần danh từ; sequence of steps nghĩa là trình tự các bước, phù hợp ngữ cảnh bảo dưỡng.",
+                "evidence": "Before replacing the battery, follow the sequence of steps shown on the troubleshooting label.",
+                "evidenceVi": "Trước khi thay pin, hãy thực hiện đúng trình tự các bước ghi trên nhãn hướng dẫn khắc phục lỗi.",
+                "part": 5,
+                "focus": "Collocation · danh từ",
+                "questionKind": "Vocabulary",
+                "completed": "Before replacing the battery, follow the sequence of steps shown on the troubleshooting label.",
+                "explanationMode": "per_option"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "sequence",
+                "pos": "n.",
+                "vi": "trình tự",
+                "collocations": "a sequence of steps — trình tự các bước",
+                "example": "Follow the sequence of steps on the label.",
+                "exampleVi": "Hãy làm theo trình tự các bước trên nhãn."
+              }
+            ],
+            "part": 5,
+            "exam": "LR24",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v600-lr24-p5-06"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        }
+      ]
+    },
+    {
+      "exam": "LR25",
+      "id": "r1",
+      "parent": "base",
+      "replacements": [
+        {
+          "baseGroupId": "v700-lr25-p5-01",
+          "replacesId": "v700-lr25-p5-01",
+          "oldGroupSha256": "80fbeec8883859f88f702144156901a37627de3ba7b7ed203a0b42252cfb1b69",
+          "newGroupSha256": "8b0b015a5eb46b62eb52dd39ad23515f763d7b4d2556b4244f8b34e09290f586",
+          "group": {
+            "id": "v700-repair-r1-lr25-p5-01",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Từ loại tính từ",
+            "topic": "Từ loại tính từ",
+            "level": "B1-B2",
+            "source": [],
+            "questions": [
+              {
+                "id": "v700-repair-r1-lr25-p5-01-q1",
+                "en": "The pilot scheme uses an ------- booking system that automatically reallocates cancelled appointments.",
+                "vi": "Chương trình thí điểm sử dụng một hệ thống đặt lịch sáng tạo có khả năng tự động phân bổ lại các cuộc hẹn đã hủy.",
+                "options": [
+                  {
+                    "en": "innovation",
+                    "vi": "sự đổi mới",
+                    "why": "Danh từ chỉ sự đổi mới; không phù hợp đứng giữa an và booking system trong ý nghĩa này."
+                  },
+                  {
+                    "en": "innovate",
+                    "vi": "đổi mới",
+                    "why": "Động từ nguyên mẫu không bổ nghĩa cho danh từ system."
+                  },
+                  {
+                    "en": "innovatively",
+                    "vi": "một cách sáng tạo",
+                    "why": "Trạng từ không trực tiếp bổ nghĩa danh từ booking system."
+                  },
+                  {
+                    "en": "innovative",
+                    "vi": "sáng tạo, đổi mới",
+                    "why": "Tính từ bổ nghĩa booking system và phù hợp với mạo từ an."
+                  }
+                ],
+                "correct": 3,
+                "why": "Sau an và trước danh từ booking system cần tính từ innovative, chỉ đặc tính sáng tạo của hệ thống.",
+                "evidence": "The pilot scheme uses an innovative booking system that automatically reallocates cancelled appointments.",
+                "evidenceVi": "Chương trình thí điểm sử dụng một hệ thống đặt lịch sáng tạo có khả năng tự động phân bổ lại các cuộc hẹn đã hủy.",
+                "part": 5,
+                "focus": "Word form · tính từ",
+                "questionKind": "Word form",
+                "completed": "The pilot scheme uses an innovative booking system that automatically reallocates cancelled appointments.",
+                "explanationMode": "per_option"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "innovative",
+                "pos": "adj.",
+                "vi": "sáng tạo, đổi mới",
+                "collocations": "an innovative system — một hệ thống sáng tạo",
+                "example": "An innovative booking system reallocates cancelled appointments.",
+                "exampleVi": "Một hệ thống đặt lịch sáng tạo phân bổ lại các cuộc hẹn đã hủy."
+              }
+            ],
+            "part": 5,
+            "exam": "LR25",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass V700, independently authored revision to reduce existing repetition",
+              "replaces": "v700-lr25-p5-01"
+            },
+            "contentReview": "independent review pending",
+            "releaseApproved": false
+          }
+        }
+      ]
+    }
+  ]
+}

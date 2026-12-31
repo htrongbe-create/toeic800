@@ -148,3 +148,27 @@ previous legacy and generated cue records are preserved unchanged.
 Original LR14–16 also passed their independent real-audio verification in
 this release, adding a further 362 timed ranges (703 total additional
 legacy split ranges across LR11–16). Original files are retained exactly.
+
+### Fifth release preparation (LR33–35)
+Original LR17–24 legacy recordings passed actual-file SHA, source identity,
+and independent sentence timing verification. Unsupported intervals retain
+whole-source playback. No legacy MP3 was regenerated. New original speech
+uses validated per-clip 40 kbps or exact native fallback as in the prior release.
+
+### Append-only duplicate-stem correction
+The source-only `revisions/manifest.json` is an approved, hash-bound registry
+for eight substantively re-authored group slots. The canonical base and all
+prior archives/media remain immutable. Active practice (strict, guided,
+drill, grammar and the Listening catalog) uses revision identities at those
+same positions. Existing exam submissions and marked questions resolve to
+their historical version; a new revised exam attempt records its revision
+separately without overwriting the prior result. Diagnostics resolves the
+recorded historical revision when analysing its answers. New speech is
+eight independently decoded/ASR/browser-verified P2 recordings in an exact
+new path namespace. The installer fails if approved content, speech or
+previous revision evidence differs. New UI edits must update reviewed
+`revisions/pristine/` templates where required; the installer rejects a
+changed canonical hub/drill template instead of silently overriding changes.
+All archived and current views retain 200 questions, identical part totals
+and original answer identities. Run the complete browser suite and
+`revisions/revision-test.cjs` before releasing.

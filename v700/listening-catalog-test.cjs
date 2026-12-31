@@ -5,6 +5,7 @@ const links={catalog:'/v700/listening-library.html',legacy:'/v201/v700.html'};
 const R='ec-v201-exam-drill-v1',C='ec-v700-sentence-progress-v1';
 (async()=>{
  const data=await readJSON('v700/listening-availability.json'),bank=await readJSON('v86/v86-toeic.json'),expected=new Map();
+ try{const vm=require('node:vm'),ctx={window:{}};vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-data.js'),'utf8'),ctx);vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-core.js'),'utf8'),ctx);bank.lessons=ctx.ECRevisionBank.build(bank.lessons,ctx.window.EC700Revisions).allCurrent()}catch(e){if(e.code!=='ENOENT')throw e}
  for(const g of bank.lessons.filter(g=>g.exam_type==='LR'&&g.track==='toeic'&&[1,2,3,4].includes(g.part))){const k=g.exam+':'+g.part,a=expected.get(k)||[];a.push(g);expected.set(k,a)}
  let recordings=0,questions=0,cues=0,groups=0,sourceTotal=0;
  for(const ex of data.exams)for(const [part,gs] of Object.entries(ex.parts)){

@@ -256,7 +256,7 @@ def patch_v120(site):
     if 'src="app.js"' in s:
         check(s.count('src="app.js"')==1,'Legacy V120 entry anchor changed')
         s=s.replace('src="app.js"','src="v700-app.js?v=ec50"')
-    else: check('src="v700-app.js?v=ec50"' in s,'Legacy V120 entry does not match')
+    else: check('src="v700-app.js?v=ec50"' in s or ('src="../v700/revision-core.js?v=' in s and bool(re.search(r'src="v700-app\.js\?v=[a-f0-9]{12}"',s))),'Legacy V120 entry does not match')
     page.write_text(s,encoding='utf-8')
 
 def install(site,root=SRC):
@@ -309,6 +309,10 @@ def install(site,root=SRC):
     h,n=re.subn(r'src="../v700/sentence-cues.js\?v=[A-Za-z0-9-]+"','src="../v700/sentence-cues.js?v='+digest((v/'sentence-cues.js').read_bytes())[:12]+'"',h);check(n==1,'Unexpected V201 cue entry anchor')
     h,n=re.subn(r'\.\./v700/dictation.css\?v=[A-Za-z0-9-]+','../v700/dictation.css?v='+digest((root/'dictation.css').read_bytes())[:12],h);check(n==1,'Unexpected V201 CSS anchor')
     html.write_text(h,encoding='utf-8')
+    revision_root=root/'revisions'
+    if (revision_root/'manifest.json').exists():
+        sys.path.insert(0,str(revision_root));from install_revisions import install as install_revision
+        install_revision(site,revision_root)
     size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<900_000_000,'Assembled site exceeds 900 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 900 MB limit:',900_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
@@ -320,6 +324,10 @@ def publication_paths(root=SRC):
     for e in get_manifest(root)['exams']:
         meta=json.loads(load_hashed(root,e['media'],e['mediaSha256']))
         result.update('v86/'+asset_path(path,e['id'],'audio' if path.endswith('.mp3') else 'photo') for path in meta)
+    revision_root=root/'revisions'
+    if (revision_root/'manifest.json').exists():
+        result.update(('v700/revision-data.js','v700/revision-core.js'))
+        result.update('v86/'+x for x in read(revision_root/'media.json'))
     return result
 
 if __name__=='__main__':

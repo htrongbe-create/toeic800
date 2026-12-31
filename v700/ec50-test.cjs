@@ -2,7 +2,8 @@
 const {chromium}=require('playwright'), assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),http=require('node:http'),vm=require('node:vm');
 const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.json':'application/json','.css':'text/css; charset=utf-8','.mp3':'audio/mpeg','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp'};
 (async()=>{
- const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons;
+ let bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons;
+ try{const m={window:{}};vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-data.js'),'utf8'),m);vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-core.js'),'utf8'),m);bank=m.ECRevisionBank.build(bank,m.window.EC700Revisions).allCurrent()}catch(e){if(e.code!=='ENOENT')throw e}
  const sandbox={window:{}};vm.runInNewContext(await fs.readFile(path.join(root,'v700/exam-bank.js'),'utf8'),sandbox);
  const ids=Array.from(sandbox.window.EC700ExamBank.ids);
  assert.deepEqual(ids,Array.from({length:ids.length},(_,i)=>'LR'+String(i+1).padStart(2,'0')));assert.ok(ids.length>=25&&ids.length<=50);

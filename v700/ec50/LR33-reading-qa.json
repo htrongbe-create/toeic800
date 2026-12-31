@@ -1,0 +1,339 @@
+{
+  "sha256": "857c272275a469a5c601d5b5dc8fa64f93c7f9bfc389513bb0168500d963e991",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 28520,
+  "full_repeated_source_char_count": 118300,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "3": 7,
+      "2": 7,
+      "0": 8,
+      "1": 8
+    },
+    "6": {
+      "2": 4,
+      "1": 4,
+      "3": 4,
+      "0": 4
+    },
+    "7": {
+      "3": 13,
+      "0": 13,
+      "2": 14,
+      "1": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr33-p5-01-q1",
+      "maximum_sequence_ratio": 0.5561,
+      "old_id": "v700-lr28-p5-19-q1",
+      "old_stem": "The committee’s decision was based entirely on the ------- of the information provided in the applications."
+    },
+    {
+      "id": "v700-lr33-p5-02-q1",
+      "maximum_sequence_ratio": 0.4773,
+      "old_id": "v86-to-lr02-p5-16-q1",
+      "old_stem": "The new shelving units are considerably more _____ than the old wooden ones."
+    },
+    {
+      "id": "v700-lr33-p5-03-q1",
+      "maximum_sequence_ratio": 0.4754,
+      "old_id": "v700-lr30-p5-27-q1",
+      "old_stem": "The director expressed strong ------- of the team’s decision to consult local residents before selecting the project site."
+    },
+    {
+      "id": "v700-lr33-p5-04-q1",
+      "maximum_sequence_ratio": 0.5943,
+      "old_id": "v320-lr17-p5-04-q1",
+      "old_stem": "By the time the exhibition opens next month, the team ------- all the lighting fixtures."
+    },
+    {
+      "id": "v700-lr33-p5-05-q1",
+      "maximum_sequence_ratio": 0.4865,
+      "old_id": "v200-lr14-p5-03-q1",
+      "old_stem": "The consultant _____ recommendations we adopted will attend the next planning meeting."
+    },
+    {
+      "id": "v700-lr33-p5-06-q1",
+      "maximum_sequence_ratio": 0.478,
+      "old_id": "v500-lr22-p5-21-q1",
+      "old_stem": "The receptionist _____ us that the waiting time would not exceed ten minutes."
+    },
+    {
+      "id": "v700-lr33-p5-07-q1",
+      "maximum_sequence_ratio": 0.4846,
+      "old_id": "v700-lr28-p5-10-q1",
+      "old_stem": "The old filing cabinets will ------- once the archived documents have been transferred to the new shelving system."
+    },
+    {
+      "id": "v700-lr33-p5-08-q1",
+      "maximum_sequence_ratio": 0.5283,
+      "old_id": "v500-lr22-p5-29-q1",
+      "old_stem": "The revised price list will not take effect _____ the first day of August."
+    },
+    {
+      "id": "v700-lr33-p5-09-q1",
+      "maximum_sequence_ratio": 0.4843,
+      "old_id": "v700-lr28-p5-25-q1",
+      "old_stem": "If the distributor had applied the correct customs code, the package ------- at the border for verification last Monday."
+    },
+    {
+      "id": "v700-lr33-p5-10-q1",
+      "maximum_sequence_ratio": 0.5131,
+      "old_id": "v700-lr27-p5-24-q1",
+      "old_stem": "Because the venue was overbooked, the coordinator had to ------- some participants to a later session."
+    },
+    {
+      "id": "v700-lr33-p5-11-q1",
+      "maximum_sequence_ratio": 0.5205,
+      "old_id": "v700-lr27-p5-26-q1",
+      "old_stem": "An unexpected rise in demand for the electric mower has ------- the supplier’s initial production estimates."
+    },
+    {
+      "id": "v700-lr33-p5-12-q1",
+      "maximum_sequence_ratio": 0.4787,
+      "old_id": "v500-lr22-p5-24-q1",
+      "old_stem": "The new procedure is intended to _____ unnecessary delays in processing requests."
+    },
+    {
+      "id": "v700-lr33-p5-13-q1",
+      "maximum_sequence_ratio": 0.4841,
+      "old_id": "v700-lr32-p5-06-q1",
+      "old_stem": "The research team would appreciate your ------- of the completed consent form no later than the date indicated in the invitation."
+    },
+    {
+      "id": "v700-lr33-p5-14-q1",
+      "maximum_sequence_ratio": 0.4713,
+      "old_id": "v90-lr10-p5-04-q1",
+      "old_stem": "The gallery has temporarily removed two paintings for _____ by a specialist."
+    },
+    {
+      "id": "v700-lr33-p5-15-q1",
+      "maximum_sequence_ratio": 0.4622,
+      "old_id": "v700-lr31-p5-15-q1",
+      "old_stem": "The public relations officer prepared a brief statement to ------- inaccurate claims circulating about the organization’s funding."
+    },
+    {
+      "id": "v700-lr33-p5-16-q1",
+      "maximum_sequence_ratio": 0.5402,
+      "old_id": "v86-to-lr03-p5-14-q1",
+      "old_stem": "_____ of the information booths is staffed by a different volunteer throughout the day."
+    },
+    {
+      "id": "v700-lr33-p5-17-q1",
+      "maximum_sequence_ratio": 0.5087,
+      "old_id": "v89-lr07-p5-30-q1",
+      "old_stem": "The online session is available only to employees _____ remotely on the day of training."
+    },
+    {
+      "id": "v700-lr33-p5-18-q1",
+      "maximum_sequence_ratio": 0.5746,
+      "old_id": "v86-to-lr04-p5-07-q1",
+      "old_stem": "The applicants were asked to describe a situation in which they had _____ a conflict."
+    },
+    {
+      "id": "v700-lr33-p5-19-q1",
+      "maximum_sequence_ratio": 0.5455,
+      "old_id": "v400-lr20-p5-02-q1",
+      "old_stem": "_____ the main entrance is being repaired, visitors should use the side door."
+    },
+    {
+      "id": "v700-lr33-p5-20-q1",
+      "maximum_sequence_ratio": 0.4635,
+      "old_id": "v89-lr07-p5-16-q1",
+      "old_stem": "_____ the updated instructions were longer, users completed the setup process with fewer errors."
+    },
+    {
+      "id": "v700-lr33-p5-21-q1",
+      "maximum_sequence_ratio": 0.5263,
+      "old_id": "v550-lr23-p5-24-q1",
+      "old_stem": "If the road remains closed, delivery drivers ------- the northern entrance instead."
+    },
+    {
+      "id": "v700-lr33-p5-22-q1",
+      "maximum_sequence_ratio": 0.5161,
+      "old_id": "v700-lr30-p5-20-q1",
+      "old_stem": "The initial proposal involved renting an additional warehouse. -------, the company decided to make more efficient use of its existing premises."
+    },
+    {
+      "id": "v700-lr33-p5-23-q1",
+      "maximum_sequence_ratio": 0.5091,
+      "old_id": "v700-lr28-p5-22-q1",
+      "old_stem": "The number of customer accounts affected by the billing error ------- relatively small, according to the latest figures."
+    },
+    {
+      "id": "v700-lr33-p5-24-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v400-lr20-p5-29-q1",
+      "old_stem": "Only after reviewing the receipts _____ the accountant notice the error."
+    },
+    {
+      "id": "v700-lr33-p5-25-q1",
+      "maximum_sequence_ratio": 0.4842,
+      "old_id": "v120-lr11-p5-25-q1",
+      "old_stem": "The project sponsor agreed to increase the funding, _____ the team submitted an updated budget."
+    },
+    {
+      "id": "v700-lr33-p5-26-q1",
+      "maximum_sequence_ratio": 0.4854,
+      "old_id": "v700-lr30-p5-26-q1",
+      "old_stem": "The revised staffing plan will help the distribution center ------- demand fluctuations without relying on excessive overtime."
+    },
+    {
+      "id": "v700-lr33-p5-27-q1",
+      "maximum_sequence_ratio": 0.4975,
+      "old_id": "v700-lr25-p5-02-q1",
+      "old_stem": "The lighting system was required to remain switched off ------- the installer confirmed that the wiring was safe."
+    },
+    {
+      "id": "v700-lr33-p5-28-q1",
+      "maximum_sequence_ratio": 0.4793,
+      "old_id": "v180-lr13-p5-30-q1",
+      "old_stem": "The application instructions are deliberately _____ so that first-time users can complete the form independently."
+    },
+    {
+      "id": "v700-lr33-p5-29-q1",
+      "maximum_sequence_ratio": 0.4907,
+      "old_id": "v86-to-pr3-p5-16-q1",
+      "old_stem": "The photographer agreed to supply the original files, _____ the client would not alter the images before publication."
+    },
+    {
+      "id": "v700-lr33-p5-30-q1",
+      "maximum_sequence_ratio": 0.4978,
+      "old_id": "v700-lr32-p5-30-q1",
+      "old_stem": "The inspection report was ------- divided into three parts, one for each of the areas examined by the technicians."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr33-p6-01",
+      "maximum_4gram_jaccard": 0.0042,
+      "old_id": "v700-lr30-p6-04"
+    },
+    {
+      "id": "v700-lr33-p6-02",
+      "maximum_4gram_jaccard": 0.0096,
+      "old_id": "v180-lr13-p6-02"
+    },
+    {
+      "id": "v700-lr33-p6-03",
+      "maximum_4gram_jaccard": 0.0049,
+      "old_id": "v90-lr10-p7-08"
+    },
+    {
+      "id": "v700-lr33-p6-04",
+      "maximum_4gram_jaccard": 0.0054,
+      "old_id": "v700-lr28-p7-14"
+    },
+    {
+      "id": "v700-lr33-p7-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr33-p7-02",
+      "maximum_4gram_jaccard": 0.0062,
+      "old_id": "v700-lr29-p7-12"
+    },
+    {
+      "id": "v700-lr33-p7-03",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v300-lr16-p7-10"
+    },
+    {
+      "id": "v700-lr33-p7-04",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr33-p7-05",
+      "maximum_4gram_jaccard": 0.0112,
+      "old_id": "v90-lr10-p6-01"
+    },
+    {
+      "id": "v700-lr33-p7-06",
+      "maximum_4gram_jaccard": 0.0095,
+      "old_id": "v700-lr25-p7-07"
+    },
+    {
+      "id": "v700-lr33-p7-07",
+      "maximum_4gram_jaccard": 0.0127,
+      "old_id": "v360-lr19-p7-12"
+    },
+    {
+      "id": "v700-lr33-p7-08",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr33-p7-09",
+      "maximum_4gram_jaccard": 0.0095,
+      "old_id": "v86-to-lr03-p7-f"
+    },
+    {
+      "id": "v700-lr33-p7-10",
+      "maximum_4gram_jaccard": 0.0078,
+      "old_id": "v550-lr23-p7-14"
+    },
+    {
+      "id": "v700-lr33-p7-11",
+      "maximum_4gram_jaccard": 0.0037,
+      "old_id": "v86-to-lr04-ocean-p7-r95"
+    },
+    {
+      "id": "v700-lr33-p7-12",
+      "maximum_4gram_jaccard": 0.0108,
+      "old_id": "v320-lr17-p6-03"
+    },
+    {
+      "id": "v700-lr33-p7-13",
+      "maximum_4gram_jaccard": 0.008,
+      "old_id": "v86-to-lr02-p7-m"
+    },
+    {
+      "id": "v700-lr33-p7-14",
+      "maximum_4gram_jaccard": 0.003,
+      "old_id": "v700-lr25-p7-02"
+    },
+    {
+      "id": "v700-lr33-p7-15",
+      "maximum_4gram_jaccard": 0.0026,
+      "old_id": "v500-lr22-p7-08"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr33-p6-01",
+      "filled_passage": "To: Reservation Desk Employees\nFrom: J. Hong, Customer Operations\nSubject: Booking-status labels\nThe booking management system will display a revised set of status labels from 1 April. A reservation marked \"Provisional\" should be treated as a tentative booking until a required deposit has been received. Once the deposit is processed, the system will automatically change the status to \"Confirmed.\" If a client requests a date change, please record the requested date in the notes field rather than creating an additional reservation. Staff can then amend the existing booking once the new date is confirmed. This will prevent two separate places from being held for the same client at one time. Any manager-authorized exception should be clearly documented in the account record. A short guide to the revised labels will be available today on the staff portal."
+    },
+    {
+      "id": "v700-lr33-p6-02",
+      "filled_passage": "Dear Ms. Sato,\nWe appreciate your request for assistance with the breakfast club you are organizing at Hillside Community School. Unfortunately, the foundation is unable to cover the cost of buying new kitchen appliances because our existing resources are currently committed to several long-term projects. We can, however, offer a supply of surplus utensils donated by a local restaurant. They include sets of mixing bowls, serving trays, and several unused frying pans. If these items would be useful, please let us know whether they can be collected by your volunteers next Tuesday. All items will be thoroughly checked for cleanliness and damage before being released to the school. We regret that we cannot provide financial support on this occasion and wish you every success with your initiative.\nSincerely,\nK. Elmi, Grants Team"
+    },
+    {
+      "id": "v700-lr33-p6-03",
+      "filled_passage": "Windrow Beverages is preparing to launch a new range of fruit-based sparkling drinks in early summer. To make the product range easier to recognize, the designers have chosen a common label format while using distinctive colors for each flavor. The main ingredients will be printed more prominently on the front of every bottle than on the previous labels. In addition, the full nutrition table will be printed on the back of the external label. Customers who wish to view the full nutritional information can therefore do so without removing the outer packaging. Existing drinks will continue to be available while stock lasts. Retailers will receive a revised product guide before the new range is dispatched from the warehouse, enabling staff to familiarize themselves with the updated designs. The company hopes the redesign will strengthen product recognition among first-time buyers."
+    },
+    {
+      "id": "v700-lr33-p6-04",
+      "filled_passage": "The Harcourt Business Cooperative has set up an exchange area for office equipment that member organizations no longer need. All items must be fully functional and must include the relevant power cables where applicable. Contributors should complete a brief condition report at the equipment desk before leaving any item. The report should specify the item’s age, its model, and any minor defects. This information will be entered into the exchange inventory so that other members can make informed decisions when requesting equipment. Items will be offered at no cost but collection must be arranged by the receiving organization. Equipment remaining in the exchange area for more than sixty days will be donated to an approved community reuse organization. We encourage members to participate as a practical means of reducing waste and unnecessary purchasing."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

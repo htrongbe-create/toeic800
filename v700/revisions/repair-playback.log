@@ -1,0 +1,9 @@
+PASS v700-repair-r1-lr12-p2-17-s1 {"duration":4.344,"initial":0,"advanced":0.178187,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr12-p2-17-s2 {"duration":3.72,"initial":0,"advanced":0.248769,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr12-p2-17-s3 {"duration":3.12,"initial":0,"advanced":0.151426,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr12-p2-17-s4 {"duration":4.08,"initial":0,"advanced":0.203777,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr18-p2-09-s1 {"duration":4.008,"initial":0,"advanced":0.241759,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr18-p2-09-s2 {"duration":3.072,"initial":0,"advanced":0.259407,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr18-p2-09-s3 {"duration":5.4,"initial":0,"advanced":0.210966,"paused":true,"readyState":4}
+PASS v700-repair-r1-lr18-p2-09-s4 {"duration":3.576,"initial":0,"advanced":0.209617,"paused":true,"readyState":4}
+Real HTMLAudio playback and seek sample passed: 8

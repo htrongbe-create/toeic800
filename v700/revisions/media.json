@@ -1,0 +1,42 @@
+{
+  "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s1.mp3": {
+    "sha256": "bded1eddf265fc878744df41800f177462690c291158a320f87ea5cce48bda1d",
+    "bytes": 26064,
+    "duration": 4.344
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s2.mp3": {
+    "sha256": "e0c210b982b7096c14ed1e18c69afa3310b180723224f417c056f9ddbec8a1a9",
+    "bytes": 22320,
+    "duration": 3.72
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s3.mp3": {
+    "sha256": "dbc5817248dd2e9e4590e75f290dd13e62f3c268912dd3648f44002acbbcd823",
+    "bytes": 18720,
+    "duration": 3.12
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr12-p2-17-s4.mp3": {
+    "sha256": "2faf9628a9d456de0d44fd0474ed7cfb53307f88160bcfe6537f5902fcc10215",
+    "bytes": 24480,
+    "duration": 4.08
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s1.mp3": {
+    "sha256": "297520330fd1f7022774b043d3b0aacebf9dbdfbf69859f272ef4f3355a89122",
+    "bytes": 24048,
+    "duration": 4.008
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s2.mp3": {
+    "sha256": "84954e050abb66be775cb6574860179ecd859f807b26ccb91105c46d1b3429b8",
+    "bytes": 18432,
+    "duration": 3.072
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s3.mp3": {
+    "sha256": "485f3f65c1600e37df1772e0e74d09639e5442c9045158f6272cc09f7447d922",
+    "bytes": 32400,
+    "duration": 5.4
+  },
+  "v86-audio/revisions/r1/v700-repair-r1-lr18-p2-09-s4.mp3": {
+    "sha256": "1ef83ace035b0545f1e1651ca642204b120cc4b5129f2deb4925ea4bbb8457ee",
+    "bytes": 21456,
+    "duration": 3.576
+  }
+}

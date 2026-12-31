@@ -1,0 +1,339 @@
+{
+  "sha256": "78ad0cc2b7a8bf40943067825c01d87f5ee14d3ff9295e3ad83175c100884379",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 20824,
+  "full_repeated_source_char_count": 77721,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "0": 7,
+      "2": 7,
+      "1": 8,
+      "3": 8
+    },
+    "6": {
+      "2": 4,
+      "3": 4,
+      "1": 4,
+      "0": 4
+    },
+    "7": {
+      "1": 14,
+      "2": 14,
+      "0": 13,
+      "3": 13
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr35-p5-01-q1",
+      "maximum_sequence_ratio": 0.514,
+      "old_id": "v89-lr07-p5-28-q1",
+      "old_stem": "The manager asked _____ the online training sessions had to be reserved in advance."
+    },
+    {
+      "id": "v700-lr35-p5-02-q1",
+      "maximum_sequence_ratio": 0.4693,
+      "old_id": "v500-lr22-p5-05-q1",
+      "old_stem": "As the event approaches, the organisers need to _____ the remaining logistical issues."
+    },
+    {
+      "id": "v700-lr35-p5-03-q1",
+      "maximum_sequence_ratio": 0.486,
+      "old_id": "v700-lr32-p5-22-q1",
+      "old_stem": "The insurance provider has requested photographs to ------- the description of damage in the policyholder’s initial claim."
+    },
+    {
+      "id": "v700-lr35-p5-04-q1",
+      "maximum_sequence_ratio": 0.5155,
+      "old_id": "v700-lr29-p5-23-q1",
+      "old_stem": "When the replacement vehicle arrived, the maintenance crew ------- for almost two hours beside the highway."
+    },
+    {
+      "id": "v700-lr35-p5-05-q1",
+      "maximum_sequence_ratio": 0.5698,
+      "old_id": "v600-lr24-p5-03-q1",
+      "old_stem": "The reimbursement form must be signed ------- both the traveler and the department head."
+    },
+    {
+      "id": "v700-lr35-p5-06-q1",
+      "maximum_sequence_ratio": 0.487,
+      "old_id": "v300-lr16-p5-01-q1",
+      "old_stem": "The revised brochure includes _____ instructions for assembling the folding desk."
+    },
+    {
+      "id": "v700-lr35-p5-07-q1",
+      "maximum_sequence_ratio": 0.4784,
+      "old_id": "v700-lr33-p5-03-q1",
+      "old_stem": "The retail association plans to ------- the results of its annual sales survey to members before presenting them at the national conference."
+    },
+    {
+      "id": "v700-lr35-p5-08-q1",
+      "maximum_sequence_ratio": 0.4804,
+      "old_id": "v89-lr07-p5-27-q1",
+      "old_stem": "The association reviews privacy notices _____ to ensure that stores describe their sensors accurately."
+    },
+    {
+      "id": "v700-lr35-p5-09-q1",
+      "maximum_sequence_ratio": 0.4925,
+      "old_id": "v89-lr07-p5-19-q1",
+      "old_stem": "The repair request will not be processed _____ the customer provides the product serial number."
+    },
+    {
+      "id": "v700-lr35-p5-10-q1",
+      "maximum_sequence_ratio": 0.6927,
+      "old_id": "v200-lr14-p5-09-q1",
+      "old_stem": "Of the three proposed locations, the riverside site is _____ accessible by public transportation."
+    },
+    {
+      "id": "v700-lr35-p5-11-q1",
+      "maximum_sequence_ratio": 0.5053,
+      "old_id": "v700-lr30-p5-13-q1",
+      "old_stem": "The building owner plans to ------- unused office space into a shared workshop for local designers."
+    },
+    {
+      "id": "v700-lr35-p5-12-q1",
+      "maximum_sequence_ratio": 0.4744,
+      "old_id": "v200-lr14-p5-07-q1",
+      "old_stem": "The two departments have _____ agreed to share the cost of maintaining the common reception area."
+    },
+    {
+      "id": "v700-lr35-p5-13-q1",
+      "maximum_sequence_ratio": 0.506,
+      "old_id": "v600-lr24-p5-03-q1",
+      "old_stem": "The reimbursement form must be signed ------- both the traveler and the department head."
+    },
+    {
+      "id": "v700-lr35-p5-14-q1",
+      "maximum_sequence_ratio": 0.4883,
+      "old_id": "v360-lr19-p5-07-q1",
+      "old_stem": "The conference organisers prepared the information packs _____ rather than hiring an agency."
+    },
+    {
+      "id": "v700-lr35-p5-15-q1",
+      "maximum_sequence_ratio": 0.4638,
+      "old_id": "v280-lr15-p5-11-q1",
+      "old_stem": "Because the road is narrow, large delivery vehicles must use the _____ entrance at the rear of the building."
+    },
+    {
+      "id": "v700-lr35-p5-16-q1",
+      "maximum_sequence_ratio": 0.4772,
+      "old_id": "v90-lr08-p5-17-q1",
+      "old_stem": "The revised instructions are significantly _____ to follow than the previous version."
+    },
+    {
+      "id": "v700-lr35-p5-17-q1",
+      "maximum_sequence_ratio": 0.5114,
+      "old_id": "v700-lr30-p5-23-q1",
+      "old_stem": "The quality assurance team requested access to the original data so that it could ------- the accuracy of the published results."
+    },
+    {
+      "id": "v700-lr35-p5-18-q1",
+      "maximum_sequence_ratio": 0.5121,
+      "old_id": "v320-lr17-p5-12-q1",
+      "old_stem": "The director asked the finance team ------- the expenditure figures before making the presentation."
+    },
+    {
+      "id": "v700-lr35-p5-19-q1",
+      "maximum_sequence_ratio": 0.4824,
+      "old_id": "v86-to-lr04-p5-06-q1",
+      "old_stem": "To protect customer privacy, access to the records is _____ to authorized staff."
+    },
+    {
+      "id": "v700-lr35-p5-20-q1",
+      "maximum_sequence_ratio": 0.4425,
+      "old_id": "v340-lr18-p5-29-q1",
+      "old_stem": "The accountant requested a detailed ------- of the travel expenses before processing the claim."
+    },
+    {
+      "id": "v700-lr35-p5-21-q1",
+      "maximum_sequence_ratio": 0.5764,
+      "old_id": "v700-lr31-p5-15-q1",
+      "old_stem": "The public relations officer prepared a brief statement to ------- inaccurate claims circulating about the organization’s funding."
+    },
+    {
+      "id": "v700-lr35-p5-22-q1",
+      "maximum_sequence_ratio": 0.4713,
+      "old_id": "v400-lr20-p5-06-q1",
+      "old_stem": "The store will _____ customers who paid the incorrect amount for delivery."
+    },
+    {
+      "id": "v700-lr35-p5-23-q1",
+      "maximum_sequence_ratio": 0.4677,
+      "old_id": "v340-lr18-p5-22-q1",
+      "old_stem": "The representative promised to ------- the issue to the billing department for further investigation."
+    },
+    {
+      "id": "v700-lr35-p5-24-q1",
+      "maximum_sequence_ratio": 0.5291,
+      "old_id": "v700-lr32-p5-20-q1",
+      "old_stem": "The venue’s regular parking lot will be resurfaced next week. -------, guests will be directed to the temporary parking area across the street."
+    },
+    {
+      "id": "v700-lr35-p5-25-q1",
+      "maximum_sequence_ratio": 0.4776,
+      "old_id": "v86-to-lr02-p5-26-q1",
+      "old_stem": "The curtains in the meeting room will be cleaned _____ they can be removed without damaging the rail."
+    },
+    {
+      "id": "v700-lr35-p5-26-q1",
+      "maximum_sequence_ratio": 0.4821,
+      "old_id": "v700-lr25-p5-18-q1",
+      "old_stem": "The staff entrance has been moved around the corner, but the main entrance is in its ------- location."
+    },
+    {
+      "id": "v700-lr35-p5-27-q1",
+      "maximum_sequence_ratio": 0.5682,
+      "old_id": "v360-lr19-p5-14-q1",
+      "old_stem": "The manager requested a more _____ explanation of the proposed pricing structure."
+    },
+    {
+      "id": "v700-lr35-p5-28-q1",
+      "maximum_sequence_ratio": 0.4837,
+      "old_id": "v86-to-pr3-p5-17-q1",
+      "old_stem": "The warehouse supervisor had the damaged labels _____ before the cartons were sent to the distribution center."
+    },
+    {
+      "id": "v700-lr35-p5-29-q1",
+      "maximum_sequence_ratio": 0.6154,
+      "old_id": "v700-lr27-p5-25-q1",
+      "old_stem": "Had the service team received the complaint earlier, it ------- the faulty valve before the weekend shutdown."
+    },
+    {
+      "id": "v700-lr35-p5-30-q1",
+      "maximum_sequence_ratio": 0.5191,
+      "old_id": "v700-lr28-p5-09-q1",
+      "old_stem": "The onsite clinic will remain open during the renovation ------- visitors continue to use the temporary entrance on the east side."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr35-p6-01",
+      "maximum_4gram_jaccard": 0.011,
+      "old_id": "v90-lr10-p6-01"
+    },
+    {
+      "id": "v700-lr35-p6-02",
+      "maximum_4gram_jaccard": 0.0109,
+      "old_id": "v320-lr17-p7-01"
+    },
+    {
+      "id": "v700-lr35-p6-03",
+      "maximum_4gram_jaccard": 0.0112,
+      "old_id": "v86-to-lr05-ocean-p7-r42"
+    },
+    {
+      "id": "v700-lr35-p6-04",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v150-lr12-p6-04"
+    },
+    {
+      "id": "v700-lr35-p7-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr35-p7-02",
+      "maximum_4gram_jaccard": 0.013,
+      "old_id": "v700-lr25-p7-10"
+    },
+    {
+      "id": "v700-lr35-p7-03",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v360-lr19-p7-03"
+    },
+    {
+      "id": "v700-lr35-p7-04",
+      "maximum_4gram_jaccard": 0.0053,
+      "old_id": "v86-to-lr03-p7-g"
+    },
+    {
+      "id": "v700-lr35-p7-05",
+      "maximum_4gram_jaccard": 0.018,
+      "old_id": "v120-lr11-p6-01"
+    },
+    {
+      "id": "v700-lr35-p7-06",
+      "maximum_4gram_jaccard": 0.0147,
+      "old_id": "v89-lr07-p6-03"
+    },
+    {
+      "id": "v700-lr35-p7-07",
+      "maximum_4gram_jaccard": 0.0097,
+      "old_id": "v86-to-pr3-p6-a"
+    },
+    {
+      "id": "v700-lr35-p7-08",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr35-p7-09",
+      "maximum_4gram_jaccard": 0.006,
+      "old_id": "v700-lr28-p7-08"
+    },
+    {
+      "id": "v700-lr35-p7-10",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v340-lr18-p7-07"
+    },
+    {
+      "id": "v700-lr35-p7-11",
+      "maximum_4gram_jaccard": 0.0028,
+      "old_id": "v700-lr28-p7-13"
+    },
+    {
+      "id": "v700-lr35-p7-12",
+      "maximum_4gram_jaccard": 0.0119,
+      "old_id": "v86-to-lr04-ocean-p7-r97"
+    },
+    {
+      "id": "v700-lr35-p7-13",
+      "maximum_4gram_jaccard": 0.0063,
+      "old_id": "v300-lr16-p7-11"
+    },
+    {
+      "id": "v700-lr35-p7-14",
+      "maximum_4gram_jaccard": 0.0119,
+      "old_id": "v88-lr06-p7-13"
+    },
+    {
+      "id": "v700-lr35-p7-15",
+      "maximum_4gram_jaccard": 0.0134,
+      "old_id": "v300-lr16-p7-09"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr35-p6-01",
+      "filled_passage": "Subject: Volunteer induction\nThank you for signing up to help at the Brookhaven seed exchange. All new volunteers are required to attend an induction session on April 11. The session will include a demonstration of how donated seeds are classified according to type and planting season. Each participant may take home a sample of the seeds sorted during the session. For that reason, please bring a reusable bag to collect sample packets. You will receive an assigned shift schedule at the end of the session. If your availability changes, notify us as soon as possible. We have arranged a list of reserve volunteers who can substitute for those unable to attend."
+    },
+    {
+      "id": "v700-lr35-p6-02",
+      "filled_passage": "Clearspoke Water Bottles\nIn response to feedback from hikers, we have redesigned the lid of our 750-milliliter bottle. The previous lid needed several turns to open, whereas the new lid can be opened by turning it only halfway. This feature makes the bottle considerably easier to use while wearing gloves. The new lid also fits the bottle bodies of previous models. Consequently, owners of earlier models will not need to purchase a new bottle in order to benefit from this improvement. Replacement lids are scheduled to become available at our online store in August. All bottles sold after that date will be fitted with the new lid as standard."
+    },
+    {
+      "id": "v700-lr35-p6-03",
+      "filled_passage": "Facilities update\nThe replacement of the lobby flooring is now nearing completion. Most of the floor is accessible, but the west stairwell entrance must remain closed until the protective coating has dried. Temporary barriers will stay in place until then. Staff who normally use that entrance should enter through the east corridor instead. The closure will be lifted on Thursday, assuming there are no further delays. At that time, the temporary signs directing visitors to the east corridor will be removed. Thank you for your patience."
+    },
+    {
+      "id": "v700-lr35-p6-04",
+      "filled_passage": "Harborline Museum is introducing a new program for visitors who prefer to explore exhibitions at their own pace. Starting in September, audio descriptions of selected objects will be accessible through QR codes placed beside the displays. Unlike the museum’s guided tours, these descriptions can be accessed at any time during opening hours. Visitors may also download the recordings at home in advance. As a result, visitors will be able to listen even when their phones cannot connect to the internet inside the building. The museum worked closely with accessibility advisers to ensure clear pronunciation. Feedback from visitors will be collected in the first month, and the program will be revised if necessary."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

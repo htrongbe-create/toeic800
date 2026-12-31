@@ -1,0 +1,12 @@
+EXAMS 35 questions 7000 per exam question counts {200: 35}
+EXACT COMPLETE QUESTIONS CROSS EXAM 0 EXACT SOURCE CROSS EXAM 0 EXACT P2/P5 STEM CROSS EXAM 0
+NEAR 1 0 new vs legacy 0
+NEAR 2 2 new vs legacy 1
+0.8267 v89-lr07-p2-10 v700-lr25-p2-03 why hasn t the courier arrived yet | why hasn t the parking permit arrived yet
+0.8095 v360-lr19-p2-20 v600-lr24-p2-14 what do you think of the revised delivery terms | what do you think of the revised logo
+NEAR 3 0 new vs legacy 0
+NEAR 4 0 new vs legacy 0
+NEAR 5 0 new vs legacy 0
+NEAR 6 0 new vs legacy 0
+NEAR 7 0 new vs legacy 0
+Note: repeated generic question forms do not count as a reused item if source/dialogue/text/images and alternatives differ; near-match candidates require human or contextual review.

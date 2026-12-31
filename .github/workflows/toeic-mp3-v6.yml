@@ -1534,6 +1534,17 @@ jobs:
         extra_groups,extra_files,_=expansion.validate_source(expansion.SRC,legacy)
         assert vb['lessons'][expansion.LEGACY_RECORDS:]==extra_groups
         assert all((v86/f).is_file() and expansion.digest((v86/f).read_bytes())==expansion.digest(raw) for f,raw in extra_files.items())
+        revision_files={}
+        if (site/'v700/revision-data.js').is_file():
+            sys.path.insert(0,'v700/revisions')
+            from install_revisions import read_published,registry,archive_assets
+            rr=Path('v700/revisions')
+            registry_data=read_published(site)
+            _, expected_revision_audio=registry(vb['lessons'],registry_data)
+            revision_files=archive_assets(rr,registry_data,expected_revision_audio)
+            assert all((v86/f).is_file() and expansion.digest((v86/f).read_bytes())==expansion.digest(raw) for f,raw in revision_files.items())
+        revision_dirs={'/'.join(f.split('/')[:n]) for f in revision_files for n in (2,3)}
+
         ex=[g for g in legacy if g.get('exam_type')=='LR']
         assert len(ex)==2472 and sum(len(g['questions']) for g in ex)==4800
         assert {g['exam'] for g in ex}=={f'LR{i:02}' for i in range(1,25)}
@@ -1816,8 +1827,9 @@ jobs:
             if parts[0]=='v86':
                 if len(parts)==1: allowed=p.is_dir()
                 elif len(parts)==2: allowed=(p.is_dir() and p.name in {'v86-audio','v86-photos','licenses'}) or (p.is_file() and p.suffix in {'.html','.js','.css','.json'})
-                elif len(parts)==3: allowed=(p.is_dir() and parts[1] in {'v86-audio','v86-photos'} and parts[2]=='ec50') or (p.is_file() and ((parts[1]=='v86-audio' and p.name in allowed86audio and p.stat().st_size>500) or (parts[1]=='v86-photos' and p.suffix=='.jpg') or (parts[1]=='licenses' and p.suffix in {'.md','.txt','.json'})))
-                elif len(parts)==4: allowed=p.is_file() and '/'.join(parts[1:]) in extra_files and p.stat().st_size>500
+                elif len(parts)==3: allowed=(p.is_dir() and parts[1] in {'v86-audio','v86-photos'} and (parts[2]=='ec50' or '/'.join(parts[1:]) in revision_dirs)) or (p.is_file() and ((parts[1]=='v86-audio' and p.name in allowed86audio and p.stat().st_size>500) or (parts[1]=='v86-photos' and p.suffix=='.jpg') or (parts[1]=='licenses' and p.suffix in {'.md','.txt','.json'})))
+                elif len(parts)==4: allowed=(p.is_file() and '/'.join(parts[1:]) in extra_files and p.stat().st_size>500) or (p.is_dir() and '/'.join(parts[1:]) in revision_dirs)
+                elif len(parts)==5: allowed=p.is_file() and '/'.join(parts[1:]) in revision_files and p.stat().st_size>500
                 else: allowed=False
             if parts[0]=='v87':
                 if len(parts)==1: allowed=p.is_dir()
@@ -1939,7 +1951,7 @@ jobs:
                 else: allowed=False
             if parts[0]=='v700':
                 if len(parts)==1: allowed=p.is_dir()
-                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css','shadowing.html','shadowing.css','shadowing.js','nasa-shadowing-data.js','dictation.css','study-lab.css','vocab-study.html','vocab-study.js','grammar-practice.html','grammar-practice.js','sentence-cues.js','exam-bank.js','listening-library.html','listening-library.js','listening-library.css','listening-availability.json'})
+                elif len(parts)==2: allowed=(p.is_dir() and p.name=='mini-audio') or (p.is_file() and p.name in {'index.html','style.css','app.js','vocab-enrichment.js','vocab-layout.css','mini-reading.html','mini-listening.html','mini-listening.js','mini-listening.css','mini-listening-data.js','sw-guide.js','sw-guide.css','course.html','course.js','course.css','shadowing.html','shadowing.css','shadowing.js','nasa-shadowing-data.js','dictation.css','study-lab.css','vocab-study.html','vocab-study.js','grammar-practice.html','grammar-practice.js','sentence-cues.js','exam-bank.js','listening-library.html','listening-library.js','listening-library.css','listening-availability.json','revision-core.js','revision-data.js'})
                 elif len(parts)==3: allowed=p.is_file() and parts[1]=='mini-audio' and p.name in {f'l{i:02d}-{suffix}.mp3' for i in range(1,11) for suffix in ('q','a','b','c','all')} and p.stat().st_size>500
                 else: allowed=False
             if '/'.join(parts) in {'v201/v700.html','v201/v700-app.js','v201/v700-lr.css','v201/v700-global.js','v120/v700.html','v120/v700-app.js','speaking-toeic-v700.html','writing-v700.html','video-v700.html','video-v700-app.js'}:
@@ -1973,6 +1985,7 @@ jobs:
         for test in smoke sw-course-smoke integration shadowing-test dictation-test study-upgrade-test sentence-test ec50-test listening-catalog-test; do
           node "v700/$test.cjs" plan/site
         done
+        if [ -f plan/site/v700/revision-data.js ]; then node v700/revisions/revision-test.cjs plan/site; fi
     - uses: actions/configure-pages@v5
     - uses: actions/upload-pages-artifact@v4
       with:

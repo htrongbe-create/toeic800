@@ -32,7 +32,10 @@ def _get_audio(site: Path, source: dict, exam: str) -> Path | None:
     raw = source.get("plannedAudio") or source.get("audio")
     if not isinstance(raw, str) or not raw.lower().endswith(".mp3") or not re.fullmatch(r"[A-Za-z0-9_./-]+", raw):
         return None
-    if exam in LEGACY_AUDIO_PREFIX and not legacy_audio_ref(exam, source.get("id"), raw):
+    if isinstance(source.get('id'),str) and source['id'].startswith('v700-repair-'):
+        sys.path.insert(0,str(Path(__file__).parent/'revisions'));from install_revisions import revision_audio_ref
+        if not revision_audio_ref(exam,source['id'],raw):return None
+    elif exam in LEGACY_AUDIO_PREFIX and not legacy_audio_ref(exam, source.get("id"), raw):
         return None
     path = (site / "v86" / raw).resolve()
     if not path.is_relative_to(site) or not path.is_file():
@@ -92,7 +95,13 @@ def build(site: Path, allow_missing: bool = False) -> dict:
     seen_groups = set()
     invalid = []
     missing = []
-    for group in data["lessons"]:
+    lessons=data["lessons"]
+    if (site/"v700/revision-data.js").is_file():
+        sys.path.insert(0,str(Path(__file__).parent/"revisions"));from install_revisions import active_bank
+        lessons=active_bank(site,lessons)
+        from install_revisions import verify_duration_proof
+        verify_duration_proof(site,Path(__file__).parent/'revisions',lessons,strict=not allow_missing)
+    for group in lessons:
         part = group.get("part")
         if group.get("exam_type") != "LR" or group.get("track") != "toeic" or part not in [1, 2, 3, 4]:
             continue
