@@ -172,3 +172,10 @@ changed canonical hub/drill template instead of silently overriding changes.
 All archived and current views retain 200 questions, identical part totals
 and original answer identities. Run the complete browser suite and
 `revisions/revision-test.cjs` before releasing.
+
+## LR33–35 release (2026-12-31)
+
+Branch verification completed successfully (run 52937492356). This release
+contains 35 original LR practice exams and preserves archived results and
+original recordings. The main-branch release marker triggers the full tested
+Pages deployment; no learning content was changed by this documentation note.
