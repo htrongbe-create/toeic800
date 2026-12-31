@@ -1,0 +1,9 @@
+2e95ea794546edce5cf7a6bd939ba939eb58830b9b79637150043df958796558  ./README.md
+77209de62ab1713cec5892bbb4ab2e6ba5699f16807282ce77308f91233b9dab  ./install_option_reasons.py
+40a2d075d7687424dd6056008848a5cb85ce623608d4147d58f7b01b41490639  ./lr-study.patch
+40bf21f16ded84c2477b357e894ff47f8ca3f32c746f25569b55d4bda9fd763e  ./option-reasons-test.cjs
+5b89fcce05d9bc6fb54831bf7d35ec32c6d71e5bdb8bac4f6097bb53d01a626c  ./option-reasons/manifest.json
+a2f8505053ad573c28a111c43ba99a7039ce205d0f7ffa53fc0fff7faeb774b8  ./option-reasons/part2-lr25-35.json
+7c243758c79d491abeb6cbe40b15bc783e8ff90143ce97bb2102ec4a4bac9c02  ./runtime-guard-test.cjs
+78f561b61da846c4da3b578ed9f2e262deb2d84189126c5209aa522925261843  ./stage_option_reasons.py
+87ff8e6992e661577a1ab1cc87fd5f6bab2ce048b36b58518d511eab18cbfdd1  ./test_option_reasons.py

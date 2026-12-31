@@ -1,0 +1,259 @@
+{
+  "sourceSha256": "9b8ac878696e8003f2f3910f07fed1bd2aa307558b89c9e58939b2b80b0ae79f",
+  "manifestSha256": "add00e9762a10f2e2dfd2e2d4e79efa9edea432998a3d0bc05cb45b08deaa9f1",
+  "finalVerifiedRecordSha256": "afddd0283f16a5deb765e48d1400d0565da650cb6b75f49ff00af6b81e22d1a1",
+  "task": {
+    "id": "v700-lr37-p2-16-s2",
+    "path": "v86-audio/ec50/v700-lr37-p2-16-s2.mp3",
+    "text": "Please submit them no later than the twenty-second of this month.",
+    "spoken": "A. Please submit them no later than the twenty-second of this month.",
+    "voice": "en-GB-RyanNeural",
+    "exam": "LR37",
+    "part": 2,
+    "group": "v700-lr37-p2-16",
+    "role": "source",
+    "vi": "Vui lòng nộp chậm nhất ngày hai mươi hai tháng này."
+  },
+  "audio": {
+    "sha256": "cd9e11fe701f88800a042b9ced4948466607ecbc129f65dca36469dc3f5781b6",
+    "bytes": 22700,
+    "duration": 3.744,
+    "decodedSeconds": 3.692
+  },
+  "labelPauseQA": {
+    "method": "exact separately voiced label/body with measured contiguous PCM concatenation; no source text change",
+    "providerParts": [
+      {
+        "text": "A.",
+        "rawAudio": {
+          "sha256": "9df7cc43083b1d2f4e210fdbb4f992a01e8580000ea5f59990fab0fc5c8f65cb",
+          "bytes": 11232,
+          "duration": 1.872,
+          "decodedSeconds": 1.872
+        },
+        "rawPCMCount": 44928,
+        "trimStartSample": 3556,
+        "trimEndSample": 12436,
+        "keptSamples": 8880,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.208208
+          ],
+          [
+            0.448167,
+            1.872
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 12644328,
+            "text": "A."
+          }
+        ]
+      },
+      {
+        "text": "Please submit them no later than the twenty-second of this month.",
+        "rawAudio": {
+          "sha256": "c7e9bab93f556ac6d31bbfea0e25b37602a782e01b93641994352cac7d3056a1",
+          "bytes": 24480,
+          "duration": 4.08,
+          "decodedSeconds": 4.08
+        },
+        "rawPCMCount": 97920,
+        "trimStartSample": 3892,
+        "trimEndSample": 77618,
+        "keptSamples": 73726,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.222167
+          ],
+          [
+            0.744083,
+            0.8135
+          ],
+          [
+            3.024167,
+            3.09625
+          ],
+          [
+            3.164125,
+            4.08
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 39577315,
+            "text": "Please submit them no later than the twenty-second of this month."
+          }
+        ]
+      }
+    ],
+    "pauseSamples": 6000,
+    "pauseSeconds": 0.25,
+    "joinStartSample": 8880,
+    "joinEndSample": 14880,
+    "sampleRate": 24000,
+    "combinedSampleCount": 88606,
+    "combinedQuietPauses": [
+      [
+        0.299958,
+        0.68
+      ],
+      [
+        1.205333,
+        1.271333
+      ],
+      [
+        3.481958,
+        3.554083
+      ],
+      [
+        3.614833,
+        3.691917
+      ]
+    ],
+    "actualAudio": {
+      "sha256": "cd9e11fe701f88800a042b9ced4948466607ecbc129f65dca36469dc3f5781b6",
+      "bytes": 22700,
+      "duration": 3.744,
+      "decodedSeconds": 3.692
+    },
+    "sourceSHA256": "9b8ac878696e8003f2f3910f07fed1bd2aa307558b89c9e58939b2b80b0ae79f",
+    "independentEvidenceSHA256": {
+      "combined-asr.json": "1e6492b9eb7d605043ed263a9e77190c0099a3509de475d37b59f29bfd43ae28",
+      "combined-tiny-asr.json": "ffbfbb416fc9a9283abd0874a989f2cf380e8df8902701073b52608e5068ba9a",
+      "parts-asr.json": "a204eb1a001a916f17b2d849b6d14f46eb51208f09fbaa679bab50cf70d8a0e7",
+      "actual-label-asr.json": "93ed0c9fc7f259bce6732f46571046457e155ccabb4ceb3b6f90137b22329cf0",
+      "actual-label-tiny-asr.json": "c18638efbd9169464f8d3a1cb25ab93f8aa2d3223706171b5c1b04c1aae4bc62",
+      "playback.log": "4e04732e4fbfb61a5bb1b8de2184b6be89a33d79c46728f1609e62003218369a",
+      "part-0.boundary.jsonl": "17354a2a975c460aff4648701d1716c3d1d77df76d60558ba2e4b8d97ada9cf3",
+      "part-1.boundary.jsonl": "1900c52d1e43fec4f5ef97bca146277d4df651bbb41873603e4781ac5f3e7f1b",
+      "part-0.mp3": "9df7cc43083b1d2f4e210fdbb4f992a01e8580000ea5f59990fab0fc5c8f65cb",
+      "part-1.mp3": "c7e9bab93f556ac6d31bbfea0e25b37602a782e01b93641994352cac7d3056a1",
+      "merged.pcm": "b233dd329302b465806d72e98e67de430e904257ce17ab979a2530b13c4e2047",
+      "actual-label-component.wav": "7a321ad944a51d3c7bfa21edd3a8883b2a6e501b095a9e24daccc16466847e14"
+    },
+    "independentEvidenceRelativeDirectory": "lr37-label-pause-candidate",
+    "rootApprovedScope": "Single clip only, dual-model explicit A with exact deadline; trimmed base Aye, short isolated raw label ASR unreliable; preserve all evidence."
+  },
+  "independentReports": {
+    "combined-asr.json": {
+      "model": "base",
+      "rawReportSha256": "1e6492b9eb7d605043ed263a9e77190c0099a3509de475d37b59f29bfd43ae28",
+      "results": [
+        {
+          "id": "v700-lr37-p2-16-s2",
+          "sha256": "cd9e11fe701f88800a042b9ced4948466607ecbc129f65dca36469dc3f5781b6",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "A. Please submit them no later than the twenty-second of this month.",
+          "recognized": "A, please submit them no later than the 22nd of this month.",
+          "ratio": 0.88,
+          "rawRatio": 0.88,
+          "status": "match"
+        }
+      ]
+    },
+    "combined-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "ffbfbb416fc9a9283abd0874a989f2cf380e8df8902701073b52608e5068ba9a",
+      "results": [
+        {
+          "id": "v700-lr37-p2-16-s2",
+          "sha256": "cd9e11fe701f88800a042b9ced4948466607ecbc129f65dca36469dc3f5781b6",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "A. Please submit them no later than the twenty-second of this month.",
+          "recognized": "A. Please submit them no later than the 22nd of this month.",
+          "ratio": 0.88,
+          "rawRatio": 0.88,
+          "status": "match"
+        }
+      ]
+    },
+    "parts-asr.json": {
+      "model": "base",
+      "rawReportSha256": "a204eb1a001a916f17b2d849b6d14f46eb51208f09fbaa679bab50cf70d8a0e7",
+      "results": [
+        {
+          "id": "v700-lr37-p2-16-s2-component-0",
+          "sha256": "9df7cc43083b1d2f4e210fdbb4f992a01e8580000ea5f59990fab0fc5c8f65cb",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "A.",
+          "recognized": "Bye.",
+          "ratio": 0.0,
+          "rawRatio": 0.0,
+          "status": "review"
+        },
+        {
+          "id": "v700-lr37-p2-16-s2-component-1",
+          "sha256": "c7e9bab93f556ac6d31bbfea0e25b37602a782e01b93641994352cac7d3056a1",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "Please submit them no later than the twenty-second of this month.",
+          "recognized": "Please submit them no later than the 22nd of this month.",
+          "ratio": 0.8696,
+          "rawRatio": 0.8696,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-asr.json": {
+      "model": "base",
+      "rawReportSha256": "93ed0c9fc7f259bce6732f46571046457e155ccabb4ceb3b6f90137b22329cf0",
+      "results": [
+        {
+          "id": "v700-lr37-p2-16-s2-actual-label",
+          "sha256": "7a321ad944a51d3c7bfa21edd3a8883b2a6e501b095a9e24daccc16466847e14",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "A.",
+          "recognized": "Aye.",
+          "ratio": 0.0,
+          "rawRatio": 0.0,
+          "status": "review"
+        }
+      ]
+    },
+    "actual-label-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "c18638efbd9169464f8d3a1cb25ab93f8aa2d3223706171b5c1b04c1aae4bc62",
+      "results": [
+        {
+          "id": "v700-lr37-p2-16-s2-actual-label",
+          "sha256": "7a321ad944a51d3c7bfa21edd3a8883b2a6e501b095a9e24daccc16466847e14",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 2,
+          "role": "source",
+          "voice": "en-GB-RyanNeural",
+          "expected": "A.",
+          "recognized": "Bye.",
+          "ratio": 0.0,
+          "rawRatio": 0.0,
+          "status": "review"
+        }
+      ]
+    }
+  },
+  "playback": {
+    "rawLogSha256": "4e04732e4fbfb61a5bb1b8de2184b6be89a33d79c46728f1609e62003218369a",
+    "observed": "PASS v700-lr37-p2-16-s2 {\"duration\":3.691917,\"initial\":0,\"advanced\":0.252557,\"paused\":true,\"readyState\":4}\nReal HTMLAudio playback and seek sample passed: 1"
+  }
+}

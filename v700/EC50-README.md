@@ -179,3 +179,29 @@ Branch verification completed successfully (run 52937492356). This release
 contains 35 original LR practice exams and preserves archived results and
 original recordings. The main-branch release marker triggers the full tested
 Pages deployment; no learning content was changed by this documentation note.
+
+### Sixth release preparation
+Practice-only Part 2 answers now show a separate reason for each of A/B/C
+after the learner submits, where complete reviewed bilingual question-bound
+reasons are available (LR25 onward). The immutable canonical question bank,
+audio, answer index, existing overall explanation, revision templates, strict
+test and progress keys are unchanged. The installer independently validates
+each original packed/assembled question and each ordered bilingual option
+against the frozen reason map, refuses incomplete or altered prior blocks,
+then patches only the generated V201 wrapper and emits a generated map.
+Source-only reason files are not published. Browser comparison removes the
+optional display from a read-only baseline copy, verifies identical right/
+wrong answers and review flags, checks no answer-reason UI before submission
+or in strict mode, and exercises malformed bilingual question fallback.
+
+### Listening visual visibility hotfix
+The public canonical photo assets are unchanged. Part 1 photos and Part 3/4
+structured visual tables now appear open by default in Nghe chép, Nghe check,
+and Nghe full (can still be collapsed); Questions and strict test structures
+are unchanged. A failed picture request displays an explicit retry for the
+same original URL instead of a confusing blank image. Mobile tables retain
+horizontal scrolling within their own container. Canonical drill and its
+reviewed revision pristine template match exactly; no answer, audio,
+historical progress or archived record changes. The release browser gate
+tests each active listening photo and graphic, all selected practice modes,
+representative strict mobile/desktop, and controlled image retry.

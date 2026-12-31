@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "maps": [
+    {
+      "file": "part2-lr25-35.json",
+      "sha256": "16d1e69a698d4cb968e4c26319e62c34677069ae10c9cd67117e3a8edef6e788"
+    },
+    {
+      "file": "part2-lr36-36.json",
+      "sha256": "715fcbc2429ea9a9fcfe3aba8836736dd9d038e999f1aff5ae1299af599c7567"
+    },
+    {
+      "file": "part2-lr37-37.json",
+      "sha256": "daaec9fb579c3d1f37edd1c2f2b60b02615cf723605f0bd049a6d87a75ca17d5"
+    },
+    {
+      "file": "part2-lr38-38.json",
+      "sha256": "3d76e62d44d2a9a8aa7283c63b8868b0a4bd461fe705ec25f5b83454bbedf3f5"
+    }
+  ]
+}

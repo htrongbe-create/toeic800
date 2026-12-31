@@ -1,0 +1,14 @@
+{
+  "authorFiles": [
+    {
+      "name": "part2-lr25-35.json",
+      "sha256": "16d1e69a698d4cb968e4c26319e62c34677069ae10c9cd67117e3a8edef6e788",
+      "scope": "initial reviewed source block"
+    },
+    {
+      "name": "part2-lr36-50.json",
+      "sha256": "42c19e1f70dfb3bf039d2cb99a4dc2403461b6a8012f7733675dd83836a316f0",
+      "scope": "reviewed author source hash with LR37 q16/q17/q20 corrected bindings; freeze only published prefix"
+    }
+  ]
+}

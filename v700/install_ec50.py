@@ -313,6 +313,9 @@ def install(site,root=SRC):
     if (revision_root/'manifest.json').exists():
         sys.path.insert(0,str(revision_root));from install_revisions import install as install_revision
         install_revision(site,revision_root)
+    if (root/'option-reasons/manifest.json').is_file():
+        from install_option_reasons import install as install_reasons
+        install_reasons(site,root)
     size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<900_000_000,'Assembled site exceeds 900 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 900 MB limit:',900_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
@@ -328,6 +331,8 @@ def publication_paths(root=SRC):
     if (revision_root/'manifest.json').exists():
         result.update(('v700/revision-data.js','v700/revision-core.js'))
         result.update('v86/'+x for x in read(revision_root/'media.json'))
+    if (root/'option-reasons/manifest.json').is_file():
+        result.add('v700/part2-option-reasons.js')
     return result
 
 if __name__=='__main__':
