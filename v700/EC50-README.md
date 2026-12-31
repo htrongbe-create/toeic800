@@ -131,3 +131,20 @@ v90/v90-audio path namespace, checked against actual original file SHA-256.
 Their verified additional sentence ranges are 126, 110 and 111 respectively;
 unresolved boundaries retain honest full-recording mode rather than fabricated
 timings. All earlier legacy and generated cue records remain unchanged.
+
+### Fourth release preparation (LR31–32)
+The exact previous expansion manifest, archive bytes and original MP3 files
+remain immutable. Newly authored speech may use a more efficient 40 kbps
+encoding only after a strict per-record invariant check (decoded length,
+cue timing, hash, intelligibility and quality) and independent paired
+speech-recognition plus browser playback testing. A clip failing these gates
+retains its native verified encoding. This does not authorize re-encoding
+existing exam recordings. The 900 MB guard remains active.
+
+Legacy LR11, LR12 and LR13 use their immutable v120, v150 and v180 audio
+namespaces respectively. They add 341 independently verified timed sentence
+ranges; unsupported ranges remain honest whole-source playback. All
+previous legacy and generated cue records are preserved unchanged.
+Original LR14–16 also passed their independent real-audio verification in
+this release, adding a further 362 timed ranges (703 total additional
+legacy split ranges across LR11–16). Original files are retained exactly.

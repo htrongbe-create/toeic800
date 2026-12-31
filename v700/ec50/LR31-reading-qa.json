@@ -1,0 +1,339 @@
+{
+  "sha256": "96ebc468953d0940efa03db2d5ff57df4f5c0ab9c6f5f04d835f524d30354b5a",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 25157,
+  "full_repeated_source_char_count": 118610,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "2": 8,
+      "3": 7,
+      "1": 7,
+      "0": 8
+    },
+    "6": {
+      "1": 4,
+      "0": 4,
+      "2": 4,
+      "3": 4
+    },
+    "7": {
+      "0": 14,
+      "3": 13,
+      "1": 13,
+      "2": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr31-p5-01-q1",
+      "maximum_sequence_ratio": 0.5304,
+      "old_id": "v86-to-r01-p5-23-q1",
+      "old_stem": "The gallery's lighting was adjusted to prevent the exhibits from _____ by direct sunlight."
+    },
+    {
+      "id": "v700-lr31-p5-02-q1",
+      "maximum_sequence_ratio": 0.4293,
+      "old_id": "v90-lr10-p5-23-q1",
+      "old_stem": "The project leader presented the estimates _____, allowing participants to compare them easily."
+    },
+    {
+      "id": "v700-lr31-p5-03-q1",
+      "maximum_sequence_ratio": 0.4804,
+      "old_id": "v86-to-lr02-p5-18-q1",
+      "old_stem": "The hotel provides complimentary shuttle service to guests _____ rooms are located in the annex."
+    },
+    {
+      "id": "v700-lr31-p5-04-q1",
+      "maximum_sequence_ratio": 0.4638,
+      "old_id": "v86-to-lr05-p5-04-q1",
+      "old_stem": "The director requested that the revised staffing plan _____ circulated before Friday's meeting."
+    },
+    {
+      "id": "v700-lr31-p5-05-q1",
+      "maximum_sequence_ratio": 0.4843,
+      "old_id": "v700-lr28-p5-07-q1",
+      "old_stem": "In the revised agreement, the buyer may ------- payment until the remaining parts of the order have been delivered."
+    },
+    {
+      "id": "v700-lr31-p5-06-q1",
+      "maximum_sequence_ratio": 0.4825,
+      "old_id": "v700-lr30-p5-25-q1",
+      "old_stem": "The purchasing specialist is accustomed to ------- multiple quotations before placing an order for specialized equipment."
+    },
+    {
+      "id": "v700-lr31-p5-07-q1",
+      "maximum_sequence_ratio": 0.455,
+      "old_id": "v90-lr09-p5-23-q1",
+      "old_stem": "The hotel encourages guests to reuse bath towels in an effort to _____ water consumption."
+    },
+    {
+      "id": "v700-lr31-p5-08-q1",
+      "maximum_sequence_ratio": 0.5291,
+      "old_id": "v88-lr06-p5-02-q1",
+      "old_stem": "The maintenance contract provides coverage _____ software defects discovered during the first year."
+    },
+    {
+      "id": "v700-lr31-p5-09-q1",
+      "maximum_sequence_ratio": 0.4712,
+      "old_id": "v120-lr11-p5-21-q1",
+      "old_stem": "The recording is intended for _____ use and must not be distributed outside the company."
+    },
+    {
+      "id": "v700-lr31-p5-10-q1",
+      "maximum_sequence_ratio": 0.4574,
+      "old_id": "v400-lr20-p5-16-q1",
+      "old_stem": "All broken handles must _____ before the rental bicycles are returned to service."
+    },
+    {
+      "id": "v700-lr31-p5-11-q1",
+      "maximum_sequence_ratio": 0.4344,
+      "old_id": "v700-lr30-p5-10-q1",
+      "old_stem": "Current pricing information is displayed at the reception desk to ------- misunderstandings about the charges for additional services."
+    },
+    {
+      "id": "v700-lr31-p5-12-q1",
+      "maximum_sequence_ratio": 0.4813,
+      "old_id": "v86-to-lr04-p5-05-q1",
+      "old_stem": "The branch will reopen _____ the building owner has completed the electrical work."
+    },
+    {
+      "id": "v700-lr31-p5-13-q1",
+      "maximum_sequence_ratio": 0.4533,
+      "old_id": "v180-lr13-p5-17-q1",
+      "old_stem": "The first prototype was inexpensive to produce, _____ it required frequent adjustments during testing."
+    },
+    {
+      "id": "v700-lr31-p5-14-q1",
+      "maximum_sequence_ratio": 0.4456,
+      "old_id": "v86-to-lr05-p5-20-q1",
+      "old_stem": "The _____ of the refurbished reading room attracted more visitors than the library had anticipated."
+    },
+    {
+      "id": "v700-lr31-p5-15-q1",
+      "maximum_sequence_ratio": 0.4715,
+      "old_id": "v700-lr30-p5-10-q1",
+      "old_stem": "Current pricing information is displayed at the reception desk to ------- misunderstandings about the charges for additional services."
+    },
+    {
+      "id": "v700-lr31-p5-16-q1",
+      "maximum_sequence_ratio": 0.4804,
+      "old_id": "v180-lr13-p5-22-q1",
+      "old_stem": "The damaged cabinets _____ under the manufacturer's warranty at no cost to the buyer next week."
+    },
+    {
+      "id": "v700-lr31-p5-17-q1",
+      "maximum_sequence_ratio": 0.4324,
+      "old_id": "v320-lr17-p5-18-q1",
+      "old_stem": "Neither of the proposed designs ------- suitable for the limited space available."
+    },
+    {
+      "id": "v700-lr31-p5-18-q1",
+      "maximum_sequence_ratio": 0.4701,
+      "old_id": "v700-lr26-p5-15-q1",
+      "old_stem": "The consultant explained the new reporting requirements so ------- that even first-time users could follow the procedure."
+    },
+    {
+      "id": "v700-lr31-p5-19-q1",
+      "maximum_sequence_ratio": 0.467,
+      "old_id": "v90-lr10-p5-05-q1",
+      "old_stem": "The reception hall can accommodate 80 people, _____ the outdoor terrace holds twice that number."
+    },
+    {
+      "id": "v700-lr31-p5-20-q1",
+      "maximum_sequence_ratio": 0.4717,
+      "old_id": "v200-lr14-p5-07-q1",
+      "old_stem": "The two departments have _____ agreed to share the cost of maintaining the common reception area."
+    },
+    {
+      "id": "v700-lr31-p5-21-q1",
+      "maximum_sequence_ratio": 0.4795,
+      "old_id": "v500-lr22-p5-21-q1",
+      "old_stem": "The receptionist _____ us that the waiting time would not exceed ten minutes."
+    },
+    {
+      "id": "v700-lr31-p5-22-q1",
+      "maximum_sequence_ratio": 0.4624,
+      "old_id": "v280-lr15-p5-04-q1",
+      "old_stem": "Neither of the two proposals _____ the additional storage requirements."
+    },
+    {
+      "id": "v700-lr31-p5-23-q1",
+      "maximum_sequence_ratio": 0.5093,
+      "old_id": "v86-to-lr03-p5-15-q1",
+      "old_stem": "The supervisor had the faulty door sensor _____ before the store reopened."
+    },
+    {
+      "id": "v700-lr31-p5-24-q1",
+      "maximum_sequence_ratio": 0.6034,
+      "old_id": "v90-lr09-p5-09-q1",
+      "old_stem": "During the audit, the supervisor discovered that several records had been filed _____."
+    },
+    {
+      "id": "v700-lr31-p5-25-q1",
+      "maximum_sequence_ratio": 0.4593,
+      "old_id": "v86-to-pr3-p5-23-q1",
+      "old_stem": "If additional information becomes available, the editor will _____ the article accordingly before it goes to print."
+    },
+    {
+      "id": "v700-lr31-p5-26-q1",
+      "maximum_sequence_ratio": 0.5024,
+      "old_id": "v120-lr11-p5-11-q1",
+      "old_stem": "The city council asked the contractor for a more _____ estimate before approving the plaza renovation."
+    },
+    {
+      "id": "v700-lr31-p5-27-q1",
+      "maximum_sequence_ratio": 0.4818,
+      "old_id": "v320-lr17-p5-03-q1",
+      "old_stem": "------- the courier was delayed by roadworks, the samples arrived in time for the demonstration."
+    },
+    {
+      "id": "v700-lr31-p5-28-q1",
+      "maximum_sequence_ratio": 0.5026,
+      "old_id": "v86-to-r01-p5-16-q1",
+      "old_stem": "The newsletter is distributed electronically, _____ reducing the cost of printing and postage."
+    },
+    {
+      "id": "v700-lr31-p5-29-q1",
+      "maximum_sequence_ratio": 0.449,
+      "old_id": "v400-lr20-p5-30-q1",
+      "old_stem": "A detailed map will be distributed _____ to participants registered for the walking tour."
+    },
+    {
+      "id": "v700-lr31-p5-30-q1",
+      "maximum_sequence_ratio": 0.4926,
+      "old_id": "v86-to-lr03-p5-21-q1",
+      "old_stem": "The equipment will be available for inspection _____ the manufacturer's representative arrives."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr31-p6-01",
+      "maximum_4gram_jaccard": 0.008,
+      "old_id": "v90-lr09-p7-10"
+    },
+    {
+      "id": "v700-lr31-p6-02",
+      "maximum_4gram_jaccard": 0.0047,
+      "old_id": "v700-lr30-p7-01"
+    },
+    {
+      "id": "v700-lr31-p6-03",
+      "maximum_4gram_jaccard": 0.0065,
+      "old_id": "v200-lr14-p7-13"
+    },
+    {
+      "id": "v700-lr31-p6-04",
+      "maximum_4gram_jaccard": 0.0033,
+      "old_id": "v200-lr14-p7-12"
+    },
+    {
+      "id": "v700-lr31-p7-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr31-p7-02",
+      "maximum_4gram_jaccard": 0.0052,
+      "old_id": "v400-lr20-p6-01"
+    },
+    {
+      "id": "v700-lr31-p7-03",
+      "maximum_4gram_jaccard": 0.0049,
+      "old_id": "v700-lr25-p6-04"
+    },
+    {
+      "id": "v700-lr31-p7-04",
+      "maximum_4gram_jaccard": 0.0089,
+      "old_id": "v700-lr28-p7-01"
+    },
+    {
+      "id": "v700-lr31-p7-05",
+      "maximum_4gram_jaccard": 0.0056,
+      "old_id": "v700-lr28-p7-05"
+    },
+    {
+      "id": "v700-lr31-p7-06",
+      "maximum_4gram_jaccard": 0.0049,
+      "old_id": "v700-lr30-p7-06"
+    },
+    {
+      "id": "v700-lr31-p7-07",
+      "maximum_4gram_jaccard": 0.012,
+      "old_id": "v300-lr16-p7-12"
+    },
+    {
+      "id": "v700-lr31-p7-08",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr31-p7-09",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v86-to-lr05-ocean-p7-r09"
+    },
+    {
+      "id": "v700-lr31-p7-10",
+      "maximum_4gram_jaccard": 0.0191,
+      "old_id": "v89-lr07-p7-05"
+    },
+    {
+      "id": "v700-lr31-p7-11",
+      "maximum_4gram_jaccard": 0.0028,
+      "old_id": "v320-lr17-p7-14"
+    },
+    {
+      "id": "v700-lr31-p7-12",
+      "maximum_4gram_jaccard": 0.0071,
+      "old_id": "v120-lr11-p6-03"
+    },
+    {
+      "id": "v700-lr31-p7-13",
+      "maximum_4gram_jaccard": 0.0053,
+      "old_id": "v120-lr11-p7-12"
+    },
+    {
+      "id": "v700-lr31-p7-14",
+      "maximum_4gram_jaccard": 0.0071,
+      "old_id": "v180-lr13-p7-15"
+    },
+    {
+      "id": "v700-lr31-p7-15",
+      "maximum_4gram_jaccard": 0.0067,
+      "old_id": "v320-lr17-p7-12"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr31-p6-01",
+      "filled_passage": "To: All Ticket Office Staff\nFrom: M. Odell, Operations Manager\nSubject: End-of-shift reconciliation\nFrom next week, each cashier will use a revised procedure when balancing the till at the end of a shift. The new form records cash receipts and electronic payments separately. Cashiers should enter both totals before comparing the combined amount with the daily transaction report. If the two combined figures differ, record the amount of the difference on the form. A supervisor will review the record and investigate any discrepancies. Please do not attempt to correct a discrepancy by adjusting the reported amount yourself. The completed form must be attached to the transaction report before it is filed in the secure cabinet. We have scheduled a short demonstration on Friday to help staff become familiar with the procedure."
+    },
+    {
+      "id": "v700-lr31-p6-02",
+      "filled_passage": "Dear Nursery Owners,\nThe Marshall Youth Garden is expanding its educational program, and we are seeking donations of small plants that are suitable for children to cultivate. Because the garden is maintained primarily by volunteers, we prefer varieties that require minimal care. We can accept established plants in pots no larger than 15 centimeters in diameter. Please include identification labels and basic care instructions if available. These materials will enable students to identify their plants and understand the growing conditions they require. Donations may be brought to the garden on Saturday mornings between nine and eleven. If a nursery is unable to arrange transport, we can arrange for a volunteer to collect its contribution, provided we are notified at least a week in advance. We appreciate your cooperation in supporting this community project.\nSincerely,\nA. Drew, Garden Coordinator"
+    },
+    {
+      "id": "v700-lr31-p6-03",
+      "filled_passage": "The Windale Fitness Center has announced a temporary change to its morning class schedule. Work on the ventilation system in Studio A is expected to continue through June. During this period, all scheduled classes in Studio A will take place in Studio B instead. Studio B has fewer spaces, so attendance will be limited to twelve participants per session. Members with existing bookings will be given priority when the new schedule is released. They will have forty-eight hours to confirm that they still wish to attend. After that time, any unclaimed places will become available to other members. The fitness center will notify members as soon as Studio A is available for use again. In the meantime, we ask all participants to arrive punctually so that classes start without delay."
+    },
+    {
+      "id": "v700-lr31-p6-04",
+      "filled_passage": "Bramley Technical College is expanding its tool-loan service to include electrical measuring instruments for students enrolled in advanced workshop courses. A student must first complete the relevant safety orientation before borrowing any of the new instruments. The loan period is seven calendar days, and an instrument can only be renewed once if there is no waiting list. Students are reminded that the instruments must not be left in unlocked vehicles. Borrowers are responsible for keeping the instruments secure throughout the loan. A missing item should be reported immediately to the workshop supervisor rather than left unreported until its scheduled return date. To simplify tracking, each instrument will be issued with a labeled case. The case and all accessories must be returned with the instrument. Students are strongly advised to inspect each item at collection and notify a technician of any visible damage."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

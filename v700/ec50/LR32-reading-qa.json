@@ -1,0 +1,339 @@
+{
+  "sha256": "67dbeb070289f4f02a1eb9bcfc729408bb80f1895398fa8f83e36ee4b6ae3b26",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 25454,
+  "full_repeated_source_char_count": 120802,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "3": 8,
+      "2": 8,
+      "1": 7,
+      "0": 7
+    },
+    "6": {
+      "2": 4,
+      "0": 4,
+      "1": 4,
+      "3": 4
+    },
+    "7": {
+      "0": 14,
+      "3": 13,
+      "1": 14,
+      "2": 13
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr32-p5-01-q1",
+      "maximum_sequence_ratio": 0.4466,
+      "old_id": "v89-lr07-p5-30-q1",
+      "old_stem": "The online session is available only to employees _____ remotely on the day of training."
+    },
+    {
+      "id": "v700-lr32-p5-02-q1",
+      "maximum_sequence_ratio": 0.5286,
+      "old_id": "v90-lr10-p5-30-q1",
+      "old_stem": "The mailroom is responsible for sorting incoming correspondence and _____ it to the appropriate departments."
+    },
+    {
+      "id": "v700-lr32-p5-03-q1",
+      "maximum_sequence_ratio": 0.4825,
+      "old_id": "v700-lr29-p5-29-q1",
+      "old_stem": "The latest model is significantly ------- to assemble than the one it replaces, requiring only four screws."
+    },
+    {
+      "id": "v700-lr32-p5-04-q1",
+      "maximum_sequence_ratio": 0.4532,
+      "old_id": "v150-lr12-p5-22-q1",
+      "old_stem": "The candidate's experience in customer relations is directly _____ to the position."
+    },
+    {
+      "id": "v700-lr32-p5-05-q1",
+      "maximum_sequence_ratio": 0.495,
+      "old_id": "v700-lr25-p5-25-q1",
+      "old_stem": "The architect included a covered walkway to ------- visitors from rain as they enter the museum."
+    },
+    {
+      "id": "v700-lr32-p5-06-q1",
+      "maximum_sequence_ratio": 0.5205,
+      "old_id": "v700-lr27-p5-25-q1",
+      "old_stem": "Had the service team received the complaint earlier, it ------- the faulty valve before the weekend shutdown."
+    },
+    {
+      "id": "v700-lr32-p5-07-q1",
+      "maximum_sequence_ratio": 0.515,
+      "old_id": "v86-to-r01-p5-14-q1",
+      "old_stem": "_____ a larger venue would accommodate more guests, the organizers have decided to retain the current location."
+    },
+    {
+      "id": "v700-lr32-p5-08-q1",
+      "maximum_sequence_ratio": 0.4932,
+      "old_id": "v88-lr06-p5-28-q1",
+      "old_stem": "The bakery obtained permission to use the vacant courtyard _____ the duration of the summer festival."
+    },
+    {
+      "id": "v700-lr32-p5-09-q1",
+      "maximum_sequence_ratio": 0.4581,
+      "old_id": "v150-lr12-p5-27-q1",
+      "old_stem": "A _____ review of the application will be conducted before the interview stage."
+    },
+    {
+      "id": "v700-lr32-p5-10-q1",
+      "maximum_sequence_ratio": 0.4739,
+      "old_id": "v86-to-pr3-p5-01-q1",
+      "old_stem": "The auditor asked the store manager to _____ the discrepancy between the cash total and the receipt records."
+    },
+    {
+      "id": "v700-lr32-p5-11-q1",
+      "maximum_sequence_ratio": 0.4757,
+      "old_id": "v90-lr08-p5-17-q1",
+      "old_stem": "The revised instructions are significantly _____ to follow than the previous version."
+    },
+    {
+      "id": "v700-lr32-p5-12-q1",
+      "maximum_sequence_ratio": 0.5024,
+      "old_id": "v120-lr11-p5-11-q1",
+      "old_stem": "The city council asked the contractor for a more _____ estimate before approving the plaza renovation."
+    },
+    {
+      "id": "v700-lr32-p5-13-q1",
+      "maximum_sequence_ratio": 0.4468,
+      "old_id": "v90-lr08-p5-17-q1",
+      "old_stem": "The revised instructions are significantly _____ to follow than the previous version."
+    },
+    {
+      "id": "v700-lr32-p5-14-q1",
+      "maximum_sequence_ratio": 0.4712,
+      "old_id": "v400-lr20-p5-11-q1",
+      "old_stem": "The employee _____ proposal received the most votes will lead the project."
+    },
+    {
+      "id": "v700-lr32-p5-15-q1",
+      "maximum_sequence_ratio": 0.4696,
+      "old_id": "v700-lr25-p5-16-q1",
+      "old_stem": "The purchase of a second printer will be approved only ------- the department can demonstrate that the existing unit is overloaded."
+    },
+    {
+      "id": "v700-lr32-p5-16-q1",
+      "maximum_sequence_ratio": 0.5217,
+      "old_id": "v86-to-lr03-p5-12-q1",
+      "old_stem": "The laboratory equipment must be handled with _____ care during transportation."
+    },
+    {
+      "id": "v700-lr32-p5-17-q1",
+      "maximum_sequence_ratio": 0.5571,
+      "old_id": "v700-lr30-p5-02-q1",
+      "old_stem": "The company offers flexible repayment terms to customers who cannot settle the entire balance ------- once."
+    },
+    {
+      "id": "v700-lr32-p5-18-q1",
+      "maximum_sequence_ratio": 0.46,
+      "old_id": "v700-lr30-p5-08-q1",
+      "old_stem": "The accountant warned the project leader not ------- the travel expenses to the equipment budget."
+    },
+    {
+      "id": "v700-lr32-p5-19-q1",
+      "maximum_sequence_ratio": 0.4858,
+      "old_id": "v700-lr30-p5-16-q1",
+      "old_stem": "As the overseas bank transfer had not been received, the supplier issued a payment ------- rather than a second invoice."
+    },
+    {
+      "id": "v700-lr32-p5-20-q1",
+      "maximum_sequence_ratio": 0.4711,
+      "old_id": "v700-lr31-p5-09-q1",
+      "old_stem": "------- the venue has installed additional signs, some guests still have difficulty locating the correct workshop rooms."
+    },
+    {
+      "id": "v700-lr32-p5-21-q1",
+      "maximum_sequence_ratio": 0.4752,
+      "old_id": "v86-to-r01-p5-15-q1",
+      "old_stem": "The regional office has appointed a new manager, _____ previous position was in product development."
+    },
+    {
+      "id": "v700-lr32-p5-22-q1",
+      "maximum_sequence_ratio": 0.4947,
+      "old_id": "v200-lr14-p5-19-q1",
+      "old_stem": "The photographer requested written _____ to use the images in a commercial brochure."
+    },
+    {
+      "id": "v700-lr32-p5-23-q1",
+      "maximum_sequence_ratio": 0.4651,
+      "old_id": "v700-lr28-p5-23-q1",
+      "old_stem": "The event planner has allowed an ------- of three hours between connecting flights to account for possible delays."
+    },
+    {
+      "id": "v700-lr32-p5-24-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v550-lr23-p5-09-q1",
+      "old_stem": "There is ------- space in the storage cabinet for the additional files."
+    },
+    {
+      "id": "v700-lr32-p5-25-q1",
+      "maximum_sequence_ratio": 0.4477,
+      "old_id": "v700-lr30-p5-17-q1",
+      "old_stem": "------- by the unexpected improvement in battery performance, the engineers chose to proceed with the field trial earlier than planned."
+    },
+    {
+      "id": "v700-lr32-p5-26-q1",
+      "maximum_sequence_ratio": 0.4848,
+      "old_id": "v700-lr25-p5-14-q1",
+      "old_stem": "The coordinator agreed ------- an additional orientation session for the evening-shift workers."
+    },
+    {
+      "id": "v700-lr32-p5-27-q1",
+      "maximum_sequence_ratio": 0.5503,
+      "old_id": "v86-to-r01-p5-13-q1",
+      "old_stem": "The employee handbook explains how unused vacation days may be _____ to the next year."
+    },
+    {
+      "id": "v700-lr32-p5-28-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v90-lr08-p5-17-q1",
+      "old_stem": "The revised instructions are significantly _____ to follow than the previous version."
+    },
+    {
+      "id": "v700-lr32-p5-29-q1",
+      "maximum_sequence_ratio": 0.4848,
+      "old_id": "v200-lr14-p5-12-q1",
+      "old_stem": "All staff members are encouraged _____ suggestions for improving the onboarding process."
+    },
+    {
+      "id": "v700-lr32-p5-30-q1",
+      "maximum_sequence_ratio": 0.5152,
+      "old_id": "v86-to-pr3-p5-10-q1",
+      "old_stem": "It is important that each of the reference letters _____ signed by the applicant’s former supervisor."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr32-p6-01",
+      "maximum_4gram_jaccard": 0.0053,
+      "old_id": "v89-lr07-p7-05"
+    },
+    {
+      "id": "v700-lr32-p6-02",
+      "maximum_4gram_jaccard": 0.0113,
+      "old_id": "v450-lr21-p6-01"
+    },
+    {
+      "id": "v700-lr32-p6-03",
+      "maximum_4gram_jaccard": 0.0144,
+      "old_id": "v400-lr20-p7-09"
+    },
+    {
+      "id": "v700-lr32-p6-04",
+      "maximum_4gram_jaccard": 0.0092,
+      "old_id": "v90-lr10-p6-01"
+    },
+    {
+      "id": "v700-lr32-p7-01",
+      "maximum_4gram_jaccard": 0.0059,
+      "old_id": "v150-lr12-p7-10"
+    },
+    {
+      "id": "v700-lr32-p7-02",
+      "maximum_4gram_jaccard": 0.0056,
+      "old_id": "v500-lr22-p6-01"
+    },
+    {
+      "id": "v700-lr32-p7-03",
+      "maximum_4gram_jaccard": 0.006,
+      "old_id": "v90-lr10-p7-01"
+    },
+    {
+      "id": "v700-lr32-p7-04",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v86-to-lr02-p7-c"
+    },
+    {
+      "id": "v700-lr32-p7-05",
+      "maximum_4gram_jaccard": 0.005,
+      "old_id": "v340-lr18-p7-10"
+    },
+    {
+      "id": "v700-lr32-p7-06",
+      "maximum_4gram_jaccard": 0.0101,
+      "old_id": "v700-lr30-p7-06"
+    },
+    {
+      "id": "v700-lr32-p7-07",
+      "maximum_4gram_jaccard": 0.0245,
+      "old_id": "v86-to-lr02-p7-f"
+    },
+    {
+      "id": "v700-lr32-p7-08",
+      "maximum_4gram_jaccard": 0.0048,
+      "old_id": "v400-lr20-p7-05"
+    },
+    {
+      "id": "v700-lr32-p7-09",
+      "maximum_4gram_jaccard": 0.0051,
+      "old_id": "v320-lr17-p6-01"
+    },
+    {
+      "id": "v700-lr32-p7-10",
+      "maximum_4gram_jaccard": 0.0059,
+      "old_id": "v150-lr12-p6-03"
+    },
+    {
+      "id": "v700-lr32-p7-11",
+      "maximum_4gram_jaccard": 0.0071,
+      "old_id": "v86-to-lr05-new-musicroom"
+    },
+    {
+      "id": "v700-lr32-p7-12",
+      "maximum_4gram_jaccard": 0.0074,
+      "old_id": "v300-lr16-p7-15"
+    },
+    {
+      "id": "v700-lr32-p7-13",
+      "maximum_4gram_jaccard": 0.0047,
+      "old_id": "v700-lr27-p7-11"
+    },
+    {
+      "id": "v700-lr32-p7-14",
+      "maximum_4gram_jaccard": 0.0058,
+      "old_id": "v86-to-lr05-ocean-p7-r09"
+    },
+    {
+      "id": "v700-lr32-p7-15",
+      "maximum_4gram_jaccard": 0.0063,
+      "old_id": "v88-lr06-p7-04"
+    }
+  ],
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr32-p6-01",
+      "filled_passage": "To: Building Supervisors\nFrom: F. Landry, Asset Management\nSubject: Maintenance record audit\nOur department will begin reviewing equipment maintenance records on 8 January. To prepare, please check that every entry includes the identification number of the equipment serviced and the name of the technician who carried out the work. Entries missing either detail should be flagged on the audit spreadsheet. Do not delete incomplete records, even if the work concerned was completed several months ago. Instead, add a note specifying which information is still required. This will help our reviewers distinguish records that need clarification from those that are complete. Supporting photographs and invoices should be uploaded in the same folder as the relevant maintenance record. We ask that all folders be organized by the end of December, so that reviewers can begin promptly. Thank you for helping us ensure the accuracy of our records."
+    },
+    {
+      "id": "v700-lr32-p6-02",
+      "filled_passage": "Dear Mr. Ademi,\nThank you for submitting your renewal request for the newspaper kiosk in the central concourse. We are pleased to confirm that your next twelve-month agreement has been approved. The monthly rent will remain at the current rate. However, as outlined in the revised agreement, the charge for common-area cleaning will be calculated separately from next month. Each invoice will list the cleaning amount separately beneath the rental charge. This will provide vendors with a clear breakdown of the services billed. Two copies of the agreement are enclosed for your review. Please sign both copies and return one to our office by the tenth of next month. Your renewal will become effective upon receipt of the signed agreement.\nKind regards,\nB. Quan, Concourse Management"
+    },
+    {
+      "id": "v700-lr32-p6-03",
+      "filled_passage": "Horizon Moving has begun testing a protective wrapping material made from recycled textile fibers. Unlike the company's conventional disposable wrapping, the textile material can be cleaned and reused after each delivery. Drivers have been asked to keep the reusable sheets separate from any used disposable materials they collect at clients' premises. Each vehicle has therefore been provided with two differently labeled storage bags. At the depot, staff will then inspect and clean the sheets before sending them out again. The pilot program will run for three months. At the end of that period, managers will compare material purchasing costs and customer complaints with figures from the previous quarter. A decision about expanding the program will be made after those results have been assessed. Management expects the new approach to reduce waste without compromising service quality."
+    },
+    {
+      "id": "v700-lr32-p6-04",
+      "filled_passage": "The Meadowlink Business Estate is offering tenants the opportunity to take part in a short study of electricity consumption. Participating businesses will be asked to install a small monitoring device beside their main electricity meter. The device does not alter the building's power supply and can be removed without the help of an electrician at the end of the study. Data from the devices will be collected once a week. Each unit will be assigned a code rather than using the business name in the shared data set. This will help preserve the anonymity of individual participants in the final report. Businesses joining the study must agree to leave the device connected for the full six-week period. Participants will receive a summary of their own consumption patterns along with suggestions for reducing energy waste. Expressions of interest should be submitted through the estate's online portal by February 12."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}
