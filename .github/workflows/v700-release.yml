@@ -60,7 +60,7 @@ jobs:
       - name: Verify base artifact and release scope
         env:
           GH_TOKEN: ${{ github.token }}
-          BASE_COMMIT: aa5641918f290c7e57ea65185f21a4c536470c87
+          BASE_COMMIT: 8dedf7b4129baa6c53f15f97e94eb6bbdc286786
         run: |
           python - <<'PY'
           import os, subprocess, json
@@ -68,16 +68,16 @@ jobs:
           allowed={'.github/workflows/toeic-mp3-v6.yml','.github/workflows/v700-release.yml'}
           assert all(n in allowed or n.startswith('v700/') for n in changed), changed
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52901091685'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52905787845'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==os.environ['BASE_COMMIT']
-          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18303671523'],text=True))
-          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52901091685
+          artifact=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18305413007'],text=True))
+          assert not artifact['expired'] and artifact['name']=='github-pages' and artifact['workflow_run']['head_sha']==os.environ['BASE_COMMIT'] and artifact['workflow_run']['id']==52905787845
           print('Base package confirmed; only V700 and release workflow files changed.')
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 52901091685
+          run-id: 52905787845
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - uses: actions/setup-python@v5
@@ -103,15 +103,15 @@ jobs:
           def snapshot():
               return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
           before=snapshot()
-          subprocess.run(['python','v700/install_study_upgrade.py',str(site)],check=True)
+          subprocess.run(['python','v700/install_sentence_cues.py',str(site),'--verify-audio'],check=True)
           after=snapshot()
-          updated={'v700/index.html','v700/app.js','v700/course.html','v700/course.js','v700/course.css'}
-          added={'v700/study-lab.css','v700/vocab-study.html','v700/vocab-study.js','v700/grammar-practice.html','v700/grammar-practice.js'}
+          updated={'v700/index.html','v700/app.js','v700/dictation.css','v201/v700.html','v201/v700-app.js'}
+          added={'v700/sentence-cues.js'}
           assert set(before)<=set(after), 'A previously published file was deleted.'
           assert set(after)-set(before)==added, (set(after)-set(before),added)
           changed={n for n,d in before.items() if after[n]!=d}
           assert changed==updated, (changed,updated)
-          print(f'Preserved {len(before)-len(changed)} existing files; changed only {len(changed)} approved study-entry / presentation files and added {len(added)} study-lab assets. The original exam bank, source video inventory, MP3 files and local progress schema remain unchanged.')
+          print(f'Preserved {len(before)-len(changed)} existing files; changed only {len(changed)} approved study-entry / presentation files and added {len(added)} verified sentence assets. The original exam bank, source video inventory, MP3 files and local progress schema remain unchanged.')
           PY
       - uses: actions/setup-node@v4
         with:
@@ -126,6 +126,7 @@ jobs:
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/shadowing-test.cjs "$RUNNER_TEMP/site"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/dictation-test.cjs "$RUNNER_TEMP/site"
           NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
+          NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules" node v700/sentence-test.cjs "$RUNNER_TEMP/site"
       - uses: actions/configure-pages@v5
         if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v4
@@ -133,6 +134,128 @@ jobs:
         with:
           path: ${{ runner.temp }}/site
           retention-days: 1
+  source_rebuild:
+    name: Verify fresh source assembly (no audio regeneration)
+    needs: smoke
+    if: github.ref == 'refs/heads/v700-study-hub'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install all original source packs and V700
+        run: |
+          set -euo pipefail
+          test -f compass-v85-pack.zip
+          python -m zipfile -e compass-v85-pack.zip .compass-v25
+          if [ ! -f speaking-v23.html ]; then cp .compass-v25/speaking-original.html speaking-v23.html; fi
+          for f in .compass-v25/base-steps/*.sh; do bash -e "$f"; done
+          python .compass-v25/install-v25.py
+          python .compass-v25/install-v26.py
+          python .compass-v25/install-v27.py
+          python .compass-v25/install-v28.py
+          python .compass-v25/install-v34.py
+          python .compass-v25/install-v45.py
+          python .compass-v25/install-v60.py
+          python .compass-v25/install-v80.py
+          python .compass-v25/install-v84.py
+          python .compass-v25/install-v85.py
+          test -f compass-v86-addon.zip
+          python -m zipfile -e compass-v86-addon.zip .compass-v86
+          python .compass-v86/install-v86.py
+          test -f compass-v87-addon.zip
+          python -m zipfile -e compass-v87-addon.zip .compass-v87
+          python .compass-v87/install-v87.py
+          test -f compass-v88-addon.zip
+          python -m zipfile -e compass-v88-addon.zip .compass-v88
+          python .compass-v88/install-v88.py
+          test -f compass-v89-addon.zip
+          python -m zipfile -e compass-v89-addon.zip .compass-v89
+          python .compass-v89/install-v89.py
+          test -f compass-v90-addon.zip
+          python -m zipfile -e compass-v90-addon.zip .compass-v90
+          python .compass-v90/install-v90.py
+          test -f compass-v100-addon.zip
+          python -m zipfile -e compass-v100-addon.zip .compass-v100
+          python .compass-v100/install-v100.py
+          test -f compass-v120-addon.zip
+          python -m zipfile -e compass-v120-addon.zip .compass-v120
+          python .compass-v120/install-v120.py
+          test -f compass-v150-addon.zip
+          python -m zipfile -e compass-v150-addon.zip .compass-v150
+          python -m pip install --disable-pip-version-check Pillow
+          python .compass-v150/install-v150.py
+          test -f compass-v180-addon.zip
+          python -m zipfile -e compass-v180-addon.zip .compass-v180
+          python .compass-v180/install-v180.py
+          test -f compass-v200-addon.zip
+          python -m zipfile -e compass-v200-addon.zip .compass-v200
+          python .compass-v200/install-v200.py
+          test -f compass-v201-addon.zip
+          python -m zipfile -e compass-v201-addon.zip .compass-v201
+          python .compass-v201/install-v201.py
+          test -f compass-v220-addon.zip
+          python -m zipfile -e compass-v220-addon.zip .compass-v220
+          python .compass-v220/install-v220.py
+          test -f compass-v240-addon.zip
+          python -m zipfile -e compass-v240-addon.zip .compass-v240
+          python .compass-v240/install-v240.py
+          test -f compass-v241-addon.zip
+          python -m zipfile -e compass-v241-addon.zip .compass-v241
+          python .compass-v241/install-v241.py
+          test -f compass-v260-addon.zip
+          python -m zipfile -e compass-v260-addon.zip .compass-v260
+          python .compass-v260/install-v260.py
+          test -f compass-v280-addon.zip
+          python -m zipfile -e compass-v280-addon.zip .compass-v280
+          python .compass-v280/install-v280.py
+          test -f compass-v300-addon.zip
+          python -m zipfile -e compass-v300-addon.zip .compass-v300
+          python .compass-v300/install-v300.py
+          test -f compass-v320-addon.zip
+          python -m zipfile -e compass-v320-addon.zip .compass-v320
+          python .compass-v320/install-v320.py
+          test -f compass-v340-addon.zip
+          python -m zipfile -e compass-v340-addon.zip .compass-v340
+          python .compass-v340/install-v340.py
+          test -f compass-v360-addon.zip
+          python -m zipfile -e compass-v360-addon.zip .compass-v360
+          python .compass-v360/install-v360.py
+          test -f compass-v400-addon.zip
+          python -m zipfile -e compass-v400-addon.zip .compass-v400
+          python .compass-v400/install-v400.py
+          test -f compass-v450-addon.zip
+          python -m zipfile -e compass-v450-addon.zip .compass-v450
+          python .compass-v450/install-v450.py
+          test -f compass-v500-addon.zip
+          python -m zipfile -e compass-v500-addon.zip .compass-v500
+          python .compass-v500/install-v500.py
+          test -f compass-v550-addon.zip
+          python -m zipfile -e compass-v550-addon.zip .compass-v550
+          python .compass-v550/install-v550.py
+          test -f compass-v600-addon.zip
+          python -m zipfile -e compass-v600-addon.zip .compass-v600
+          python .compass-v600/install-v600.py
+          # Install the unified English Compass site once the legacy tree has been assembled.
+          python v700/install.py plan/site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify rebuilt V700 UI source
+        run: |
+          set -euo pipefail
+          test -f plan/site/v700/sentence-cues.js
+          test -f plan/site/v700/vocab-study.html
+          test -f plan/site/v700/grammar-practice.html
+          node --check plan/site/v201/v700-app.js
+          node --check plan/site/video-v700-app.js
+          node --check plan/site/v700/app.js
+          node --check plan/site/v700/sentence-cues.js
+          echo "Fresh full-source assembly passed without rebuilding original media."
   deploy:
     name: Publish verified English Compass
     needs: assemble
