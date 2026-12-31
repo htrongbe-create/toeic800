@@ -1,0 +1,262 @@
+{
+  "sourceSha256": "a6760dabba464d98e640cc8ad01950661b7f890998943bf5ff2fd2606db07188",
+  "manifestSha256": "37ca4aece63dca6e1b44eeb089f8a95d546c820bc805a202eb1a82fd8e9013b0",
+  "nativeReference": {
+    "id": "v700-lr47-p3-11-s2",
+    "path": "v86-audio/ec50/v700-lr47-p3-11-s2.mp3",
+    "text": "Here are our service packages. The standard packages differ in collection times and turnaround. Do you also need the laundry to be pressed?",
+    "spoken": "Here are our service packages. The standard packages differ in collection times and turnaround. Do you also need the laundry to be pressed?",
+    "voice": "en-AU-WilliamNeural",
+    "exam": "LR47",
+    "part": 3,
+    "group": "v700-lr47-p3-11",
+    "role": "source",
+    "vi": "Đây là gói. Gói chuẩn khác giờ lấy và thời gian hoàn tất. Có cần là phẳng không?",
+    "sha256": "256c90341330ecea3336b7d989dcf904d0f20a4b9c5e876b447b3c98c1e3184e",
+    "bytes": 54432,
+    "duration": 9.072,
+    "decodedSeconds": 9.072
+  },
+  "nativeCueMap": {
+    "sourceId": "v700-lr47-p3-11-s2",
+    "exam": "LR47",
+    "part": 3,
+    "group": "v700-lr47-p3-11",
+    "audio": "v86-audio/ec50/v700-lr47-p3-11-s2.mp3",
+    "sha256": "256c90341330ecea3336b7d989dcf904d0f20a4b9c5e876b447b3c98c1e3184e",
+    "duration": 9.072,
+    "match": 1.0,
+    "method": "tts-boundary+pause",
+    "cues": [
+      {
+        "en": "Here are our service packages.",
+        "start": 0.0,
+        "end": 2.337
+      },
+      {
+        "en": "The standard packages differ in collection times and turnaround.",
+        "start": 2.337,
+        "end": 6.207
+      },
+      {
+        "en": "Do you also need the laundry to be pressed?",
+        "start": 6.207,
+        "end": 9.072
+      }
+    ]
+  },
+  "finalEncodedReference": {
+    "id": "v700-lr47-p3-11-s2",
+    "path": "v86-audio/ec50/v700-lr47-p3-11-s2.mp3",
+    "exam": "LR47",
+    "part": 3,
+    "group": "v700-lr47-p3-11",
+    "role": "source",
+    "spoken": "Here are our service packages. The standard packages differ in collection times and turnaround. Do you also need the laundry to be pressed?",
+    "voice": "en-AU-WilliamNeural",
+    "sha256": "2bda8332668c310959d46794947961b680055a9c9fab033dfae058141941a66f",
+    "bytes": 45836,
+    "duration": 9.12,
+    "decodedSeconds": 9.072,
+    "targetBitrateKbps": 40,
+    "originalSha256": "256c90341330ecea3336b7d989dcf904d0f20a4b9c5e876b447b3c98c1e3184e"
+  },
+  "finalCueMap": {
+    "sourceId": "v700-lr47-p3-11-s2",
+    "exam": "LR47",
+    "part": 3,
+    "group": "v700-lr47-p3-11",
+    "audio": "v86-audio/ec50/v700-lr47-p3-11-s2.mp3",
+    "sha256": "2bda8332668c310959d46794947961b680055a9c9fab033dfae058141941a66f",
+    "duration": 9.12,
+    "match": 1.0,
+    "method": "tts-boundary+pause",
+    "cues": [
+      {
+        "en": "Here are our service packages.",
+        "start": 0.0,
+        "end": 2.337
+      },
+      {
+        "en": "The standard packages differ in collection times and turnaround.",
+        "start": 2.337,
+        "end": 6.207
+      },
+      {
+        "en": "Do you also need the laundry to be pressed?",
+        "start": 6.207,
+        "end": 9.12
+      }
+    ]
+  },
+  "finalBoundaryReview": {
+    "file": "lr47-audio-boundary-review.json",
+    "sha256": "df16b0428530198a6f25157f1cee32829b40119fe6a687697cf7402e38ea07db",
+    "results": {
+      "exam": "LR47",
+      "flaggedCount": 2,
+      "resolvedCount": 2,
+      "results": [
+        {
+          "sourceId": "v700-lr47-p3-11-s2",
+          "cut": {
+            "cueEnd": 6.207,
+            "beforeToken": "turnaround",
+            "afterToken": "do",
+            "status": "unresolved"
+          },
+          "adjacentExactRangeASR": [
+            {
+              "cue": 2,
+              "start": 2.337,
+              "end": 6.207,
+              "expected": "The standard packages differ in collection times and turnaround.",
+              "recognized": "The standard packages differ in collection times and turn around.",
+              "ratio": 1.0,
+              "rawRatio": 0.8421,
+              "orthographicNormalization": [
+                {
+                  "orthographicEquivalent": "turnaround ↔ turn around",
+                  "rule": "Only this exact authored noun context and verified same-cut clip; raw ASR and ratio retained",
+                  "nativeSameCutBaseSHA256": "9763a5cdc8f23d86f951ccdffca47bdbc12f2c61e25f3e24030c5d059299d7d2",
+                  "nativeSameCutTinySHA256": "9763a5cdc8f23d86f951ccdffca47bdbc12f2c61e25f3e24030c5d059299d7d2"
+                }
+              ]
+            },
+            {
+              "cue": 3,
+              "start": 6.207,
+              "end": 9.12,
+              "expected": "Do you also need the laundry to be pressed?",
+              "recognized": "Do you also need the laundry to be pressed?",
+              "ratio": 1.0,
+              "rawRatio": 1.0
+            }
+          ],
+          "status": "match"
+        },
+        {
+          "sourceId": "v700-lr47-p4-03-s1",
+          "cut": {
+            "cueEnd": 27.148,
+            "beforeToken": "center",
+            "afterToken": "if",
+            "status": "review",
+            "recognizedBeforeEnd": 26.52,
+            "recognizedAfterStart": 26.52
+          },
+          "adjacentExactRangeASR": [
+            {
+              "cue": 4,
+              "start": 21.599,
+              "end": 27.148,
+              "expected": "Some sessions are online, while others require attendance at the training center.",
+              "recognized": "Some sessions are online, while others require attendance at the training center.",
+              "ratio": 1.0,
+              "rawRatio": 1.0
+            },
+            {
+              "cue": 5,
+              "start": 27.148,
+              "end": 34.907,
+              "expected": "If you can only attend remotely and wish to focus on complaint handling, check the schedule carefully before registering.",
+              "recognized": "If you can only attend remotely and wish to focus on complaint handling, check the schedule carefully before registering.",
+              "ratio": 1.0,
+              "rawRatio": 1.0
+            }
+          ],
+          "status": "match"
+        }
+      ]
+    }
+  },
+  "independentNativeSameCutRawReports": [
+    {
+      "model": "base",
+      "rawReportSHA256": "9763a5cdc8f23d86f951ccdffca47bdbc12f2c61e25f3e24030c5d059299d7d2",
+      "rawLogSHA256": "92ba935506a3a26bac813eeec246e055362a0de70831a866ade735f207069b55",
+      "rawReport": {
+        "exam": "LR47",
+        "flaggedCount": 1,
+        "resolvedCount": 0,
+        "results": [
+          {
+            "sourceId": "v700-lr47-p3-11-s2",
+            "cut": {
+              "cueEnd": 6.207,
+              "beforeToken": "turnaround",
+              "afterToken": "do",
+              "status": "unresolved"
+            },
+            "adjacentExactRangeASR": [
+              {
+                "cue": 2,
+                "start": 2.337,
+                "end": 6.207,
+                "expected": "The standard packages differ in collection times and turnaround.",
+                "recognized": "The standard packages differ in collection times and turn around.",
+                "ratio": 0.8421,
+                "rawRatio": 0.8421
+              },
+              {
+                "cue": 3,
+                "start": 6.207,
+                "end": 9.072,
+                "expected": "Do you also need the laundry to be pressed?",
+                "recognized": "Do you also need the laundry to be pressed?",
+                "ratio": 1.0,
+                "rawRatio": 1.0
+              }
+            ],
+            "status": "review"
+          }
+        ]
+      }
+    },
+    {
+      "model": "tiny",
+      "rawReportSHA256": "9763a5cdc8f23d86f951ccdffca47bdbc12f2c61e25f3e24030c5d059299d7d2",
+      "rawLogSHA256": "e3c0ef019a770639612348ef75b2c47e5c1e644fb7fc761be3406fe45bf59caa",
+      "rawReport": {
+        "exam": "LR47",
+        "flaggedCount": 1,
+        "resolvedCount": 0,
+        "results": [
+          {
+            "sourceId": "v700-lr47-p3-11-s2",
+            "cut": {
+              "cueEnd": 6.207,
+              "beforeToken": "turnaround",
+              "afterToken": "do",
+              "status": "unresolved"
+            },
+            "adjacentExactRangeASR": [
+              {
+                "cue": 2,
+                "start": 2.337,
+                "end": 6.207,
+                "expected": "The standard packages differ in collection times and turnaround.",
+                "recognized": "The standard packages differ in collection times and turn around.",
+                "ratio": 0.8421,
+                "rawRatio": 0.8421
+              },
+              {
+                "cue": 3,
+                "start": 6.207,
+                "end": 9.072,
+                "expected": "Do you also need the laundry to be pressed?",
+                "recognized": "Do you also need the laundry to be pressed?",
+                "ratio": 1.0,
+                "rawRatio": 1.0
+              }
+            ],
+            "status": "review"
+          }
+        ]
+      }
+    }
+  ],
+  "nativeManifestSha256": "2fcf28c11887439f179516bdf4cfc79d57af4f6da940148782ff8d7f74dab63b",
+  "nativeCueMapSha256": "0136e714e02ccab83b32f588349d09f3f52f4091ca6ded5cb7fc5a3d4abda223",
+  "note": "Only exact authored noun context \"collection times and turnaround\" and corroborated same-cut native/encoded audio; writing spacing difference normalized for that audited case, no generic normalization or cue/content change."
+}

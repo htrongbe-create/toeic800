@@ -40,6 +40,18 @@
     {
       "file": "part2-lr44-44.json",
       "sha256": "fb534d0934980ef646abc2a16b782fe4ae7ed1fa6bb756ecde3625207b8522c4"
+    },
+    {
+      "file": "part2-lr45-45.json",
+      "sha256": "a0abb6a9844dd5a96e6064985ec62aadb3e6ea089d9c2e7c242c1d0881a962af"
+    },
+    {
+      "file": "part2-lr46-46.json",
+      "sha256": "306271557bf2a7698bdfd1da687c06a049096eec15c84aaf22a444eb2d39d4e7"
+    },
+    {
+      "file": "part2-lr47-47.json",
+      "sha256": "9fb5fdb65cf5bc2e4aa287ba31a6f2b5ca035e3753132bc9b7073424caa8d90f"
     }
   ]
 }

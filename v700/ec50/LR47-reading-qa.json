@@ -1,0 +1,481 @@
+{
+  "sha256": "138f8d71a69d4aafc3b7385bd1333bea0f2aca11c4845fc71748385b9e50d908",
+  "exact_evidence_excerpts_verified": 70,
+  "evidence_char_count": 14511,
+  "full_repeated_source_char_count": 52962,
+  "groups": 49,
+  "questions": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "p7_group_counts_by_doc_count": {
+    "1": 10,
+    "2": 2,
+    "3": 3
+  },
+  "vocab_entries": 68,
+  "duplicate_ids": 0,
+  "duplicate_raw_p5_p7_stems": 0,
+  "answer_balance": {
+    "5": {
+      "3": 7,
+      "2": 8,
+      "1": 7,
+      "0": 8
+    },
+    "6": {
+      "2": 4,
+      "0": 4,
+      "1": 4,
+      "3": 4
+    },
+    "7": {
+      "0": 13,
+      "3": 13,
+      "1": 14,
+      "2": 14
+    }
+  },
+  "answer_max_run": 2,
+  "part5_nearest_previous": [
+    {
+      "id": "v700-lr47-p5-01-q1",
+      "maximum_sequence_ratio": 0.5114,
+      "old_id": "v200-lr14-p5-19-q1",
+      "old_stem": "The photographer requested written _____ to use the images in a commercial brochure."
+    },
+    {
+      "id": "v700-lr47-p5-02-q1",
+      "maximum_sequence_ratio": 0.5943,
+      "old_id": "v700-lr39-p5-17-q1",
+      "old_stem": "The visitor guide was produced ------- collaboration with the regional association of tour operators."
+    },
+    {
+      "id": "v700-lr47-p5-03-q1",
+      "maximum_sequence_ratio": 0.493,
+      "old_id": "v700-lr29-p5-29-q1",
+      "old_stem": "The latest model is significantly ------- to assemble than the one it replaces, requiring only four screws."
+    },
+    {
+      "id": "v700-lr47-p5-04-q1",
+      "maximum_sequence_ratio": 0.4712,
+      "old_id": "v700-lr44-p5-04-q1",
+      "old_stem": "When the client contacted us yesterday, the production coordinator ------- the revised delivery schedule for several hours."
+    },
+    {
+      "id": "v700-lr47-p5-05-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v90-lr10-p5-22-q1",
+      "old_stem": "The cafeteria has introduced a discount to _____ employees to bring reusable cups."
+    },
+    {
+      "id": "v700-lr47-p5-06-q1",
+      "maximum_sequence_ratio": 0.5229,
+      "old_id": "v700-lr35-p5-03-q1",
+      "old_stem": "The firm has installed transparent partitions to ------- the entry of natural daylight into the inner offices."
+    },
+    {
+      "id": "v700-lr47-p5-07-q1",
+      "maximum_sequence_ratio": 0.4914,
+      "old_id": "v120-lr11-p5-10-q1",
+      "old_stem": "Several rooms on the ground floor will be _____ while new lighting is installed."
+    },
+    {
+      "id": "v700-lr47-p5-08-q1",
+      "maximum_sequence_ratio": 0.5311,
+      "old_id": "v700-lr36-p5-28-q1",
+      "old_stem": "The publisher has agreed to ------- the photograph from subsequent editions because permission was granted for the first printing only."
+    },
+    {
+      "id": "v700-lr47-p5-09-q1",
+      "maximum_sequence_ratio": 0.5165,
+      "old_id": "v700-lr46-p5-09-q1",
+      "old_stem": "The printed seating plans may ------- after the final list of guests has been confirmed."
+    },
+    {
+      "id": "v700-lr47-p5-10-q1",
+      "maximum_sequence_ratio": 0.5192,
+      "old_id": "v300-lr16-p5-02-q1",
+      "old_stem": "The training materials are available _____ request from the department secretary."
+    },
+    {
+      "id": "v700-lr47-p5-11-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v300-lr16-p5-10-q1",
+      "old_stem": "The replacement battery lasts twice _____ as the original model under normal use."
+    },
+    {
+      "id": "v700-lr47-p5-12-q1",
+      "maximum_sequence_ratio": 0.5063,
+      "old_id": "v700-lr37-p5-17-q1",
+      "old_stem": "The newly created role will report directly ------- the director of community engagement rather than the administrative manager."
+    },
+    {
+      "id": "v700-lr47-p5-13-q1",
+      "maximum_sequence_ratio": 0.4876,
+      "old_id": "v86-to-lr02-p5-17-q1",
+      "old_stem": "Despite several delays at the airport, the inspection team arrived just _____ time for the briefing."
+    },
+    {
+      "id": "v700-lr47-p5-14-q1",
+      "maximum_sequence_ratio": 0.5251,
+      "old_id": "v180-lr13-p5-27-q1",
+      "old_stem": "The revised invoice includes _____ the original service charge and the agreed delivery surcharge."
+    },
+    {
+      "id": "v700-lr47-p5-15-q1",
+      "maximum_sequence_ratio": 0.4815,
+      "old_id": "v700-lr42-p5-15-q1",
+      "old_stem": "The energy adviser recommended ------- the heating controls before investing in replacement equipment."
+    },
+    {
+      "id": "v700-lr47-p5-16-q1",
+      "maximum_sequence_ratio": 0.4602,
+      "old_id": "v700-lr32-p5-21-q1",
+      "old_stem": "The regional sales team is considering ------- a series of online product demonstrations for customers in remote areas."
+    },
+    {
+      "id": "v700-lr47-p5-17-q1",
+      "maximum_sequence_ratio": 0.5628,
+      "old_id": "v700-lr40-p5-01-q1",
+      "old_stem": "The architect was invited to give a brief ------- of the proposed entrance design at the neighborhood consultation meeting."
+    },
+    {
+      "id": "v700-lr47-p5-18-q1",
+      "maximum_sequence_ratio": 0.5274,
+      "old_id": "v300-lr16-p5-01-q1",
+      "old_stem": "The revised brochure includes _____ instructions for assembling the folding desk."
+    },
+    {
+      "id": "v700-lr47-p5-19-q1",
+      "maximum_sequence_ratio": 0.4638,
+      "old_id": "v700-lr46-p5-19-q1",
+      "old_stem": "The recently opened branch has fewer parking spaces than the main office. -------, it is easily accessible by three different bus routes."
+    },
+    {
+      "id": "v700-lr47-p5-20-q1",
+      "maximum_sequence_ratio": 0.4934,
+      "old_id": "v700-lr35-p5-01-q1",
+      "old_stem": "The venue manager asked the lighting technician to adjust the ------- of the lamps above the registration desks."
+    },
+    {
+      "id": "v700-lr47-p5-21-q1",
+      "maximum_sequence_ratio": 0.5172,
+      "old_id": "v700-lr45-p5-04-q1",
+      "old_stem": "By the time the new exhibition opens in May, the restoration workshop ------- the damaged wooden panels."
+    },
+    {
+      "id": "v700-lr47-p5-22-q1",
+      "maximum_sequence_ratio": 0.5281,
+      "old_id": "v700-lr32-p5-11-q1",
+      "old_stem": "The revised menu has been ------- simplified to reduce waiting times without limiting the variety of dishes offered."
+    },
+    {
+      "id": "v700-lr47-p5-23-q1",
+      "maximum_sequence_ratio": 0.593,
+      "old_id": "v86-to-lr05-p5-13-q1",
+      "old_stem": "The hotel manager apologized for the _____ caused by the unexpected water interruption."
+    },
+    {
+      "id": "v700-lr47-p5-24-q1",
+      "maximum_sequence_ratio": 0.4494,
+      "old_id": "v700-lr25-p5-14-q1",
+      "old_stem": "The coordinator agreed ------- an additional orientation session for the evening-shift workers."
+    },
+    {
+      "id": "v700-lr47-p5-25-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v700-lr41-p5-10-q1",
+      "old_stem": "The association wishes to ------- the expertise of its retired members by inviting them to mentor new volunteers."
+    },
+    {
+      "id": "v700-lr47-p5-26-q1",
+      "maximum_sequence_ratio": 0.4726,
+      "old_id": "v700-lr30-p5-20-q1",
+      "old_stem": "The initial proposal involved renting an additional warehouse. -------, the company decided to make more efficient use of its existing premises."
+    },
+    {
+      "id": "v700-lr47-p5-27-q1",
+      "maximum_sequence_ratio": 0.5,
+      "old_id": "v200-lr14-p5-03-q1",
+      "old_stem": "The consultant _____ recommendations we adopted will attend the next planning meeting."
+    },
+    {
+      "id": "v700-lr47-p5-28-q1",
+      "maximum_sequence_ratio": 0.5098,
+      "old_id": "v700-lr39-p5-15-q1",
+      "old_stem": "The gallery is considering ------- some of its smaller sculptures in a series of traveling exhibitions."
+    },
+    {
+      "id": "v700-lr47-p5-29-q1",
+      "maximum_sequence_ratio": 0.4545,
+      "old_id": "v700-lr40-p5-21-q1",
+      "old_stem": "A series of photographs illustrating the village’s architectural history ------- displayed in the entrance hall."
+    },
+    {
+      "id": "v700-lr47-p5-30-q1",
+      "maximum_sequence_ratio": 0.5123,
+      "old_id": "v700-lr40-p5-14-q1",
+      "old_stem": "The local association has expressed its ------- about the loss of affordable workspace in the town center."
+    }
+  ],
+  "passage_nearest_previous": [
+    {
+      "id": "v700-lr47-p6-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr47-p6-02",
+      "maximum_4gram_jaccard": 0.0103,
+      "old_id": "v700-lr36-p6-02"
+    },
+    {
+      "id": "v700-lr47-p6-03",
+      "maximum_4gram_jaccard": 0.0132,
+      "old_id": "v88-lr06-p7-03"
+    },
+    {
+      "id": "v700-lr47-p6-04",
+      "maximum_4gram_jaccard": 0.0053,
+      "old_id": "v700-lr36-p7-02"
+    },
+    {
+      "id": "v700-lr47-p7-01",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr47-p7-02",
+      "maximum_4gram_jaccard": 0.0086,
+      "old_id": "v700-lr43-p7-01"
+    },
+    {
+      "id": "v700-lr47-p7-03",
+      "maximum_4gram_jaccard": 0.0094,
+      "old_id": "v200-lr14-p7-03"
+    },
+    {
+      "id": "v700-lr47-p7-04",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr47-p7-05",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr47-p7-06",
+      "maximum_4gram_jaccard": 0.0102,
+      "old_id": "v86-to-lr04-ocean-p7-r96"
+    },
+    {
+      "id": "v700-lr47-p7-07",
+      "maximum_4gram_jaccard": 0.0095,
+      "old_id": "v180-lr13-p7-10"
+    },
+    {
+      "id": "v700-lr47-p7-08",
+      "maximum_4gram_jaccard": 0.0155,
+      "old_id": "v700-lr37-p6-02"
+    },
+    {
+      "id": "v700-lr47-p7-09",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr47-p7-10",
+      "maximum_4gram_jaccard": 0.0078,
+      "old_id": "v700-lr41-p6-02"
+    },
+    {
+      "id": "v700-lr47-p7-11",
+      "maximum_4gram_jaccard": 0.0044,
+      "old_id": "v700-lr41-p7-13"
+    },
+    {
+      "id": "v700-lr47-p7-12",
+      "maximum_4gram_jaccard": 0.0031,
+      "old_id": "v86-to-r01-p7-12"
+    },
+    {
+      "id": "v700-lr47-p7-13",
+      "maximum_4gram_jaccard": 0.01,
+      "old_id": "v550-lr23-p7-05"
+    },
+    {
+      "id": "v700-lr47-p7-14",
+      "maximum_4gram_jaccard": 0.0,
+      "old_id": "v90-lr10-p7-15"
+    },
+    {
+      "id": "v700-lr47-p7-15",
+      "maximum_4gram_jaccard": 0.0045,
+      "old_id": "v700-lr34-p7-12"
+    }
+  ],
+  "individual_document_nearest_previous_or_self": [
+    {
+      "id": "v700-lr47-p6-01-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p6-02-s1",
+      "maximum_document_4gram_jaccard": 0.012,
+      "nearest_id": "v340-lr18-p7-15-s2"
+    },
+    {
+      "id": "v700-lr47-p6-03-s1",
+      "maximum_document_4gram_jaccard": 0.0177,
+      "nearest_id": "v86-to-r01-p6-a-s2"
+    },
+    {
+      "id": "v700-lr47-p6-04-s1",
+      "maximum_document_4gram_jaccard": 0.0059,
+      "nearest_id": "v700-lr46-p7-14-s3"
+    },
+    {
+      "id": "v700-lr47-p7-01-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-02-s1",
+      "maximum_document_4gram_jaccard": 0.0143,
+      "nearest_id": "v86-to-lr03-p7-c-s4"
+    },
+    {
+      "id": "v700-lr47-p7-03-s1",
+      "maximum_document_4gram_jaccard": 0.0094,
+      "nearest_id": "v86-to-lr03-p7-l-s2"
+    },
+    {
+      "id": "v700-lr47-p7-04-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-05-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-06-s1",
+      "maximum_document_4gram_jaccard": 0.0102,
+      "nearest_id": "v86-to-lr04-ocean-p7-r96-s1"
+    },
+    {
+      "id": "v700-lr47-p7-07-s1",
+      "maximum_document_4gram_jaccard": 0.0095,
+      "nearest_id": "v180-lr13-p7-10-s1"
+    },
+    {
+      "id": "v700-lr47-p7-08-s1",
+      "maximum_document_4gram_jaccard": 0.0155,
+      "nearest_id": "v700-lr37-p6-02-s1"
+    },
+    {
+      "id": "v700-lr47-p7-09-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-10-s1",
+      "maximum_document_4gram_jaccard": 0.0078,
+      "nearest_id": "v700-lr41-p6-02-s1"
+    },
+    {
+      "id": "v700-lr47-p7-11-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-11-s2",
+      "maximum_document_4gram_jaccard": 0.0096,
+      "nearest_id": "v700-lr41-p7-13-s1"
+    },
+    {
+      "id": "v700-lr47-p7-12-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-12-s2",
+      "maximum_document_4gram_jaccard": 0.0115,
+      "nearest_id": "v86-to-r01-p7-12-s6"
+    },
+    {
+      "id": "v700-lr47-p7-13-s1",
+      "maximum_document_4gram_jaccard": 0.0153,
+      "nearest_id": "v550-lr23-p7-05-s1"
+    },
+    {
+      "id": "v700-lr47-p7-13-s2",
+      "maximum_document_4gram_jaccard": 0.0115,
+      "nearest_id": "v89-lr07-p7-13-s2"
+    },
+    {
+      "id": "v700-lr47-p7-13-s3",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-14-s1",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-14-s2",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-14-s3",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    },
+    {
+      "id": "v700-lr47-p7-15-s1",
+      "maximum_document_4gram_jaccard": 0.011,
+      "nearest_id": "v700-lr34-p7-12-s1"
+    },
+    {
+      "id": "v700-lr47-p7-15-s2",
+      "maximum_document_4gram_jaccard": 0.0083,
+      "nearest_id": "v200-lr14-p7-15-s1"
+    },
+    {
+      "id": "v700-lr47-p7-15-s3",
+      "maximum_document_4gram_jaccard": 0.0,
+      "nearest_id": "v90-lr10-p7-15-s3"
+    }
+  ],
+  "thresholds": {
+    "part5_sequence_ratio": 0.68,
+    "context_4gram_jaccard": 0.1,
+    "individual_document_4gram_jaccard": 0.12
+  },
+  "part6_completed_checks": [
+    {
+      "id": "v700-lr47-p6-01",
+      "filled_passage": "A reminder for the waterfront festival volunteers\nThe volunteer schedule has been revised following the addition of a second information booth near the harbor entrance. The timetable previously sent to volunteers is therefore no longer valid. An updated copy is attached to this message. Please open the attached version and check your assigned shifts and locations carefully. Volunteers who cannot attend a revised shift should notify the coordinator by Friday so a replacement can be arranged. To avoid confusion, please discard the previous timetable."
+    },
+    {
+      "id": "v700-lr47-p6-02",
+      "filled_passage": "Subject: Trial shipment received\nDear Vito, We tested the first batch of reusable bowls at our cafeteria yesterday. The bowls performed well in service and were easily stacked for storage. However, we noticed that they tended to retain moisture after washing, which increased drying time. We would like to explore whether a slightly different surface finish could resolve this issue. We would need a few trial bowls with the revised finish. This would enable us to reassess the bowls using our normal washing procedure. Please let us know how soon a second set of samples could be delivered. We expect to make a final purchasing decision by the end of next month."
+    },
+    {
+      "id": "v700-lr47-p6-03",
+      "filled_passage": "The Mossmere Electric Shuttle Service has completed its first year of operation. A considerable number of passengers now use the service for short journeys between the central railway station and the business park. The transport operator has collected feedback from passengers regularly to assess the quality of the service. Many passengers requested earlier journeys because their work begins at eight o’clock. In response, the operator will introduce two extra journeys between 7:00 and 8:00 A.M. on weekdays. The additional journeys will be listed in the new timetable, which will be available at the station information desk and online. All other services will remain unchanged."
+    },
+    {
+      "id": "v700-lr47-p6-04",
+      "filled_passage": "A new seed library at Fernhaven Community Center\nThe center has converted a small cabinet in its entrance hall into a seed library. Residents may take packets of vegetable or flower seeds without charge. Anyone wishing to make a donation must label each packet with the type of plant and the approximate year the seeds were collected. Donors are also encouraged to include the recommended planting season if known. This will help other gardeners decide whether the seeds are suitable for their needs. The cabinet will be inspected regularly to remove any packets with damaged packaging. Volunteers who would like to help prepare seed packets should register their interest at the reception desk. The center hopes the new scheme will encourage more people to begin gardening."
+    }
+  ],
+  "manual_review": "All P5 completed statements reviewed against grammar and distractors. All P6 completed texts read for grammar, continuity and punctuation. All P7 keys checked against source documents and calculations."
+}

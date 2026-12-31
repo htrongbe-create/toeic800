@@ -239,3 +239,12 @@ nine original exams. Every build measures all actual assembled files before
 publication. Original verified audio/photos and all prior archives remain
 immutable; the increased guard avoids unnecessary quality reductions. If
 the assembled site reaches the guard, the build fails closed.
+
+### Ninth release preparation (LR45–47)
+The 970 MB decimal full-site guard includes the generated vocabulary data;
+each incremental build verifies the actual prior artifact and preserves every
+original media/archive byte. The dictionary append gate retains every previous
+term, authored meaning and explicit POS, and source-scope evidence. The
+verified LR44 production measured 904,566,182 installer bytes and 904,601,048
+full wrapper bytes. The branch and main builds measure their actual size
+independently; reject publication at or above 970,000,000 bytes.

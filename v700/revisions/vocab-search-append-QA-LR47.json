@@ -1,0 +1,18 @@
+{
+  "previousVerifiedProductionIndex": {
+    "releasedExams": 44,
+    "sha256": "aa43a50bf8d4e5b53faf7796b1990d586ed5a989e78a3dff5bc54af6c77f92d7",
+    "headwords": 12914,
+    "meanings": 15055,
+    "explicitTypedPairs": 7362
+  },
+  "newVerifiedFixtureIndex": {
+    "releasedExams": 47,
+    "sha256": "a78ab7ddce821b5c3654c6a500d976bdbb9c9a06e5464d730a84f309e8b7602d",
+    "headwords": 13763,
+    "meanings": 16048
+  },
+  "allPriorTermsMeaningsExplicitTypesScopesAndVariantsRetained": true,
+  "originalDictionaryCourseSkillSourcesIdentical": true,
+  "notes": "Source QA only; same deterministic appendix verifier checks actual production predecessor and new generated index in release CI. Untyped source evidence remains at the exact corresponding normalized meaning when new typed senses make an old inferred POS ambiguous."
+}

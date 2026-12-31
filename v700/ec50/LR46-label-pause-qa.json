@@ -1,0 +1,244 @@
+{
+  "sourceSha256": "6eade8aa1aecca2744c6afbab4128d6defc661539364ae18dad524cc7ca5302e",
+  "manifestSha256": "6c19ef5e455893087648a6d9d9985a0e66a89fd5c4c1a52e215b3e5634b91e98",
+  "finalVerifiedRecordSha256": "8470578b552479bf751b2a456df1f3d9506c45af409f74b53e460f4e69a88c02",
+  "task": {
+    "id": "v700-lr46-p1-02-s1",
+    "path": "v86-audio/ec50/v700-lr46-p1-02-s1.mp3",
+    "text": "Colorful lockers are arranged along a corridor.",
+    "spoken": "A. Colorful lockers are arranged along a corridor.",
+    "voice": "en-US-GuyNeural",
+    "exam": "LR46",
+    "part": 1,
+    "group": "v700-lr46-p1-02",
+    "role": "source",
+    "vi": "Các tủ locker nhiều màu xếp dọc hành lang."
+  },
+  "audio": {
+    "sha256": "af5bf8fadd34465cf14b3bbeffd8fafd3fd0c1d981b69a12242db132cdaabff9",
+    "bytes": 21836,
+    "duration": 3.6,
+    "decodedSeconds": 3.547
+  },
+  "labelPauseQA": {
+    "method": "exact separately voiced label/body with measured contiguous PCM concatenation; no source text change",
+    "providerParts": [
+      {
+        "text": "A.",
+        "rawAudio": {
+          "sha256": "3212edca216e8a38ff8320cc129b37ad1cd380308a4ee206a59e21e6fcbeb173",
+          "bytes": 11232,
+          "duration": 1.872,
+          "decodedSeconds": 1.872
+        },
+        "rawPCMCount": 44928,
+        "trimStartSample": 3712,
+        "trimEndSample": 15253,
+        "keptSamples": 11541,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.214667
+          ],
+          [
+            0.565583,
+            1.872
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 13675256,
+            "text": "A."
+          }
+        ]
+      },
+      {
+        "text": "Colorful lockers are arranged along a corridor.",
+        "rawAudio": {
+          "sha256": "85781c096cad7bf3f0dac7cb310fe719119149bc9edc4c39efd5419ef05ea177",
+          "bytes": 23040,
+          "duration": 3.84,
+          "decodedSeconds": 3.84
+        },
+        "rawPCMCount": 92160,
+        "trimStartSample": 3691,
+        "trimEndSample": 71278,
+        "keptSamples": 67587,
+        "verifiedExteriorSilences": [
+          [
+            0.0,
+            0.213792
+          ],
+          [
+            2.899958,
+            3.84
+          ]
+        ],
+        "provider": [
+          {
+            "type": "SentenceBoundary",
+            "offset": 1000000,
+            "duration": 37386594,
+            "text": "Colorful lockers are arranged along a corridor."
+          }
+        ]
+      }
+    ],
+    "pauseSamples": 6000,
+    "pauseSeconds": 0.25,
+    "joinStartSample": 11541,
+    "joinEndSample": 17541,
+    "sampleRate": 24000,
+    "combinedSampleCount": 85128,
+    "extraVerifiedExteriorZeroPaddingSamples": 0,
+    "combinedQuietPauses": [
+      [
+        0.40425,
+        0.790875
+      ],
+      [
+        3.476375,
+        3.547
+      ]
+    ],
+    "actualAudio": {
+      "sha256": "af5bf8fadd34465cf14b3bbeffd8fafd3fd0c1d981b69a12242db132cdaabff9",
+      "bytes": 21836,
+      "duration": 3.6,
+      "decodedSeconds": 3.547
+    },
+    "sourceSHA256": "6eade8aa1aecca2744c6afbab4128d6defc661539364ae18dad524cc7ca5302e",
+    "independentEvidenceSHA256": {
+      "combined-asr.json": "afcfae0ecf6f52551dbd377edf8ff768bbbd75dafcf8bb57d1daabc09456a13c",
+      "combined-tiny-asr.json": "e36204cdf3b360b2ebca5c33ddd56571b1cd1f419da7f06fe432dde4470bbf14",
+      "parts-asr.json": "7db08f4b5a1db1e1ed8cda433d0cd5aac98758cc731c04e79d04ad4db51145b0",
+      "actual-label-asr.json": "51a36d6b4edc2c8baa0739bbe677e404cb7e672b183bfa4bc4a0497a49841d1f",
+      "actual-label-tiny-asr.json": "56378109f7fe43d11d6a272a3f634a1efd2c0beff0151c2e9818e354da120542",
+      "playback.log": "ec995263390efaa3a0a779eef157fe68f31eb9bba06b44a9ba5a8a69f9ce9b00",
+      "part-0.boundary.jsonl": "f42db153849ff5c6125709b4cb0bc73f7df08e09271375f861c19b7d038394e4",
+      "part-1.boundary.jsonl": "1ffa399cc9a864553e411a94170ab2b936fc19bd2893964fc1da9687996cd0af",
+      "part-0.mp3": "3212edca216e8a38ff8320cc129b37ad1cd380308a4ee206a59e21e6fcbeb173",
+      "part-1.mp3": "85781c096cad7bf3f0dac7cb310fe719119149bc9edc4c39efd5419ef05ea177",
+      "merged.pcm": "ecd1df3cb4821db5512d20e99d3e63b674a88151985d123b97a2a59523041bd3",
+      "actual-label-component.wav": "14c7892c7488d202182e608ceeee3959900521b7e62ed4199359479e38d7dc1b"
+    },
+    "independentEvidenceRelativeDirectory": "lr46-label-pause-candidate",
+    "rootApprovedScope": "Single clip only; combined base and tiny both explicit A, tiny exact full body 1.0; base sole a/the article recognition mismatch raw .875; extracted body exact and isolated base A, tiny isolated Hey flagged; preserve all evidence and exact spoken source."
+  },
+  "independentReports": {
+    "combined-asr.json": {
+      "model": "base",
+      "rawReportSha256": "afcfae0ecf6f52551dbd377edf8ff768bbbd75dafcf8bb57d1daabc09456a13c",
+      "results": [
+        {
+          "id": "v700-lr46-p1-02-s1",
+          "sha256": "af5bf8fadd34465cf14b3bbeffd8fafd3fd0c1d981b69a12242db132cdaabff9",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 1,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "A. Colorful lockers are arranged along a corridor.",
+          "recognized": "A. Colorful lockers are arranged along the corridor.",
+          "ratio": 0.875,
+          "rawRatio": 0.875,
+          "status": "match"
+        }
+      ]
+    },
+    "combined-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "e36204cdf3b360b2ebca5c33ddd56571b1cd1f419da7f06fe432dde4470bbf14",
+      "results": [
+        {
+          "id": "v700-lr46-p1-02-s1",
+          "sha256": "af5bf8fadd34465cf14b3bbeffd8fafd3fd0c1d981b69a12242db132cdaabff9",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 1,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "A. Colorful lockers are arranged along a corridor.",
+          "recognized": "A. Colorful lockers are arranged along a corridor.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "parts-asr.json": {
+      "model": "base",
+      "rawReportSha256": "7db08f4b5a1db1e1ed8cda433d0cd5aac98758cc731c04e79d04ad4db51145b0",
+      "results": [
+        {
+          "id": "v700-lr46-p1-02-s1-component-0",
+          "sha256": "3212edca216e8a38ff8320cc129b37ad1cd380308a4ee206a59e21e6fcbeb173",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 1,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "A.",
+          "recognized": "A",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        },
+        {
+          "id": "v700-lr46-p1-02-s1-component-1",
+          "sha256": "85781c096cad7bf3f0dac7cb310fe719119149bc9edc4c39efd5419ef05ea177",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 1,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "Colorful lockers are arranged along a corridor.",
+          "recognized": "Colorful lockers are arranged along a corridor.",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-asr.json": {
+      "model": "base",
+      "rawReportSha256": "51a36d6b4edc2c8baa0739bbe677e404cb7e672b183bfa4bc4a0497a49841d1f",
+      "results": [
+        {
+          "id": "v700-lr46-p1-02-s1-actual-label",
+          "sha256": "14c7892c7488d202182e608ceeee3959900521b7e62ed4199359479e38d7dc1b",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 1,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "A.",
+          "recognized": "A",
+          "ratio": 1.0,
+          "rawRatio": 1.0,
+          "status": "match"
+        }
+      ]
+    },
+    "actual-label-tiny-asr.json": {
+      "model": "tiny",
+      "rawReportSha256": "56378109f7fe43d11d6a272a3f634a1efd2c0beff0151c2e9818e354da120542",
+      "results": [
+        {
+          "id": "v700-lr46-p1-02-s1-actual-label",
+          "sha256": "14c7892c7488d202182e608ceeee3959900521b7e62ed4199359479e38d7dc1b",
+          "cueDigest": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+          "part": 1,
+          "role": "source",
+          "voice": "en-US-GuyNeural",
+          "expected": "A.",
+          "recognized": "Hey!",
+          "ratio": 0.0,
+          "rawRatio": 0.0,
+          "status": "review"
+        }
+      ]
+    }
+  },
+  "playback": {
+    "rawLogSha256": "ec995263390efaa3a0a779eef157fe68f31eb9bba06b44a9ba5a8a69f9ce9b00",
+    "observed": "PASS v700-lr46-p1-02-s1 {\"duration\":3.547,\"initial\":0,\"advanced\":0.20761,\"paused\":true,\"readyState\":4}\nReal HTMLAudio playback and seek sample passed: 1"
+  }
+}
