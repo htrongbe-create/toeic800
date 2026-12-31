@@ -74,3 +74,6 @@ subprocess.run([sys.executable,str(SRC/'install_shadowing.py'),str(SITE)],check=
 subprocess.run([sys.executable,str(SRC/'install_captions.py'),str(SITE)],check=True)
 
 subprocess.run([sys.executable,str(SRC/'install_dictation.py'),str(SITE)],check=True)
+
+subprocess.run([sys.executable,str(SRC/'install_study_upgrade.py'),str(SITE)],check=True)
+
