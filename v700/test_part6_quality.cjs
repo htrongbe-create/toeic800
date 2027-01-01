@@ -6,12 +6,12 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  for(const f of ['v86/exam-v86-core.js','v700/revision-data.js','v700/revision-core.js','v700/quality-reviewed.js','v700/quality-engine.js'])vm.runInContext(await fs.readFile(path.join(root,f),'utf8'),ctx);
  const m=ctx.window.EC700Revisions,v=ctx.ECRevisionBank.build(bank,m),p6=m.part6QualityRevisions;
  assert.equal(p6.groups,17);assert.equal(p6.questions,68);assert.equal(p6.repairedAmbiguities,19);assert.equal(p6.preservedArchivedQualityRows.length,49);
- const revs=m.revisions.slice(-9);assert.equal(revs.flatMap(r=>r.replacements).length,17);
+ const revs=m.revisions.filter(r=>r.replacements.every(p=>p.group.part===6));assert.equal(revs.length,9);assert.equal(revs.flatMap(r=>r.replacements).length,17);
  const report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));assert.equal(report.parts['5'].withOptionReasons,1500);assert.equal(report.parts['6'].withOptionReasons,800);assert.equal(report.historicalReviewedCount,50);
  for(const e of v.allCurrent().filter(g=>g.exam_type==='LR'&&g.part===6)){for(const q of e.questions)assert.ok(ctx.window.EC700Quality.view(q).options.every(o=>o.why?.length>0))}
  for(const r of revs){
-  assert.equal(v.current(r.exam),r.id);
-  assert.deepEqual(v.resolve(r.exam).filter(g=>g.part<6),v.resolve(r.exam,r.parent).filter(g=>g.part<6));
+  assert.ok(v.versions(r.exam).includes(r.id));assert.deepEqual(v.resolve(r.exam).filter(g=>g.part===6),v.resolve(r.exam,r.id).filter(g=>g.part===6));
+  assert.deepEqual(v.resolve(r.exam,r.id).filter(g=>g.part<6),v.resolve(r.exam,r.parent).filter(g=>g.part<6));
   for(const p of r.replacements){
    const old=v.resolve(r.exam,r.parent).find(g=>g.id===p.replacesId),b=p.group;assert.equal(old.part,6);assert.equal(old.questions.length,b.questions.length);assert.equal(b.questions.length,4);
    assert.deepEqual(Array.from(old.questions,q=>q.correct),Array.from(b.questions,q=>q.correct));

@@ -117,6 +117,13 @@ def build(site: Path, allow_missing: bool = False) -> dict:
             assert report['audioClips']==published['qualityAudioRevisions']['newAudioCount']
         else:
             verify_duration_proof(site,root,lessons,strict=not allow_missing)
+        if published.get('part2LR06QualityRevisions'):
+            report=json.loads((site/'v700/quality-lr06-part2-report.json').read_bytes())
+            assert report['groups']==published['part2LR06QualityRevisions']['newGroups']==25
+            assert report['audioClips']==published['part2LR06QualityRevisions']['newAudioCount']==100
+            if not allow_missing:
+                assert report['fullTimingVerified'] is True
+                assert set(report['strictTiming'])=={'LR06'} and report['strictTiming']['LR06']['actualFiles']>200 and report['strictTiming']['LR06']['scheduledSeconds']<2700
     for group in lessons:
         part = group.get("part")
         if group.get("exam_type") != "LR" or group.get("track") != "toeic" or part not in [1, 2, 3, 4]:

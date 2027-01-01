@@ -364,7 +364,7 @@ jobs:
           from collections import Counter
           site=Path('plan/site').resolve()
           bank=json.loads((site/'v86/v86-toeic.json').read_bytes())['lessons']
-          prefixes={'LR10':'v90/v90-audio/v90-lr10-', 'LR12':'v150/v150-audio/v150-lr12-', 'LR14':'v200/v200-audio/v200-lr14-'}
+          prefixes={'LR06':'v88/v88-audio/v88-lr06-', 'LR10':'v90/v90-audio/v90-lr10-', 'LR12':'v150/v150-audio/v150-lr12-', 'LR14':'v200/v200-audio/v200-lr14-'}
           wanted={}; counts=Counter()
           for g in bank:
               e=g.get('exam')
@@ -373,7 +373,7 @@ jobs:
                   ref=posixpath.normpath('v86/'+(c.get('plannedAudio') or c.get('audio')))
                   assert ref.startswith(prefixes[e]) and ref.endswith('.mp3') and ref not in wanted, ref
                   wanted[ref]=e;counts[e]+=1
-          assert counts=={'LR10':242,'LR12':255,'LR14':242},counts
+          assert counts=={'LR06':251,'LR10':242,'LR12':255,'LR14':242},counts
           archive=Path(os.environ['RUNNER_TEMP'])/'legacy-source-audio/artifact.tar'
           seen=set()
           with tarfile.open(archive) as t:
@@ -387,7 +387,7 @@ jobs:
                   else:target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
                   seen.add(name)
           assert seen==set(wanted),(len(seen),len(wanted))
-          print('Restored the original 739 MP3 from the pinned verified release for full timing checks.')
+          print('Restored the original 990 MP3 from the pinned verified release for full timing checks.')
           PY
           # Restore exact previously published photographs needed by image-bound review metadata.
           python - <<'PY'
@@ -852,7 +852,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 198 photo-bound and transcript-bound Listening explanations
+    name: Test 25 revised LR06 Part 2, 100 actual MP3 and 75 further Listening reviews
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -878,21 +878,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='ea28cdf580a90a87241e6ac9362eea6465632856'
-          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_listening_metadata.cjs','v700/quality-engine.js','v700/install_quality.py','v700/apply_listening_metadata_combined.py'} | {'v700/quality/'+f+'.json' for f in ['LR01-p1','LR06-p1','LR07-p1','LR08-p1','LR01-p3','LR01-p4','LR09-p1','LR10-p1','LR11-p1','LR12-p1','LR13-p1','LR14-p1','LR06-p3','LR06-p4']}
+          base='f87b47b2aefda40cb3cfe4ae9d3fa90a5f4ac385'
+          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/build_listening_manifest.py','v700/install_quality.py','v700/test_quality.cjs','v700/install_lr06_part2_quality.py','v700/apply_lr06_part2_and_metadata.py','v700/test_listening_metadata.cjs','v700/test_lr06_part2_quality.cjs','v700/test_part6_quality.cjs'} | {'v700/lr06-part2-quality/'+f for f in ['manifest.json','candidate-audio-groups.json','audio-manifest.json','asr-final.json','asr-raw.json','asr-second-pass.json','asr-content-pass.json','qa-final.json','prior-media-proof.json']+[f'lr06-audio-{i:02d}.zip' for i in range(1,13)]} | {'v700/quality/'+f+'.json' for f in ['LR25-p1','LR26-p1','LR27-p1','LR28-p1','LR29-p1','LR30-p1','LR07-p3']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53108139119'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53110817678'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18388633980'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53108139119
-          assert art['digest']=='sha256:bba0456e2c990a05515583ca1d746fe9b10892e32d3e158dfe29b7d89fe8de95'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18390239332'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53110817678
+          assert art['digest']=='sha256:65fc783021b403db54183202ea99bcf773da69bdc6a8630636806f76e454fd35'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53108139119
+          run-id: 53110817678
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading repairs
@@ -905,7 +905,7 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_listening_metadata_combined.py "$RUNNER_TEMP/site"
+          python v700/apply_lr06_part2_and_metadata.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs --unit
@@ -921,6 +921,7 @@ jobs:
           node v700/test_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"
           node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
@@ -931,6 +932,7 @@ jobs:
           node v700/sentence-test.cjs "$RUNNER_TEMP/site"
           EC50_TEST_EXAM=LR26 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR06 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
           node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"

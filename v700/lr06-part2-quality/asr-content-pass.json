@@ -1,0 +1,182 @@
+{
+  "model": "base.en",
+  "method": "unprompted recognition of two initial-label trims from exact same source MP3; original bytes retained",
+  "results": [
+    {
+      "id": "v700-repair-r2-lr06-p2-02-s2",
+      "sha256": "8049126369a075c2cd2f922c6ab4f74ff2474a3c54a377f4adb59e495e2e278c",
+      "expected": "A. The boxes are already packed.",
+      "firstRecognized": "Uh, the boxes are already packed.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "But, the boxes are already packed."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "The boxes are already packed."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-03-s2",
+      "sha256": "7f5044e0235871763f39f5ba4606f4ba62bde4192cb7eccc6e4567078777be13",
+      "expected": "A. The floor plan is on the noticeboard.",
+      "firstRecognized": "A, the floor plan is on the notice board.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "Okay, the floor plan is on the notice board."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "The floor plan is on the notice board."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-03-s3",
+      "sha256": "afe4cf1d263b5f298701544ef7f1de3ef1b5faf94f5480720df0243429127b14",
+      "expected": "B. Leah Chen from the planning team.",
+      "firstRecognized": "Beat Lea Chen from the planning team.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "Lee Achin from the planning team."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "Leah Chen from the planning team."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-06-s2",
+      "sha256": "3d7ee92f0c4b3ad64c32fa4db26137e1bbcd9a56c743e5f2f82855d408728529",
+      "expected": "A. There are extra chairs by the door.",
+      "firstRecognized": "Ah, there are extra chairs by the door.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "there are extra chairs by the door."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "There are extra chairs by the door."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-08-s3",
+      "sha256": "3da9217574603264ccae3369333e91a4ed2598f61586a9008d2b263d913eb76d",
+      "expected": "B. The electrician has a new tool kit.",
+      "firstRecognized": "Bay, the electrician has a new toolkit.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "Today, the electrician has a new toolkit."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "The electrician has a new toolkit."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-08-s4",
+      "sha256": "20928293dd072ecdce806846edeb70607ac05b307540e2c58019fcdf03c992ff",
+      "expected": "C. Yes, he checked it before lunch.",
+      "firstRecognized": "Say yes, he checked it before lunch.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "say yes, he checked it before lunch."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "Yes, he checked it before lunch."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-14-s2",
+      "sha256": "c9ebb17f340b394ae8cd61b5b7ae73fdaef97407181a366cd41e782fdacce252",
+      "expected": "A. Only on weekdays.",
+      "firstRecognized": "Hey, only on weekdays.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "only on weekdays."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "Only on weekdays."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-18-s2",
+      "sha256": "fb054228c44a4037d35d87a9ebd6503601b050ce3674153ec9386b75273cb095",
+      "expected": "A. The projector is listed in the inventory.",
+      "firstRecognized": "A he the projector is listed in the inventory.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "the projector is listed in the inventory."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "the projector is listed in the inventory."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-19-s2",
+      "sha256": "48d6d6a73dc11a0b768f30bf45ca76fa92f16e31b8046db652a7f7b0c3599093",
+      "expected": "A. About twenty minutes.",
+      "firstRecognized": "8, about 20 minutes.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "about 20 minutes."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "About 20 minutes."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-19-s4",
+      "sha256": "7c66d082886fd51af5ccc9044bdc62ac3d06c0ed6964da045a7094e260f40c5e",
+      "expected": "C. The fare is five dollars.",
+      "firstRecognized": "See, the fare is $5.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "See, the fare is $5."
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "The fare is $5."
+        }
+      ]
+    },
+    {
+      "id": "v700-repair-r2-lr06-p2-22-s2",
+      "sha256": "ea4bd29e051afc598aa8cc4f8a38788f22c87e3805c7cababa0c3351417d6340",
+      "expected": "A. Just two.",
+      "firstRecognized": "Aya just too.",
+      "trims": [
+        {
+          "startTrimSeconds": 0.24,
+          "recognized": "Adjust to"
+        },
+        {
+          "startTrimSeconds": 0.42,
+          "recognized": "just two."
+        }
+      ]
+    }
+  ]
+}

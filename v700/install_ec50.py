@@ -328,6 +328,9 @@ def install(site,root=SRC):
     if (root/'install_part6_quality_revisions.py').is_file():
         from install_part6_quality_revisions import install as install_part6_quality
         install_part6_quality(site,root)
+    if (root/'install_lr06_part2_quality.py').is_file():
+        from install_lr06_part2_quality import install as install_lr06_part2_quality
+        install_lr06_part2_quality(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -386,6 +389,9 @@ def publication_paths(root=SRC):
     if (root/'install_part6_quality_revisions.py').is_file():
         from install_part6_quality_revisions import REPORT as part6_report
         result.add(part6_report)
+    if (root/'install_lr06_part2_quality.py').is_file():
+        from install_lr06_part2_quality import public_paths as lr06_paths
+        result.update(lr06_paths(root/'lr06-part2-quality'))
     return result
 
 if __name__=='__main__':

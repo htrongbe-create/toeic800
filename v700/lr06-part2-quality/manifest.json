@@ -1,0 +1,2950 @@
+{
+  "version": 1,
+  "priorRegistrySha256": "caa8314e867e9aa549995484aa72cc7d3ee59d59a62fbb5ba5646039bb2f0832",
+  "revisions": [
+    {
+      "exam": "LR06",
+      "id": "r2",
+      "parent": "r1",
+      "replacements": [
+        {
+          "baseGroupId": "v88-lr06-p2-01",
+          "replacesId": "v88-lr06-p2-01",
+          "oldGroupSha256": "3db497b82c664c9ba612b3626e22008ad1561fcc85d5316a3609c915d516fa8a",
+          "newGroupSha256": "545557be0d4a57a65ae2364009b0b281155e7e4310fcaedeaf7169e01bcffb0f",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-01",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-01-s1",
+                "en": "Should we ask the venue to provide a microphone?",
+                "vi": "Chúng ta có nên yêu cầu địa điểm tổ chức cung cấp micro không?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-01-s2",
+                "en": "That would help the audience hear the presentation clearly.",
+                "vi": "Điều đó sẽ giúp khán giả nghe bài thuyết trình rõ hơn.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-01-s3",
+                "en": "The venue has two entrances.",
+                "vi": "Địa điểm có hai lối vào.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-01-s4",
+                "en": "The speakers were tested yesterday.",
+                "vi": "Hệ thống loa đã được thử hôm qua.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-01-q1",
+                "en": "Should we ask the venue to provide a microphone?",
+                "vi": "Chúng ta có nên yêu cầu địa điểm tổ chức cung cấp micro không?",
+                "options": [
+                  {
+                    "en": "That would help the audience hear the presentation clearly.",
+                    "vi": "Điều đó sẽ giúp khán giả nghe bài thuyết trình rõ hơn.",
+                    "why": "Đồng ý với đề xuất và nêu lợi ích cụ thể của micro."
+                  },
+                  {
+                    "en": "The venue has two entrances.",
+                    "vi": "Địa điểm có hai lối vào.",
+                    "why": "Thông tin lối vào không phản hồi đề nghị về micro."
+                  },
+                  {
+                    "en": "The speakers were tested yesterday.",
+                    "vi": "Hệ thống loa đã được thử hôm qua.",
+                    "why": "Thử loa không nói có nên yêu cầu micro cho địa điểm hay không."
+                  }
+                ],
+                "correct": 0,
+                "why": "Should we...? đề xuất hành động; câu A tán thành bằng lợi ích thực tế.",
+                "evidence": "Should we ask the venue to provide a microphone?\nThat would help the audience hear the presentation clearly.",
+                "evidenceVi": "Chúng ta có nên yêu cầu địa điểm tổ chức cung cấp micro không?\nĐiều đó sẽ giúp khán giả nghe bài thuyết trình rõ hơn.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "provide a microphone",
+                "pos": "v.",
+                "vi": "cung cấp micro",
+                "collocations": "provide a microphone — cung cấp micro",
+                "example": "Should we ask the venue to provide a microphone?",
+                "exampleVi": "Chúng ta có nên yêu cầu địa điểm tổ chức cung cấp micro không?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-01"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-02",
+          "replacesId": "v88-lr06-p2-02",
+          "oldGroupSha256": "ac7b319736de375f837ae2f6309162236736ad554e1c49e747c852a73daa71de",
+          "newGroupSha256": "020b7f1f962fb38d70117be0a9e634deb902ef7ce448ca860c586070567544ed",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-02",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-02-s1",
+                "en": "Could you have the labels ready by three?",
+                "vi": "Bạn có thể chuẩn bị xong nhãn trước ba giờ không?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-02-s2",
+                "en": "The boxes are already packed.",
+                "vi": "Các hộp đã đóng gói rồi.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-02-s3",
+                "en": "It's on the second floor.",
+                "vi": "Nó ở tầng hai.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-02-s4",
+                "en": "I'll print them before I take my lunch break.",
+                "vi": "Tôi sẽ in chúng trước khi nghỉ trưa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-02-q1",
+                "en": "Could you have the labels ready by three?",
+                "vi": "Bạn có thể chuẩn bị xong nhãn trước ba giờ không?",
+                "options": [
+                  {
+                    "en": "The boxes are already packed.",
+                    "vi": "Các hộp đã đóng gói rồi.",
+                    "why": "Nói tình trạng hộp, không xác nhận nhãn sẽ sẵn sàng lúc ba giờ."
+                  },
+                  {
+                    "en": "It's on the second floor.",
+                    "vi": "Nó ở tầng hai.",
+                    "why": "Trả lời vị trí, không xác nhận việc chuẩn bị nhãn."
+                  },
+                  {
+                    "en": "I'll print them before I take my lunch break.",
+                    "vi": "Tôi sẽ in chúng trước khi nghỉ trưa.",
+                    "why": "Đồng ý in nhãn trước giờ nghỉ, phù hợp hạn ba giờ."
+                  }
+                ],
+                "correct": 2,
+                "why": "Could you have ... ready? là yêu cầu; C cam kết hành động và thời điểm hoàn thành.",
+                "evidence": "Could you have the labels ready by three?\nI'll print them before I take my lunch break.",
+                "evidenceVi": "Bạn có thể chuẩn bị xong nhãn trước ba giờ không?\nTôi sẽ in chúng trước khi nghỉ trưa.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "print labels",
+                "pos": "v.",
+                "vi": "in nhãn",
+                "collocations": "print labels — in nhãn",
+                "example": "Please print the labels before lunch.",
+                "exampleVi": "Vui lòng in nhãn trước bữa trưa."
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-02"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-03",
+          "replacesId": "v88-lr06-p2-03",
+          "oldGroupSha256": "16673ea0d5d196ac16935d461a081aee83aad13ec79cfb8375372508dd95787b",
+          "newGroupSha256": "0c58c17eeb1932200e1234bd28efb96b0fc3686014361113d06dc151aabfccc6",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-03",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-03-s1",
+                "en": "Who approved the updated floor plan?",
+                "vi": "Ai đã phê duyệt bản sơ đồ mặt bằng cập nhật?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-03-s2",
+                "en": "The floor plan is on the noticeboard.",
+                "vi": "Sơ đồ mặt bằng ở bảng thông báo.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-03-s3",
+                "en": "Leah Chen from the planning team.",
+                "vi": "Leah Chen ở nhóm lập kế hoạch.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-03-s4",
+                "en": "It was revised on Monday.",
+                "vi": "Bản đó đã được sửa vào thứ Hai.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-03-q1",
+                "en": "Who approved the updated floor plan?",
+                "vi": "Ai đã phê duyệt bản sơ đồ mặt bằng cập nhật?",
+                "options": [
+                  {
+                    "en": "The floor plan is on the noticeboard.",
+                    "vi": "Sơ đồ mặt bằng ở bảng thông báo.",
+                    "why": "Nêu vị trí, không trả lời who approved."
+                  },
+                  {
+                    "en": "Leah Chen from the planning team.",
+                    "vi": "Leah Chen ở nhóm lập kế hoạch.",
+                    "why": "Nêu đúng người phê duyệt bằng tên và bộ phận."
+                  },
+                  {
+                    "en": "It was revised on Monday.",
+                    "vi": "Bản đó đã được sửa vào thứ Hai.",
+                    "why": "Nói thời điểm sửa, không xác định người phê duyệt."
+                  }
+                ],
+                "correct": 1,
+                "why": "Who hỏi người thực hiện; Leah Chen from the planning team nêu tên và bộ phận.",
+                "evidence": "Who approved the updated floor plan?\nLeah Chen from the planning team.",
+                "evidenceVi": "Ai đã phê duyệt bản sơ đồ mặt bằng cập nhật?\nLeah Chen ở nhóm lập kế hoạch.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "floor plan",
+                "pos": "n.",
+                "vi": "sơ đồ mặt bằng",
+                "collocations": "floor plan — sơ đồ mặt bằng",
+                "example": "Who approved the updated floor plan?",
+                "exampleVi": "Ai đã phê duyệt bản sơ đồ mặt bằng cập nhật?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-03"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-04",
+          "replacesId": "v88-lr06-p2-04",
+          "oldGroupSha256": "d994a50aa71d9c81961fd5e5251621375d250cd0a73d6b7cd92e1ec2f5a0cf50",
+          "newGroupSha256": "431887e63d187741a2c06d92dc909f9d819650194ff080e566a1c90e7aeb43d5",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-04",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-04-s1",
+                "en": "Would you rather have the delivery on Tuesday or Thursday?",
+                "vi": "Bạn muốn nhận hàng vào thứ Ba hay thứ Năm hơn?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-04-s2",
+                "en": "The delivery fee is unchanged.",
+                "vi": "Phí giao không đổi.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-04-s3",
+                "en": "Two cartons were damaged.",
+                "vi": "Hai thùng carton bị hỏng.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-04-s4",
+                "en": "Thursday works better; our warehouse is closed on Tuesday.",
+                "vi": "Thứ Năm phù hợp hơn; kho của chúng tôi đóng cửa thứ Ba.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-04-q1",
+                "en": "Would you rather have the delivery on Tuesday or Thursday?",
+                "vi": "Bạn muốn nhận hàng vào thứ Ba hay thứ Năm hơn?",
+                "options": [
+                  {
+                    "en": "The delivery fee is unchanged.",
+                    "vi": "Phí giao không đổi.",
+                    "why": "Nói phí giao, không lựa chọn ngày."
+                  },
+                  {
+                    "en": "Two cartons were damaged.",
+                    "vi": "Hai thùng carton bị hỏng.",
+                    "why": "Nói hỏng hàng, không chọn ngày nhận."
+                  },
+                  {
+                    "en": "Thursday works better; our warehouse is closed on Tuesday.",
+                    "vi": "Thứ Năm phù hợp hơn; kho của chúng tôi đóng cửa thứ Ba.",
+                    "why": "Chọn thứ Năm và giải thích vì sao thứ Ba không được."
+                  }
+                ],
+                "correct": 2,
+                "why": "Câu hỏi lựa chọn ngày; C nêu trực tiếp ngày phù hợp.",
+                "evidence": "Would you rather have the delivery on Tuesday or Thursday?\nThursday works better; our warehouse is closed on Tuesday.",
+                "evidenceVi": "Bạn muốn nhận hàng vào thứ Ba hay thứ Năm hơn?\nThứ Năm phù hợp hơn; kho của chúng tôi đóng cửa thứ Ba.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "delivery fee",
+                "pos": "n.",
+                "vi": "phí giao hàng",
+                "collocations": "delivery fee — phí giao hàng",
+                "example": "The delivery fee is unchanged.",
+                "exampleVi": "Phí giao không đổi."
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-04"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-05",
+          "replacesId": "v88-lr06-p2-05",
+          "oldGroupSha256": "929a4a4d892c85622a75fc7ede59838b0955ff3cfc42c6bce29eba68ceb2014b",
+          "newGroupSha256": "6cd612e3d180ae43cb67eadb3cb0411367b9e357ce284e7c2e4ccc585e512386",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-05",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-05-s1",
+                "en": "Can I use your presentation clicker?",
+                "vi": "Tôi có thể dùng điều khiển trình chiếu của bạn không?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-05-s2",
+                "en": "The projector is already on.",
+                "vi": "Máy chiếu đã bật rồi.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-05-s3",
+                "en": "Of course, I won't need it today.",
+                "vi": "Tất nhiên, hôm nay tôi không cần dùng nó.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-05-s4",
+                "en": "There are three slides at the end.",
+                "vi": "Có ba trang trình chiếu ở cuối.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-05-q1",
+                "en": "Can I use your presentation clicker?",
+                "vi": "Tôi có thể dùng điều khiển trình chiếu của bạn không?",
+                "options": [
+                  {
+                    "en": "The projector is already on.",
+                    "vi": "Máy chiếu đã bật rồi.",
+                    "why": "Nói tình trạng máy chiếu, không cho phép dùng điều khiển."
+                  },
+                  {
+                    "en": "Of course, I won't need it today.",
+                    "vi": "Tất nhiên, hôm nay tôi không cần dùng nó.",
+                    "why": "Đồng ý cho mượn và cho biết hôm nay không cần dùng."
+                  },
+                  {
+                    "en": "There are three slides at the end.",
+                    "vi": "Có ba trang trình chiếu ở cuối.",
+                    "why": "Nói nội dung slide, không trả lời yêu cầu mượn."
+                  }
+                ],
+                "correct": 1,
+                "why": "Can I use...? xin phép mượn; of course đồng ý và không cần sử dụng hôm nay.",
+                "evidence": "Can I use your presentation clicker?\nOf course, I won't need it today.",
+                "evidenceVi": "Tôi có thể dùng điều khiển trình chiếu của bạn không?\nTất nhiên, hôm nay tôi không cần dùng nó.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "presentation clicker",
+                "pos": "n.",
+                "vi": "điều khiển trình chiếu",
+                "collocations": "presentation clicker — điều khiển trình chiếu",
+                "example": "Can I use your presentation clicker?",
+                "exampleVi": "Tôi có thể dùng điều khiển trình chiếu của bạn không?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-05"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-06",
+          "replacesId": "v88-lr06-p2-06",
+          "oldGroupSha256": "9aaadb292c8eca3a0d92b4e27395ef1495e0ef2b9a244b178a3321c224922eff",
+          "newGroupSha256": "705ed2eed1e4a5093c762f54798935958952786373f8f234ca297fb163edafef",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-06",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-06-s1",
+                "en": "The catering order needs to be confirmed before noon.",
+                "vi": "Đơn dịch vụ ăn uống cần được xác nhận trước buổi trưa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-06-s2",
+                "en": "There are extra chairs by the door.",
+                "vi": "Có thêm ghế ở cạnh cửa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-06-s3",
+                "en": "The invoice is itemized.",
+                "vi": "Hóa đơn liệt kê từng khoản.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-06-s4",
+                "en": "I'll call the caterer after I finish this email.",
+                "vi": "Tôi sẽ gọi bên phục vụ ăn uống sau khi viết xong email này.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-06-q1",
+                "en": "The catering order needs to be confirmed before noon.",
+                "vi": "Đơn dịch vụ ăn uống cần được xác nhận trước buổi trưa.",
+                "options": [
+                  {
+                    "en": "There are extra chairs by the door.",
+                    "vi": "Có thêm ghế ở cạnh cửa.",
+                    "why": "Thông tin ghế không giải quyết việc xác nhận đơn đồ ăn."
+                  },
+                  {
+                    "en": "The invoice is itemized.",
+                    "vi": "Hóa đơn liệt kê từng khoản.",
+                    "why": "Nói dạng hóa đơn, không cam kết xác nhận đơn trước trưa."
+                  },
+                  {
+                    "en": "I'll call the caterer after I finish this email.",
+                    "vi": "Tôi sẽ gọi bên phục vụ ăn uống sau khi viết xong email này.",
+                    "why": "Đề nghị hành động để xác nhận đơn kịp hạn."
+                  }
+                ],
+                "correct": 2,
+                "why": "Câu thông báo có việc cần làm; C phản hồi phù hợp bằng việc gọi nhà cung cấp.",
+                "evidence": "The catering order needs to be confirmed before noon.\nI'll call the caterer after I finish this email.",
+                "evidenceVi": "Đơn dịch vụ ăn uống cần được xác nhận trước buổi trưa.\nTôi sẽ gọi bên phục vụ ăn uống sau khi viết xong email này.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "catering order",
+                "pos": "n.",
+                "vi": "đơn dịch vụ ăn uống",
+                "collocations": "catering order — đơn dịch vụ ăn uống",
+                "example": "The catering order needs to be confirmed before noon.",
+                "exampleVi": "Đơn dịch vụ ăn uống cần được xác nhận trước buổi trưa."
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-06"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-07",
+          "replacesId": "v88-lr06-p2-07",
+          "oldGroupSha256": "f0fa74128099fc155c99d17a53613df2906051ba597a13fc99ced7fa62140247",
+          "newGroupSha256": "ab95c00d14d9d193a2f4b2e6cbe83b4dd709f1ba62bc1f1d95b6a58f1a9d9509",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-07",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-07-s1",
+                "en": "The printer keeps leaving a blank stripe across the page.",
+                "vi": "Máy in liên tục để lại một dải trắng ngang trang.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-07-s2",
+                "en": "The report is ten pages long.",
+                "vi": "Báo cáo dài mười trang.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-07-s3",
+                "en": "Try a new toner cartridge.",
+                "vi": "Hãy thử hộp mực mới.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-07-s4",
+                "en": "I left the invoice in the output tray.",
+                "vi": "Tôi để hóa đơn ở khay giấy ra.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-07-q1",
+                "en": "The printer keeps leaving a blank stripe across the page.",
+                "vi": "Máy in liên tục để lại một dải trắng ngang trang.",
+                "options": [
+                  {
+                    "en": "The report is ten pages long.",
+                    "vi": "Báo cáo dài mười trang.",
+                    "why": "Nêu độ dài báo cáo, không xử lý lỗi in."
+                  },
+                  {
+                    "en": "Try a new toner cartridge.",
+                    "vi": "Hãy thử hộp mực mới.",
+                    "why": "Đưa ra cách kiểm tra/khắc phục vấn đề in."
+                  },
+                  {
+                    "en": "I left the invoice in the output tray.",
+                    "vi": "Tôi để hóa đơn ở khay giấy ra.",
+                    "why": "Nêu nơi để tài liệu, không giải quyết vệt trắng."
+                  }
+                ],
+                "correct": 1,
+                "why": "Người nói báo lỗi thiết bị; B đề xuất cách xử lý có liên quan.",
+                "evidence": "The printer keeps leaving a blank stripe across the page.\nTry a new toner cartridge.",
+                "evidenceVi": "Máy in liên tục để lại một dải trắng ngang trang.\nHãy thử hộp mực mới.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "toner cartridge",
+                "pos": "n.",
+                "vi": "hộp mực máy in",
+                "collocations": "toner cartridge — hộp mực máy in",
+                "example": "Try a new toner cartridge.",
+                "exampleVi": "Hãy thử hộp mực mới."
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-07"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-08",
+          "replacesId": "v88-lr06-p2-08",
+          "oldGroupSha256": "9e317a42410d8c1f60b54fe043b5a6234562c617f9e4afcee12a745eb1bb1583",
+          "newGroupSha256": "c3853da4d72cb68484f5c7e7966077f68f65a39fd94685c8113b169d1bfe5345",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-08",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-08-s1",
+                "en": "Has the electrician inspected the control panel yet?",
+                "vi": "Thợ điện đã kiểm tra bảng điều khiển chưa?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-08-s2",
+                "en": "The panel is next to the service lift.",
+                "vi": "Bảng điều khiển nằm cạnh thang máy dịch vụ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-08-s3",
+                "en": "The electrician has a new tool kit.",
+                "vi": "Thợ điện có bộ đồ nghề mới.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-08-s4",
+                "en": "Yes, he checked it before lunch.",
+                "vi": "Rồi, ông ấy đã kiểm tra trước bữa trưa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-08-q1",
+                "en": "Has the electrician inspected the control panel yet?",
+                "vi": "Thợ điện đã kiểm tra bảng điều khiển chưa?",
+                "options": [
+                  {
+                    "en": "The panel is next to the service lift.",
+                    "vi": "Bảng điều khiển nằm cạnh thang máy dịch vụ.",
+                    "why": "Nêu vị trí bảng, không nói kiểm tra xong chưa."
+                  },
+                  {
+                    "en": "The electrician has a new tool kit.",
+                    "vi": "Thợ điện có bộ đồ nghề mới.",
+                    "why": "Nêu dụng cụ, không xác nhận kiểm tra."
+                  },
+                  {
+                    "en": "Yes, he checked it before lunch.",
+                    "vi": "Rồi, ông ấy đã kiểm tra trước bữa trưa.",
+                    "why": "Xác nhận đã kiểm tra bảng điều khiển và nêu thời điểm."
+                  }
+                ],
+                "correct": 2,
+                "why": "Has ... yet? hỏi việc đã xong chưa; Yes + thời gian trả lời trực tiếp.",
+                "evidence": "Has the electrician inspected the control panel yet?\nYes, he checked it before lunch.",
+                "evidenceVi": "Thợ điện đã kiểm tra bảng điều khiển chưa?\nRồi, ông ấy đã kiểm tra trước bữa trưa.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "control panel",
+                "pos": "n.",
+                "vi": "bảng điều khiển",
+                "collocations": "control panel — bảng điều khiển",
+                "example": "Has the electrician inspected the control panel yet?",
+                "exampleVi": "Thợ điện đã kiểm tra bảng điều khiển chưa?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-08"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-09",
+          "replacesId": "v88-lr06-p2-09",
+          "oldGroupSha256": "71c1b3be4256fe6edb39a22ecb9cb6252b4c7c9a06c494bb5904bb7572d7f0f0",
+          "newGroupSha256": "4c606c5f03c08a179eb82b2cf7b3e9b69802c2891ed18e1cfa24b8f02d0620d6",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-09",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-09-s1",
+                "en": "Do we need to submit a separate receipt for each expense?",
+                "vi": "Chúng ta có cần nộp biên lai riêng cho từng khoản chi không?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-09-s2",
+                "en": "The expense form has three pages.",
+                "vi": "Biểu mẫu chi phí có ba trang.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-09-s3",
+                "en": "One summary is enough.",
+                "vi": "Một bản tổng hợp là đủ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-09-s4",
+                "en": "The reimbursement was posted yesterday.",
+                "vi": "Khoản hoàn chi đã được ghi nhận hôm qua.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-09-q1",
+                "en": "Do we need to submit a separate receipt for each expense?",
+                "vi": "Chúng ta có cần nộp biên lai riêng cho từng khoản chi không?",
+                "options": [
+                  {
+                    "en": "The expense form has three pages.",
+                    "vi": "Biểu mẫu chi phí có ba trang.",
+                    "why": "Mô tả độ dài biểu mẫu, không nêu quy định nộp biên lai riêng."
+                  },
+                  {
+                    "en": "One summary is enough.",
+                    "vi": "Một bản tổng hợp là đủ.",
+                    "why": "Phản hồi gián tiếp rằng không cần từng biên lai riêng."
+                  },
+                  {
+                    "en": "The reimbursement was posted yesterday.",
+                    "vi": "Khoản hoàn chi đã được ghi nhận hôm qua.",
+                    "why": "Nói giao dịch cũ, không trả lời quy trình nộp."
+                  }
+                ],
+                "correct": 1,
+                "why": "Do we need ...? hỏi yêu cầu bắt buộc; B cho biết bản tổng hợp đủ.",
+                "evidence": "Do we need to submit a separate receipt for each expense?\nOne summary is enough.",
+                "evidenceVi": "Chúng ta có cần nộp biên lai riêng cho từng khoản chi không?\nMột bản tổng hợp là đủ.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "separate receipt",
+                "pos": "n.",
+                "vi": "biên lai riêng",
+                "collocations": "separate receipt — biên lai riêng",
+                "example": "Do we need to submit a separate receipt for each expense?",
+                "exampleVi": "Chúng ta có cần nộp biên lai riêng cho từng khoản chi không?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-09"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-10",
+          "replacesId": "v88-lr06-p2-10",
+          "oldGroupSha256": "91113b924fc02c8c560100805ba0e9e37f80c657554c61c1d78a7aca54b0a639",
+          "newGroupSha256": "37a99921ff88736411e5f13511eb46a2a2fa36d53b39e7630641e0d787ceefaa",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-10",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-10-s1",
+                "en": "Which entrance should visitors use for the open house?",
+                "vi": "Khách nên dùng lối vào nào cho buổi mở cửa tham quan?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-10-s2",
+                "en": "Visitors must wear identification badges.",
+                "vi": "Khách phải đeo thẻ nhận dạng.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-10-s3",
+                "en": "The entrance doors are being painted.",
+                "vi": "Các cửa lối vào đang được sơn.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-10-s4",
+                "en": "Please use the one facing Oak Street.",
+                "vi": "Vui lòng dùng lối quay ra phố Oak.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-10-q1",
+                "en": "Which entrance should visitors use for the open house?",
+                "vi": "Khách nên dùng lối vào nào cho buổi mở cửa tham quan?",
+                "options": [
+                  {
+                    "en": "Visitors must wear identification badges.",
+                    "vi": "Khách phải đeo thẻ nhận dạng.",
+                    "why": "Nêu quy định thẻ, không chỉ lối vào."
+                  },
+                  {
+                    "en": "The entrance doors are being painted.",
+                    "vi": "Các cửa lối vào đang được sơn.",
+                    "why": "Nói việc sơn, không xác định lối nào nên dùng."
+                  },
+                  {
+                    "en": "Please use the one facing Oak Street.",
+                    "vi": "Vui lòng dùng lối quay ra phố Oak.",
+                    "why": "Hướng dẫn trực tiếp dùng lối quay ra phố Oak."
+                  }
+                ],
+                "correct": 2,
+                "why": "Which entrance hỏi lựa chọn lối đi; C chỉ lối quay ra phố Oak.",
+                "evidence": "Which entrance should visitors use for the open house?\nPlease use the one facing Oak Street.",
+                "evidenceVi": "Khách nên dùng lối vào nào cho buổi mở cửa tham quan?\nVui lòng dùng lối quay ra phố Oak.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "open house",
+                "pos": "n.",
+                "vi": "buổi mở cửa tham quan",
+                "collocations": "open house — buổi mở cửa tham quan",
+                "example": "Which entrance should visitors use for the open house?",
+                "exampleVi": "Khách nên dùng lối vào nào cho buổi mở cửa tham quan?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-10"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-11",
+          "replacesId": "v88-lr06-p2-11",
+          "oldGroupSha256": "987b79ddc453f2d2356b3ce81438425e1090a77e4674e27d656b850af5c06411",
+          "newGroupSha256": "017cf69700c323ae1ef155070497d50d655e93a24243580555120d307b6ea158",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-11",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-11-s1",
+                "en": "When is the elevator maintenance scheduled?",
+                "vi": "Lịch bảo trì thang máy là khi nào?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-11-s2",
+                "en": "After the last staff meeting on Friday.",
+                "vi": "Sau cuộc họp nhân viên cuối cùng vào thứ Sáu.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-11-s3",
+                "en": "The elevator serves six floors.",
+                "vi": "Thang máy phục vụ sáu tầng.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-11-s4",
+                "en": "The technician has the key.",
+                "vi": "Kỹ thuật viên có chìa khóa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-11-q1",
+                "en": "When is the elevator maintenance scheduled?",
+                "vi": "Lịch bảo trì thang máy là khi nào?",
+                "options": [
+                  {
+                    "en": "After the last staff meeting on Friday.",
+                    "vi": "Sau cuộc họp nhân viên cuối cùng vào thứ Sáu.",
+                    "why": "Nêu mốc thời gian bảo trì."
+                  },
+                  {
+                    "en": "The elevator serves six floors.",
+                    "vi": "Thang máy phục vụ sáu tầng.",
+                    "why": "Nói phạm vi phục vụ, không nói lịch bảo trì."
+                  },
+                  {
+                    "en": "The technician has the key.",
+                    "vi": "Kỹ thuật viên có chìa khóa.",
+                    "why": "Nêu người giữ chìa khóa, không xác định thời điểm."
+                  }
+                ],
+                "correct": 0,
+                "why": "When hỏi mốc thời gian; A nêu sau cuộc họp thứ Sáu.",
+                "evidence": "When is the elevator maintenance scheduled?\nAfter the last staff meeting on Friday.",
+                "evidenceVi": "Lịch bảo trì thang máy là khi nào?\nSau cuộc họp nhân viên cuối cùng vào thứ Sáu.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "elevator maintenance",
+                "pos": "n.",
+                "vi": "bảo trì thang máy",
+                "collocations": "elevator maintenance — bảo trì thang máy",
+                "example": "When is the elevator maintenance scheduled?",
+                "exampleVi": "Lịch bảo trì thang máy là khi nào?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-11"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-12",
+          "replacesId": "v88-lr06-p2-12",
+          "oldGroupSha256": "c611c708f2d54be10c294a2be1081357a9239093498ce2eb10240e7d43aadd81",
+          "newGroupSha256": "c621c933fff49e3d5cc90be37e0a4f56e8051389d8634d3c8c5e83bf5cbdb116",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-12",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-12-s1",
+                "en": "The reception desk is unattended during lunch.",
+                "vi": "Quầy lễ tân không có người trực trong giờ trưa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-12-s2",
+                "en": "I'll cover the desk until one.",
+                "vi": "Tôi sẽ trực quầy đến một giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-12-s3",
+                "en": "The reception area has been renovated.",
+                "vi": "Khu lễ tân đã được cải tạo.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-12-s4",
+                "en": "Lunch is served in the cafeteria.",
+                "vi": "Bữa trưa được phục vụ ở căng tin.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-12-q1",
+                "en": "The reception desk is unattended during lunch.",
+                "vi": "Quầy lễ tân không có người trực trong giờ trưa.",
+                "options": [
+                  {
+                    "en": "I'll cover the desk until one.",
+                    "vi": "Tôi sẽ trực quầy đến một giờ.",
+                    "why": "Đề nghị trực thay trong thời gian quầy thiếu người."
+                  },
+                  {
+                    "en": "The reception area has been renovated.",
+                    "vi": "Khu lễ tân đã được cải tạo.",
+                    "why": "Nói cải tạo khu vực, không giải quyết thiếu người trực."
+                  },
+                  {
+                    "en": "Lunch is served in the cafeteria.",
+                    "vi": "Bữa trưa được phục vụ ở căng tin.",
+                    "why": "Nêu nơi ăn, không phản hồi việc bố trí người trực."
+                  }
+                ],
+                "correct": 0,
+                "why": "Câu thông báo vấn đề; A tình nguyện trực quầy đến một giờ.",
+                "evidence": "The reception desk is unattended during lunch.\nI'll cover the desk until one.",
+                "evidenceVi": "Quầy lễ tân không có người trực trong giờ trưa.\nTôi sẽ trực quầy đến một giờ.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "unattended",
+                "pos": "adj.",
+                "vi": "không có người trực",
+                "collocations": "unattended — không có người trực",
+                "example": "The reception desk is unattended during lunch.",
+                "exampleVi": "Quầy lễ tân không có người trực trong giờ trưa."
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-12"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-13",
+          "replacesId": "v88-lr06-p2-13",
+          "oldGroupSha256": "693a7cbad751c1c5223deff1eb887bb5a8d7be79a650ee90d5849deea03c0b00",
+          "newGroupSha256": "0f951b7566dce48cafde2ed3a003a6a5c367f135e80aab1931428784f8162c32",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-13",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-13-s1",
+                "en": "Haven't we mailed those samples already?",
+                "vi": "Chẳng phải chúng ta đã gửi những mẫu đó qua bưu điện rồi sao?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-13-s2",
+                "en": "The postage meter is beside the printer.",
+                "vi": "Máy in dấu cước bưu chính nằm cạnh máy in.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-13-s3",
+                "en": "We received new envelopes.",
+                "vi": "Chúng ta đã nhận phong bì mới.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-13-s4",
+                "en": "No, they're still on my desk.",
+                "vi": "Chưa, chúng vẫn còn trên bàn tôi.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-13-q1",
+                "en": "Haven't we mailed those samples already?",
+                "vi": "Chẳng phải chúng ta đã gửi những mẫu đó qua bưu điện rồi sao?",
+                "options": [
+                  {
+                    "en": "The postage meter is beside the printer.",
+                    "vi": "Máy in dấu cước bưu chính nằm cạnh máy in.",
+                    "why": "Nêu vị trí thiết bị tính cước, không xác nhận gói mẫu đã gửi."
+                  },
+                  {
+                    "en": "We received new envelopes.",
+                    "vi": "Chúng ta đã nhận phong bì mới.",
+                    "why": "Phong bì mới không cho biết gói mẫu đã được gửi chưa."
+                  },
+                  {
+                    "en": "No, they're still on my desk.",
+                    "vi": "Chưa, chúng vẫn còn trên bàn tôi.",
+                    "why": "Phủ định rõ và nêu gói còn ở bàn."
+                  }
+                ],
+                "correct": 2,
+                "why": "Câu hỏi phủ định về việc đã gửi hàng mẫu; C xác nhận chưa thực hiện vì mẫu vẫn ở trên bàn.",
+                "evidence": "Haven't we mailed those samples already?\nNo, they're still on my desk.",
+                "evidenceVi": "Chẳng phải chúng ta đã gửi những mẫu đó qua bưu điện rồi sao?\nChưa, chúng vẫn còn trên bàn tôi.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "mail samples",
+                "pos": "v.",
+                "vi": "gửi mẫu qua bưu điện",
+                "collocations": "mail samples — gửi mẫu qua bưu điện",
+                "example": "We need to mail the samples today.",
+                "exampleVi": "Chúng ta cần gửi các mẫu qua bưu điện hôm nay."
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-13"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-14",
+          "replacesId": "v88-lr06-p2-14",
+          "oldGroupSha256": "4ddb06344210d77f65bf0e897ce3a14b2d8b492d612d5ac45a239996f8a47957",
+          "newGroupSha256": "93421d45ae650b19f8ec4f484b4d7730480e4fe587002cb5069c57bab014990a",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-14",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-14-s1",
+                "en": "Didn't the hotel include breakfast in the group rate?",
+                "vi": "Khách sạn không bao gồm bữa sáng trong giá dành cho nhóm à?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-14-s2",
+                "en": "Only on weekdays.",
+                "vi": "Chỉ vào ngày thường.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-14-s3",
+                "en": "The rooms were booked online yesterday.",
+                "vi": "Các phòng đã được đặt trực tuyến hôm qua.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-14-s4",
+                "en": "The dining room overlooks the garden.",
+                "vi": "Phòng ăn nhìn ra khu vườn.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-14-q1",
+                "en": "Didn't the hotel include breakfast in the group rate?",
+                "vi": "Khách sạn không bao gồm bữa sáng trong giá dành cho nhóm à?",
+                "options": [
+                  {
+                    "en": "Only on weekdays.",
+                    "vi": "Chỉ vào ngày thường.",
+                    "why": "Nêu điều kiện giới hạn bữa sáng bao gồm trong giá."
+                  },
+                  {
+                    "en": "The rooms were booked online yesterday.",
+                    "vi": "Các phòng đã được đặt trực tuyến hôm qua.",
+                    "why": "Nêu hình thức đặt phòng, không nói bữa sáng nằm trong giá."
+                  },
+                  {
+                    "en": "The dining room overlooks the garden.",
+                    "vi": "Phòng ăn nhìn ra khu vườn.",
+                    "why": "Mô tả vị trí/cảnh quan phòng ăn, không nói bữa sáng có trong giá nhóm."
+                  }
+                ],
+                "correct": 0,
+                "why": "Didn't ... include...? hỏi về điều khoản giá; A đáp chỉ bao gồm vào ngày thường.",
+                "evidence": "Didn't the hotel include breakfast in the group rate?\nOnly on weekdays.",
+                "evidenceVi": "Khách sạn không bao gồm bữa sáng trong giá dành cho nhóm à?\nChỉ vào ngày thường.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "group rate",
+                "pos": "n.",
+                "vi": "giá dành cho nhóm",
+                "collocations": "group rate — giá dành cho nhóm",
+                "example": "Didn't the hotel include breakfast in the group rate?",
+                "exampleVi": "Khách sạn không bao gồm bữa sáng trong giá dành cho nhóm à?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-14"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-15",
+          "replacesId": "v88-lr06-p2-15",
+          "oldGroupSha256": "2f7f4e67a23b6118f7bd4fe7de30c2a42b8af9d4ba5ea1fcfa60cf06e8e1626f",
+          "newGroupSha256": "522af29bc51a3d4c992139cb094cc18f6d984ba65d9ff313ed983881a667cecb",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-15",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-15-s1",
+                "en": "Who will show the visitors around the workshop?",
+                "vi": "Ai sẽ dẫn khách tham quan xưởng?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-15-s2",
+                "en": "I can take them around at ten.",
+                "vi": "Tôi có thể dẫn họ đi tham quan lúc mười giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-15-s3",
+                "en": "The workshop opens at nine.",
+                "vi": "Xưởng mở lúc chín giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-15-s4",
+                "en": "They'll be here for about an hour.",
+                "vi": "Họ sẽ ở đây khoảng một giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-15-q1",
+                "en": "Who will show the visitors around the workshop?",
+                "vi": "Ai sẽ dẫn khách tham quan xưởng?",
+                "options": [
+                  {
+                    "en": "I can take them around at ten.",
+                    "vi": "Tôi có thể dẫn họ đi tham quan lúc mười giờ.",
+                    "why": "Người nói tình nguyện dẫn khách và nêu giờ có thể làm."
+                  },
+                  {
+                    "en": "The workshop opens at nine.",
+                    "vi": "Xưởng mở lúc chín giờ.",
+                    "why": "Nêu giờ mở, không chỉ người dẫn khách."
+                  },
+                  {
+                    "en": "They'll be here for about an hour.",
+                    "vi": "Họ sẽ ở đây khoảng một giờ.",
+                    "why": "Nêu thời lượng khách đến, không nói ai phụ trách."
+                  }
+                ],
+                "correct": 0,
+                "why": "Who hỏi người thực hiện; I can take them around at ten là lời tình nguyện dẫn khách và nêu giờ.",
+                "evidence": "Who will show the visitors around the workshop?\nI can take them around at ten.",
+                "evidenceVi": "Ai sẽ dẫn khách tham quan xưởng?\nTôi có thể dẫn họ đi tham quan lúc mười giờ.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "show visitors around",
+                "pos": "v.",
+                "vi": "dẫn khách tham quan",
+                "collocations": "show visitors around — dẫn khách tham quan",
+                "example": "Who will show the visitors around the workshop?",
+                "exampleVi": "Ai sẽ dẫn khách tham quan xưởng?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-15"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-16",
+          "replacesId": "v88-lr06-p2-16",
+          "oldGroupSha256": "d9b1a3ef9f5255a7dfda99d8a058323ad48f7fbf40d6ccbf9e220f602af987da",
+          "newGroupSha256": "593ea91149f6dcdad707876f71bf9c86aa74f1f987a442f21fd117834b20a7e8",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-16",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-16-s1",
+                "en": "Where should I leave the returns for collection?",
+                "vi": "Tôi nên để hàng trả lại ở đâu để được thu gom?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-16-s2",
+                "en": "The return policy changed last week.",
+                "vi": "Chính sách trả hàng đổi tuần trước.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-16-s3",
+                "en": "Leave them beside the service counter near the exit.",
+                "vi": "Hãy để chúng cạnh quầy dịch vụ gần lối ra.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-16-s4",
+                "en": "The delivery driver usually comes at four.",
+                "vi": "Nhân viên giao nhận thường đến lúc bốn giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-16-q1",
+                "en": "Where should I leave the returns for collection?",
+                "vi": "Tôi nên để hàng trả lại ở đâu để được thu gom?",
+                "options": [
+                  {
+                    "en": "The return policy changed last week.",
+                    "vi": "Chính sách trả hàng đổi tuần trước.",
+                    "why": "Nói thay đổi chính sách, không nêu chỗ để hàng."
+                  },
+                  {
+                    "en": "Leave them beside the service counter near the exit.",
+                    "vi": "Hãy để chúng cạnh quầy dịch vụ gần lối ra.",
+                    "why": "Chỉ địa điểm cụ thể để hàng được thu gom."
+                  },
+                  {
+                    "en": "The delivery driver usually comes at four.",
+                    "vi": "Nhân viên giao nhận thường đến lúc bốn giờ.",
+                    "why": "Nêu thời điểm thu gom, không nói nơi để hàng."
+                  }
+                ],
+                "correct": 1,
+                "why": "Where hỏi vị trí; B đưa ra hướng dẫn cụ thể.",
+                "evidence": "Where should I leave the returns for collection?\nLeave them beside the service counter near the exit.",
+                "evidenceVi": "Tôi nên để hàng trả lại ở đâu để được thu gom?\nHãy để chúng cạnh quầy dịch vụ gần lối ra.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "returns",
+                "pos": "n.",
+                "vi": "hàng trả lại",
+                "collocations": "returns — hàng trả lại",
+                "example": "Where should I leave the returns for collection?",
+                "exampleVi": "Tôi nên để hàng trả lại ở đâu để được thu gom?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-16"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-17",
+          "replacesId": "v88-lr06-p2-17",
+          "oldGroupSha256": "ee55be6605a438ef2baf887e6a6521216d32ca7ee336731e73002a43f46d1c43",
+          "newGroupSha256": "5f4775bedd63a9a17bfd13d2e2b2e9af12c95bca1b2815aaf9206744001547d0",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-17",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-17-s1",
+                "en": "Why don't we ask the client for a digital copy?",
+                "vi": "Sao chúng ta không xin khách hàng một bản điện tử?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-17-s2",
+                "en": "That should be easier to read.",
+                "vi": "Bản đó có lẽ dễ đọc hơn.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-17-s3",
+                "en": "The client's logo is blue.",
+                "vi": "Logo của khách hàng màu xanh.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-17-s4",
+                "en": "The printer was purchased in May.",
+                "vi": "Máy in được mua vào tháng Năm.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-17-q1",
+                "en": "Why don't we ask the client for a digital copy?",
+                "vi": "Sao chúng ta không xin khách hàng một bản điện tử?",
+                "options": [
+                  {
+                    "en": "That should be easier to read.",
+                    "vi": "Bản đó có lẽ dễ đọc hơn.",
+                    "why": "Tán thành đề nghị bằng lợi ích của bản điện tử."
+                  },
+                  {
+                    "en": "The client's logo is blue.",
+                    "vi": "Logo của khách hàng màu xanh.",
+                    "why": "Mô tả thiết kế logo, không đáp lại đề nghị xin bản điện tử."
+                  },
+                  {
+                    "en": "The printer was purchased in May.",
+                    "vi": "Máy in được mua vào tháng Năm.",
+                    "why": "Nêu thời điểm mua máy in, không đáp lại đề nghị xin bản điện tử."
+                  }
+                ],
+                "correct": 0,
+                "why": "Why don't we...? là đề nghị, không hỏi nguyên nhân theo nghĩa đen; A đáp lợi ích.",
+                "evidence": "Why don't we ask the client for a digital copy?\nThat should be easier to read.",
+                "evidenceVi": "Sao chúng ta không xin khách hàng một bản điện tử?\nBản đó có lẽ dễ đọc hơn.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "digital copy",
+                "pos": "n.",
+                "vi": "bản điện tử",
+                "collocations": "digital copy — bản điện tử",
+                "example": "Why don't we ask the client for a digital copy?",
+                "exampleVi": "Sao chúng ta không xin khách hàng một bản điện tử?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-17"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-18",
+          "replacesId": "v88-lr06-p2-18",
+          "oldGroupSha256": "dac79dd125b0f68b7b183ebcd7ea96920f121a696aaaa5a0bd85737c2f01c25e",
+          "newGroupSha256": "e9bb1124f4cba30b1b63662364c8ae93a64ac57bade2123fb5a235e90c4be1b2",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-18",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-18-s1",
+                "en": "Would you mind checking the projector before the seminar?",
+                "vi": "Bạn có phiền kiểm tra máy chiếu trước hội thảo không?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-18-s2",
+                "en": "The projector is listed in the inventory.",
+                "vi": "Máy chiếu được ghi trong danh mục tài sản.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-18-s3",
+                "en": "Sure, I'll check it before lunch.",
+                "vi": "Được, tôi sẽ kiểm tra trước bữa trưa.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-18-s4",
+                "en": "The seminar starts at two.",
+                "vi": "Hội thảo bắt đầu lúc hai giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-18-q1",
+                "en": "Would you mind checking the projector before the seminar?",
+                "vi": "Bạn có phiền kiểm tra máy chiếu trước hội thảo không?",
+                "options": [
+                  {
+                    "en": "The projector is listed in the inventory.",
+                    "vi": "Máy chiếu được ghi trong danh mục tài sản.",
+                    "why": "Nêu việc ghi nhận thiết bị, không xác nhận sẽ kiểm tra trước hội thảo."
+                  },
+                  {
+                    "en": "Sure, I'll check it before lunch.",
+                    "vi": "Được, tôi sẽ kiểm tra trước bữa trưa.",
+                    "why": "Đồng ý kiểm tra máy và nêu thời điểm."
+                  },
+                  {
+                    "en": "The seminar starts at two.",
+                    "vi": "Hội thảo bắt đầu lúc hai giờ.",
+                    "why": "Chỉ thông báo giờ hội thảo, không cam kết kiểm tra."
+                  }
+                ],
+                "correct": 1,
+                "why": "Would you mind...? là yêu cầu lịch sự; B chấp nhận thực hiện.",
+                "evidence": "Would you mind checking the projector before the seminar?\nSure, I'll check it before lunch.",
+                "evidenceVi": "Bạn có phiền kiểm tra máy chiếu trước hội thảo không?\nĐược, tôi sẽ kiểm tra trước bữa trưa.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "check the projector",
+                "pos": "v.",
+                "vi": "kiểm tra máy chiếu",
+                "collocations": "check the projector — kiểm tra máy chiếu",
+                "example": "Would you mind checking the projector before the seminar?",
+                "exampleVi": "Bạn có phiền kiểm tra máy chiếu trước hội thảo không?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-18"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-19",
+          "replacesId": "v88-lr06-p2-19",
+          "oldGroupSha256": "3d456cd2253997fb430418e1d44d5880951c8f6ae2da709ca8ed8846c1751dcc",
+          "newGroupSha256": "7ace62cfbdb3dc7d4d72fbbcb3a640973eb377f78453d11435896bd7848cd3b6",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-19",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-19-s1",
+                "en": "How long does the express train take to reach the exhibition center?",
+                "vi": "Tàu nhanh mất bao lâu đến trung tâm triển lãm?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-19-s2",
+                "en": "About twenty minutes.",
+                "vi": "Khoảng hai mươi phút.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-19-s3",
+                "en": "On platform seven.",
+                "vi": "Ở sân ga số bảy.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-19-s4",
+                "en": "The fare is five dollars.",
+                "vi": "Giá vé là năm đô la.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-19-q1",
+                "en": "How long does the express train take to reach the exhibition center?",
+                "vi": "Tàu nhanh mất bao lâu đến trung tâm triển lãm?",
+                "options": [
+                  {
+                    "en": "About twenty minutes.",
+                    "vi": "Khoảng hai mươi phút.",
+                    "why": "Nêu thời lượng di chuyển."
+                  },
+                  {
+                    "en": "On platform seven.",
+                    "vi": "Ở sân ga số bảy.",
+                    "why": "Nêu nơi lên tàu, không trả lời mất bao lâu."
+                  },
+                  {
+                    "en": "The fare is five dollars.",
+                    "vi": "Giá vé là năm đô la.",
+                    "why": "Nêu phí vé, không nêu thời lượng."
+                  }
+                ],
+                "correct": 0,
+                "why": "How long hỏi thời gian kéo dài; A cung cấp số phút.",
+                "evidence": "How long does the express train take to reach the exhibition center?\nAbout twenty minutes.",
+                "evidenceVi": "Tàu nhanh mất bao lâu đến trung tâm triển lãm?\nKhoảng hai mươi phút.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "express train",
+                "pos": "n.",
+                "vi": "tàu nhanh",
+                "collocations": "express train — tàu nhanh",
+                "example": "How long does the express train take to reach the exhibition center?",
+                "exampleVi": "Tàu nhanh mất bao lâu đến trung tâm triển lãm?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-19"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-20",
+          "replacesId": "v88-lr06-p2-20",
+          "oldGroupSha256": "224cc3ec5e9f0cd853a71dfc4e7de0e1d9a414528c8bd23a676670097730ee08",
+          "newGroupSha256": "654b56d64b423728edeb2d75aeb8fc27678b68c0cd37ceefbbe4c63e619841ac",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-20",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-20-s1",
+                "en": "Who handles requests for replacement access cards?",
+                "vi": "Ai xử lý các yêu cầu cấp lại thẻ ra vào?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-20-s2",
+                "en": "The card reader is at the rear door.",
+                "vi": "Đầu đọc thẻ ở cửa sau.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-20-s3",
+                "en": "The new cards arrived yesterday.",
+                "vi": "Lô thẻ mới đến hôm qua.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-20-s4",
+                "en": "The security office handles those requests; ask for Dana.",
+                "vi": "Văn phòng an ninh xử lý các yêu cầu đó; hãy tìm Dana.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-20-q1",
+                "en": "Who handles requests for replacement access cards?",
+                "vi": "Ai xử lý các yêu cầu cấp lại thẻ ra vào?",
+                "options": [
+                  {
+                    "en": "The card reader is at the rear door.",
+                    "vi": "Đầu đọc thẻ ở cửa sau.",
+                    "why": "Chỉ nơi đầu đọc, không ai phụ trách cấp lại thẻ."
+                  },
+                  {
+                    "en": "The new cards arrived yesterday.",
+                    "vi": "Lô thẻ mới đến hôm qua.",
+                    "why": "Nêu tình trạng thẻ, không nói bộ phận xử lý yêu cầu."
+                  },
+                  {
+                    "en": "The security office handles those requests; ask for Dana.",
+                    "vi": "Văn phòng an ninh xử lý các yêu cầu đó; hãy tìm Dana.",
+                    "why": "Nêu nhóm phụ trách và người để liên hệ."
+                  }
+                ],
+                "correct": 2,
+                "why": "Who handles...? hỏi người/bộ phận xử lý; C đáp đầy đủ.",
+                "evidence": "Who handles requests for replacement access cards?\nThe security office handles those requests; ask for Dana.",
+                "evidenceVi": "Ai xử lý các yêu cầu cấp lại thẻ ra vào?\nVăn phòng an ninh xử lý các yêu cầu đó; hãy tìm Dana.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "access cards",
+                "pos": "n.",
+                "vi": "thẻ ra vào",
+                "collocations": "access cards — thẻ ra vào",
+                "example": "Who handles requests for replacement access cards?",
+                "exampleVi": "Ai xử lý các yêu cầu cấp lại thẻ ra vào?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-20"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-21",
+          "replacesId": "v88-lr06-p2-21",
+          "oldGroupSha256": "6cd6dadacc55d11dd9d1d449fdf6a0f20ac14a1269cb5923712eede0406b0f48",
+          "newGroupSha256": "137deb737e69a152dcd0fe17128236c61be0c3b1c19a0d434c932b081af66934",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-21",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-21-s1",
+                "en": "Why don't we move the brochures closer to the entrance?",
+                "vi": "Sao chúng ta không chuyển các tờ gấp đến gần lối vào hơn?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-21-s2",
+                "en": "They'd be more visible to customers there.",
+                "vi": "Đặt ở đó thì khách sẽ dễ nhìn thấy chúng hơn.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-21-s3",
+                "en": "The new brochures have blue covers.",
+                "vi": "Tờ gấp mới có bìa màu xanh.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-21-s4",
+                "en": "The entrance doors were replaced last year.",
+                "vi": "Cửa lối vào đã được thay vào năm ngoái.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-21-q1",
+                "en": "Why don't we move the brochures closer to the entrance?",
+                "vi": "Sao chúng ta không chuyển các tờ gấp đến gần lối vào hơn?",
+                "options": [
+                  {
+                    "en": "They'd be more visible to customers there.",
+                    "vi": "Đặt ở đó thì khách sẽ dễ nhìn thấy chúng hơn.",
+                    "why": "Đồng tình, nêu lợi ích khách dễ thấy các tờ gấp."
+                  },
+                  {
+                    "en": "The new brochures have blue covers.",
+                    "vi": "Tờ gấp mới có bìa màu xanh.",
+                    "why": "Nêu màu bìa, không phản hồi đề nghị di chuyển."
+                  },
+                  {
+                    "en": "The entrance doors were replaced last year.",
+                    "vi": "Cửa lối vào đã được thay vào năm ngoái.",
+                    "why": "Nêu việc thay cửa năm ngoái, không phản hồi đề nghị chuyển các tờ gấp."
+                  }
+                ],
+                "correct": 0,
+                "why": "Why don't we...? là đề xuất; A đồng ý bằng lý do dễ thấy hơn.",
+                "evidence": "Why don't we move the brochures closer to the entrance?\nThey'd be more visible to customers there.",
+                "evidenceVi": "Sao chúng ta không chuyển các tờ gấp đến gần lối vào hơn?\nĐặt ở đó thì khách sẽ dễ nhìn thấy chúng hơn.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "brochures",
+                "pos": "n.",
+                "vi": "tờ gấp giới thiệu",
+                "collocations": "brochures — tờ gấp giới thiệu",
+                "example": "Why don't we move the brochures closer to the entrance?",
+                "exampleVi": "Sao chúng ta không chuyển các tờ gấp đến gần lối vào hơn?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-21"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-22",
+          "replacesId": "v88-lr06-p2-22",
+          "oldGroupSha256": "acec1d6b4380c002ff65c865af60055bdbb29af950dab5d5198adcb71cec8f75",
+          "newGroupSha256": "679b8f3286d00c26581d4df82d3a3a9b9b3891deed68982e0df2d67be6c86e30",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-22",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-22-s1",
+                "en": "How many desks are still available in the shared office?",
+                "vi": "Còn bao nhiêu bàn trống trong văn phòng chung?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-22-s2",
+                "en": "Just two.",
+                "vi": "Chỉ còn hai.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-22-s3",
+                "en": "The office closes at six.",
+                "vi": "Văn phòng đóng lúc sáu giờ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-22-s4",
+                "en": "They were delivered last week.",
+                "vi": "Chúng được giao tuần trước.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-22-q1",
+                "en": "How many desks are still available in the shared office?",
+                "vi": "Còn bao nhiêu bàn trống trong văn phòng chung?",
+                "options": [
+                  {
+                    "en": "Just two.",
+                    "vi": "Chỉ còn hai.",
+                    "why": "Nêu số lượng bàn trống."
+                  },
+                  {
+                    "en": "The office closes at six.",
+                    "vi": "Văn phòng đóng lúc sáu giờ.",
+                    "why": "Nêu giờ đóng, không số bàn."
+                  },
+                  {
+                    "en": "They were delivered last week.",
+                    "vi": "Chúng được giao tuần trước.",
+                    "why": "Nêu ngày giao bàn, không số lượng còn trống."
+                  }
+                ],
+                "correct": 0,
+                "why": "How many hỏi số lượng, A đáp trực tiếp.",
+                "evidence": "How many desks are still available in the shared office?\nJust two.",
+                "evidenceVi": "Còn bao nhiêu bàn trống trong văn phòng chung?\nChỉ còn hai.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "shared office",
+                "pos": "n.",
+                "vi": "văn phòng chung",
+                "collocations": "shared office — văn phòng chung",
+                "example": "How many desks are still available in the shared office?",
+                "exampleVi": "Còn bao nhiêu bàn trống trong văn phòng chung?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-22"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-23",
+          "replacesId": "v88-lr06-p2-23",
+          "oldGroupSha256": "2a870d91bf3a3d629a719ddbd65e1175de93bac3153d1afa9bcc2b2094d4283b",
+          "newGroupSha256": "1093564df821a3792fc5aeb09dae3e2f9f7998d213ff994078b21a1fb11b187d",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-23",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-23-s1",
+                "en": "When can we begin installing the display shelves?",
+                "vi": "Khi nào chúng ta có thể bắt đầu lắp kệ trưng bày?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-23-s2",
+                "en": "The shelves are made of steel.",
+                "vi": "Kệ được làm bằng thép.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-23-s3",
+                "en": "As soon as the paint dries.",
+                "vi": "Ngay khi sơn khô.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-23-s4",
+                "en": "They're on the second floor.",
+                "vi": "Chúng nằm ở tầng hai.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-23-q1",
+                "en": "When can we begin installing the display shelves?",
+                "vi": "Khi nào chúng ta có thể bắt đầu lắp kệ trưng bày?",
+                "options": [
+                  {
+                    "en": "The shelves are made of steel.",
+                    "vi": "Kệ được làm bằng thép.",
+                    "why": "Nêu chất liệu kệ, không thời điểm lắp."
+                  },
+                  {
+                    "en": "As soon as the paint dries.",
+                    "vi": "Ngay khi sơn khô.",
+                    "why": "Nêu thời điểm có thể bắt đầu."
+                  },
+                  {
+                    "en": "They're on the second floor.",
+                    "vi": "Chúng nằm ở tầng hai.",
+                    "why": "Nêu vị trí kệ, không nêu thời điểm."
+                  }
+                ],
+                "correct": 1,
+                "why": "When hỏi mốc thời gian; B nêu điều kiện để bắt đầu.",
+                "evidence": "When can we begin installing the display shelves?\nAs soon as the paint dries.",
+                "evidenceVi": "Khi nào chúng ta có thể bắt đầu lắp kệ trưng bày?\nNgay khi sơn khô.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "display shelves",
+                "pos": "n.",
+                "vi": "kệ trưng bày",
+                "collocations": "display shelves — kệ trưng bày",
+                "example": "When can we begin installing the display shelves?",
+                "exampleVi": "Khi nào chúng ta có thể bắt đầu lắp kệ trưng bày?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-23"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-24",
+          "replacesId": "v88-lr06-p2-24",
+          "oldGroupSha256": "aaac2f551128ae02d13bd57c7d6889b049bcc3bde33d04745f89105097c4e5bf",
+          "newGroupSha256": "d241f715d7da6573449483bce774fbe0c2366768a2807640e835deb56bc893dc",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-24",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-24-s1",
+                "en": "When should I call the supplier about the missing valves?",
+                "vi": "Tôi nên gọi nhà cung cấp lúc nào về các van còn thiếu?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-24-s2",
+                "en": "First thing tomorrow morning, before their office gets busy.",
+                "vi": "Ngay sáng mai, trước khi văn phòng họ bận.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-24-s3",
+                "en": "There are four valves in each box.",
+                "vi": "Mỗi hộp có bốn van.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-24-s4",
+                "en": "The supplier's office is downtown.",
+                "vi": "Văn phòng nhà cung cấp ở trung tâm thành phố.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-24-q1",
+                "en": "When should I call the supplier about the missing valves?",
+                "vi": "Tôi nên gọi nhà cung cấp lúc nào về các van còn thiếu?",
+                "options": [
+                  {
+                    "en": "First thing tomorrow morning, before their office gets busy.",
+                    "vi": "Ngay sáng mai, trước khi văn phòng họ bận.",
+                    "why": "Nêu thời điểm gọi phù hợp."
+                  },
+                  {
+                    "en": "There are four valves in each box.",
+                    "vi": "Mỗi hộp có bốn van.",
+                    "why": "Nêu số lượng đóng gói, không chỉ lịch gọi."
+                  },
+                  {
+                    "en": "The supplier's office is downtown.",
+                    "vi": "Văn phòng nhà cung cấp ở trung tâm thành phố.",
+                    "why": "Nêu địa chỉ, không nói khi nào gọi."
+                  }
+                ],
+                "correct": 0,
+                "why": "When hỏi thời điểm, A chỉ sáng mai.",
+                "evidence": "When should I call the supplier about the missing valves?\nFirst thing tomorrow morning, before their office gets busy.",
+                "evidenceVi": "Tôi nên gọi nhà cung cấp lúc nào về các van còn thiếu?\nNgay sáng mai, trước khi văn phòng họ bận.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "missing valves",
+                "pos": "n.",
+                "vi": "van còn thiếu",
+                "collocations": "missing valves — van còn thiếu",
+                "example": "When should I call the supplier about the missing valves?",
+                "exampleVi": "Tôi nên gọi nhà cung cấp lúc nào về các van còn thiếu?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-24"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p2-25",
+          "replacesId": "v88-lr06-p2-25",
+          "oldGroupSha256": "3b66a10d227b3d4b526b9410a9763ee0c5f744e507b0bdfb74d17dd47ee7bb27",
+          "newGroupSha256": "538149593bde17e01d6325b48ada133046c402760ff7ce92dfd8fe4f2f754b8e",
+          "group": {
+            "id": "v700-repair-r2-lr06-p2-25",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hỏi đáp",
+            "level": "B1",
+            "topic": "Hỏi đáp",
+            "source": [
+              {
+                "id": "v700-repair-r2-lr06-p2-25-s1",
+                "en": "Where did you put the revised floor plan?",
+                "vi": "Bạn đã để sơ đồ mặt bằng sửa đổi ở đâu?",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s1.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-25-s2",
+                "en": "In the blue binder on the shelf.",
+                "vi": "Trong bìa hồ sơ xanh trên kệ.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s2.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-25-s3",
+                "en": "The plan was approved yesterday.",
+                "vi": "Sơ đồ đã được duyệt hôm qua.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s3.mp3"
+              },
+              {
+                "id": "v700-repair-r2-lr06-p2-25-s4",
+                "en": "The floor will be polished on Monday morning.",
+                "vi": "Sàn nhà sẽ được đánh bóng sáng thứ Hai.",
+                "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s4.mp3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r2-lr06-p2-25-q1",
+                "en": "Where did you put the revised floor plan?",
+                "vi": "Bạn đã để sơ đồ mặt bằng sửa đổi ở đâu?",
+                "options": [
+                  {
+                    "en": "In the blue binder on the shelf.",
+                    "vi": "Trong bìa hồ sơ xanh trên kệ.",
+                    "why": "Chỉ vị trí bìa hồ sơ để tìm bản sơ đồ."
+                  },
+                  {
+                    "en": "The plan was approved yesterday.",
+                    "vi": "Sơ đồ đã được duyệt hôm qua.",
+                    "why": "Nêu ngày duyệt, không nói chỗ để tài liệu."
+                  },
+                  {
+                    "en": "The floor will be polished on Monday morning.",
+                    "vi": "Sàn nhà sẽ được đánh bóng sáng thứ Hai.",
+                    "why": "Nói việc bảo trì sàn, không nói vị trí sơ đồ."
+                  }
+                ],
+                "correct": 0,
+                "why": "Where did you put...? hỏi vị trí tài liệu; A cung cấp nơi lưu.",
+                "evidence": "Where did you put the revised floor plan?\nIn the blue binder on the shelf.",
+                "evidenceVi": "Bạn đã để sơ đồ mặt bằng sửa đổi ở đâu?\nTrong bìa hồ sơ xanh trên kệ.",
+                "part": 2,
+                "focus": "Question–Response · phản hồi theo ngữ cảnh",
+                "questionKind": "Question–Response"
+              }
+            ],
+            "vocab": [
+              {
+                "en": "revised floor plan",
+                "pos": "n.",
+                "vi": "sơ đồ mặt bằng đã sửa",
+                "collocations": "revised floor plan — sơ đồ mặt bằng đã sửa",
+                "example": "Where did you put the revised floor plan?",
+                "exampleVi": "Bạn đã để sơ đồ mặt bằng sửa đổi ở đâu?"
+              }
+            ],
+            "part": 2,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, independently reviewed workplace response",
+              "revision": "r2",
+              "replaces": "v88-lr06-p2-25"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true
+          }
+        }
+      ]
+    }
+  ],
+  "media": {
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s1.mp3": {
+      "bytes": 18864,
+      "sha256": "fe24d0bc5832c2bcb744ff1cead188bda1607eedec534b8b564ea8b64a439a06",
+      "duration": 3.144
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s2.mp3": {
+      "bytes": 26064,
+      "sha256": "12c35cc3f8c86f0825a93a93b7b775ae98214b432e552025426de304efdd430c",
+      "duration": 4.344
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s3.mp3": {
+      "bytes": 19728,
+      "sha256": "3f0e3f4ce4a80e078fff1aefd0c89b6492625ed6569470b9df8981bd708ac806",
+      "duration": 3.288
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-01-s4.mp3": {
+      "bytes": 19728,
+      "sha256": "002f4408cbeb318bd09e526c5a34526cf0189bff837f0a628d98547ec9cf15a0",
+      "duration": 3.288
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s1.mp3": {
+      "bytes": 17856,
+      "sha256": "0fb6b05477d0cd5950e3ee7b02240f19dff0df9eff04dfe39dd14fe003a3eec1",
+      "duration": 2.976
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s2.mp3": {
+      "bytes": 17856,
+      "sha256": "8049126369a075c2cd2f922c6ab4f74ff2474a3c54a377f4adb59e495e2e278c",
+      "duration": 2.976
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s3.mp3": {
+      "bytes": 17136,
+      "sha256": "eaa3fa1891bad4fe78fdf38432d9683054e8d1d9349b61e7084bceee5df2226b",
+      "duration": 2.856
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-02-s4.mp3": {
+      "bytes": 20880,
+      "sha256": "651b44f5cbd76ccf18a7191441e0c361e819d70f73aa57fb07354152dd66bbd6",
+      "duration": 3.48
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s1.mp3": {
+      "bytes": 18144,
+      "sha256": "39dace5a6b7e0aedbc7d8a7e0661650c473cf60c6d1aff36c5c461ad2ac8bd54",
+      "duration": 3.024
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s2.mp3": {
+      "bytes": 20016,
+      "sha256": "7f5044e0235871763f39f5ba4606f4ba62bde4192cb7eccc6e4567078777be13",
+      "duration": 3.336
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s3.mp3": {
+      "bytes": 18432,
+      "sha256": "afe4cf1d263b5f298701544ef7f1de3ef1b5faf94f5480720df0243429127b14",
+      "duration": 3.072
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-03-s4.mp3": {
+      "bytes": 17712,
+      "sha256": "467fafaa6479dae1d4b376208046c7a3fb60c786bc631a00d617c72896b16970",
+      "duration": 2.952
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s1.mp3": {
+      "bytes": 25632,
+      "sha256": "cc68dd11b82e62be18d9a725d528af9db43d0ed921e354aae4a8e94a1527f9c5",
+      "duration": 4.272
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s2.mp3": {
+      "bytes": 16560,
+      "sha256": "634eb4c0555b0925c2a26442a95967e9341a839691718f272f0be10808c5d4bb",
+      "duration": 2.76
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s3.mp3": {
+      "bytes": 13536,
+      "sha256": "75af04ac89b0637b315727c022f61a7be9b234f1d4d4f8afd8f7f639762950a8",
+      "duration": 2.256
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-04-s4.mp3": {
+      "bytes": 26928,
+      "sha256": "ceeb957a77a7493cb73d3f3f442419a1fb423944577b79149b215f6e246ce463",
+      "duration": 4.488
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s1.mp3": {
+      "bytes": 15984,
+      "sha256": "33fe015ab41bcccaa1d4cfd3a62dac300ae0762b6e262ca3997e1907fcbdb46e",
+      "duration": 2.664
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s2.mp3": {
+      "bytes": 18288,
+      "sha256": "5dc271f4dcc215be3b2e5021a451e9354105c67897d08188374a06b236a71618",
+      "duration": 3.048
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s3.mp3": {
+      "bytes": 19440,
+      "sha256": "1f8988a12421fdeeaa34a7896a87afb22f79113efdbf81f5f1abcae5ddcabc7b",
+      "duration": 3.24
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-05-s4.mp3": {
+      "bytes": 21024,
+      "sha256": "463c7544f1eed99b0395b3fa5f4c50a38dae118dcb25d4d55101f9da1e7d9241",
+      "duration": 3.504
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s1.mp3": {
+      "bytes": 23472,
+      "sha256": "75c622665af8b0ce5a8f09ae4dbaa37bdd530158a22b7b8624b1608fd57f663c",
+      "duration": 3.912
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s2.mp3": {
+      "bytes": 19008,
+      "sha256": "3d7ee92f0c4b3ad64c32fa4db26137e1bbcd9a56c743e5f2f82855d408728529",
+      "duration": 3.168
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s3.mp3": {
+      "bytes": 17424,
+      "sha256": "f0a39a871c488f087210ff05f567f62cecc798358728af5d58e411d91007f455",
+      "duration": 2.904
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-06-s4.mp3": {
+      "bytes": 24336,
+      "sha256": "fde5292bb4b23b19007498e807d619a9b5d61498ae99db339832ad55b10dd0b5",
+      "duration": 4.056
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s1.mp3": {
+      "bytes": 24048,
+      "sha256": "06aa7fd8823ba8a049e58a3744d7cf75f3a7ee5f3481403b40c7c138f998465f",
+      "duration": 4.008
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s2.mp3": {
+      "bytes": 19584,
+      "sha256": "0ad9318b34b8fff2d65cd2ff963fe20164b9e919a16be5dcf2d5563b88ccd185",
+      "duration": 3.264
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s3.mp3": {
+      "bytes": 17712,
+      "sha256": "786c4add793e500109209ff7a9ccd7b946c8e9b2125e5931b3a198f8dbbc1699",
+      "duration": 2.952
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-07-s4.mp3": {
+      "bytes": 20736,
+      "sha256": "cdac71a71d3044263b2b04ef331b2f24efd6d574e951df621a67525465f21e09",
+      "duration": 3.456
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s1.mp3": {
+      "bytes": 23040,
+      "sha256": "468c0689996ff3dd7858d26295acb4445d1c5eb583d7e6169ea12a69ea13ce48",
+      "duration": 3.84
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s2.mp3": {
+      "bytes": 17424,
+      "sha256": "f8ee57508514c1d319b67dae7d00172147721cd365ff7f9c71c7121c8d174933",
+      "duration": 2.904
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s3.mp3": {
+      "bytes": 18576,
+      "sha256": "3da9217574603264ccae3369333e91a4ed2598f61586a9008d2b263d913eb76d",
+      "duration": 3.096
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-08-s4.mp3": {
+      "bytes": 17280,
+      "sha256": "20928293dd072ecdce806846edeb70607ac05b307540e2c58019fcdf03c992ff",
+      "duration": 2.88
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s1.mp3": {
+      "bytes": 22176,
+      "sha256": "bb293f6cf306f9fc8462575d90b23402a480cdb24cbb9507a4e90cf1bffb25fd",
+      "duration": 3.696
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s2.mp3": {
+      "bytes": 21600,
+      "sha256": "9584129f4975a7ae67edbb12d17bd03a2df85cff88a63b4a02ecbb115fc14ba7",
+      "duration": 3.6
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s3.mp3": {
+      "bytes": 17712,
+      "sha256": "dee5dbe9a399d8056ca2527895e04356453701411fda447958aa4dea1d1fbe16",
+      "duration": 2.952
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-09-s4.mp3": {
+      "bytes": 22320,
+      "sha256": "e37cf38d510ba8ea544c9f10b04e3da26bc9d54a5ca1c2218ec2d96ad6e409b6",
+      "duration": 3.72
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s1.mp3": {
+      "bytes": 22752,
+      "sha256": "2f624ad75b0030c43a915114d3304f761c7e6f240c73c643bad502884f05665f",
+      "duration": 3.792
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s2.mp3": {
+      "bytes": 22464,
+      "sha256": "9960272ac9d97674555f55a4481669dd960f88b160660c2d28d18b087afc0c0d",
+      "duration": 3.744
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s3.mp3": {
+      "bytes": 19440,
+      "sha256": "94c1a07239ac57006d925a3e55110fde0b521010300db8d93963d7f69d62d276",
+      "duration": 3.24
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-10-s4.mp3": {
+      "bytes": 20592,
+      "sha256": "a436e3cd09d0cd1fda62e31b954a0c7ae0d21c0ba49eb9540dea439c4e2ffc7f",
+      "duration": 3.432
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s1.mp3": {
+      "bytes": 19296,
+      "sha256": "65508b854688c2db48ae250e1cc5b62679cfe8f0ac28e8e5982479f199b4db59",
+      "duration": 3.216
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s2.mp3": {
+      "bytes": 22320,
+      "sha256": "0a7e2b89715928fb86893a1daa619d67bf87bd6c67cf8ce047b072478be44c08",
+      "duration": 3.72
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s3.mp3": {
+      "bytes": 19440,
+      "sha256": "a00e1cd1cf60ddef74fcb5135ed747a75af86744d17ee4c59272b9da15805a08",
+      "duration": 3.24
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-11-s4.mp3": {
+      "bytes": 17712,
+      "sha256": "143c775dffc149acc36587de3afb88dfb8bb5e57afacde1eed2c4679a8feaf8a",
+      "duration": 2.952
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s1.mp3": {
+      "bytes": 23616,
+      "sha256": "87318a16ae7c0b16e9e7e6169666f0c5f2326cef6f96d3aefb7fdf6b2fc8bbe0",
+      "duration": 3.936
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s2.mp3": {
+      "bytes": 15120,
+      "sha256": "7a6379e996721c107d25d2d75d97d51ddc0a7ef6d2917ec3e0c4b4dc8f04f170",
+      "duration": 2.52
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s3.mp3": {
+      "bytes": 19440,
+      "sha256": "54714a671a6d2f907ec4eb74f9078da76a50562d9b2df7552f32fa1500022e45",
+      "duration": 3.24
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-12-s4.mp3": {
+      "bytes": 18432,
+      "sha256": "919ac78f8ec2aa3b9b7e75adac05d188f36af24b9117844b3ca29e63f909a114",
+      "duration": 3.072
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s1.mp3": {
+      "bytes": 18000,
+      "sha256": "d79338922d6cb875d46edd195617063b556b85a208b4210f41b098ded8fed525",
+      "duration": 3.0
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s2.mp3": {
+      "bytes": 20592,
+      "sha256": "11f302dd2efe7491ee163b6a90d9d45b68772b6ccdc8d1b43d4f5ec5b7d3b3a1",
+      "duration": 3.432
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s3.mp3": {
+      "bytes": 19440,
+      "sha256": "96ea04d6470837de54f4ea74f7525faf1c2940fa5ae62c46c3496712dd40f839",
+      "duration": 3.24
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-13-s4.mp3": {
+      "bytes": 19152,
+      "sha256": "2cad132316536878ac4bae5454caf118959741bae1b4c7868da505c3ffa245fe",
+      "duration": 3.192
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s1.mp3": {
+      "bytes": 22176,
+      "sha256": "89a5a61b0d7c09c911ede414342dd4880057ad64f33307c2180cd46886a83891",
+      "duration": 3.696
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s2.mp3": {
+      "bytes": 15120,
+      "sha256": "c9ebb17f340b394ae8cd61b5b7ae73fdaef97407181a366cd41e782fdacce252",
+      "duration": 2.52
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s3.mp3": {
+      "bytes": 19872,
+      "sha256": "6e635b2293b9f6c4bbdfb41ac73f2b7b47ddddb1f52810391d5614acf5524ca8",
+      "duration": 3.312
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-14-s4.mp3": {
+      "bytes": 19872,
+      "sha256": "2ec71db14e178c802bf639490c9ee2d4e2cff76752834f1179c7a8fb0aacbe52",
+      "duration": 3.312
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s1.mp3": {
+      "bytes": 19296,
+      "sha256": "ba4b846cc08048755b32c912a1436d666024e347e89bd96a4d4dc460b14d5f1a",
+      "duration": 3.216
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s2.mp3": {
+      "bytes": 18432,
+      "sha256": "f1c85ae2896cf2870d89ab479287f5c95e0a16419853c2ea820a2e6dd49e7bd9",
+      "duration": 3.072
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s3.mp3": {
+      "bytes": 18864,
+      "sha256": "b50bc9161a08a508f4d26d206ca8c61e604f938fc326cd03229be92c4e9b38fe",
+      "duration": 3.144
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-15-s4.mp3": {
+      "bytes": 19584,
+      "sha256": "b4f9f429d3903e3a42ccbf845599da39e8896a472f23127e5ffc6e6be3db7f2d",
+      "duration": 3.264
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s1.mp3": {
+      "bytes": 20304,
+      "sha256": "09a0756831498e58a25d78e62befc18399819a641a3f72e7b4f975eaebe243d6",
+      "duration": 3.384
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s2.mp3": {
+      "bytes": 19440,
+      "sha256": "a465382bced1c0a9b81e8c1f392f53ce5b216d575b8f4f83d4781394dc1b5e16",
+      "duration": 3.24
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s3.mp3": {
+      "bytes": 22752,
+      "sha256": "b9de7df799c91e413e396549cac703aa93ea102ac15275f14e638c8693e33d5f",
+      "duration": 3.792
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-16-s4.mp3": {
+      "bytes": 22032,
+      "sha256": "ba8f66ae593e5c06568c8ef4739e2b42d0423e1f08fcb60f41f8ea0fa079d600",
+      "duration": 3.672
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s1.mp3": {
+      "bytes": 20016,
+      "sha256": "1161012a538f368912825421988e1cb2ed4ba88fb656b625a389e1c8dd396f23",
+      "duration": 3.336
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s2.mp3": {
+      "bytes": 18000,
+      "sha256": "b97e315b814314dd66af8a86aa6ef9799d453687a9c1b1250728c19279fbd082",
+      "duration": 3.0
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s3.mp3": {
+      "bytes": 18144,
+      "sha256": "e8e4677d3a0a50a4fb32a833b82b2feb14d9e9b56aa310f6e881c58d913de527",
+      "duration": 3.024
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-17-s4.mp3": {
+      "bytes": 19296,
+      "sha256": "12465ee230c00fb241f37d3da5538a9c95f916f873559a291fd47590d993b76e",
+      "duration": 3.216
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s1.mp3": {
+      "bytes": 21888,
+      "sha256": "7010db846f0f30670923c4cce0fec4347bcd07989a751d38d0384e3ed1357055",
+      "duration": 3.648
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s2.mp3": {
+      "bytes": 22032,
+      "sha256": "fb054228c44a4037d35d87a9ebd6503601b050ce3674153ec9386b75273cb095",
+      "duration": 3.672
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s3.mp3": {
+      "bytes": 17712,
+      "sha256": "17f1fbac99a451a84cfb35897f8284cefe6cbbcf02440f606e2a1b354add2ae6",
+      "duration": 2.952
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-18-s4.mp3": {
+      "bytes": 18432,
+      "sha256": "d13926a2f4eafb8d82afde4cdb754ce2913132f0da48a30871fa0db22bd19b98",
+      "duration": 3.072
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s1.mp3": {
+      "bytes": 26640,
+      "sha256": "302157bcc358078ebd89de5f67897f195d155054cc650b7983bac7fa5f011dea",
+      "duration": 4.44
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s2.mp3": {
+      "bytes": 15552,
+      "sha256": "48d6d6a73dc11a0b768f30bf45ca76fa92f16e31b8046db652a7f7b0c3599093",
+      "duration": 2.592
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s3.mp3": {
+      "bytes": 15120,
+      "sha256": "1ec34b00454cb6d1991cca891b497b3ee07c7cb7a7cd54a84ed6dadf909a1ca3",
+      "duration": 2.52
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-19-s4.mp3": {
+      "bytes": 17568,
+      "sha256": "7c66d082886fd51af5ccc9044bdc62ac3d06c0ed6964da045a7094e260f40c5e",
+      "duration": 2.928
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s1.mp3": {
+      "bytes": 24912,
+      "sha256": "a8d8a81dce4ac728fa33edba991b42e79956ce5e5c23f02ba2e674e6599b46d8",
+      "duration": 4.152
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s2.mp3": {
+      "bytes": 15696,
+      "sha256": "41eb9db1c1b3ccd777e9cbfe83ca81f5751cb31ac7f4db28399e010382b9c5cd",
+      "duration": 2.616
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s3.mp3": {
+      "bytes": 17280,
+      "sha256": "68b019a3cac5d71b93ce4b09e9c477b4ea2cc365a17dda09a56f239c0018c197",
+      "duration": 2.88
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-20-s4.mp3": {
+      "bytes": 27216,
+      "sha256": "07bd08a735d6fee5a534afb14586a753264ededef427bf963a8ea2d24af2dfe0",
+      "duration": 4.536
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s1.mp3": {
+      "bytes": 21024,
+      "sha256": "f82026d63c4006ed5d1472e53ed655d4163be2d1cae3b849490ee651c12e2d2f",
+      "duration": 3.504
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s2.mp3": {
+      "bytes": 21456,
+      "sha256": "331a321fe15100591dd651f2bc553af8475a01adacb8042ec3da32f560211d81",
+      "duration": 3.576
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s3.mp3": {
+      "bytes": 20016,
+      "sha256": "b3cc51468a69459a505f2a395de7b1767cad8287a0e8e7ec054ee586737662ba",
+      "duration": 3.336
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-21-s4.mp3": {
+      "bytes": 23184,
+      "sha256": "e398ec19b0d6f9509aee8318844904c287e931315a681e1e28965da6537a5608",
+      "duration": 3.864
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s1.mp3": {
+      "bytes": 22752,
+      "sha256": "efecdc04f26d4f19e965c69630459af31e333442be878aa10e94d974b9d513c2",
+      "duration": 3.792
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s2.mp3": {
+      "bytes": 12096,
+      "sha256": "ea4bd29e051afc598aa8cc4f8a38788f22c87e3805c7cababa0c3351417d6340",
+      "duration": 2.016
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s3.mp3": {
+      "bytes": 17568,
+      "sha256": "b10fd92d698f9acefa47422d1fd7bb5b94fc11a6c0a7d4e301d48d23e72a19b3",
+      "duration": 2.928
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-22-s4.mp3": {
+      "bytes": 17856,
+      "sha256": "e8cebdbec8d12acf1ef3fbc3ea228524ec127b28e5742dda03dc65c0700c3d11",
+      "duration": 2.976
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s1.mp3": {
+      "bytes": 21744,
+      "sha256": "bfc4f033d1bb88d7ab5080893d542cff3819b627b244cc0f8902fa38f061e0ee",
+      "duration": 3.624
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s2.mp3": {
+      "bytes": 17424,
+      "sha256": "6e69389bed90e8687330960a9239fabcefc82eac438aad745f96a592ea2f15db",
+      "duration": 2.904
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s3.mp3": {
+      "bytes": 18432,
+      "sha256": "47c5e0d57d6efe686711be862652905db55a0608cfffebdec5dc5908bb3d39d9",
+      "duration": 3.072
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-23-s4.mp3": {
+      "bytes": 17280,
+      "sha256": "dfe587b651f6a589ca567248506c7d8e62161a875883b37aa6b72d3d8bf14b02",
+      "duration": 2.88
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s1.mp3": {
+      "bytes": 23472,
+      "sha256": "8a68a1be441c57b65450dd6d7f23a35ec4ddcfc1081f92c026e6e5ed096f8bb8",
+      "duration": 3.912
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s2.mp3": {
+      "bytes": 25200,
+      "sha256": "77bbba7990da9cf2e2ae4197a6bbe9f8839d122ffcfc63ddced6532ae7f8ddf4",
+      "duration": 4.2
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s3.mp3": {
+      "bytes": 16848,
+      "sha256": "e9b4e6b171110d734dab5f31bd12270cac403db515de26424ae52371df88b636",
+      "duration": 2.808
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-24-s4.mp3": {
+      "bytes": 17856,
+      "sha256": "f01fdb25febd8955f1a153b63e9e6c040f280ff539752501ccbf90aa160b10f3",
+      "duration": 2.976
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s1.mp3": {
+      "bytes": 17136,
+      "sha256": "dc858a2006f5a12b3f7c703d3eab494da27f2f75c8798af7e2f89d7debe97ab4",
+      "duration": 2.856
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s2.mp3": {
+      "bytes": 17712,
+      "sha256": "78f380b7bb297c18ef359afcbb5437e3c4ee8cbca20657c16d94674834e2ec3f",
+      "duration": 2.952
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s3.mp3": {
+      "bytes": 19296,
+      "sha256": "8a54503cf0314d6f8fb522ae412fc80ba80be6391615af68a2571118833d66e0",
+      "duration": 3.216
+    },
+    "v86-audio/revisions/r2/v700-repair-r2-lr06-p2-25-s4.mp3": {
+      "bytes": 22608,
+      "sha256": "1f2d7d0206e5e833c3575f90211b46ef010ad4cdae94aa02a337f99eae9d5d92",
+      "duration": 3.768
+    }
+  },
+  "archives": [
+    {
+      "file": "lr06-audio-01.zip",
+      "sha256": "6ef09085ce4e05125a83269c826b7360b06e5ba0b4f38181c1268d011441e20c"
+    },
+    {
+      "file": "lr06-audio-02.zip",
+      "sha256": "8617fc2304748b2b53544fe72e9174f64cdaf9a301a7b90cd02d01245af425f2"
+    },
+    {
+      "file": "lr06-audio-03.zip",
+      "sha256": "e37e0b82ee1083d8779028ec4a8b69cc2266a5273c2b293fca6be972fad6061f"
+    },
+    {
+      "file": "lr06-audio-04.zip",
+      "sha256": "d2479a514defc2961e88dcb5ee819aba2fb40917b05f9d34529dc57d206db3a1"
+    },
+    {
+      "file": "lr06-audio-05.zip",
+      "sha256": "5d116263d1df53d144feb1fef67d27deb3dd188a4f7eb62405d24be93425138f"
+    },
+    {
+      "file": "lr06-audio-06.zip",
+      "sha256": "551d2518f9ed6a4d30a9f9a543df9bb9c85bb876e83fbe3e59809bd8b4bc3225"
+    },
+    {
+      "file": "lr06-audio-07.zip",
+      "sha256": "345da87181c6a4764c3148f27d13c51045314dc95e002298690e57654e4d70df"
+    },
+    {
+      "file": "lr06-audio-08.zip",
+      "sha256": "e8d4ecc364b1d538809a0dc32239b373c755e2d631ef07e6940977d54e89c18e"
+    },
+    {
+      "file": "lr06-audio-09.zip",
+      "sha256": "5ba8d1ddda2cdc19616060017a86684a071c63afca6ce7135e8cf59407fc88d6"
+    },
+    {
+      "file": "lr06-audio-10.zip",
+      "sha256": "09bec20a5f751433b2714baf213dddbee0fd5ea40bed895cb2c9b369a2031071"
+    },
+    {
+      "file": "lr06-audio-11.zip",
+      "sha256": "c4136cd27b0a4fe7b12d506e0e8ecd82914b3c32704d78e6af23f028cc48ed36"
+    },
+    {
+      "file": "lr06-audio-12.zip",
+      "sha256": "70a44a153126ddf611d76b4660e9ed91e8312b8976352b6b0e548b058d59a091"
+    }
+  ],
+  "proofs": {
+    "candidate-audio-groups.json": "303b65a6b140029da32eb85d8dcd91c6d7c8812c569db51eae427a52e002dad2",
+    "audio-manifest.json": "88fd93b6057f70c5c575a4b4db1706b238b26a8f10cd36d7c679731feb138dc5",
+    "asr-final.json": "a4ba390ccbf8b015ce725d58dcbe50aef534760d8eecbbdd3ca5545d74ca1ddb",
+    "asr-raw.json": "1d25452652a3342f06796f113f6d667f314c5715a50167c979765318ca01f429",
+    "asr-second-pass.json": "482ab68153d3a274273aebdcb90c3369772878471d66ebeaad283dd71e6ccc83",
+    "asr-content-pass.json": "8b15eb74d866e87dcbe7a235979a71cb810da4c948cdc6c9c4d3d7783beffbb8",
+    "qa-final.json": "36e8c14e7aabe4b453e1b0dd0cc6d864fcbce33263780e10832967fff0c0d38c",
+    "prior-media-proof.json": "cc0e66ee44351138d5754ebac0a669c677ff9b0d981a237578fa12bc651cc8db"
+  }
+}

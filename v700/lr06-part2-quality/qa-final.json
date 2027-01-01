@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "count": 100,
+  "contentReview": "independent-25-of-25",
+  "contentVerified": 100,
+  "fullRawExactMatches": 89,
+  "normalizedContentMatches": 11,
+  "audioManifestSha256": "88fd93b6057f70c5c575a4b4db1706b238b26a8f10cd36d7c679731feb138dc5",
+  "asrSha256": "a4ba390ccbf8b015ce725d58dcbe50aef534760d8eecbbdd3ca5545d74ca1ddb",
+  "asrRawSha256": "1d25452652a3342f06796f113f6d667f314c5715a50167c979765318ca01f429",
+  "asrSecondPassSha256": "482ab68153d3a274273aebdcb90c3369772878471d66ebeaad283dd71e6ccc83",
+  "asrContentPassSha256": "8b15eb74d866e87dcbe7a235979a71cb810da4c948cdc6c9c4d3d7783beffbb8",
+  "notes": "The independent blind content review verified every unique keyed response and Vietnamese reasons. All 100 provider input strings and sentence boundaries matched. All actual MP3s were decoded via ffprobe/PCM; the ambiguous ASR word courier was replaced with delivery driver and verified. Full original ASR and exact-hash trimmed responses kept."
+}

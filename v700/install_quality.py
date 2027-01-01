@@ -198,6 +198,7 @@ def install(site,root=ROOT):
     report['activePart7Revisions']=pub_registry.get('part7QualityRevisions',{}).get('questions',0)
     report['activePart6Revisions']=pub_registry.get('part6QualityRevisions',{}).get('questions',0)
     report['part6RepairedAmbiguities']=pub_registry.get('part6QualityRevisions',{}).get('repairedAmbiguities',0)
+    report['activeLR06Part2Revisions']=pub_registry.get('part2LR06QualityRevisions',{}).get('newGroups',0)
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)
