@@ -895,6 +895,13 @@ jobs:
           run-id: 53110817678
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
+      - name: Install FFmpeg duration verifier
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading repairs
         run: |
           python - <<'PY'
