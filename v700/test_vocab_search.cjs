@@ -74,11 +74,11 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.locator('#ec700q-body').getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
   await page.locator('#ec700q-body').getByText('sản xuất',{exact:false}).first().waitFor({timeout:45000});
   assert.ok(await page.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
-  await page.locator('#ec700q-detail [data-vocab-basket="0"]').waitFor({timeout:45000});
-  await page.locator('#ec700q-detail [data-vocab-basket="0"]').click();
+  await page.locator('#ec700q-detail > .ec700vs-actions [data-vocab-basket="0"]').waitFor({timeout:45000});
+  await page.locator('#ec700q-detail > .ec700vs-actions [data-vocab-basket="0"]').click();
   await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('Đã thêm vào giỏ'));
   assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')).produce.term),'produce');
-  await page.locator('#ec700q-detail [data-vocab-basket="0"]').click();
+  await page.locator('#ec700q-detail > .ec700vs-actions [data-vocab-basket="0"]').click();
   await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('Không ghi đè'));
   await page.locator('#ec700q-more').click();
   await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});await page.locator('#ec700vs-list .ec700vs-entry').first().getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
@@ -118,6 +118,27 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.goto(base+'/v700/index.html#vocab');await page.locator('main [data-full-vocab]').click();await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});
   assert.equal(await browse.getAttribute('aria-selected'),'true');await page.locator('#ec700vs-close').click();
   console.log('PASS actual mobile selection in LR01, desktop drag phrase, latest real Listening script and direct whole glossary');
+  // Actual iPhone screenshot route: Part 5 LR01, first question, workshop.
+  // Native touch menu may consume pointerup; emulate that selection event sequence
+  // in a real Chromium touch-capable context.
+  const phone=await browser.newPage({viewport:{width:375,height:812},isMobile:true,hasTouch:true,deviceScaleFactor:2});
+  try{
+   await phone.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=5&mode=questions&group=1');
+   await phone.locator('main').getByText(/The reception desk remains staffed/).first().waitFor({timeout:45000});
+   await phone.evaluate(()=>{
+    const main=document.querySelector('main'),walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT);
+    let t;while(t=walker.nextNode()){const i=t.textContent.indexOf('workshop');if(i<0)continue;const e=t.parentElement;if(!e.getClientRects().length)continue;
+     e.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerType:'touch',isPrimary:true}));
+     const r=document.createRange();r.setStart(t,i);r.setEnd(t,i+8);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);return;
+    }throw Error('Exact visible workshop word missing');
+   });
+   await phone.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+   await phone.locator('#ec700q-body').getByText('hội thảo thực hành',{exact:false}).first().waitFor({timeout:45000});
+   assert.equal(await phone.locator('#ec700q-title').innerText(),'workshop');
+   assert.ok(await phone.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
+   assert.equal(await phone.locator('#ec700-vocab-search[open]').count(),0);
+  }finally{await phone.close()}
+  console.log('PASS actual LR01 Part 5 workshop selection in touch-capable browser with native-style selection and no pointerup');
   // The user's iPhone example selects a word in a grammar-practice prompt.
   await page.goto(base+'/v700/grammar-practice.html');
   await page.waitForFunction(()=>!document.querySelector('#start-round').disabled&&document.querySelector('#stat-total').textContent!=='—',{},{timeout:45000});
