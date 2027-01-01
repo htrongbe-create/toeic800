@@ -852,7 +852,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 25 revised LR06 Part 2, 100 actual MP3 and 75 further Listening reviews
+    name: Test 228 additional Reading and Listening reviews, 27 revised questions
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -878,30 +878,23 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='f87b47b2aefda40cb3cfe4ae9d3fa90a5f4ac385'
-          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/build_listening_manifest.py','v700/install_quality.py','v700/test_quality.cjs','v700/install_lr06_part2_quality.py','v700/apply_lr06_part2_and_metadata.py','v700/test_listening_metadata.cjs','v700/test_lr06_part2_quality.cjs','v700/test_part6_quality.cjs','v700/ec50-test.cjs'} | {'v700/lr06-part2-quality/'+f for f in ['manifest.json','candidate-audio-groups.json','audio-manifest.json','asr-final.json','asr-raw.json','asr-second-pass.json','asr-content-pass.json','qa-final.json','prior-media-proof.json']+[f'lr06-audio-{i:02d}.zip' for i in range(1,13)]} | {'v700/quality/'+f+'.json' for f in ['LR25-p1','LR26-p1','LR27-p1','LR28-p1','LR29-p1','LR30-p1','LR07-p3']}
+          base='54816432599e510e1d98fad12ce68dcc6857995f'
+          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_listening_metadata.cjs','v700/test_lr01_part7_quality.cjs','v700/test_lr06_part7_quality.cjs','v700/test_lr07_part7_quality.cjs','v700/test_lr06_part2_quality.cjs','v700/install_ec50.py','v700/install_quality.py','v700/install_lr01_part7_quality_revisions.py','v700/install_lr06_part7_quality_revisions.py','v700/install_lr07_part7_quality_revisions.py','v700/apply_reading_listening_combined.py'} | {'v700/lr'+e+'-part7-quality-revisions/'+f for e in ['01','06','07'] for f in ['manifest.json','candidates.json','qa.json']} | {'v700/quality/'+f+'.json' for f in ['LR01-p7','LR06-p7','LR07-p7','LR31-p1','LR32-p1','LR33-p1','LR34-p1','LR35-p1','LR36-p1','LR07-p4']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53110817678'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53116698190'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18390239332'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53110817678
-          assert art['digest']=='sha256:65fc783021b403db54183202ea99bcf773da69bdc6a8630636806f76e454fd35'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18392358131'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53116698190
+          assert art['digest']=='sha256:fc704d5ebea813d89455b20c4b659755deb0f1367f9928052cf0ba206f4b9047'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53110817678
+          run-id: 53116698190
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
-      - name: Install FFmpeg duration verifier
-        run: |
-          if ! command -v ffprobe >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y --no-install-recommends ffmpeg
-          fi
-          ffprobe -version
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading repairs
         run: |
           python - <<'PY'
@@ -912,7 +905,7 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_lr06_part2_and_metadata.py "$RUNNER_TEMP/site"
+          python v700/apply_reading_listening_combined.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs --unit
@@ -926,6 +919,9 @@ jobs:
           node v700/test_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr01_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr06_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr07_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"

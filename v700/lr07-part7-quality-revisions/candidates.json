@@ -1,0 +1,532 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "0177943a27fa400b964b1e89ee2472123534cc2dfe4f7e880c1f2b8e9140081c",
+  "revisions": [
+    {
+      "exam": "LR07",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v89-lr07-p7-03",
+          "replacesId": "v89-lr07-p7-03",
+          "oldGroupSha256": "6145b65475e163ff51dc227f939c41e0f431b0d7465b7d16c93b8a0a1c43029e",
+          "newGroupSha256": "5ccc353ca7b8040728d99ef0b9a8069bae54bbaf1b49c18dd914d1beb674ec3d",
+          "group": {
+            "id": "v700-repair-r3-lr07-p7-03",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đọc hiểu",
+            "level": "B2",
+            "topic": "Đọc hiểu",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr07-p7-03-s1",
+                "en": "NOTICE\nThe staff entrance near the cafeteria will reopen on Monday after weekend flooring repairs are completed. Until then, employees should use the south entrance and allow extra time for security screening. Temporary signs have been placed along the walkway to direct visitors and staff members. Please contact Facilities if any signs are missing or difficult to see.",
+                "vi": "Thông báo. Lối nhân viên cạnh căng tin mở lại thứ Hai sau khi sửa sàn cuối tuần. Cho đến lúc đó, dùng lối nam và dành thêm thời gian kiểm tra an ninh. Đã đặt biển tạm dọc lối đi cho khách và nhân viên. Liên hệ bộ phận cơ sở nếu thiếu biển hoặc khó thấy."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr07-p7-03-q1",
+                "en": "What will happen on Monday?",
+                "vi": "Điều gì xảy ra thứ Hai?",
+                "options": [
+                  {
+                    "en": "A training workshop will be canceled",
+                    "vi": "Hội thảo bị hủy",
+                    "why": "Không thông báo hủy một buổi tập huấn."
+                  },
+                  {
+                    "en": "The cafeteria will close permanently",
+                    "vi": "Căng tin đóng vĩnh viễn",
+                    "why": "Căng tin không bị đóng cửa vĩnh viễn, chỉ lối vào gần nó đang sửa."
+                  },
+                  {
+                    "en": "A staff entrance will reopen",
+                    "vi": "Lối nhân viên mở lại",
+                    "why": "Đúng: lối vào dành cho nhân viên sẽ hoạt động trở lại."
+                  },
+                  {
+                    "en": "Parking permits will be mailed",
+                    "vi": "Giấy đỗ xe gửi bưu điện",
+                    "why": "Không nói giấy phép đỗ xe sẽ được gửi đi thứ Hai."
+                  }
+                ],
+                "correct": 2,
+                "why": "Lối vào dành cho nhân viên gần căng tin mở trở lại ngày thứ Hai sau khi sửa sàn cuối tuần.",
+                "evidence": "The staff entrance near the cafeteria will reopen on Monday after weekend flooring repairs are completed.",
+                "evidenceVi": "Lối vào dành cho nhân viên gần căng tin sẽ mở lại thứ Hai sau khi hoàn tất sửa sàn cuối tuần.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-03-q2",
+                "en": "Why should employees allow extra time?",
+                "vi": "Vì sao nhân viên cần thêm thời gian?",
+                "options": [
+                  {
+                    "en": "They need to attend a meeting",
+                    "vi": "Cần họp",
+                    "why": "Không có yêu cầu phải đến cuộc họp."
+                  },
+                  {
+                    "en": "They have to move cafeteria furniture",
+                    "vi": "Dọn đồ căng tin",
+                    "why": "Không phải di chuyển nội thất trong căng tin."
+                  },
+                  {
+                    "en": "They will receive new badges",
+                    "vi": "Nhận thẻ mới",
+                    "why": "Không nói nhân viên sẽ được cấp thẻ mới."
+                  },
+                  {
+                    "en": "They must allow time for security screening at the alternate entrance.",
+                    "vi": "Họ cần dành thời gian để qua kiểm tra an ninh tại lối vào thay thế.",
+                    "why": "Đúng: họ phải dành thêm thời gian kiểm tra an ninh khi sử dụng lối vào phía Nam thay cho lối cũ."
+                  }
+                ],
+                "correct": 3,
+                "why": "Trong khi lối cũ đang sửa, nhân viên phải dùng lối phía Nam và dự trù thêm thời gian kiểm tra an ninh.",
+                "evidence": "Until then, employees should use the south entrance and allow extra time for security screening.",
+                "evidenceVi": "Cho đến lúc đó, nhân viên nên dùng lối vào phía Nam và dành thêm thời gian để kiểm tra an ninh.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR07",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v89-lr07-p7-03"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v89-lr07-p7-11",
+          "replacesId": "v89-lr07-p7-11",
+          "oldGroupSha256": "bbdf06fbd58a9a3974e3fc7ccc6f77ee1cb2bb7fd12d1b12346223a2d9d699dd",
+          "newGroupSha256": "86e742dd684213ce82db4b12df83078e8eeb61dccb53cf97b17bcb722b286dd5",
+          "group": {
+            "id": "v700-repair-r3-lr07-p7-11",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đặt trang quảng cáo",
+            "level": "B2",
+            "topic": "Đặt trang quảng cáo",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr07-p7-11-s1",
+                "en": "Email, 3 March. To: Advertising Desk, Hillview City Guide. From: Leona Park, Oak & Reed Florist. We would like to place a half-page color advertisement in your May issue to promote our new wedding consultation service. The advertisement is being designed by a freelance artist, who expects to finish it on 20 March. Could you confirm the deadline for submitting artwork and whether we qualify for the introductory rate advertised on your website? We have not advertised in the Guide before.",
+                "vi": "Email 3/3. Đến bộ phận quảng cáo Hillview City Guide. Từ Leona Park, tiệm hoa Oak & Reed. Muốn quảng cáo màu nửa trang số tháng 5 cho dịch vụ tư vấn cưới. Họa sĩ tự do thiết kế, dự kiến hoàn thành vào ngày 20/3. Xin xác nhận hạn gửi file và có đủ điều kiện giá giới thiệu trên web không? Chúng tôi chưa quảng cáo trong Guide."
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-11-s2",
+                "en": "Reply, 4 March. Thank you for your interest. The deadline for artwork for the May issue is 22 March; however, the advertising space itself must be reserved by 12 March. Our first-time advertiser rate is $480 for a half-page color placement, rather than the standard $560. To take advantage of this rate, submit the booking form and make payment by the reservation deadline. Artwork may be sent later, as long as it is received before the artwork deadline.",
+                "vi": "Trả lời 4/3. Cảm ơn quan tâm. Hạn file thiết kế số tháng 5 là 22/3, nhưng chỗ quảng cáo phải đặt chậm nhất 12/3. Giá người quảng cáo lần đầu $480 nửa trang màu thay cho chuẩn $560. Để hưởng giá, nộp mẫu đặt và thanh toán chậm nhất hạn đặt. File gửi sau được, miễn trước hạn file."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr07-p7-11-q1",
+                "en": "What does Ms. Park want to publicize?",
+                "vi": "Bà Park muốn quảng bá gì?",
+                "options": [
+                  {
+                    "en": "A service connected with weddings",
+                    "vi": "Dịch vụ liên quan đám cưới",
+                    "why": "Đúng: một dịch vụ liên quan đến lễ cưới."
+                  },
+                  {
+                    "en": "A design competition",
+                    "vi": "Cuộc thi thiết kế",
+                    "why": "Không tổ chức cuộc thi thiết kế; họ thuê họa sĩ thiết kế mẫu quảng cáo."
+                  },
+                  {
+                    "en": "A shop relocation",
+                    "vi": "Chuyển cửa hàng",
+                    "why": "Không nói chuyển địa chỉ tiệm hoa."
+                  },
+                  {
+                    "en": "A new magazine",
+                    "vi": "Tạp chí mới",
+                    "why": "Hillview City Guide là ấn phẩm đang có, không phải tạp chí mới mà tiệm muốn giới thiệu."
+                  }
+                ],
+                "correct": 0,
+                "why": "Tiệm hoa muốn đăng quảng cáo nửa trang màu trong số tháng 5 để quảng bá dịch vụ tư vấn cưới mới.",
+                "evidence": "We would like to place a half-page color advertisement in your May issue to promote our new wedding consultation service.",
+                "evidenceVi": "Chúng tôi muốn đăng một quảng cáo màu nửa trang trong số tháng 5 để quảng bá dịch vụ tư vấn cưới mới.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-11-q2",
+                "en": "Why does Ms. Park expect to submit the artwork after March 12?",
+                "vi": "Vì sao dự kiến gửi thiết kế sau 12/3?",
+                "options": [
+                  {
+                    "en": "She is waiting for a refund.",
+                    "vi": "Đợi hoàn tiền.",
+                    "why": "Không có giao dịch hoàn tiền đang chờ."
+                  },
+                  {
+                    "en": "The designer will not finish it until later.",
+                    "vi": "Nhà thiết kế xong muộn hơn.",
+                    "why": "Đúng: người thiết kế dự kiến hoàn thành vào thời điểm sau 12/3."
+                  },
+                  {
+                    "en": "The publication office is closed.",
+                    "vi": "Văn phòng đóng.",
+                    "why": "Không thông báo văn phòng xuất bản đóng cửa."
+                  },
+                  {
+                    "en": "The design has been rejected.",
+                    "vi": "Thiết kế bị từ chối.",
+                    "why": "Mẫu thiết kế đang thực hiện, không bị từ chối."
+                  }
+                ],
+                "correct": 1,
+                "why": "Hạn đặt quảng cáo là 12/3, nhưng họa sĩ tự do dự kiến đến 20/3 mới hoàn thành thiết kế, nên file sẽ nộp sau hạn đặt.",
+                "evidence": "The advertisement is being designed by a freelance artist, who expects to finish it on 20 March. … the advertising space itself must be reserved by 12 March.",
+                "evidenceVi": "Quảng cáo đang được thiết kế bởi một họa sĩ tự do, người dự kiến hoàn thành vào ngày 20/3. Chỗ quảng cáo phải được đặt trước hoặc vào 12/3.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-11-q3",
+                "en": "How much can Ms. Park save compared with the standard rate?",
+                "vi": "Tiết kiệm bao nhiêu so giá chuẩn?",
+                "options": [
+                  {
+                    "en": "$80",
+                    "vi": "80 đô",
+                    "why": "Đúng: 560 USD trừ 480 USD bằng 80 USD."
+                  },
+                  {
+                    "en": "$120",
+                    "vi": "120 đô",
+                    "why": "120 USD không phải chênh lệch hai mức giá niêm yết."
+                  },
+                  {
+                    "en": "$480",
+                    "vi": "480 đô",
+                    "why": "480 USD là giá ưu đãi phải trả, không phải số tiết kiệm."
+                  },
+                  {
+                    "en": "$560",
+                    "vi": "560 đô",
+                    "why": "560 USD là giá thông thường, không phải tiền tiết kiệm."
+                  }
+                ],
+                "correct": 0,
+                "why": "Giá người quảng cáo lần đầu là 480 USD thay vì 560 USD chuẩn; khoản tiết kiệm là 80 USD.",
+                "evidence": "Our first-time advertiser rate is $480 for a half-page color placement, rather than the standard $560.",
+                "evidenceVi": "Giá dành cho người quảng cáo lần đầu là 480 USD cho nửa trang màu thay vì mức chuẩn 560 USD.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-11-q4",
+                "en": "What must be done by March 12?",
+                "vi": "Đến 12/3 phải làm gì?",
+                "options": [
+                  {
+                    "en": "Meet the freelance artist",
+                    "vi": "Gặp họa sĩ",
+                    "why": "Không yêu cầu gặp trực tiếp họa sĩ vào ngày 12/3."
+                  },
+                  {
+                    "en": "Approve the printed May issue",
+                    "vi": "Duyệt số tháng 5 đã in",
+                    "why": "Không phải duyệt số in tháng 5 vào ngày này."
+                  },
+                  {
+                    "en": "Deliver the finished artwork",
+                    "vi": "Giao file hoàn chỉnh",
+                    "why": "Hạn gửi file thiết kế là 22/3, không phải 12/3."
+                  },
+                  {
+                    "en": "Reserve and pay for the advertisement",
+                    "vi": "Đặt và trả tiền quảng cáo",
+                    "why": "Đúng: đặt chỗ và thanh toán quảng cáo chậm nhất 12/3."
+                  }
+                ],
+                "correct": 3,
+                "why": "Để hưởng giá lần đầu, Ms. Park cần gửi mẫu đặt chỗ quảng cáo và thanh toán chậm nhất hạn đặt 12/3. File thiết kế có thể gửi muộn hơn.",
+                "evidence": "the advertising space itself must be reserved by 12 March. … submit the booking form and make payment by the reservation deadline.",
+                "evidenceVi": "Chỗ quảng cáo phải được đặt chậm nhất 12/3. Gửi mẫu đặt chỗ và thanh toán chậm nhất hạn đặt.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-11-q5",
+                "en": "What is suggested about the advertisement?",
+                "vi": "Suy ra gì về quảng cáo?",
+                "options": [
+                  {
+                    "en": "The planned artwork completion date is within the submission deadline.",
+                    "vi": "Ngày hoàn tất dự kiến nằm trong hạn nộp.",
+                    "why": "Đúng: ngày dự kiến hoàn thành 20/3 nằm trước hạn 22/3."
+                  },
+                  {
+                    "en": "The artwork must be finished before booking.",
+                    "vi": "Phải xong trước đặt.",
+                    "why": "Không phải hoàn thành trước khi đặt chỗ; có thể gửi file sau."
+                  },
+                  {
+                    "en": "The introductory rate applies only to black-and-white ads.",
+                    "vi": "Giá đầu chỉ đen trắng.",
+                    "why": "Giá ưu đãi ghi rõ áp dụng cho quảng cáo nửa trang màu."
+                  },
+                  {
+                    "en": "The florist must change to a full page.",
+                    "vi": "Phải đổi sang nguyên trang.",
+                    "why": "Không yêu cầu tiệm hoa chuyển sang mua một trang đầy đủ."
+                  }
+                ],
+                "correct": 0,
+                "why": "Họa sĩ dự kiến hoàn thành vào ngày 20/3; hạn nhận mẫu quảng cáo là 22/3 nên ngày hoàn thành dự kiến vẫn kịp tiến độ.",
+                "evidence": "expects to finish it on 20 March. … The deadline for artwork for the May issue is 22 March",
+                "evidenceVi": "Dự kiến hoàn thành vào ngày 20/3. Hạn nhận mẫu thiết kế cho số tháng 5 là 22/3.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR07",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v89-lr07-p7-11"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2,
+            "multiple": true
+          }
+        },
+        {
+          "baseGroupId": "v89-lr07-p7-13",
+          "replacesId": "v89-lr07-p7-13",
+          "oldGroupSha256": "bf3d07ade92ca7e274ab24cb13f4a8da0ae7d34f7d7d0a924c558b63a18c099c",
+          "newGroupSha256": "6f6122f7787a871fa1a182bd65351b688c0aec392c718f507dd649d752872e79",
+          "group": {
+            "id": "v700-repair-r3-lr07-p7-13",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đơn đặt áo đồng phục",
+            "level": "B2",
+            "topic": "Đơn đặt áo đồng phục",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr07-p7-13-s1",
+                "en": "Invoice 6713 — Northbank Apparel. Client: Sefton Animal Hospital. 24 navy polo shirts, $22 each; 12 gray jackets, $46 each; 36 embroidered logos, $5 each. Delivery included. Total $1,260. Delivery due 14 June. Please notify us of errors within three business days of receipt.",
+                "vi": "Hóa đơn 6713 Northbank Apparel. Khách Bệnh viện thú y Sefton. 24 polo xanh $22, 12 áo khoác xám $46, 36 logo thêu $5. Gồm giao. Tổng $1.260. Giao 14/6. Báo lỗi trong ba ngày làm việc từ nhận."
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-13-s2",
+                "en": "Email from clinic administrator, 14 June. The delivery arrived this morning, and the quantities and sizes are correct. Unfortunately, four of the jackets have been embroidered with our old logo. We have a recruitment fair on Saturday and need at least ten jackets bearing the new logo. Please advise whether the incorrect ones can be replaced by Friday.",
+                "vi": "Email quản lý phòng khám 14/6. Hàng tới sáng nay, đúng số/cỡ. Tiếc bốn áo khoác thêu logo cũ. Hội chợ tuyển dụng thứ Bảy cần ít nhất mười áo logo mới. Xin cho biết có thay áo sai trước thứ Sáu không?"
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-13-s3",
+                "en": "Reply, 15 June. We apologize for the mistake. Our production team can replace two of the incorrect jackets by Friday afternoon. The remaining two will be sent the following Tuesday. The courier will collect the faulty jackets when delivering the first replacements. As agreed over the phone, we will deduct the embroidery charge for all four affected jackets from your invoice.",
+                "vi": "Trả lời 15/6. Xin lỗi. Sản xuất thay được hai áo sai trước chiều thứ Sáu. Hai còn lại gửi thứ Ba kế. Chuyển phát thu áo lỗi khi giao hai áo thay đầu. Như thống nhất qua điện thoại, trừ phí thêu cả bốn áo ảnh hưởng khỏi hóa đơn."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr07-p7-13-q1",
+                "en": "What is indicated on the invoice?",
+                "vi": "Hóa đơn nêu gì?",
+                "options": [
+                  {
+                    "en": "Payment must be made in cash.",
+                    "vi": "Phải trả tiền mặt.",
+                    "why": "Không quy định phải thanh toán bằng tiền mặt."
+                  },
+                  {
+                    "en": "The shirts are gray.",
+                    "vi": "Áo polo xám.",
+                    "why": "Áo polo màu xanh navy, còn áo khoác màu xám."
+                  },
+                  {
+                    "en": "Delivery is included in the price.",
+                    "vi": "Đã gồm phí giao.",
+                    "why": "Đúng: phí giao hàng đã nằm trong giá."
+                  },
+                  {
+                    "en": "Logos cost $22 each.",
+                    "vi": "Logo giá 22 đô.",
+                    "why": "22 USD là giá một áo polo; mỗi logo thêu giá 5 USD."
+                  }
+                ],
+                "correct": 2,
+                "why": "Hóa đơn ghi phí giao đã được bao gồm, cùng giá riêng của áo polo, áo khoác và logo thêu.",
+                "evidence": "36 embroidered logos, $5 each. Delivery included. Total $1,260.",
+                "evidenceVi": "36 logo thêu, mỗi chiếc 5 USD. Đã bao gồm giao hàng. Tổng 1.260 USD.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-13-q2",
+                "en": "What was wrong with the delivery?",
+                "vi": "Hàng giao sai gì?",
+                "options": [
+                  {
+                    "en": "The shirts were too small.",
+                    "vi": "Polo quá nhỏ.",
+                    "why": "Không có vấn đề kích cỡ nhỏ, kích cỡ đều đúng."
+                  },
+                  {
+                    "en": "The design on some jackets was outdated.",
+                    "vi": "Một số áo dùng logo cũ.",
+                    "why": "Đúng: hình thêu trên một số áo khoác là logo cũ."
+                  },
+                  {
+                    "en": "Four jackets were missing.",
+                    "vi": "Thiếu bốn áo.",
+                    "why": "Bốn áo có logo sai, không phải bị thiếu áo."
+                  },
+                  {
+                    "en": "The shipment arrived after the due date.",
+                    "vi": "Đến trễ.",
+                    "why": "Hàng đến đúng ngày 14/6, không bị giao sau hạn."
+                  }
+                ],
+                "correct": 1,
+                "why": "Số lượng và kích cỡ giao đều đúng, nhưng bốn áo khoác có logo cũ thay vì logo mới, tức thiết kế trên một số áo đã lỗi thời.",
+                "evidence": "The delivery arrived this morning, and the quantities and sizes are correct. Unfortunately, four of the jackets have been embroidered with our old logo.",
+                "evidenceVi": "Hàng đến sáng nay, đúng số lượng và kích cỡ. Tiếc rằng bốn chiếc áo khoác được thêu logo cũ của chúng tôi.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-13-q3",
+                "en": "How many correctly embroidered jackets did the hospital receive on June 14?",
+                "vi": "Nhận bao nhiêu áo thêu đúng ngày 14/6?",
+                "options": [
+                  {
+                    "en": "Four",
+                    "vi": "Bốn",
+                    "why": "Bốn là số áo thêu logo cũ, không phải số đúng."
+                  },
+                  {
+                    "en": "Twelve",
+                    "vi": "Mười hai",
+                    "why": "Mười hai là tổng số áo khoác, gồm cả bốn áo sai."
+                  },
+                  {
+                    "en": "Eight",
+                    "vi": "Tám",
+                    "why": "Đúng: 12 trừ 4 bằng 8 áo đúng logo."
+                  },
+                  {
+                    "en": "Ten",
+                    "vi": "Mười",
+                    "why": "Mười là số áo đúng cần cho hội chợ và dự kiến có sau đợt thay đầu."
+                  }
+                ],
+                "correct": 2,
+                "why": "Hóa đơn ghi 12 áo khoác và email nói bốn áo thêu logo cũ. Như vậy tám áo còn lại có logo đúng.",
+                "evidence": "12 gray jackets, $46 each … Unfortunately, four of the jackets have been embroidered with our old logo.",
+                "evidenceVi": "12 áo khoác xám, mỗi chiếc 46 USD. Tiếc rằng bốn chiếc áo khoác được thêu logo cũ.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-13-q4",
+                "en": "What will happen to the faulty jackets when the first replacements arrive?",
+                "vi": "Những áo khoác có logo sai sẽ được xử lý thế nào khi đợt áo thay thế đầu tiên tới?",
+                "options": [
+                  {
+                    "en": "They will be collected the following Tuesday.",
+                    "vi": "Chúng sẽ được thu lại vào thứ Ba tuần sau.",
+                    "why": "Thứ Ba là lịch gửi hai áo thay thế còn lại; thu áo lỗi cùng đợt giao đầu chậm nhất thứ Sáu."
+                  },
+                  {
+                    "en": "The hospital must mail them to Northbank.",
+                    "vi": "Bệnh viện phải gửi chúng qua bưu điện tới Northbank.",
+                    "why": "Hãng bố trí người giao hàng thu áo lỗi, không yêu cầu bệnh viện tự gửi."
+                  },
+                  {
+                    "en": "They will be repaired at the hospital.",
+                    "vi": "Chúng sẽ được sửa ngay tại bệnh viện.",
+                    "why": "Không có thông tin sửa áo tại bệnh viện, hãng sẽ giao áo thay thế."
+                  },
+                  {
+                    "en": "They will be collected by the courier.",
+                    "vi": "Nhân viên giao nhận sẽ thu chúng lại.",
+                    "why": "Đúng: người giao hàng thu các áo lỗi khi giao đợt áo thay thế đầu tiên."
+                  }
+                ],
+                "correct": 3,
+                "why": "Hãng cho biết người giao hàng sẽ thu lại những áo lỗi khi giao đợt áo thay thế đầu tiên chậm nhất chiều thứ Sáu. Đây là yêu cầu đọc liên kết thư phản hồi, không cần dựa vào đáp án phép tính trước.",
+                "evidence": "Our production team can replace two of the incorrect jackets by Friday afternoon. … The courier will collect the faulty jackets when delivering the first replacements.",
+                "evidenceVi": "Đội sản xuất có thể thay hai áo sai chậm nhất chiều thứ Sáu. Người giao hàng sẽ thu các áo lỗi khi giao đợt áo thay thế đầu tiên.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr07-p7-13-q5",
+                "en": "What will be the revised invoice total?",
+                "vi": "Hóa đơn sửa tổng bao nhiêu?",
+                "options": [
+                  {
+                    "en": "$1,260",
+                    "vi": "1.260 đô",
+                    "why": "1.260 USD là hóa đơn ban đầu, chưa trừ phí."
+                  },
+                  {
+                    "en": "$1,168",
+                    "vi": "1.168 đô",
+                    "why": "1.168 USD tương đương trừ hai áo khoác 46 USD; không phải giảm như thỏa thuận."
+                  },
+                  {
+                    "en": "$1,076",
+                    "vi": "1.076 đô",
+                    "why": "1.076 USD tương đương trừ cả bốn áo khoác, nhưng chỉ giảm phí thêu."
+                  },
+                  {
+                    "en": "$1,240",
+                    "vi": "1.240 đô",
+                    "why": "Đúng: 1.260 − 4×5 = 1.240 USD."
+                  }
+                ],
+                "correct": 3,
+                "why": "Hãng thống nhất trừ phí thêu của bốn áo bị ảnh hưởng, mỗi logo 5 USD. Hóa đơn giảm 20 USD, từ 1.260 còn 1.240 USD.",
+                "evidence": "36 embroidered logos, $5 each. Delivery included. Total $1,260. … we will deduct the embroidery charge for all four affected jackets from your invoice.",
+                "evidenceVi": "36 logo thêu, mỗi chiếc 5 USD; đã gồm giao; tổng 1.260 USD. Chúng tôi sẽ trừ phí thêu cả bốn áo khoác bị ảnh hưởng khỏi hóa đơn.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR07",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v89-lr07-p7-13"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 3,
+            "multiple": true
+          }
+        }
+      ]
+    }
+  ]
+}

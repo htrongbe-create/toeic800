@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "review": "independent-reviewed-12-of-12",
+  "candidateSha256": "94bca1d66276f5e5a2dfee80bd0a66980b66c562c94aed9cb29977b5679ef481",
+  "answers": {
+    "v89-lr07-p7-03": [
+      2,
+      3
+    ],
+    "v89-lr07-p7-11": [
+      0,
+      1,
+      0,
+      3,
+      0
+    ],
+    "v89-lr07-p7-13": [
+      2,
+      1,
+      2,
+      3,
+      3
+    ]
+  },
+  "note": "Independent 54/54 keys and all 12 revised questions; direct answer security screening, precise completion date 20 March, independent collection question. Final direction/time refinement exactly per independent reviewer."
+}

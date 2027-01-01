@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "review": "independent-reviewed-7-of-7",
+  "candidateSha256": "d689da2523a0b9c586380c20f86a4c2038034cefe0b989fb15484fb24ae84d72",
+  "answers": {
+    "v88-lr06-p7-02": [
+      1,
+      1
+    ],
+    "v88-lr06-p7-11": [
+      2,
+      2,
+      0,
+      3,
+      3
+    ]
+  },
+  "note": "Independent review verified all 54 original answers, targeted 7 revised questions after correcting refund threshold option and written-confirmation deadline. Final Vietnamese phrasing polished exactly per reviewer."
+}

@@ -6,7 +6,7 @@ const server=http.createServer(async(req,res)=>{try{if(req.url==='/pilot-test'){
  for(const file of ['v86/exam-v86-core.js','v700/revision-data.js','v700/revision-core.js'])vm.runInContext(await fs.readFile(path.join(root,file),'utf8'),context);
  const m=context.window.EC700Revisions,view=context.ECRevisionBank.build(bank,m),rev=m.revisions.find(x=>x.exam==='LR06'&&x.id==='r2');
  assert.ok(rev);assert.equal(m.part2LR06QualityRevisions.newGroups,25);assert.equal(m.part2LR06QualityRevisions.newAudioCount,100);
- assert.equal(view.current('LR06'),'r2');const archived=view.resolve('LR06','r1'),active=view.resolve('LR06','r2'),old=archived.filter(g=>g.part===2),now=active.filter(g=>g.part===2);
+ assert.ok(view.versions('LR06').includes('r2'));assert.deepEqual(view.resolve('LR06').filter(g=>g.part===2),view.resolve('LR06','r2').filter(g=>g.part===2));const archived=view.resolve('LR06','r1'),active=view.resolve('LR06','r2'),old=archived.filter(g=>g.part===2),now=active.filter(g=>g.part===2);
  assert.equal(now.length,25);assert.deepEqual(archived.filter(g=>g.part!==2),active.filter(g=>g.part!==2));
  assert.ok(now.every((g,i)=>g.id!==old[i].id&&g.questions[0].correct===old[i].questions[0].correct));
  const clips=rev.replacements.flatMap(p=>p.group.source.map(s=>s.plannedAudio));assert.equal(clips.length,100);assert.equal(new Set(clips).size,100);

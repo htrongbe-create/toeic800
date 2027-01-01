@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "1a90daae306188c1f0554b70b8d9c3344bd9c00e874897613781fb554fea42d7",
+  "revisions": [
+    {
+      "exam": "LR06",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v88-lr06-p7-02",
+          "replacesId": "v88-lr06-p7-02",
+          "oldGroupSha256": "65477af3c18511879f53fbf27bc179a9c1b50bd77727b5d30c8b76ec4bc2410a",
+          "newGroupSha256": "ea99ea9cc0feb339474963e390bd8398592ef3c92d2334fbd0147696931f1eff",
+          "group": {
+            "id": "v700-repair-r3-lr06-p7-02",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đọc hiểu",
+            "level": "B2",
+            "topic": "Đọc hiểu",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr06-p7-02-s1",
+                "en": "To: Regional Store Managers\nFrom: Elaine Ford, Operations Director\nSubject: Revised Return Procedure\n\nEffective immediately, refunds for purchases over $300 require approval from a regional manager. Store employees should continue to process exchanges according to the existing policy. A revised return form has been uploaded to the company intranet. Please destroy any unused copies of the previous form by Friday.",
+                "vi": "Gửi: Quản lý cửa hàng vùng. Từ: Elaine Ford, Giám đốc vận hành. Chủ đề: Quy trình trả hàng sửa đổi. Có hiệu lực ngay, hoàn tiền cho giao dịch mua trên 300 đô cần quản lý vùng phê duyệt. Nhân viên cửa hàng tiếp tục xử lý đổi hàng theo chính sách hiện hành. Mẫu trả hàng mới đã tải lên mạng nội bộ. Hãy hủy bản mẫu cũ chưa sử dụng chậm nhất thứ Sáu."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr06-p7-02-q1",
+                "en": "Which transaction now requires special approval?",
+                "vi": "Giao dịch nào hiện cần phê duyệt đặc biệt?",
+                "options": [
+                  {
+                    "en": "A return made on Friday",
+                    "vi": "Trả hàng vào thứ Sáu.",
+                    "why": "Thứ Sáu là hạn hủy mẫu cũ, không quyết định việc phê duyệt."
+                  },
+                  {
+                    "en": "A refund for a purchase over $300",
+                    "vi": "Khoản hoàn tiền cho giao dịch mua trên 300 USD",
+                    "why": "Đúng: khoản hoàn tiền cho giao dịch mua trên 300 USD cần quản lý vùng phê duyệt."
+                  },
+                  {
+                    "en": "A purchase made online",
+                    "vi": "Mua trực tuyến.",
+                    "why": "Không quy định riêng cho giao dịch mua trực tuyến."
+                  },
+                  {
+                    "en": "Every product exchange",
+                    "vi": "Mọi lượt đổi hàng.",
+                    "why": "Đổi sản phẩm vẫn theo quy trình hiện hành, không phải mọi lần đều xin phê duyệt mới."
+                  }
+                ],
+                "correct": 1,
+                "why": "Quy định mới yêu cầu quản lý vùng phê duyệt hoàn tiền cho giao dịch mua trên 300 USD; các trao đổi sản phẩm vẫn theo quy định cũ.",
+                "evidence": "Effective immediately, refunds for purchases over $300 require approval from a regional manager.",
+                "evidenceVi": "Có hiệu lực ngay, việc hoàn tiền cho các giao dịch mua trên 300 USD cần quản lý vùng phê duyệt.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr06-p7-02-q2",
+                "en": "What should employees do by Friday?",
+                "vi": "Nhân viên cần làm gì chậm nhất thứ Sáu?",
+                "options": [
+                  {
+                    "en": "Upload customer receipts",
+                    "vi": "Tải biên lai khách hàng.",
+                    "why": "Không yêu cầu tải biên lai khách hàng lên mạng."
+                  },
+                  {
+                    "en": "Discard old return forms",
+                    "vi": "Hủy mẫu trả hàng cũ.",
+                    "why": "Đúng: loại bỏ/hủy những mẫu trả hàng cũ chưa dùng."
+                  },
+                  {
+                    "en": "Contact every regional manager",
+                    "vi": "Liên hệ mọi quản lý vùng.",
+                    "why": "Không yêu cầu liên hệ tất cả quản lý vùng."
+                  },
+                  {
+                    "en": "Change the exchange policy",
+                    "vi": "Sửa chính sách đổi hàng.",
+                    "why": "Chính sách đổi hàng vẫn giữ nguyên, không yêu cầu sửa."
+                  }
+                ],
+                "correct": 1,
+                "why": "Mẫu trả hàng đã được cập nhật trên mạng nội bộ; các bản chưa sử dụng của mẫu trước phải hủy chậm nhất thứ Sáu.",
+                "evidence": "Please destroy any unused copies of the previous form by Friday.",
+                "evidenceVi": "Vui lòng hủy mọi bản mẫu cũ chưa sử dụng chậm nhất thứ Sáu.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, clarify policy or confirmation detail",
+              "revision": "r3",
+              "replaces": "v88-lr06-p7-02"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v88-lr06-p7-11",
+          "replacesId": "v88-lr06-p7-11",
+          "oldGroupSha256": "f3e75ca9f462592828f11dd8e9da0e06bae1500b27020d3f842fa13f08c52ad6",
+          "newGroupSha256": "d244a7caa6e9370a4659c1a37ae16da3b4f5e93dbb761bd158c945175644d6d7",
+          "group": {
+            "id": "v700-repair-r3-lr06-p7-11",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đặt phòng hội thảo",
+            "level": "B2",
+            "topic": "Đặt phòng hội thảo",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr06-p7-11-s1",
+                "en": "From: Asha Lin <asha@oakfield.example> To: Lakeside Conference Centre. Subject: 14 June training day. We have reserved Room Birch for 24 staff members from 9 A.M. to 4 P.M. Our original booking includes a projector and lunch. Three colleagues from our Bristol office have now confirmed that they will attend, and I would like to add them to the reservation. One of them requires a dairy-free lunch. We also need a breakout space for two small groups after 2 P.M. Can you recommend an arrangement that keeps the additional cost below £180?",
+                "vi": "Từ: Asha Lin. Đến: Trung tâm hội nghị Lakeside. Chủ đề: Ngày đào tạo 14/6. Chúng tôi đặt phòng Birch cho 24 nhân viên từ 9 giờ đến 16 giờ. Đặt chỗ ban đầu có máy chiếu và bữa trưa. Ba đồng nghiệp từ Bristol nay xác nhận tham dự; tôi muốn thêm họ vào đặt chỗ. Một người cần bữa trưa không chứa sữa và chế phẩm từ sữa. Chúng tôi cũng cần không gian chia hai nhóm nhỏ sau 14 giờ. Có phương án nào giữ chi phí phát sinh dưới £180 không?"
+              },
+              {
+                "id": "v700-repair-r3-lr06-p7-11-s2",
+                "en": "Reply from Lakeside: Room Birch can accommodate up to 30 guests, so no room upgrade is necessary. Each additional lunch costs £18; dietary substitutions are included at no extra charge. Room Maple is available from 2 P.M. at a flat rate of £95 for the afternoon. Your larger group can remain in Birch while the second group uses Maple. Please send written confirmation of the revised attendee count and dietary requests no later than 10 June. Reservations are not amended until we receive your written confirmation.",
+                "vi": "Phản hồi Lakeside: Birch chứa tối đa 30 khách nên không cần đổi phòng lớn. Mỗi suất ăn thêm £18; thay món theo chế độ ăn không mất thêm phí. Maple trống từ 14 giờ, giá trọn buổi chiều £95. Nhóm lớn ở Birch, nhóm thứ hai dùng Maple. Vui lòng gửi xác nhận bằng văn bản về số người cập nhật và yêu cầu ăn uống chậm nhất ngày 10/6. Đặt chỗ chưa được sửa cho tới khi chúng tôi nhận xác nhận bằng văn bản."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr06-p7-11-q1",
+                "en": "Why did Ms. Lin write to the centre?",
+                "vi": "Vì sao bà Lin viết cho trung tâm?",
+                "options": [
+                  {
+                    "en": "To ask about a refund",
+                    "vi": "Hỏi hoàn tiền",
+                    "why": "Không yêu cầu hoàn phí đặt phòng."
+                  },
+                  {
+                    "en": "To arrange a tour of the premises",
+                    "vi": "Đặt lịch xem cơ sở",
+                    "why": "Không đề nghị đi tham quan cơ sở hội nghị."
+                  },
+                  {
+                    "en": "To request changes to an existing booking",
+                    "vi": "Xin thay đổi đặt chỗ hiện tại",
+                    "why": "Đúng: cô yêu cầu thay đổi đặt chỗ hiện có."
+                  },
+                  {
+                    "en": "To cancel a training day",
+                    "vi": "Hủy ngày đào tạo",
+                    "why": "Buổi đào tạo vẫn tổ chức, không có ý hủy."
+                  }
+                ],
+                "correct": 2,
+                "why": "Ms. Lin đã đặt phòng Birch, muốn thêm ba người và không gian chia nhóm với chi phí phát sinh dưới 180 bảng.",
+                "evidence": "Three colleagues from our Bristol office have now confirmed that they will attend, and I would like to add them to the reservation.",
+                "evidenceVi": "Ba đồng nghiệp từ văn phòng Bristol đã xác nhận tham dự, và tôi muốn thêm họ vào lượt đặt chỗ.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr06-p7-11-q2",
+                "en": "How many attendees are now expected?",
+                "vi": "Dự kiến có bao nhiêu người tham dự?",
+                "options": [
+                  {
+                    "en": "24",
+                    "vi": "24",
+                    "why": "24 là số người theo đặt chỗ ban đầu."
+                  },
+                  {
+                    "en": "30",
+                    "vi": "30",
+                    "why": "30 là sức chứa tối đa phòng Birch, không phải số người mới."
+                  },
+                  {
+                    "en": "27",
+                    "vi": "27",
+                    "why": "Đúng: 24 người ban đầu cộng 3 người nữa là 27."
+                  },
+                  {
+                    "en": "21",
+                    "vi": "21",
+                    "why": "21 là 24 trừ 3, nhưng đây là thêm người chứ không bớt."
+                  }
+                ],
+                "correct": 2,
+                "why": "Đặt chỗ lúc đầu 24 nhân viên. Thêm ba người đã xác nhận, tổng số dự là 27 người.",
+                "evidence": "We have reserved Room Birch for 24 staff members from 9 A.M. to 4 P.M. … Three colleagues from our Bristol office have now confirmed that they will attend",
+                "evidenceVi": "Chúng tôi đã đặt phòng Birch cho 24 nhân viên từ 9 giờ đến 16 giờ. Ba đồng nghiệp từ Bristol đã xác nhận tham dự.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr06-p7-11-q3",
+                "en": "What is indicated about Room Birch?",
+                "vi": "Điều gì được cho biết về Birch?",
+                "options": [
+                  {
+                    "en": "It can seat the expanded group.",
+                    "vi": "Có thể chứa nhóm tăng thêm.",
+                    "why": "Đúng: Birch có thể chứa nhóm có thêm người."
+                  },
+                  {
+                    "en": "It is unavailable after lunch.",
+                    "vi": "Không trống sau bữa trưa.",
+                    "why": "Nhóm lớn vẫn có thể ở Birch sau 14 giờ."
+                  },
+                  {
+                    "en": "It lacks audiovisual equipment.",
+                    "vi": "Không có thiết bị nghe nhìn.",
+                    "why": "Đặt phòng ban đầu đã bao gồm máy chiếu."
+                  },
+                  {
+                    "en": "It is being refurbished.",
+                    "vi": "Đang cải tạo.",
+                    "why": "Không nói phòng đang được sửa chữa."
+                  }
+                ],
+                "correct": 0,
+                "why": "Birch chứa tối đa 30 khách, đủ cho số mới là 27. Phía hội nghị nói không phải đổi phòng lớn hơn.",
+                "evidence": "Room Birch can accommodate up to 30 guests, so no room upgrade is necessary.",
+                "evidenceVi": "Phòng Birch có thể chứa tối đa 30 khách nên không cần đổi lên phòng lớn hơn.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr06-p7-11-q4",
+                "en": "What would the proposed additions cost?",
+                "vi": "Các bổ sung sẽ tốn bao nhiêu?",
+                "options": [
+                  {
+                    "en": "£54",
+                    "vi": "54 bảng",
+                    "why": "54 bảng chỉ là chi phí ba suất ăn thêm, chưa có phòng Maple."
+                  },
+                  {
+                    "en": "£113",
+                    "vi": "113 bảng",
+                    "why": "113 bảng là một suất ăn cộng phòng Maple, thiếu hai suất."
+                  },
+                  {
+                    "en": "£180",
+                    "vi": "180 bảng",
+                    "why": "180 bảng là ngân sách giới hạn, không phải báo giá."
+                  },
+                  {
+                    "en": "£149",
+                    "vi": "149 bảng",
+                    "why": "Đúng: 3×18 + 95 = 149 bảng, dưới giới hạn 180 bảng."
+                  }
+                ],
+                "correct": 3,
+                "why": "Ba suất ăn thêm giá 18 bảng mỗi suất, tổng 54 bảng; thuê phòng Maple 95 bảng. Chi phí thêm là 149 bảng, không tính phụ phí chế độ ăn.",
+                "evidence": "Three colleagues from our Bristol office have now confirmed that they will attend … Each additional lunch costs £18; dietary substitutions are included at no extra charge. Room Maple is available from 2 P.M. at a flat rate of £95 for the afternoon.",
+                "evidenceVi": "Ba đồng nghiệp từ văn phòng Bristol đã xác nhận tham dự. Mỗi suất ăn thêm giá 18 bảng; thay món theo chế độ ăn không mất phụ phí. Phòng Maple trống từ 14 giờ, giá trọn buổi chiều 95 bảng.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr06-p7-11-q5",
+                "en": "What must Ms. Lin do to secure the changes?",
+                "vi": "Bà Lin phải làm gì để xác nhận thay đổi?",
+                "options": [
+                  {
+                    "en": "Book a larger room.",
+                    "vi": "Đặt phòng lớn hơn.",
+                    "why": "Không cần đặt phòng lớn hơn vì Birch đủ chỗ."
+                  },
+                  {
+                    "en": "Pay a deposit at reception.",
+                    "vi": "Nộp tiền cọc ở lễ tân.",
+                    "why": "Không có yêu cầu nộp tiền đặt cọc tại lễ tân."
+                  },
+                  {
+                    "en": "Arrange her own catering.",
+                    "vi": "Tự thu xếp đồ ăn.",
+                    "why": "Bên hội nghị vẫn phục vụ suất ăn thêm, không cần tự thuê đồ ăn."
+                  },
+                  {
+                    "en": "Send written confirmation by the stated deadline.",
+                    "vi": "Gửi xác nhận bằng văn bản chậm nhất vào hạn đã nêu.",
+                    "why": "Đúng: gửi xác nhận bằng văn bản chậm nhất hạn quy định để thay đổi được chốt."
+                  }
+                ],
+                "correct": 3,
+                "why": "Phía hội nghị yêu cầu gửi số người và yêu cầu ăn uống trước hoặc vào 10/6; chỉ sửa đặt chỗ sau khi nhận xác nhận bằng văn bản.",
+                "evidence": "Please send written confirmation of the revised attendee count and dietary requests no later than 10 June. Reservations are not amended until we receive your written confirmation.",
+                "evidenceVi": "Vui lòng gửi xác nhận bằng văn bản về số người cập nhật và yêu cầu ăn uống chậm nhất ngày 10/6. Đặt chỗ chỉ được sửa sau khi chúng tôi nhận xác nhận bằng văn bản.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR06",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, clarify policy or confirmation detail",
+              "revision": "r3",
+              "replaces": "v88-lr06-p7-11"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2,
+            "multiple": true
+          }
+        }
+      ]
+    }
+  ]
+}

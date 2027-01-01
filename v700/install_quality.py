@@ -51,7 +51,7 @@ def rows_from_sources(root):
             assert len(r['why'].split())>=8 and all(len(t.split())>=6 for t in r['reasons'])
             if d['part']==1:
                 assert re.fullmatch(r'[a-f0-9]{64}',r['imageSha256']) and r['imagePath'].lower().endswith(('.jpg','.jpeg','.png','.webp'))
-            if d['part'] in (3,4):
+            if d['part'] in (3,4,7):
                 assert isinstance(r.get('evidence'),str) and r['evidence'].strip() and isinstance(r.get('evidenceVi'),str) and r['evidenceVi'].strip()
                 if 'graphicSha256' in r:assert re.fullmatch(r'[a-f0-9]{64}',r['graphicSha256'])
             out[qid]=(d['exam'],d['part'],r)
@@ -170,7 +170,7 @@ def install(site,root=ROOT):
             assert expected==row['imagePath'],(qid,expected)
             image=(site/expected).resolve()
             assert image.is_relative_to(site.resolve()) and digest_bytes(image.read_bytes())==row['imageSha256'],qid
-        if part in (3,4):
+        if part in (3,4,7):
             if g.get('graphic'):
                 assert row['graphicSha256']==digest_bytes(json.dumps(g['graphic'],ensure_ascii=False,separators=(',',':'),sort_keys=True).encode()),qid
             else:assert 'graphicSha256' not in row,qid
@@ -179,7 +179,7 @@ def install(site,root=ROOT):
             generated[qid]['evidence']=row['evidence'];generated[qid]['evidenceVi']=row['evidenceVi']
         if g['id'] in archived: historical.add(qid);continue
         q['why']=row['why']
-        if part in (3,4):q['evidence']=row['evidence'];q['evidenceVi']=row['evidenceVi']
+        if part in (3,4,7):q['evidence']=row['evidence'];q['evidenceVi']=row['evidenceVi']
         for o,r in zip(q['options'],row['reasons']):o['why']=r
     # Reuse old P2 exact-match reasons, not duplicated in the generated asset.
     side=parse_js(site/'v700/part2-option-reasons.js');synced=set()
@@ -199,6 +199,9 @@ def install(site,root=ROOT):
     report['activePart6Revisions']=pub_registry.get('part6QualityRevisions',{}).get('questions',0)
     report['part6RepairedAmbiguities']=pub_registry.get('part6QualityRevisions',{}).get('repairedAmbiguities',0)
     report['activeLR06Part2Revisions']=pub_registry.get('part2LR06QualityRevisions',{}).get('newGroups',0)
+    report['activeLR01Part7Revisions']=pub_registry.get('lr01Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR06Part7Revisions']=pub_registry.get('lr06Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR07Part7Revisions']=pub_registry.get('lr07Part7QualityRevisions',{}).get('questions',0)
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)

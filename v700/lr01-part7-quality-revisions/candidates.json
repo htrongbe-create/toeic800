@@ -1,0 +1,384 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "cd9dc871b6eccec922c505828274633c666bc307ee4c057d6f62569e66b60d46",
+  "revisions": [
+    {
+      "exam": "LR01",
+      "id": "r2",
+      "parent": "r1",
+      "replacements": [
+        {
+          "baseGroupId": "v86-to-r01-p7-06",
+          "replacesId": "v86-to-r01-p7-06",
+          "oldGroupSha256": "1ab3daba3fe436ed1e369820277738fdc37b55e97a3144679fdcf68a4f8c4b2c",
+          "newGroupSha256": "1b3d6a798b5f11f16210adea4f9a55df430344d64e95d2f6cd4f25c479852b41",
+          "group": {
+            "id": "v700-repair-r2-lr01-p7-06",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hướng dẫn · Gửi bản thảo",
+            "level": "B2",
+            "topic": "Single passage",
+            "source": [
+              {
+                "en": "CALL FOR SUBMISSIONS — CITY WALKS",
+                "vi": "MỜI GỬI BÀI — DẠO QUANH THÀNH PHỐ",
+                "id": "v700-repair-r2-lr01-p7-06-s1"
+              },
+              {
+                "en": "City Walks is preparing a special issue featuring lesser-known public gardens. We invite readers to submit an original account of a visit, accompanied by two photographs they took themselves. Articles should be between 500 and 700 words and should describe how the location can be reached using public transportation. We cannot consider accounts of privately owned gardens that require an invitation to enter.",
+                "vi": "City Walks chuẩn bị số đặc biệt về vườn công cộng ít được biết. Mời độc giả gửi bài kể chuyến thăm tự viết và hai ảnh tự chụp. Bài dài 500–700 từ, mô tả cách đi phương tiện công cộng. Không xét bài về vườn tư nhân phải có lời mời mới vào.",
+                "id": "v700-repair-r2-lr01-p7-06-s2"
+              },
+              {
+                "en": "Submit your article as a document attachment by October 12. Please provide the photographs in separate files; images embedded in the document often lose detail when enlarged. Selected contributors will receive a printed copy of the issue, due out in December. By October 30, we will contact everyone whose work has been selected.",
+                "vi": "Gửi bài dưới dạng tài liệu đính kèm trước hoặc vào 12/10. Hãy gửi ảnh thành file riêng; ảnh nhúng thường mất chi tiết khi phóng to. Người có bài được chọn nhận một bản in số tháng 12. Chậm nhất ngày 30/10, chúng tôi sẽ liên hệ mọi người có tác phẩm đã được chọn.",
+                "id": "v700-repair-r2-lr01-p7-06-s3"
+              }
+            ],
+            "questions": [
+              {
+                "en": "What must an article include?",
+                "vi": "Bài viết phải bao gồm gì?",
+                "options": [
+                  {
+                    "en": "Information about reaching the garden by public transit.",
+                    "vi": "Thông tin đi đến vườn bằng phương tiện công cộng.",
+                    "why": "Đúng: thông tin cách đến khu vườn bằng giao thông công cộng là bắt buộc."
+                  },
+                  {
+                    "en": "A quotation from a garden owner.",
+                    "vi": "Trích dẫn của chủ vườn.",
+                    "why": "Không yêu cầu trích dẫn lời của chủ vườn."
+                  },
+                  {
+                    "en": "A review of a nearby restaurant.",
+                    "vi": "Đánh giá nhà hàng gần đó.",
+                    "why": "Không yêu cầu nhận xét nhà hàng gần đó."
+                  },
+                  {
+                    "en": "A description of a private invitation.",
+                    "vi": "Mô tả lời mời riêng.",
+                    "why": "Các vườn tư nhân phải có lời mời mới vào bị loại, không phải yêu cầu mô tả."
+                  }
+                ],
+                "correct": 0,
+                "why": "Bài viết phải nêu cách đến khu vườn bằng phương tiện công cộng, bên cạnh yêu cầu về độ dài và ảnh tự chụp.",
+                "evidence": "Articles should be between 500 and 700 words and should describe how the location can be reached using public transportation.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-06-q1",
+                "evidenceVi": "Bài viết cần dài 500–700 từ và mô tả cách đến địa điểm bằng phương tiện giao thông công cộng."
+              },
+              {
+                "en": "Why should photographs be attached separately?",
+                "vi": "Tại sao ảnh nên đính kèm riêng?",
+                "options": [
+                  {
+                    "en": "To reduce the word count.",
+                    "vi": "Để giảm số từ.",
+                    "why": "Không liên quan đến số từ của bài."
+                  },
+                  {
+                    "en": "To keep contributors' names private.",
+                    "vi": "Để giữ bí mật tên người viết.",
+                    "why": "Không nói gửi ảnh riêng để ẩn tên người viết."
+                  },
+                  {
+                    "en": "To make the submission arrive sooner.",
+                    "vi": "Để bài gửi đến sớm hơn.",
+                    "why": "Không nói giúp bài gửi đến nhanh hơn."
+                  },
+                  {
+                    "en": "To preserve image quality.",
+                    "vi": "Để giữ chất lượng ảnh.",
+                    "why": "Đúng: giữ chi tiết, tức bảo toàn chất lượng hình ảnh."
+                  }
+                ],
+                "correct": 3,
+                "why": "Ảnh được yêu cầu gửi thành các tệp riêng vì nếu nhúng trong tài liệu, chúng thường mất chi tiết lúc phóng to.",
+                "evidence": "Please provide the photographs in separate files; images embedded in the document often lose detail when enlarged.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-06-q2",
+                "evidenceVi": "Vui lòng gửi ảnh thành các tệp riêng; ảnh nhúng trong tài liệu thường mất chi tiết khi phóng to."
+              },
+              {
+                "en": "What will happen by October 30?",
+                "vi": "Điều gì sẽ xảy ra chậm nhất 30/10?",
+                "options": [
+                  {
+                    "en": "The submission period will begin.",
+                    "vi": "Thời gian gửi bài bắt đầu.",
+                    "why": "Hạn nộp bài đã là 12/10, không bắt đầu vào 30/10."
+                  },
+                  {
+                    "en": "Successful contributors will be notified.",
+                    "vi": "Người có bài được chọn sẽ được thông báo.",
+                    "why": "Đúng: tác giả có bài được chọn sẽ nhận thông báo chậm nhất 30/10."
+                  },
+                  {
+                    "en": "The magazine will be mailed.",
+                    "vi": "Tạp chí sẽ được gửi bưu điện.",
+                    "why": "Số tạp chí dự kiến phát hành tháng 12, không gửi vào 30/10."
+                  },
+                  {
+                    "en": "All photographs will be returned.",
+                    "vi": "Toàn bộ ảnh được trả lại.",
+                    "why": "Không nói trả lại toàn bộ ảnh vào ngày này."
+                  }
+                ],
+                "correct": 1,
+                "why": "Hạn nộp là 12/10. Tạp chí sẽ liên hệ tất cả những người có bài được chọn trước hoặc vào ngày 30/10.",
+                "evidence": "By October 30, we will contact everyone whose work has been selected.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-06-q3",
+                "evidenceVi": "Chúng tôi sẽ liên hệ mọi người có tác phẩm được chọn chậm nhất vào ngày 30/10."
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "multiple": false,
+            "documentCount": 1,
+            "exam": "LR01",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "provenance": {
+              "origin": "Original English Compass, clarify wording of original passage",
+              "revision": "r2",
+              "replaces": "v86-to-r01-p7-06"
+            }
+          }
+        },
+        {
+          "baseGroupId": "v86-to-r01-p7-15",
+          "replacesId": "v86-to-r01-p7-15",
+          "oldGroupSha256": "c78cecb1c4888b8b331232fb8fc8125d53abb33bb39ad1b092a9bcf5787698e1",
+          "newGroupSha256": "4c246c4d6ae78da6abf1022d40d1a3689d8e82fe6179becb0e5195cc309bb468",
+          "group": {
+            "id": "v700-repair-r2-lr01-p7-15",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Ba văn bản · Chính sách cửa hàng, biên nhận, thư khách hàng",
+            "level": "B2",
+            "topic": "Multiple passages",
+            "source": [
+              {
+                "en": "DOCUMENT A — LARCH & LINEN ONLINE SHOP: RETURNS",
+                "vi": "VĂN BẢN A — LARCH & LINEN: TRẢ HÀNG",
+                "id": "v700-repair-r2-lr01-p7-15-s1"
+              },
+              {
+                "en": "Unused standard items may be returned within 30 days of delivery for a refund to the original payment method. Products that have been embroidered with a customer's initials cannot be returned unless a manufacturing error is confirmed. If only part of a set purchased at a promotional price is returned, any retained items will be charged at their regular individual prices. To arrange a return, use the order number and choose a reason in the customer portal. We provide a prepaid return label if we sent an incorrect item.",
+                "vi": "Mặt hàng tiêu chuẩn chưa dùng được trả trong 30 ngày từ khi giao, hoàn phương thức thanh toán cũ. Sản phẩm thêu chữ cái đầu tên khách không được trả trừ khi xác minh lỗi sản xuất. Nếu chỉ trả lại một phần của bộ mua với giá khuyến mãi, mỗi món giữ lại sẽ được tính theo giá lẻ thông thường. Để trả, dùng mã đơn và chọn lý do cổng khách hàng. Cung cấp nhãn trả hàng trả trước nếu gửi nhầm món.",
+                "id": "v700-repair-r2-lr01-p7-15-s2"
+              },
+              {
+                "en": "DOCUMENT B — ORDER RECEIPT, Order LL-4831, 2 April",
+                "vi": "VĂN BẢN B — BIÊN NHẬN, Đơn LL-4831, 2/4",
+                "id": "v700-repair-r2-lr01-p7-15-s3"
+              },
+              {
+                "en": "Set of two plain linen pillow covers, colors sage and cream: $48 (regular individual price $30 each). One personalized travel pouch, initials K.R., $24. Delivery $0. Total charged $72. Delivered April 5.",
+                "vi": "Bộ hai vỏ gối linen trơn, màu xanh xô thơm và kem: 48 USD (giá lẻ thường 30/món). Một túi du lịch cá nhân hóa, chữ K.R., 24 USD. Giao 0 USD. Tổng 72 USD. Giao 5/4.",
+                "id": "v700-repair-r2-lr01-p7-15-s4"
+              },
+              {
+                "en": "DOCUMENT C — CUSTOMER MESSAGE, April 9",
+                "vi": "VĂN BẢN C — TIN NHẮN KHÁCH, 9/4",
+                "id": "v700-repair-r2-lr01-p7-15-s5"
+              },
+              {
+                "en": "Hello, I received my order on Friday. Both pillow covers are the colors I ordered, but after placing them beside my furniture I decided the cream one is not a good match. I would like to keep the sage cover and return the other unused cover. The travel pouch is different: the initials on it are K.P., although I entered K.R. when ordering. I've attached a photograph of the stitching and a copy of the order receipt. Could you let me know how to proceed with both items? I would prefer a corrected pouch to a refund if possible. — Kira Ross",
+                "vi": "Xin chào, tôi nhận đơn thứ Sáu. Hai vỏ đúng màu đã đặt, nhưng đặt cạnh nội thất thì màu kem không hợp. Tôi muốn giữ vỏ xanh và trả vỏ kia chưa dùng. Túi du lịch khác: chữ thêu K.P. dù tôi nhập K.R. khi đặt. Tôi đính kèm ảnh đường thêu và biên nhận. Xin hướng dẫn xử lý cả hai món. Nếu được, tôi muốn túi sửa đúng hơn hoàn tiền. — Kira Ross",
+                "id": "v700-repair-r2-lr01-p7-15-s6"
+              }
+            ],
+            "questions": [
+              {
+                "en": "Under what condition can a personalized product be returned?",
+                "vi": "Sản phẩm cá nhân hóa được trả trong điều kiện nào?",
+                "options": [
+                  {
+                    "en": "A production mistake is verified.",
+                    "vi": "Xác minh lỗi sản xuất.",
+                    "why": "Đúng: phải xác minh một lỗi sản xuất."
+                  },
+                  {
+                    "en": "Its owner changes their preferred color.",
+                    "vi": "Chủ đổi màu yêu thích.",
+                    "why": "Đổi màu ưa thích không phải lý do trả hàng cá nhân hóa."
+                  },
+                  {
+                    "en": "It was ordered as part of a discounted set.",
+                    "vi": "Đã đặt trong bộ giảm giá.",
+                    "why": "Mua theo bộ giảm giá không tạo quyền trả đồ cá nhân hóa."
+                  },
+                  {
+                    "en": "The customer pays the regular delivery charge.",
+                    "vi": "Khách trả phí giao thường.",
+                    "why": "Chính sách không nêu trả phí giao hàng để được đổi đồ cá nhân hóa."
+                  }
+                ],
+                "correct": 0,
+                "why": "Sản phẩm có thêu chữ cái tên khách chỉ được trả khi xác nhận có lỗi sản xuất. Thay đổi sở thích cá nhân không phải ngoại lệ.",
+                "evidence": "Products that have been embroidered with a customer's initials cannot be returned unless a manufacturing error is confirmed.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-15-q1",
+                "evidenceVi": "Sản phẩm đã thêu chữ cái đầu tên khách không được trả trừ khi xác nhận có lỗi sản xuất."
+              },
+              {
+                "en": "Why does Ms. Ross want to return one pillow cover?",
+                "vi": "Vì sao cô Ross muốn trả một vỏ gối?",
+                "options": [
+                  {
+                    "en": "It does not coordinate with her furniture.",
+                    "vi": "Không hợp nội thất.",
+                    "why": "Đúng: màu của nó không hài hòa với đồ nội thất."
+                  },
+                  {
+                    "en": "It arrived in an incorrect color.",
+                    "vi": "Màu giao sai.",
+                    "why": "Cả hai vỏ đều được giao đúng màu đã đặt."
+                  },
+                  {
+                    "en": "Its embroidered initials are incorrect.",
+                    "vi": "Chữ thêu sai.",
+                    "why": "Chữ thêu sai là lỗi của túi du lịch, không phải vỏ gối trơn."
+                  },
+                  {
+                    "en": "It was damaged during delivery.",
+                    "vi": "Hỏng khi giao.",
+                    "why": "Không nhắc vỏ gối bị hư trong khi giao."
+                  }
+                ],
+                "correct": 0,
+                "why": "Hai vỏ gối đúng màu đã đặt, nhưng khách thấy màu kem không hợp với nội thất; cô muốn giữ màu xanh và trả vỏ kem chưa dùng.",
+                "evidence": "Both pillow covers are the colors I ordered, but after placing them beside my furniture I decided the cream one is not a good match.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-15-q2",
+                "evidenceVi": "Hai vỏ gối đều đúng màu tôi đặt, nhưng sau khi để cạnh đồ nội thất, tôi thấy màu kem không phù hợp."
+              },
+              {
+                "en": "If the cream cover is accepted for return, how much of the original set price will be refunded?",
+                "vi": "Nếu nhận trả vỏ kem, khoản hoàn từ giá bộ là bao nhiêu?",
+                "options": [
+                  {
+                    "en": "$18.",
+                    "vi": "18 USD.",
+                    "why": "Đúng: 48 USD giá bộ trừ 30 USD giá lẻ món giữ lại bằng 18 USD."
+                  },
+                  {
+                    "en": "$24.",
+                    "vi": "24 USD.",
+                    "why": "24 USD là giá túi cá nhân hóa hoặc nửa giá bộ, không áp dụng quy định giá lẻ."
+                  },
+                  {
+                    "en": "$30.",
+                    "vi": "30 USD.",
+                    "why": "30 USD là giá lẻ của món giữ lại, không phải số được hoàn."
+                  },
+                  {
+                    "en": "$48.",
+                    "vi": "48 USD.",
+                    "why": "48 USD là giá trọn bộ, khách chỉ trả một vỏ nên không hoàn cả bộ."
+                  }
+                ],
+                "correct": 0,
+                "why": "Bộ hai vỏ gối mua 48 USD. Nếu trả một món, món giữ lại tính giá lẻ thường 30 USD. Số hoàn bằng 48 trừ 30, tức 18 USD.",
+                "evidence": "If only part of a set purchased at a promotional price is returned, any retained items will be charged at their regular individual prices. … Set of two plain linen pillow covers, colors sage and cream: $48 (regular individual price $30 each). … I would like to keep the sage cover and return the other unused cover.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-15-q3",
+                "evidenceVi": "Nếu chỉ trả lại một phần của bộ mua với giá khuyến mãi, mỗi món giữ lại sẽ được tính theo giá lẻ thông thường. Bộ hai vỏ gối vải lanh trơn màu xanh xô thơm và kem giá 48 USD (giá lẻ 30 USD mỗi món). Tôi muốn giữ vỏ xanh xô thơm và trả lại vỏ kia chưa dùng."
+              },
+              {
+                "en": "What does Ms. Ross provide to support her claim about the pouch?",
+                "vi": "Cô Ross cung cấp gì hỗ trợ khiếu nại túi?",
+                "options": [
+                  {
+                    "en": "A sample of the original fabric.",
+                    "vi": "Mẫu vải gốc.",
+                    "why": "Không gửi mẫu vải của sản phẩm ban đầu."
+                  },
+                  {
+                    "en": "A photograph showing the lettering.",
+                    "vi": "Ảnh cho thấy chữ thêu.",
+                    "why": "Đúng: ảnh cho thấy các chữ cái đã thêu."
+                  },
+                  {
+                    "en": "A receipt from a different order.",
+                    "vi": "Biên nhận đơn khác.",
+                    "why": "Biên nhận đính kèm là của chính đơn hàng đang khiếu nại, không phải đơn khác."
+                  },
+                  {
+                    "en": "A statement from a delivery driver.",
+                    "vi": "Xác nhận tài xế giao.",
+                    "why": "Không có lời khai của người giao hàng."
+                  }
+                ],
+                "correct": 1,
+                "why": "Ms. Ross đính kèm ảnh đường thêu thể hiện chữ K.P. và bản sao biên nhận đơn ghi K.R. để chứng minh sai chữ.",
+                "evidence": "I've attached a photograph of the stitching and a copy of the order receipt.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-15-q4",
+                "evidenceVi": "Tôi đã đính kèm ảnh đường thêu và bản sao biên nhận đơn hàng."
+              },
+              {
+                "en": "What outcome does Ms. Ross prefer regarding the personalized item?",
+                "vi": "Cô Ross ưu tiên kết quả nào cho món cá nhân hóa?",
+                "options": [
+                  {
+                    "en": "Keeping the incorrect item at a discount.",
+                    "vi": "Giữ món sai với giá giảm.",
+                    "why": "Không nói muốn giữ sản phẩm sai với giá giảm."
+                  },
+                  {
+                    "en": "Receiving store credit for another product.",
+                    "vi": "Nhận tín dụng mua món khác.",
+                    "why": "Không yêu cầu tín dụng cửa hàng để mua món khác."
+                  },
+                  {
+                    "en": "Having the order cancelled entirely.",
+                    "vi": "Hủy toàn bộ đơn.",
+                    "why": "Không muốn hủy toàn bộ đơn, chỉ xử lý hai món."
+                  },
+                  {
+                    "en": "Receiving one with the intended initials.",
+                    "vi": "Nhận túi có đúng chữ đã đặt.",
+                    "why": "Đúng: nhận một chiếc túi có chữ cái đúng như đã đặt."
+                  }
+                ],
+                "correct": 3,
+                "why": "Khách nói nếu có thể, cô muốn nhận túi đã được sửa đúng chữ cái thay vì hoàn tiền.",
+                "evidence": "I would prefer a corrected pouch to a refund if possible.",
+                "part": 7,
+                "id": "v700-repair-r2-lr01-p7-15-q5",
+                "evidenceVi": "Nếu có thể, tôi muốn nhận chiếc túi đã sửa đúng thay vì được hoàn tiền."
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "multiple": true,
+            "documentCount": 3,
+            "exam": "LR01",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "provenance": {
+              "origin": "Original English Compass, clarify wording of original passage",
+              "revision": "r2",
+              "replaces": "v86-to-r01-p7-15"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

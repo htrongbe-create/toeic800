@@ -1,0 +1,512 @@
+{
+  "schema": 1,
+  "exam": "LR07",
+  "part": 7,
+  "reviewed": 42,
+  "rows": {
+    "v89-lr07-p7-01-q1": {
+      "sha": "2d411fbfb2afea0636cff3aa5af7f47cc5b82680f0504aecee53da8e345aaf92",
+      "why": "Kiện hàng chứa thiết bị điện tử trị giá trên 500 USD nên cần người nhận ký xác nhận giao hàng.",
+      "reasons": [
+        "Không thông báo địa chỉ giao hàng thiếu thông tin.",
+        "Thứ Ba là ngày hàng rời kho, không nói ngày đặt hàng là nguyên nhân.",
+        "Không nhắc khách yêu cầu hoàn tiền.",
+        "Đúng: kiện hàng chứa thiết bị điện tử có giá trị cao."
+      ],
+      "evidence": "A signature will be required at delivery because the package contains electronic equipment valued at more than $500.",
+      "evidenceVi": "Khi giao hàng cần ký nhận vì kiện hàng chứa thiết bị điện tử có trị giá trên 500 USD."
+    },
+    "v89-lr07-p7-01-q2": {
+      "sha": "d7599ea5a918ebec03d10e4a62fa87d991c8cf45e65c6c330a69d89e5be928ba",
+      "why": "Để đổi ngày giao hoặc ủy quyền hàng xóm nhận, khách phải vào website hãng vận chuyển trước 20 giờ thứ Năm.",
+      "reasons": [
+        "Đúng: phải thực hiện thay đổi trước 20 giờ thứ Năm.",
+        "Thứ Sáu là ngày giao dự kiến, không phải hạn đổi thông tin.",
+        "Phải đổi trước khi hàng đến, không sau khi nhận hàng.",
+        "Thứ Ba là ngày hàng rời trung tâm, không phải hạn đổi."
+      ],
+      "evidence": "To authorize delivery to a neighbor or change the delivery date, visit the carrier's website before 8 P.M. on Thursday.",
+      "evidenceVi": "Để ủy quyền giao hàng cho hàng xóm hoặc thay đổi ngày giao, hãy truy cập website hãng vận chuyển trước 20 giờ thứ Năm."
+    },
+    "v89-lr07-p7-02-q1": {
+      "sha": "76d80f5854de3fbc49bcab3ba8eef0228065c2a5b73fe5d6a4280d6f6e4b38e6",
+      "why": "Vị trí trợ lý lập lịch phụ trách điều phối đặt phòng học và duy trì lịch sự kiện của trường đại học.",
+      "reasons": [
+        "Đúng: điều phối các lượt đặt phòng là nhiệm vụ của vị trí tuyển dụng.",
+        "Không nói sửa chữa thiết bị trong lớp học.",
+        "Yêu cầu biết bảng tính, không giao nhiệm vụ dạy khóa bảng tính.",
+        "Không giao trợ lý tuyển giáo sư đại học."
+      ],
+      "evidence": "Riverton University seeks an assistant to coordinate classroom reservations and maintain event calendars.",
+      "evidenceVi": "Đại học Riverton tìm trợ lý điều phối các lượt đặt phòng học và duy trì lịch sự kiện."
+    },
+    "v89-lr07-p7-02-q2": {
+      "sha": "d939704698601845daa4a6351111eb3b8f7ab5053b01381ff3d86a7dce94d80c",
+      "why": "Thông báo ưu tiên người từng có kinh nghiệm làm tại một cơ sở giáo dục, không bắt buộc chứng chỉ giảng dạy.",
+      "reasons": [
+        "Không nêu yêu cầu chứng chỉ dạy học chuyên nghiệp.",
+        "Không ưu tiên kinh nghiệm bảo trì tòa nhà.",
+        "Công việc từ thứ Hai đến thứ Sáu, không ưu tiên chăm sóc khách cuối tuần.",
+        "Đúng: kinh nghiệm làm việc ở một cơ sở giáo dục là lợi thế."
+      ],
+      "evidence": "Previous experience in an educational institution is preferred.",
+      "evidenceVi": "Ưu tiên người có kinh nghiệm trước đây tại một cơ sở giáo dục."
+    },
+    "v89-lr07-p7-04-q1": {
+      "sha": "b01cca9c58a7ad66057bef26f2c448888aa961b76268df52c00b555ac38eda3a",
+      "why": "Sự kiện tham quan nghệ thuật có xe đưa đón miễn phí giữa các địa điểm tham gia.",
+      "reasons": [
+        "Không nhắc xe buýt sân bay trong sự kiện.",
+        "Không phát vé tàu giảm giá cho khách.",
+        "Không có dịch vụ thuê xe đạp được đề cập.",
+        "Đúng: có xe đưa đón miễn phí giữa các địa điểm."
+      ],
+      "evidence": "a free shuttle will operate between participating locations.",
+      "evidenceVi": "Một xe đưa đón miễn phí sẽ hoạt động giữa những địa điểm tham gia sự kiện."
+    },
+    "v89-lr07-p7-04-q2": {
+      "sha": "86f9905e69c3a29366a9b5223449e418d2001aed11009418c3c173bfd184cd3a",
+      "why": "Phòng tranh cho vào miễn phí, nhưng một số hội thảo trong sự kiện có thể yêu cầu đăng ký trước.",
+      "reasons": [
+        "Vào phòng tranh miễn phí, không nêu phải đăng ký trước.",
+        "Đúng: một số buổi hội thảo yêu cầu đăng ký trước.",
+        "Trung tâm du khách phát bản đồ từ 16 giờ, không cần đăng ký được nêu.",
+        "Bản đồ in có thể nhận tại trung tâm du khách, không phải đăng ký trước."
+      ],
+      "evidence": "Some workshops require advance registration, although admission to the galleries is free.",
+      "evidenceVi": "Một số hội thảo yêu cầu đăng ký trước, mặc dù vào các phòng tranh được miễn phí."
+    },
+    "v89-lr07-p7-05-q1": {
+      "sha": "aa55d9b791b5448318f3434276408100a571bd09536832d93b8e18ae0f40a3b3",
+      "why": "Mẫu khiếu nại đã cập nhật bổ sung phần ghi các hành động xử lý theo dõi sau khi nhận khiếu nại.",
+      "reasons": [
+        "Mẫu có trên mạng nội bộ, không yêu cầu gửi qua bưu điện cho khách.",
+        "Không giới hạn việc sử dụng mẫu vào thứ Sáu.",
+        "Đúng: có thêm mục ghi việc theo dõi, xử lý tiếp theo.",
+        "Mẫu mới vẫn dành cho mọi khiếu nại dịch vụ."
+      ],
+      "evidence": "The form includes an additional section for recording follow-up actions.",
+      "evidenceVi": "Mẫu có thêm một phần dùng để ghi lại các hành động xử lý tiếp theo."
+    },
+    "v89-lr07-p7-05-q2": {
+      "sha": "7b8f24ff391daf8c3b45f9ce9971fc730817df597ab87cfa20035306c4999c4f",
+      "why": "Các bản giấy cũ cần được đưa đi tái chế chậm nhất cuối tuần này để chuyển sang mẫu cập nhật.",
+      "reasons": [
+        "Không yêu cầu quản lý ký tên lên bản giấy cũ.",
+        "Không gửi các mẫu giấy cũ đến khách hàng.",
+        "Đúng: các bản giấy cũ cần được tái chế.",
+        "Không lưu các bản giấy đó thêm một năm."
+      ],
+      "evidence": "Existing paper copies should be recycled by the end of this week.",
+      "evidenceVi": "Những bản giấy hiện có cần được tái chế chậm nhất cuối tuần này."
+    },
+    "v89-lr07-p7-06-q1": {
+      "sha": "2695cdc2e2b9ddce5e7ec8672e7192e03fe28820f904fe3c53f5395567aef623",
+      "why": "Mỗi bàn phím giá 68 USD, đơn đặt hai chiếc nên tổng tiền riêng bàn phím là 136 USD.",
+      "reasons": [
+        "178 USD là tổng hai bàn phím cộng chuột 42 USD.",
+        "68 USD là giá một bàn phím.",
+        "Đúng: 2×68 = 136 USD cho hai bàn phím.",
+        "42 USD là giá một con chuột không dây."
+      ],
+      "evidence": "2 × Ergonomic Keyboard — $68 each",
+      "evidenceVi": "Hai bàn phím công thái học, giá 68 USD mỗi chiếc."
+    },
+    "v89-lr07-p7-06-q2": {
+      "sha": "dfde004d1e2c5ad8f97c550cc323526c92b09ac0b0c092bef6bae49e3a196933",
+      "why": "Xác nhận đơn đặt hàng ghi dịch vụ giao tiêu chuẩn là miễn phí.",
+      "reasons": [
+        "Không nêu mức phí giao 24 USD.",
+        "Không nêu mức phí giao 30 USD.",
+        "Đúng: không mất phí giao hàng tiêu chuẩn.",
+        "42 USD là giá chuột không dây, không phải phí giao hàng."
+      ],
+      "evidence": "Standard delivery — Free",
+      "evidenceVi": "Giao hàng tiêu chuẩn — Miễn phí."
+    },
+    "v89-lr07-p7-06-q3": {
+      "sha": "ea22c8e484d7da13f54651d22fccc225264cb77dc12ee03c4db0cb0cb0bdee30",
+      "why": "Được trả hàng trong 30 ngày sau giao nếu sản phẩm chưa dùng và còn nguyên bao bì ban đầu.",
+      "reasons": [
+        "Không nêu cho phép trả sản phẩm đã được khách tự sửa.",
+        "Đã mua hơn 30 ngày không phải điều kiện cho phép trả; hạn tính từ ngày giao.",
+        "Địa chỉ kinh doanh không phải điều kiện trả hàng.",
+        "Đúng: sản phẩm chưa sử dụng và còn bao bì ban đầu."
+      ],
+      "evidence": "Returns are accepted within 30 days after delivery, provided that the items are unused and in their original packaging.",
+      "evidenceVi": "Việc trả hàng được chấp nhận trong vòng 30 ngày sau giao, với điều kiện các sản phẩm chưa dùng và còn bao bì ban đầu."
+    },
+    "v89-lr07-p7-07-q1": {
+      "sha": "d7abce13ef8b00d43e4c9ac3f7d326f02260f34cde005fe98416700def277ba6",
+      "why": "Ban đầu người dùng phải vuốt trái để hiện mã QR, nhưng thiết kế cuối sẽ thay thao tác đó bằng nút được dán nhãn rõ ràng.",
+      "reasons": [
+        "Ngày ra mắt vẫn đúng kế hoạch, không bị hủy.",
+        "Màn hình hoàn tiền có nút tương tự, không báo bị loại bỏ.",
+        "Đúng: thao tác vuốt được thay bằng một nút bấm rõ nhãn.",
+        "Tính năng mã QR vẫn có; chỉ cách hiển thị được thay đổi."
+      ],
+      "evidence": "The original plan required users to swipe left to display a QR code. Test users with limited hand movement found this difficult, so the final version will include a clearly labeled button instead.",
+      "evidenceVi": "Kế hoạch ban đầu yêu cầu vuốt trái để hiện mã QR. Người thử có hạn chế cử động tay thấy việc này khó, vì vậy bản cuối sẽ có một nút bấm được ghi nhãn rõ ràng thay thế."
+    },
+    "v89-lr07-p7-07-q2": {
+      "sha": "6cf359f0b66df2e39187e4e8778682c597b0685f5356524153e9c8080115e5dd",
+      "why": "Người thử bị hạn chế cử động tay gặp khó khi vuốt trái, nên phản hồi về khả năng tiếp cận dẫn đến chỉnh thiết kế.",
+      "reasons": [
+        "Nhóm kỹ thuật không lỡ hạn; dự án vẫn đúng lịch.",
+        "Đúng: một số người thử thấy thao tác vuốt khó thực hiện.",
+        "Không nói mã QR bị lỗi quét.",
+        "Không có yêu cầu quay lại vé giấy."
+      ],
+      "evidence": "The original plan required users to swipe left to display a QR code. Test users with limited hand movement found this difficult",
+      "evidenceVi": "Kế hoạch ban đầu yêu cầu người dùng vuốt trái để hiển thị mã QR. Những người thử có hạn chế cử động tay thấy thao tác này khó thực hiện."
+    },
+    "v89-lr07-p7-07-q3": {
+      "sha": "432a44b35b12db8a66ed94ff602b593e0fe45e305e4c16914be5c499c2f99d2b",
+      "why": "Nhóm kỹ thuật đã từng xây một nút tương tự cho màn hình hoàn tiền, nên thay đổi không làm ảnh hưởng thời điểm ra mắt.",
+      "reasons": [
+        "Đúng: một nút tương tự đã được xây dựng sẵn.",
+        "Người thử chỉ cung cấp phản hồi, không hoàn thành dự án.",
+        "Phản hồi khả năng tiếp cận được dùng để sửa, không bị bỏ qua.",
+        "Không nói màn hình hoàn tiền đã bị chậm."
+      ],
+      "evidence": "This change will not affect the launch date because the engineering team had already built a similar button for the refund screen.",
+      "evidenceVi": "Thay đổi này sẽ không ảnh hưởng ngày ra mắt vì đội kỹ thuật đã xây dựng một nút tương tự cho màn hình hoàn tiền."
+    },
+    "v89-lr07-p7-07-q4": {
+      "sha": "47a16c2ffcdbe558e66bdf3b9e1cc453ab95237525c0642ed704b6f55c20e461",
+      "why": "Bài cập nhật nêu cuộc kiểm tra khả năng sử dụng cuối cùng được lên lịch thứ Năm tuần tới.",
+      "reasons": [
+        "Không lên lịch kiểm tra vé giấy.",
+        "Không nói thứ Năm có cuộc họp chính sách hoàn tiền.",
+        "Đúng: buổi kiểm tra khả năng sử dụng cuối cùng.",
+        "Không nêu ngày ra mắt công chúng là thứ Năm."
+      ],
+      "evidence": "A final usability test is planned for next Thursday.",
+      "evidenceVi": "Một buổi kiểm tra khả năng sử dụng cuối cùng dự kiến tiến hành thứ Năm tuần tới."
+    },
+    "v89-lr07-p7-08-q1": {
+      "sha": "df9a9e0e7103e4941f4c0b617a5d34c4bdfcd2b44543a8bdec7026b090aea85c",
+      "why": "Email là phản hồi thắc mắc về đơn thiết bị giao chậm của Mr. Novak, giải thích tình trạng từng sản phẩm và kế hoạch giao.",
+      "reasons": [
+        "Không có yêu cầu hoàn tiền bị từ chối.",
+        "Không đề nghị sắp lịch lắp đặt thiết bị.",
+        "Không quảng cáo máy quét mã vạch mới.",
+        "Đúng: giải thích vì sao đơn hàng bị trì hoãn."
+      ],
+      "evidence": "Thank you for asking about the delay in your equipment order.",
+      "evidenceVi": "Cảm ơn quý khách đã hỏi về việc chậm trễ của đơn đặt thiết bị."
+    },
+    "v89-lr07-p7-08-q2": {
+      "sha": "e45367cca02691574f251405170df27a15f63a00a812f7709b78f3d51896182a",
+      "why": "Các vỏ bảo vệ bị giữ lại để kiểm tra chất lượng bổ sung sau khi nhà cung cấp báo vấn đề đóng gói.",
+      "reasons": [
+        "Máy quét mã vạch đã sẵn sàng gửi đi vào thứ Ba.",
+        "Đúng: vỏ bảo vệ cần kiểm tra chất lượng bổ sung.",
+        "Không có kệ kho trong danh mục đơn hàng.",
+        "Đế sạc cũng đã sẵn sàng gửi đi thứ Ba."
+      ],
+      "evidence": "the protective cases were held for an additional quality check because a supplier reported a packaging issue.",
+      "evidenceVi": "Các vỏ bảo vệ bị giữ lại để kiểm tra chất lượng thêm vì nhà cung cấp báo có vấn đề đóng gói."
+    },
+    "v89-lr07-p7-08-q3": {
+      "sha": "7ca6d616866d7f0cdab7ae8cee46c491807504b319f25a8e705bbc606577826b",
+      "why": "Công ty quyết định gộp cả ba món và nâng cấp dịch vụ giao, thay vì gửi các món đã sẵn sàng trước một phần đơn.",
+      "reasons": [
+        "Đúng: không gửi trước chỉ một phần đơn hàng.",
+        "Họ sẽ cung cấp mã theo dõi mới.",
+        "Họ sẽ nâng cấp dịch vụ giao mà không tính thêm phí.",
+        "Họ vẫn phải chờ vỏ bảo vệ qua kiểm tra trước khi gửi."
+      ],
+      "evidence": "Rather than sending a partial shipment, we will combine all three items and upgrade the delivery service at no extra cost.",
+      "evidenceVi": "Thay vì gửi từng phần, chúng tôi sẽ gộp cả ba mặt hàng và nâng cấp dịch vụ giao mà không tính thêm chi phí."
+    },
+    "v89-lr07-p7-08-q4": {
+      "sha": "707d45ebdf9080d26cbd43d58a002672b9909fc8a251dcd8907cedde3efa847a",
+      "why": "Khi các vỏ bảo vệ vượt qua kiểm tra, khách sẽ được cung cấp số theo dõi lô hàng mới.",
+      "reasons": [
+        "Đúng: khách sẽ nhận một mã theo dõi mới.",
+        "Không hứa cung cấp địa chỉ nhà cung cấp.",
+        "Không nói gửi sách hướng dẫn máy quét thay thế.",
+        "Không có cam kết gửi biên lai hoàn tiền."
+      ],
+      "evidence": "You will receive a new tracking number as soon as the cases pass inspection.",
+      "evidenceVi": "Quý khách sẽ nhận một mã theo dõi mới ngay sau khi vỏ bảo vệ vượt qua kiểm tra."
+    },
+    "v89-lr07-p7-09-q1": {
+      "sha": "e45a94e123c46127229e70d04011884542eebf46446412fa8f63e920925d8154",
+      "why": "Nhóm vận hành phân tích dữ liệu kho ba tháng để tìm nguyên nhân các đơn buổi tối có nguy cơ xuất hàng chậm cao hơn.",
+      "reasons": [
+        "Không nghiên cứu số nhân viên tham dự đào tạo an toàn.",
+        "Đúng: tình trạng xuất hàng chậm của các đơn buổi tối.",
+        "Không phân tích khiếu nại về màu sản phẩm.",
+        "Không xem xét tiền thuê diện tích kho hàng tháng."
+      ],
+      "evidence": "The operations team reviewed three months of warehouse data to understand why evening orders were more likely to ship late.",
+      "evidenceVi": "Nhóm vận hành rà soát dữ liệu kho ba tháng để tìm hiểu vì sao đơn buổi tối dễ bị xuất hàng muộn hơn."
+    },
+    "v89-lr07-p7-09-q2": {
+      "sha": "5b1373abb78f2841df6dd48b5144489431715afae360d8ed39cde9359c03fad1",
+      "why": "Phần lớn các lần chậm xảy ra sau 19 giờ, khi có ít nhân viên đảm nhận đóng gói hơn.",
+      "reasons": [
+        "Không xác định giờ nghỉ trưa là thời điểm chính.",
+        "Không nói chậm trước khi kho mở cửa.",
+        "Đúng: phần lớn các lần chậm xảy ra sau 19 giờ.",
+        "Không nói chúng tập trung vào đầu mỗi tháng."
+      ],
+      "evidence": "The team found that most delays occurred after 7 P.M., when fewer staff members were assigned to packaging.",
+      "evidenceVi": "Nhóm phát hiện phần lớn lần giao chậm xảy ra sau 19 giờ, khi ít nhân viên được phân công đóng gói hơn."
+    },
+    "v89-lr07-p7-09-q3": {
+      "sha": "172be7b1921d569288d253261093eb3ab2b4b1a1e5d19b9848bccfaef4ac0424",
+      "why": "Thêm hai máy quét không giảm đáng kể giao chậm vì nhân viên vẫn phải chờ nhãn vận chuyển.",
+      "reasons": [
+        "Không nói khách dùng sai biểu mẫu đặt hàng.",
+        "Khu đóng gói vẫn hoạt động, không nói bị đóng.",
+        "Không nêu giá máy quét là nguyên nhân.",
+        "Đúng: nhân viên vẫn phải chờ nhãn vận chuyển."
+      ],
+      "evidence": "Adding two scanners did not significantly reduce delays because workers still had to wait for shipping labels.",
+      "evidenceVi": "Việc bổ sung hai máy quét không giảm đáng kể sự chậm trễ vì nhân viên vẫn phải chờ nhãn vận chuyển."
+    },
+    "v89-lr07-p7-09-q4": {
+      "sha": "300df640e862deb939edf58d6ec135f3278709da6560b475eca65740b39936ae",
+      "why": "Nhóm đề xuất chuyển máy in nhãn gần khu đóng gói hơn, thử thay đổi trong hai tuần trước khi tuyển thêm nhân viên.",
+      "reasons": [
+        "Không đề xuất hủy các đơn buổi tối.",
+        "Đúng: thử nghiệm việc chuyển vị trí máy in nhãn trước.",
+        "Không thay đổi địa chỉ kho hàng.",
+        "Tuyển thêm người là bước cân nhắc sau, không phải việc làm đầu tiên."
+      ],
+      "evidence": "The team recommends moving one label printer closer to the packing area and testing the change for two weeks before hiring additional staff.",
+      "evidenceVi": "Nhóm đề xuất chuyển một máy in nhãn đến gần khu đóng gói và thử thay đổi trong hai tuần trước khi tuyển thêm nhân viên."
+    },
+    "v89-lr07-p7-10-q1": {
+      "sha": "378c1d8e2e251f0a164139e14bef076e99677ebf325e981a32a4a819a44cf9d0",
+      "why": "Liên minh Kinh doanh Thành phố mời các chủ cửa hàng địa phương đến dự diễn đàn vào buổi sáng ngày 9/4.",
+      "reasons": [
+        "Khách sử dụng dịch vụ trực tuyến không phải nhóm được mời chính.",
+        "Đúng: các chủ cửa hàng ở địa phương.",
+        "Không dành riêng cho thanh tra chính quyền thành phố.",
+        "Chuyên viên tư vấn quyền riêng tư là diễn giả, không phải đối tượng duy nhất."
+      ],
+      "evidence": "The City Business Alliance invites local store owners to attend a breakfast forum on April 9.",
+      "evidenceVi": "Liên minh Kinh doanh Thành phố mời chủ cửa hàng địa phương dự diễn đàn kết hợp bữa sáng ngày 9/4."
+    },
+    "v89-lr07-p7-10-q2": {
+      "sha": "3033742b954b827f4106db765c661d4de1a770f59fdbb908f857de05baa789eb",
+      "why": "Diễn đàn tập trung vào việc doanh nghiệp nhỏ dùng dữ liệu khách hàng có trách nhiệm khi cải thiện các dịch vụ trực tuyến.",
+      "reasons": [
+        "Đúng: cách sử dụng dữ liệu khách hàng một cách có trách nhiệm.",
+        "Không tập trung tuyển dụng nhân viên theo mùa.",
+        "Không đề cập phương tiện đến sân bay.",
+        "Không bàn thiết kế bếp nhà hàng."
+      ],
+      "evidence": "The forum will focus on how small businesses can use customer data responsibly while improving online services.",
+      "evidenceVi": "Diễn đàn sẽ tập trung vào cách doanh nghiệp nhỏ sử dụng dữ liệu khách hàng có trách nhiệm trong khi cải thiện dịch vụ trực tuyến."
+    },
+    "v89-lr07-p7-10-q3": {
+      "sha": "88d1a12b02879010a0d68c49a10fdd7ef0d9051f2d58bf630d80b27b5056d79c",
+      "why": "Hai nhà bán lẻ sẽ kể việc họ thiết kế lại các chương trình khách hàng thân thiết sau khi nhận phản hồi.",
+      "reasons": [
+        "Đúng: họ đã thiết kế lại các chương trình khách hàng thân thiết.",
+        "Không thu phí thanh tra từ khách hàng.",
+        "Không nói mở quán cà phê phục vụ bữa sáng.",
+        "Không nói hủy các tài khoản khách hàng."
+      ],
+      "evidence": "two retailers will describe how they redesigned loyalty programs after receiving customer feedback.",
+      "evidenceVi": "Hai nhà bán lẻ sẽ mô tả cách họ thiết kế lại các chương trình khách hàng thân thiết sau khi nhận phản hồi của khách."
+    },
+    "v89-lr07-p7-10-q4": {
+      "sha": "9473574a5631d0a63e590bd8c808eecb5715a030c8c68dc9813ff15136d5ab1e",
+      "why": "Diễn đàn miễn phí, nhưng số chỗ giới hạn mỗi doanh nghiệp chỉ được cử một đại diện tham dự.",
+      "reasons": [
+        "Sự kiện miễn phí, không tăng phí sau thời hạn.",
+        "Không yêu cầu người dự mang biên lai bản in.",
+        "Đúng: mỗi doanh nghiệp chỉ có một đại diện tham dự.",
+        "Không giới hạn chỉ hội viên liên minh được vào dự."
+      ],
+      "evidence": "Attendance is free, but seating is limited to one representative per business.",
+      "evidenceVi": "Tham dự miễn phí, nhưng mỗi doanh nghiệp chỉ được một đại diện vì số chỗ có hạn."
+    },
+    "v89-lr07-p7-12-q1": {
+      "sha": "9af06f490b9256b5301fea1ea0ab846670617ff84d6611576cda61e36c908da7",
+      "why": "Gói ban ngày chỉ cho phép vào trước 16 giờ các ngày trong tuần, trong khi gói chuẩn dùng được mọi giờ hoạt động.",
+      "reasons": [
+        "Đúng: chỉ được vào trong một số giờ nhất định của các ngày trong tuần.",
+        "Không giới hạn chỉ được đến hai lần mỗi tháng.",
+        "Không yêu cầu hội viên thuê huấn luyện viên.",
+        "Không nói gói ban ngày không được dùng hồ bơi."
+      ],
+      "evidence": "The daytime plan costs $35 per month and permits entry before 4 P.M. on weekdays only.",
+      "evidenceVi": "Gói ban ngày giá 35 USD mỗi tháng và chỉ cho phép vào trước 16 giờ các ngày trong tuần."
+    },
+    "v89-lr07-p7-12-q2": {
+      "sha": "b642cd0a6aec891c9779aedc373ef666459e0894fe6362de88fee4f9e33be9ef",
+      "why": "Hana đổi lịch làm việc, nên có thể đến phòng tập trước trưa thứ Ba và thứ Năm thay vì phải đi sau 17 giờ.",
+      "reasons": [
+        "Đúng: giờ làm việc của cô đã thay đổi.",
+        "Không có thông tin cô chuyển sang thành phố khác.",
+        "Lớp giãn cơ vẫn diễn ra và cô muốn tiếp tục.",
+        "Không nói cô không còn bơi nữa."
+      ],
+      "evidence": "My work schedule has now changed, and I can visit before lunch on Tuesdays and Thursdays.",
+      "evidenceVi": "Lịch làm việc của tôi đã thay đổi và tôi có thể tới trước bữa trưa thứ Ba và thứ Năm."
+    },
+    "v89-lr07-p7-12-q3": {
+      "sha": "110bbf0e71d3e81cf99abed4cc8663c5c0798f1777f8b15983e00d5e065d5f6e",
+      "why": "Gói chuẩn giá 58 USD/tháng; gói ban ngày giá 35 USD/tháng. Chuyển gói giúp giảm 23 USD mỗi tháng.",
+      "reasons": [
+        "35 USD là giá gói mới, không phải số tiết kiệm.",
+        "Đúng: 58 trừ 35 bằng 23 USD mỗi tháng.",
+        "58 USD là giá gói chuẩn hiện tại.",
+        "20 USD là phí gia nhập một lần, không phải chênh lệch phí hàng tháng."
+      ],
+      "evidence": "The daytime plan costs $35 per month … Standard membership costs $58 monthly.",
+      "evidenceVi": "Gói ban ngày giá 35 USD mỗi tháng. Gói chuẩn giá 58 USD mỗi tháng."
+    },
+    "v89-lr07-p7-12-q4": {
+      "sha": "65e0fb2c38a9f46fd24668f3d206153ebfe4c064c24c84a12b36ba58aeb3d553",
+      "why": "Lớp tập nhóm cần đặt chỗ riêng nhưng đã bao gồm ở cả hai loại hội viên. Hana dự lớp 11 giờ thứ Ba, phù hợp gói ban ngày.",
+      "reasons": [
+        "Gói ban ngày cũng bao gồm lớp tập nhóm, không dành riêng gói chuẩn.",
+        "Lớp giãn cơ của Hana là thứ Ba, không cuối tuần.",
+        "Đúng: cô vẫn có thể dự lớp với việc đặt chỗ riêng.",
+        "Không nêu phí lớp tập nhóm hàng tháng riêng vì cả hai gói đều bao gồm."
+      ],
+      "evidence": "Group exercise classes require a separate reservation but are included in both memberships. … I also attend the Tuesday 11 A.M. stretching class and would like to continue.",
+      "evidenceVi": "Lớp tập nhóm cần đặt chỗ riêng nhưng được bao gồm trong cả hai gói. Tôi cũng dự lớp giãn cơ lúc 11 giờ sáng thứ Ba và muốn tiếp tục."
+    },
+    "v89-lr07-p7-12-q5": {
+      "sha": "6a9af4aaa8a793e4d8142a3506c1d02119acd6a245332efbd371645f9b4b8036",
+      "why": "Hana hỏi khi chuyển sang gói mới có cần trả phí gia nhập thêm một lần nữa hay không.",
+      "reasons": [
+        "Không hỏi liệu công ty có thanh toán phí giúp cô.",
+        "Không hỏi hồ bơi có tủ đồ hay không.",
+        "Đúng: cô muốn xác nhận có phải trả phí gia nhập lần nữa.",
+        "Không hỏi khách vãng lai có thể sử dụng phòng tập không."
+      ],
+      "evidence": "Please confirm whether I will need to pay the joining fee again.",
+      "evidenceVi": "Vui lòng xác nhận liệu tôi có cần trả phí gia nhập một lần nữa không."
+    },
+    "v89-lr07-p7-14-q1": {
+      "sha": "20cd5b7bb1f00d78057ba77f98d945440a8ea2bec0345688206ebb704d374342",
+      "why": "Tổ chức từ thiện của Mr. Hale đang ghi giờ làm tình nguyện bằng giấy và cần chuyển sang hệ thống điện tử, nên chọn lớp bảng tính và tạo biểu mẫu online.",
+      "reasons": [
+        "Không đăng ký các lớp để xin việc dạy học.",
+        "Đúng: muốn số hóa quy trình lưu giữ hồ sơ.",
+        "Không đăng ký buổi chỉnh ảnh để đào tạo nhiếp ảnh tình nguyện.",
+        "Không có kế hoạch kinh doanh thiết bị máy tính."
+      ],
+      "evidence": "Our charity currently records volunteer hours on paper and needs to move to an electronic system.",
+      "evidenceVi": "Tổ chức từ thiện của chúng tôi hiện ghi giờ tình nguyện trên giấy và cần chuyển sang hệ thống điện tử."
+    },
+    "v89-lr07-p7-14-q2": {
+      "sha": "cc51ff8ecd43c48f3c850dda7b1f6f933e5c607f98bf284070ea1cf76ed8bcc6",
+      "why": "Inez muốn học bảng tính nhưng không dự buổi biểu mẫu online. Lịch ghi lớp bảng tính ngày 3/10.",
+      "reasons": [
+        "20/9 là hạn đăng ký để được giảm giá hai lớp.",
+        "10/10 là buổi chỉnh sửa ảnh, không phải bảng tính.",
+        "5/10 là buổi biểu mẫu trực tuyến mà Inez không dự được.",
+        "Đúng: cô đăng ký lớp bảng tính ngày 3/10."
+      ],
+      "evidence": "3 October: Developing spreadsheets, 9–12, $70, Room A. … My colleague Inez would also like the spreadsheet workshop, but she is unable to attend the online forms session.",
+      "evidenceVi": "Ngày 3/10: phát triển bảng tính, 9–12 giờ, 70 USD, phòng A. Đồng nghiệp Inez cũng muốn học lớp bảng tính nhưng không thể dự lớp tạo biểu mẫu trực tuyến."
+    },
+    "v89-lr07-p7-14-q3": {
+      "sha": "d21d92f505d9b3fe163eb1f8a05d85203be7890caacccfea85661f5f5dce1793",
+      "why": "Hai suất bảng tính 70 USD mỗi người và một suất biểu mẫu 65 USD. Chỉ Mr. Hale học hai lớp nên được giảm 15 USD, tổng 190 USD.",
+      "reasons": [
+        "175 USD là trừ ưu đãi hai lần, nhưng chỉ Hale đáp ứng yêu cầu.",
+        "135 USD là tổng hai lớp của Hale chưa giảm, còn thiếu lớp Inez.",
+        "205 USD là tổng ba suất chưa giảm.",
+        "Đúng: 2×70 + 65 − 15 = 190 USD."
+      ],
+      "evidence": "3 October: Developing spreadsheets, 9–12, $70, Room A. 5 October: Creating online forms, 13–16, $65, Room B. … Register for any two workshops by 20 September and deduct $15 from the total. … We can confirm two places in the spreadsheet workshop and one in the online forms workshop. … The two-course discount is applied to an individual who enrolls in two different workshops",
+      "evidenceVi": "3/10: bảng tính, 70 USD. 5/10: biểu mẫu online, 65 USD. Đăng ký hai lớp chậm nhất 20/9 được giảm tổng 15 USD. Hai suất bảng tính và một suất biểu mẫu đã được xác nhận. Ưu đãi hai lớp áp dụng cho một cá nhân đăng ký hai lớp khác nhau."
+    },
+    "v89-lr07-p7-14-q4": {
+      "sha": "e1775213c19da2464e11ce1d5b4763e8cbbf2d52418af929d583e6e2848f5d88",
+      "why": "Phòng đăng ký xác nhận có thể gửi một hóa đơn chung cho ba suất học đến tổ chức từ thiện.",
+      "reasons": [
+        "Không tặng suất học miễn phí cho tổ chức.",
+        "Không yêu cầu học viên từng người trả tiền mặt.",
+        "Đúng: có thể xuất một hóa đơn tổng hợp.",
+        "Không yêu cầu đặt cọc ngay trong email."
+      ],
+      "evidence": "We will send a single invoice today.",
+      "evidenceVi": "Chúng tôi sẽ gửi một hóa đơn duy nhất vào hôm nay."
+    },
+    "v89-lr07-p7-14-q5": {
+      "sha": "48fd479d38a64fb81eaf7287ac086ffdbdcd335d55e27b0d353a35c96663170e",
+      "why": "Hai người cùng dự buổi bảng tính; trả lời của trung tâm yêu cầu mang laptop đến buổi đó, còn lớp biểu mẫu dùng máy trung tâm.",
+      "reasons": [
+        "Không yêu cầu tài liệu sách tham khảo.",
+        "Máy ảnh không được yêu cầu cho buổi bảng tính.",
+        "Đúng: cần mang máy tính xách tay tới buổi học chung.",
+        "Không nhắc phải mang bản đăng ký giấy."
+      ],
+      "evidence": "Please bring laptops to the spreadsheet session. The online forms workshop will use the center's computers.",
+      "evidenceVi": "Vui lòng mang laptop đến buổi học bảng tính. Buổi tạo biểu mẫu trực tuyến sẽ dùng máy tính của trung tâm."
+    },
+    "v89-lr07-p7-15-q1": {
+      "sha": "42df3ff49e4d2ff5cc78788539884b1fdc9e8c2aead0b2ed45bd8053d7f7c7df",
+      "why": "Xác nhận đặt xe ghi rõ cô Voss chọn xe compact, dự kiến nhận xe tại văn phòng nhà ga.",
+      "reasons": [
+        "Economy là một phương án giá 34 USD mỗi ngày, không phải xe đã đặt.",
+        "Family là loại xe khác giá 60 USD/ngày.",
+        "Đúng: loại xe đã đặt là compact.",
+        "Không có loại van trong xác nhận đặt xe."
+      ],
+      "evidence": "Compact car, collection Saturday 16 May at 9 A.M.",
+      "evidenceVi": "Xe compact, nhận thứ Bảy 16/5 lúc 9 giờ sáng."
+    },
+    "v89-lr07-p7-15-q2": {
+      "sha": "ab3cb1506d69ee695bf3e037576637bc67d65a7e94e6d2e61556117f97dfe3df",
+      "why": "Tàu đổi giờ đến từ 8:15 sang 11:20 vào thứ Bảy, nên khách muốn chuyển giờ nhận xe sang trưa.",
+      "reasons": [
+        "Không nhắc văn phòng đóng cửa Chủ Nhật.",
+        "Không báo cô mất bằng lái xe.",
+        "Không muốn đổi địa điểm sang nhà ga khác.",
+        "Đúng: giờ tàu đến đã thay đổi."
+      ],
+      "evidence": "Our train will now arrive on Saturday at 11:20 instead of 8:15. Could you move the collection to noon?",
+      "evidenceVi": "Tàu của chúng tôi sẽ đến thứ Bảy lúc 11:20 thay vì 8:15. Quý công ty có thể chuyển giờ nhận xe sang trưa không?"
+    },
+    "v89-lr07-p7-15-q3": {
+      "sha": "6cf464902ab88e6f668b18f12571adc99abf34fba9a69e6bca74775aab724b32",
+      "why": "Được đổi giờ miễn phí đến 24 giờ trước lịch; email gửi sáng thứ Năm 14/5 lúc 8 giờ, trước giờ nhận cũ sáng thứ Bảy 16/5 lúc 9 giờ hơn 48 giờ.",
+      "reasons": [
+        "Chính sách cho phép đổi giờ, không cấm sau đặt.",
+        "12 USD là phí lái phụ, không phải phí đổi giờ.",
+        "Không cần thuê một chiếc xe thứ hai để đổi giờ nhận.",
+        "Đúng: cô yêu cầu đủ sớm nên tránh được phí đổi thời gian."
+      ],
+      "evidence": "Customers may change the collection time without a fee up to 24 hours before the scheduled time. … collection Saturday 16 May at 9 A.M. … Email from Clara Voss, Thursday 14 May, 8 A.M.",
+      "evidenceVi": "Khách có thể đổi giờ nhận không mất phí chậm nhất 24 giờ trước lịch. Nhận thứ Bảy 16/5 lúc 9 giờ sáng. Email của Clara Voss, thứ Năm 14/5 lúc 8 giờ sáng."
+    },
+    "v89-lr07-p7-15-q4": {
+      "sha": "957f02a600a812918ebdab774ec66e7257409ec4838ecc99579e21435046fc8f",
+      "why": "Xe compact giá 42 USD mỗi ngày, vẫn tính hai ngày; khách bỏ lái phụ phí 12 USD. Giá mới còn 84 USD.",
+      "reasons": [
+        "72 USD là tiếp tục trừ 12 USD lần nữa khỏi giá xe hai ngày, không đúng.",
+        "Đúng: 2×42 = 84 USD (bỏ phí lái phụ).",
+        "96 USD là giá đặt ban đầu đã bao gồm lái phụ.",
+        "120 USD là tiền thuê xe family hai ngày, không phải compact."
+      ],
+      "evidence": "compact: $42 per day … A second driver can be added for $12 per rental. … so please remove the extra-driver charge. I understand the car will still be billed for two days.",
+      "evidenceVi": "Xe compact 42 USD/ngày. Thêm lái phụ 12 USD/lần thuê. Vui lòng bỏ phí lái phụ; tôi hiểu xe vẫn tính phí hai ngày."
+    },
+    "v89-lr07-p7-15-q5": {
+      "sha": "9fcef2b6a1e514c3e903ab47b046e512ff30e7bad523606f56cfbc2fc550755e",
+      "why": "Khi trả xe, phải giữ mức nhiên liệu giống mức khi nhận xe ban đầu.",
+      "reasons": [
+        "Giờ trả đã đặt thứ Hai, không phải trưa Chủ Nhật.",
+        "Không nói được trả xe tại bất kỳ chi nhánh nào.",
+        "Đúng: trả xe với mức nhiên liệu như lúc nhận.",
+        "Không yêu cầu trả tiền dịch vụ vệ sinh chuyên nghiệp."
+      ],
+      "evidence": "Cars must be returned with the same fuel level as at collection.",
+      "evidenceVi": "Xe phải được trả với cùng mức nhiên liệu như lúc nhận."
+    }
+  }
+}

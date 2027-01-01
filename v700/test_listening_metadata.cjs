@@ -4,8 +4,8 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
 (async()=>{
  const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons,ctx=vm.createContext({window:{}});
  for(const f of ['v700/revision-data.js','v700/revision-core.js','v700/quality-reviewed.js','v700/quality-engine.js'])vm.runInContext(await fs.readFile(path.join(root,f),'utf8'),ctx);
- const view=ctx.ECRevisionBank.build(bank,ctx.window.EC700Revisions),groups=view.allCurrent().filter(g=>g.exam_type==='LR'&&((g.part===1&&['LR01','LR06','LR07','LR08','LR09','LR10','LR11','LR12','LR13','LR14','LR25','LR26','LR27','LR28','LR29','LR30'].includes(g.exam))||([3,4].includes(g.part)&&['LR01','LR06'].includes(g.exam))||(g.part===3&&g.exam==='LR07')));
- assert.equal(groups.flatMap(g=>g.questions).length,273);
+ const view=ctx.ECRevisionBank.build(bank,ctx.window.EC700Revisions),groups=view.allCurrent().filter(g=>g.exam_type==='LR'&&((g.part===1&&['LR01','LR06','LR07','LR08','LR09','LR10','LR11','LR12','LR13','LR14','LR25','LR26','LR27','LR28','LR29','LR30','LR31','LR32','LR33','LR34','LR35','LR36'].includes(g.exam))||([3,4].includes(g.part)&&['LR01','LR06','LR07'].includes(g.exam))));
+ assert.equal(groups.flatMap(g=>g.questions).length,339);
  const qRows=ctx.window.EC700QualityRows;let evidenceCount=0,images=0;
  for(const g of groups){
   for(const q of g.questions){assert.ok(qRows[q.id]);const n=ctx.window.EC700Quality.view(q);assert.ok(n.options.every(o=>o.why?.length>15));assert.equal(n.correct,q.correct);
@@ -13,7 +13,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   }
   if(g.part===1){const img=path.resolve(root,'v86',g.image);assert.ok(img.startsWith(root+path.sep));assert.ok((await fs.stat(img)).size>1000);images++}
  }
- assert.equal(evidenceCount,177);assert.equal(images,96);
+ assert.equal(evidenceCount,207);assert.equal(images,132);
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser;
  try{
   browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -31,6 +31,6 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    if(g.part>=3){assert.equal(await page.getByText('Dịch dẫn chứng:',{exact:false}).count(),g.questions.length);assert.ok(await page.locator('.source mark.evidence').count()>0,'Missing exact highlighted quote '+g.id)}
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   }
-  assert.equal(reviewed,273);assert.deepEqual(errors,[]);console.log('PASS 273 actual Listening questions, 96 photos, 177 bilingual quotations with no answer leak on mobile');
+  assert.equal(reviewed,339);assert.deepEqual(errors,[]);console.log('PASS 339 actual Listening questions, 132 photos, 207 bilingual quotations with no answer leak on mobile');
  }finally{await browser?.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1;server.close()});
