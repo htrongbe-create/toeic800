@@ -121,7 +121,7 @@ def patch_guided(s):
     assert s.count(anchor)==1
     return s.replace(anchor,"if(review&&window.EC700Quality)q=window.EC700Quality.view(q);\n"+anchor)
 def patch_strict(s):
-    if 'EC700Quality.view(original)' in s:return s
+    if 'EC700Quality?.view(original)' in s:return s
     start=s.index("qs.map(q=>'<div class=\"s-explain\">")
     end=s.index(".join('')+(g.vocab?.length?",start)
     segment=s[start:end];assert segment.endswith(')')

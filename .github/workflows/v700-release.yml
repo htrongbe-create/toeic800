@@ -790,21 +790,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='b3c7206afc27fad3ffd05c992836252de4fa25b7'
-          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality.py','v700/apply_quality_maintenance.py','v700/quality-engine.js','v700/test_quality.cjs','v700/quality/LR01-p2.json','v700/quality/LR01-p5.json'}
+          base='37168f82149244dca178d20fd7833b74c61f6071'
+          allowed={'.github/workflows/v700-release.yml','v700/install_quality.py','v700/test_quality.cjs','v700/quality/LR06-p5.json','v700/quality/LR07-p5.json','v700/quality/LR08-p5.json','v700/quality/LR09-p5.json'}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53086067284'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53090987203'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18380397717'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53086067284
-          assert art['digest']=='sha256:add6e60ea9694856d89c280cf8f5ccbd4e881ed22a4c95eb63d82ac36728cd06'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18382785478'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53090987203
+          assert art['digest']=='sha256:59bda4806b52f2066b7007483cc716e4fe00c6d6c50eefb1e29e633f2318edb0'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53086067284
+          run-id: 53090987203
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; improve review explanations
