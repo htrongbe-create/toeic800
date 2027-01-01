@@ -25,3 +25,27 @@ html[data-theme=dark] .ec700vs-term{color:#b1ebd2}
 html[data-theme=dark] .ec700vs-muted,html[data-theme=dark] #ec700vs-status,html[data-theme=dark] .ec700vs-count,html[data-theme=dark] .ec700vs-entry>summary:after{color:#bad3c9}
 html[data-theme=dark] .ec700vs-sense{border-color:#4b6b60}
 @media(max-width:400px){.ec700vs-dialog{padding:12px}.ec700vs-entry>summary{padding:10px}.ec700vs-term{font-size:18px}.ec700vs-count{max-width:80px}.ec700vs-pages button{padding:8px}.ec700vs-dialog input{font-size:16px}}
+/* Compact non-modal lookup follows the selected text on desktop, docks on phone. */
+.ec700vs-pos-badges{font-size:12px;font-weight:600;color:#176350;grid-column:1/-1}
+.ec700vs-related{font-size:inherit!important;min-height:32px!important;background:#eff8f4!important;color:#15564b!important;cursor:pointer}
+#ec700-quick{position:fixed;z-index:2147483000;box-sizing:border-box;width:min(390px,calc(100vw - 16px));max-height:min(70vh,580px);max-height:min(70dvh,580px);overflow:auto;overscroll-behavior:contain;background:white;color:#183a31;box-shadow:0 10px 35px #163a3440;border:1px solid #b6d3c8;border-radius:15px;padding:13px;font:15px/1.45 system-ui,sans-serif;overflow-wrap:anywhere;color-scheme:light;isolation:isolate}
+#ec700-quick[hidden]{display:none!important}
+#ec700-quick *{box-sizing:border-box}
+.ec700q-head{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;border-bottom:1px solid #d8e7df;padding-bottom:8px}
+.ec700q-head small{color:#397963;font-size:10px;font-weight:800;letter-spacing:.08em}
+.ec700q-head h2{font-size:21px;margin:2px 0;color:#163a31;overflow-wrap:anywhere}
+#ec700-quick button{font:inherit;min-height:40px;border:1px solid #b9d7cb;background:#f4fbf7;color:#15564b;border-radius:8px;padding:7px 10px;cursor:pointer}
+#ec700q-close{min-width:40px}
+#ec700q-body{margin-top:7px}
+.ec700q-meaning{display:grid;grid-template-columns:85px minmax(0,1fr);gap:8px;align-items:start;padding:9px 0;border-bottom:1px solid #e7f0eb}
+.ec700q-meaning span{font-size:12px;font-weight:650;color:#24765e;overflow-wrap:anywhere}
+.ec700q-meaning b{font-size:15px;font-weight:600;color:#183a31;overflow-wrap:anywhere}
+.ec700q-base,.ec700q-ipa{font-size:13px;color:#45685b;margin:6px 0}
+#ec700q-details{padding:9px 0}#ec700q-details summary{cursor:pointer;color:#15564b;font-weight:600}
+.ec700q-foot{display:flex;flex-wrap:wrap;gap:6px;align-items:center;border-top:1px solid #d8e7df;padding-top:8px}
+#ec700q-more{background:#176753!important;color:white!important;border-color:#176753!important;font-weight:650!important}
+#ec700q-status{font-size:12px;color:#28614e}
+.ec700q-related{display:grid;gap:6px}
+.ec700q-related button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left}
+.ec700q-related span{font-size:13px;font-weight:400;text-align:right}
+@media(max-width:600px){#ec700-quick{left:8px!important;right:8px;top:auto!important;bottom:max(8px,env(safe-area-inset-bottom));width:auto;max-height:48vh;max-height:48dvh;padding:11px;z-index:2147483000}#ec700-quick button{min-height:44px}.ec700q-head h2{font-size:19px}.ec700q-meaning{grid-template-columns:minmax(60px,80px) minmax(0,1fr)}}

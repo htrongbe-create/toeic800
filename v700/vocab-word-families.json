@@ -1,0 +1,8980 @@
+[
+  {
+    "term": "work",
+    "pos": "v",
+    "vi": "làm việc; hoạt động",
+    "family": [
+      [
+        "worker",
+        "người lao động"
+      ],
+      [
+        "working",
+        "đang hoạt động; thuộc công việc"
+      ],
+      [
+        "workable",
+        "khả thi"
+      ],
+      [
+        "workplace",
+        "nơi làm việc"
+      ],
+      [
+        "workforce",
+        "lực lượng lao động"
+      ]
+    ]
+  },
+  {
+    "term": "work",
+    "pos": "n",
+    "vi": "công việc",
+    "family": [
+      [
+        "worker",
+        "người lao động"
+      ],
+      [
+        "working",
+        "đang hoạt động; thuộc công việc"
+      ],
+      [
+        "workable",
+        "khả thi"
+      ],
+      [
+        "workplace",
+        "nơi làm việc"
+      ],
+      [
+        "workforce",
+        "lực lượng lao động"
+      ]
+    ]
+  },
+  {
+    "term": "worker",
+    "pos": "n",
+    "vi": "người lao động",
+    "family": [
+      [
+        "work",
+        "làm việc; hoạt động"
+      ],
+      [
+        "work",
+        "công việc"
+      ],
+      [
+        "working",
+        "đang hoạt động; thuộc công việc"
+      ],
+      [
+        "workable",
+        "khả thi"
+      ],
+      [
+        "workplace",
+        "nơi làm việc"
+      ],
+      [
+        "workforce",
+        "lực lượng lao động"
+      ]
+    ]
+  },
+  {
+    "term": "working",
+    "pos": "adj",
+    "vi": "đang hoạt động; thuộc công việc",
+    "family": [
+      [
+        "work",
+        "làm việc; hoạt động"
+      ],
+      [
+        "work",
+        "công việc"
+      ],
+      [
+        "worker",
+        "người lao động"
+      ],
+      [
+        "workable",
+        "khả thi"
+      ],
+      [
+        "workplace",
+        "nơi làm việc"
+      ],
+      [
+        "workforce",
+        "lực lượng lao động"
+      ]
+    ]
+  },
+  {
+    "term": "workable",
+    "pos": "adj",
+    "vi": "khả thi",
+    "family": [
+      [
+        "work",
+        "làm việc; hoạt động"
+      ],
+      [
+        "work",
+        "công việc"
+      ],
+      [
+        "worker",
+        "người lao động"
+      ],
+      [
+        "working",
+        "đang hoạt động; thuộc công việc"
+      ],
+      [
+        "workplace",
+        "nơi làm việc"
+      ],
+      [
+        "workforce",
+        "lực lượng lao động"
+      ]
+    ]
+  },
+  {
+    "term": "workplace",
+    "pos": "n",
+    "vi": "nơi làm việc",
+    "family": [
+      [
+        "work",
+        "làm việc; hoạt động"
+      ],
+      [
+        "work",
+        "công việc"
+      ],
+      [
+        "worker",
+        "người lao động"
+      ],
+      [
+        "working",
+        "đang hoạt động; thuộc công việc"
+      ],
+      [
+        "workable",
+        "khả thi"
+      ],
+      [
+        "workforce",
+        "lực lượng lao động"
+      ]
+    ]
+  },
+  {
+    "term": "workforce",
+    "pos": "n",
+    "vi": "lực lượng lao động",
+    "family": [
+      [
+        "work",
+        "làm việc; hoạt động"
+      ],
+      [
+        "work",
+        "công việc"
+      ],
+      [
+        "worker",
+        "người lao động"
+      ],
+      [
+        "working",
+        "đang hoạt động; thuộc công việc"
+      ],
+      [
+        "workable",
+        "khả thi"
+      ],
+      [
+        "workplace",
+        "nơi làm việc"
+      ]
+    ]
+  },
+  {
+    "term": "produce",
+    "pos": "v",
+    "vi": "sản xuất",
+    "family": [
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "produce",
+    "pos": "n",
+    "vi": "nông sản",
+    "family": [
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "product",
+    "pos": "n",
+    "vi": "sản phẩm",
+    "family": [
+      [
+        "produce",
+        "sản xuất"
+      ],
+      [
+        "produce",
+        "nông sản"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "production",
+    "pos": "n",
+    "vi": "sự sản xuất",
+    "family": [
+      [
+        "produce",
+        "sản xuất"
+      ],
+      [
+        "produce",
+        "nông sản"
+      ],
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "producer",
+    "pos": "n",
+    "vi": "nhà sản xuất",
+    "family": [
+      [
+        "produce",
+        "sản xuất"
+      ],
+      [
+        "produce",
+        "nông sản"
+      ],
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "productive",
+    "pos": "adj",
+    "vi": "có năng suất",
+    "family": [
+      [
+        "produce",
+        "sản xuất"
+      ],
+      [
+        "produce",
+        "nông sản"
+      ],
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "productively",
+    "pos": "adv",
+    "vi": "một cách hiệu quả, có năng suất",
+    "family": [
+      [
+        "produce",
+        "sản xuất"
+      ],
+      [
+        "produce",
+        "nông sản"
+      ],
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productivity",
+        "năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "productivity",
+    "pos": "n",
+    "vi": "năng suất",
+    "family": [
+      [
+        "produce",
+        "sản xuất"
+      ],
+      [
+        "produce",
+        "nông sản"
+      ],
+      [
+        "product",
+        "sản phẩm"
+      ],
+      [
+        "production",
+        "sự sản xuất"
+      ],
+      [
+        "producer",
+        "nhà sản xuất"
+      ],
+      [
+        "productive",
+        "có năng suất"
+      ],
+      [
+        "productively",
+        "một cách hiệu quả, có năng suất"
+      ]
+    ]
+  },
+  {
+    "term": "apply",
+    "pos": "v",
+    "vi": "nộp đơn; áp dụng",
+    "family": [
+      [
+        "application",
+        "đơn đăng ký; sự áp dụng"
+      ],
+      [
+        "applicant",
+        "người nộp đơn"
+      ],
+      [
+        "applicable",
+        "áp dụng được"
+      ],
+      [
+        "applied",
+        "mang tính ứng dụng"
+      ]
+    ]
+  },
+  {
+    "term": "application",
+    "pos": "n",
+    "vi": "đơn đăng ký; sự áp dụng",
+    "family": [
+      [
+        "apply",
+        "nộp đơn; áp dụng"
+      ],
+      [
+        "applicant",
+        "người nộp đơn"
+      ],
+      [
+        "applicable",
+        "áp dụng được"
+      ],
+      [
+        "applied",
+        "mang tính ứng dụng"
+      ]
+    ]
+  },
+  {
+    "term": "applicant",
+    "pos": "n",
+    "vi": "người nộp đơn",
+    "family": [
+      [
+        "apply",
+        "nộp đơn; áp dụng"
+      ],
+      [
+        "application",
+        "đơn đăng ký; sự áp dụng"
+      ],
+      [
+        "applicable",
+        "áp dụng được"
+      ],
+      [
+        "applied",
+        "mang tính ứng dụng"
+      ]
+    ]
+  },
+  {
+    "term": "applicable",
+    "pos": "adj",
+    "vi": "áp dụng được",
+    "family": [
+      [
+        "apply",
+        "nộp đơn; áp dụng"
+      ],
+      [
+        "application",
+        "đơn đăng ký; sự áp dụng"
+      ],
+      [
+        "applicant",
+        "người nộp đơn"
+      ],
+      [
+        "applied",
+        "mang tính ứng dụng"
+      ]
+    ]
+  },
+  {
+    "term": "applied",
+    "pos": "adj",
+    "vi": "mang tính ứng dụng",
+    "family": [
+      [
+        "apply",
+        "nộp đơn; áp dụng"
+      ],
+      [
+        "application",
+        "đơn đăng ký; sự áp dụng"
+      ],
+      [
+        "applicant",
+        "người nộp đơn"
+      ],
+      [
+        "applicable",
+        "áp dụng được"
+      ]
+    ]
+  },
+  {
+    "term": "employ",
+    "pos": "v",
+    "vi": "tuyển dụng; sử dụng",
+    "family": [
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "employee",
+    "pos": "n",
+    "vi": "nhân viên",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "employer",
+    "pos": "n",
+    "vi": "người sử dụng lao động",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "employment",
+    "pos": "n",
+    "vi": "việc làm",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "unemployment",
+    "pos": "n",
+    "vi": "tình trạng thất nghiệp",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "unemployed",
+    "pos": "adj",
+    "vi": "thất nghiệp",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "employable",
+    "pos": "adj",
+    "vi": "có khả năng được tuyển dụng",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employability",
+        "khả năng tìm được việc làm"
+      ]
+    ]
+  },
+  {
+    "term": "employability",
+    "pos": "n",
+    "vi": "khả năng tìm được việc làm",
+    "family": [
+      [
+        "employ",
+        "tuyển dụng; sử dụng"
+      ],
+      [
+        "employee",
+        "nhân viên"
+      ],
+      [
+        "employer",
+        "người sử dụng lao động"
+      ],
+      [
+        "employment",
+        "việc làm"
+      ],
+      [
+        "unemployment",
+        "tình trạng thất nghiệp"
+      ],
+      [
+        "unemployed",
+        "thất nghiệp"
+      ],
+      [
+        "employable",
+        "có khả năng được tuyển dụng"
+      ]
+    ]
+  },
+  {
+    "term": "manage",
+    "pos": "v",
+    "vi": "quản lý; xoay xở",
+    "family": [
+      [
+        "manager",
+        "người quản lý"
+      ],
+      [
+        "management",
+        "sự quản lý"
+      ],
+      [
+        "managerial",
+        "thuộc quản lý"
+      ],
+      [
+        "manageable",
+        "có thể quản lý hoặc xử lý được"
+      ],
+      [
+        "manageably",
+        "ở mức có thể kiểm soát được"
+      ]
+    ]
+  },
+  {
+    "term": "manager",
+    "pos": "n",
+    "vi": "người quản lý",
+    "family": [
+      [
+        "manage",
+        "quản lý; xoay xở"
+      ],
+      [
+        "management",
+        "sự quản lý"
+      ],
+      [
+        "managerial",
+        "thuộc quản lý"
+      ],
+      [
+        "manageable",
+        "có thể quản lý hoặc xử lý được"
+      ],
+      [
+        "manageably",
+        "ở mức có thể kiểm soát được"
+      ]
+    ]
+  },
+  {
+    "term": "management",
+    "pos": "n",
+    "vi": "sự quản lý",
+    "family": [
+      [
+        "manage",
+        "quản lý; xoay xở"
+      ],
+      [
+        "manager",
+        "người quản lý"
+      ],
+      [
+        "managerial",
+        "thuộc quản lý"
+      ],
+      [
+        "manageable",
+        "có thể quản lý hoặc xử lý được"
+      ],
+      [
+        "manageably",
+        "ở mức có thể kiểm soát được"
+      ]
+    ]
+  },
+  {
+    "term": "managerial",
+    "pos": "adj",
+    "vi": "thuộc quản lý",
+    "family": [
+      [
+        "manage",
+        "quản lý; xoay xở"
+      ],
+      [
+        "manager",
+        "người quản lý"
+      ],
+      [
+        "management",
+        "sự quản lý"
+      ],
+      [
+        "manageable",
+        "có thể quản lý hoặc xử lý được"
+      ],
+      [
+        "manageably",
+        "ở mức có thể kiểm soát được"
+      ]
+    ]
+  },
+  {
+    "term": "manageable",
+    "pos": "adj",
+    "vi": "có thể quản lý hoặc xử lý được",
+    "family": [
+      [
+        "manage",
+        "quản lý; xoay xở"
+      ],
+      [
+        "manager",
+        "người quản lý"
+      ],
+      [
+        "management",
+        "sự quản lý"
+      ],
+      [
+        "managerial",
+        "thuộc quản lý"
+      ],
+      [
+        "manageably",
+        "ở mức có thể kiểm soát được"
+      ]
+    ]
+  },
+  {
+    "term": "manageably",
+    "pos": "adv",
+    "vi": "ở mức có thể kiểm soát được",
+    "family": [
+      [
+        "manage",
+        "quản lý; xoay xở"
+      ],
+      [
+        "manager",
+        "người quản lý"
+      ],
+      [
+        "management",
+        "sự quản lý"
+      ],
+      [
+        "managerial",
+        "thuộc quản lý"
+      ],
+      [
+        "manageable",
+        "có thể quản lý hoặc xử lý được"
+      ]
+    ]
+  },
+  {
+    "term": "organize",
+    "pos": "v",
+    "vi": "tổ chức; sắp xếp",
+    "family": [
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organise",
+    "pos": "v",
+    "vi": "tổ chức; sắp xếp (cách viết Anh)",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organization",
+    "pos": "n",
+    "vi": "tổ chức; sự tổ chức",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organisation",
+    "pos": "n",
+    "vi": "tổ chức (cách viết Anh)",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organizer",
+    "pos": "n",
+    "vi": "người tổ chức",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organized",
+    "pos": "adj",
+    "vi": "có tổ chức; ngăn nắp",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organizational",
+    "pos": "adj",
+    "vi": "thuộc tổ chức",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizationally",
+        "về mặt tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "organizationally",
+    "pos": "adv",
+    "vi": "về mặt tổ chức",
+    "family": [
+      [
+        "organize",
+        "tổ chức; sắp xếp"
+      ],
+      [
+        "organise",
+        "tổ chức; sắp xếp (cách viết Anh)"
+      ],
+      [
+        "organization",
+        "tổ chức; sự tổ chức"
+      ],
+      [
+        "organisation",
+        "tổ chức (cách viết Anh)"
+      ],
+      [
+        "organizer",
+        "người tổ chức"
+      ],
+      [
+        "organized",
+        "có tổ chức; ngăn nắp"
+      ],
+      [
+        "organizational",
+        "thuộc tổ chức"
+      ]
+    ]
+  },
+  {
+    "term": "decide",
+    "pos": "v",
+    "vi": "quyết định",
+    "family": [
+      [
+        "decision",
+        "quyết định"
+      ],
+      [
+        "decisive",
+        "quyết đoán; mang tính quyết định"
+      ],
+      [
+        "decisively",
+        "một cách dứt khoát"
+      ]
+    ]
+  },
+  {
+    "term": "decision",
+    "pos": "n",
+    "vi": "quyết định",
+    "family": [
+      [
+        "decide",
+        "quyết định"
+      ],
+      [
+        "decisive",
+        "quyết đoán; mang tính quyết định"
+      ],
+      [
+        "decisively",
+        "một cách dứt khoát"
+      ]
+    ]
+  },
+  {
+    "term": "decisive",
+    "pos": "adj",
+    "vi": "quyết đoán; mang tính quyết định",
+    "family": [
+      [
+        "decide",
+        "quyết định"
+      ],
+      [
+        "decision",
+        "quyết định"
+      ],
+      [
+        "decisively",
+        "một cách dứt khoát"
+      ]
+    ]
+  },
+  {
+    "term": "decisively",
+    "pos": "adv",
+    "vi": "một cách dứt khoát",
+    "family": [
+      [
+        "decide",
+        "quyết định"
+      ],
+      [
+        "decision",
+        "quyết định"
+      ],
+      [
+        "decisive",
+        "quyết đoán; mang tính quyết định"
+      ]
+    ]
+  },
+  {
+    "term": "inform",
+    "pos": "v",
+    "vi": "thông báo",
+    "family": [
+      [
+        "information",
+        "thông tin"
+      ],
+      [
+        "informative",
+        "cung cấp nhiều thông tin"
+      ],
+      [
+        "informatively",
+        "theo cách cung cấp thông tin"
+      ],
+      [
+        "informational",
+        "mang tính thông tin"
+      ]
+    ]
+  },
+  {
+    "term": "information",
+    "pos": "n",
+    "vi": "thông tin",
+    "family": [
+      [
+        "inform",
+        "thông báo"
+      ],
+      [
+        "informative",
+        "cung cấp nhiều thông tin"
+      ],
+      [
+        "informatively",
+        "theo cách cung cấp thông tin"
+      ],
+      [
+        "informational",
+        "mang tính thông tin"
+      ]
+    ]
+  },
+  {
+    "term": "informative",
+    "pos": "adj",
+    "vi": "cung cấp nhiều thông tin",
+    "family": [
+      [
+        "inform",
+        "thông báo"
+      ],
+      [
+        "information",
+        "thông tin"
+      ],
+      [
+        "informatively",
+        "theo cách cung cấp thông tin"
+      ],
+      [
+        "informational",
+        "mang tính thông tin"
+      ]
+    ]
+  },
+  {
+    "term": "informatively",
+    "pos": "adv",
+    "vi": "theo cách cung cấp thông tin",
+    "family": [
+      [
+        "inform",
+        "thông báo"
+      ],
+      [
+        "information",
+        "thông tin"
+      ],
+      [
+        "informative",
+        "cung cấp nhiều thông tin"
+      ],
+      [
+        "informational",
+        "mang tính thông tin"
+      ]
+    ]
+  },
+  {
+    "term": "informational",
+    "pos": "adj",
+    "vi": "mang tính thông tin",
+    "family": [
+      [
+        "inform",
+        "thông báo"
+      ],
+      [
+        "information",
+        "thông tin"
+      ],
+      [
+        "informative",
+        "cung cấp nhiều thông tin"
+      ],
+      [
+        "informatively",
+        "theo cách cung cấp thông tin"
+      ]
+    ]
+  },
+  {
+    "term": "communicate",
+    "pos": "v",
+    "vi": "giao tiếp; truyền đạt",
+    "family": [
+      [
+        "communication",
+        "sự giao tiếp; thông tin liên lạc"
+      ],
+      [
+        "communicative",
+        "cởi mở trong giao tiếp; mang tính giao tiếp"
+      ],
+      [
+        "communicator",
+        "người giao tiếp hoặc truyền đạt"
+      ],
+      [
+        "communicatively",
+        "theo cách giao tiếp"
+      ]
+    ]
+  },
+  {
+    "term": "communication",
+    "pos": "n",
+    "vi": "sự giao tiếp; thông tin liên lạc",
+    "family": [
+      [
+        "communicate",
+        "giao tiếp; truyền đạt"
+      ],
+      [
+        "communicative",
+        "cởi mở trong giao tiếp; mang tính giao tiếp"
+      ],
+      [
+        "communicator",
+        "người giao tiếp hoặc truyền đạt"
+      ],
+      [
+        "communicatively",
+        "theo cách giao tiếp"
+      ]
+    ]
+  },
+  {
+    "term": "communicative",
+    "pos": "adj",
+    "vi": "cởi mở trong giao tiếp; mang tính giao tiếp",
+    "family": [
+      [
+        "communicate",
+        "giao tiếp; truyền đạt"
+      ],
+      [
+        "communication",
+        "sự giao tiếp; thông tin liên lạc"
+      ],
+      [
+        "communicator",
+        "người giao tiếp hoặc truyền đạt"
+      ],
+      [
+        "communicatively",
+        "theo cách giao tiếp"
+      ]
+    ]
+  },
+  {
+    "term": "communicator",
+    "pos": "n",
+    "vi": "người giao tiếp hoặc truyền đạt",
+    "family": [
+      [
+        "communicate",
+        "giao tiếp; truyền đạt"
+      ],
+      [
+        "communication",
+        "sự giao tiếp; thông tin liên lạc"
+      ],
+      [
+        "communicative",
+        "cởi mở trong giao tiếp; mang tính giao tiếp"
+      ],
+      [
+        "communicatively",
+        "theo cách giao tiếp"
+      ]
+    ]
+  },
+  {
+    "term": "communicatively",
+    "pos": "adv",
+    "vi": "theo cách giao tiếp",
+    "family": [
+      [
+        "communicate",
+        "giao tiếp; truyền đạt"
+      ],
+      [
+        "communication",
+        "sự giao tiếp; thông tin liên lạc"
+      ],
+      [
+        "communicative",
+        "cởi mở trong giao tiếp; mang tính giao tiếp"
+      ],
+      [
+        "communicator",
+        "người giao tiếp hoặc truyền đạt"
+      ]
+    ]
+  },
+  {
+    "term": "succeed",
+    "pos": "v",
+    "vi": "thành công; kế nhiệm",
+    "family": [
+      [
+        "success",
+        "sự thành công"
+      ],
+      [
+        "successful",
+        "thành công"
+      ],
+      [
+        "successfully",
+        "một cách thành công"
+      ],
+      [
+        "unsuccessful",
+        "không thành công"
+      ]
+    ]
+  },
+  {
+    "term": "success",
+    "pos": "n",
+    "vi": "sự thành công",
+    "family": [
+      [
+        "succeed",
+        "thành công; kế nhiệm"
+      ],
+      [
+        "successful",
+        "thành công"
+      ],
+      [
+        "successfully",
+        "một cách thành công"
+      ],
+      [
+        "unsuccessful",
+        "không thành công"
+      ]
+    ]
+  },
+  {
+    "term": "successful",
+    "pos": "adj",
+    "vi": "thành công",
+    "family": [
+      [
+        "succeed",
+        "thành công; kế nhiệm"
+      ],
+      [
+        "success",
+        "sự thành công"
+      ],
+      [
+        "successfully",
+        "một cách thành công"
+      ],
+      [
+        "unsuccessful",
+        "không thành công"
+      ]
+    ]
+  },
+  {
+    "term": "successfully",
+    "pos": "adv",
+    "vi": "một cách thành công",
+    "family": [
+      [
+        "succeed",
+        "thành công; kế nhiệm"
+      ],
+      [
+        "success",
+        "sự thành công"
+      ],
+      [
+        "successful",
+        "thành công"
+      ],
+      [
+        "unsuccessful",
+        "không thành công"
+      ]
+    ]
+  },
+  {
+    "term": "unsuccessful",
+    "pos": "adj",
+    "vi": "không thành công",
+    "family": [
+      [
+        "succeed",
+        "thành công; kế nhiệm"
+      ],
+      [
+        "success",
+        "sự thành công"
+      ],
+      [
+        "successful",
+        "thành công"
+      ],
+      [
+        "successfully",
+        "một cách thành công"
+      ]
+    ]
+  },
+  {
+    "term": "respond",
+    "pos": "v",
+    "vi": "phản hồi",
+    "family": [
+      [
+        "response",
+        "sự phản hồi"
+      ],
+      [
+        "responsive",
+        "phản hồi nhanh; có khả năng đáp ứng"
+      ],
+      [
+        "responsiveness",
+        "khả năng đáp ứng nhanh"
+      ],
+      [
+        "respondent",
+        "người trả lời khảo sát"
+      ],
+      [
+        "responsively",
+        "một cách đáp ứng nhanh"
+      ]
+    ]
+  },
+  {
+    "term": "response",
+    "pos": "n",
+    "vi": "sự phản hồi",
+    "family": [
+      [
+        "respond",
+        "phản hồi"
+      ],
+      [
+        "responsive",
+        "phản hồi nhanh; có khả năng đáp ứng"
+      ],
+      [
+        "responsiveness",
+        "khả năng đáp ứng nhanh"
+      ],
+      [
+        "respondent",
+        "người trả lời khảo sát"
+      ],
+      [
+        "responsively",
+        "một cách đáp ứng nhanh"
+      ]
+    ]
+  },
+  {
+    "term": "responsive",
+    "pos": "adj",
+    "vi": "phản hồi nhanh; có khả năng đáp ứng",
+    "family": [
+      [
+        "respond",
+        "phản hồi"
+      ],
+      [
+        "response",
+        "sự phản hồi"
+      ],
+      [
+        "responsiveness",
+        "khả năng đáp ứng nhanh"
+      ],
+      [
+        "respondent",
+        "người trả lời khảo sát"
+      ],
+      [
+        "responsively",
+        "một cách đáp ứng nhanh"
+      ]
+    ]
+  },
+  {
+    "term": "responsiveness",
+    "pos": "n",
+    "vi": "khả năng đáp ứng nhanh",
+    "family": [
+      [
+        "respond",
+        "phản hồi"
+      ],
+      [
+        "response",
+        "sự phản hồi"
+      ],
+      [
+        "responsive",
+        "phản hồi nhanh; có khả năng đáp ứng"
+      ],
+      [
+        "respondent",
+        "người trả lời khảo sát"
+      ],
+      [
+        "responsively",
+        "một cách đáp ứng nhanh"
+      ]
+    ]
+  },
+  {
+    "term": "respondent",
+    "pos": "n",
+    "vi": "người trả lời khảo sát",
+    "family": [
+      [
+        "respond",
+        "phản hồi"
+      ],
+      [
+        "response",
+        "sự phản hồi"
+      ],
+      [
+        "responsive",
+        "phản hồi nhanh; có khả năng đáp ứng"
+      ],
+      [
+        "responsiveness",
+        "khả năng đáp ứng nhanh"
+      ],
+      [
+        "responsively",
+        "một cách đáp ứng nhanh"
+      ]
+    ]
+  },
+  {
+    "term": "responsively",
+    "pos": "adv",
+    "vi": "một cách đáp ứng nhanh",
+    "family": [
+      [
+        "respond",
+        "phản hồi"
+      ],
+      [
+        "response",
+        "sự phản hồi"
+      ],
+      [
+        "responsive",
+        "phản hồi nhanh; có khả năng đáp ứng"
+      ],
+      [
+        "responsiveness",
+        "khả năng đáp ứng nhanh"
+      ],
+      [
+        "respondent",
+        "người trả lời khảo sát"
+      ]
+    ]
+  },
+  {
+    "term": "responsible",
+    "pos": "adj",
+    "vi": "có trách nhiệm; chịu trách nhiệm",
+    "family": [
+      [
+        "responsibility",
+        "trách nhiệm"
+      ],
+      [
+        "responsibly",
+        "một cách có trách nhiệm"
+      ],
+      [
+        "irresponsible",
+        "vô trách nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "responsibility",
+    "pos": "n",
+    "vi": "trách nhiệm",
+    "family": [
+      [
+        "responsible",
+        "có trách nhiệm; chịu trách nhiệm"
+      ],
+      [
+        "responsibly",
+        "một cách có trách nhiệm"
+      ],
+      [
+        "irresponsible",
+        "vô trách nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "responsibly",
+    "pos": "adv",
+    "vi": "một cách có trách nhiệm",
+    "family": [
+      [
+        "responsible",
+        "có trách nhiệm; chịu trách nhiệm"
+      ],
+      [
+        "responsibility",
+        "trách nhiệm"
+      ],
+      [
+        "irresponsible",
+        "vô trách nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "irresponsible",
+    "pos": "adj",
+    "vi": "vô trách nhiệm",
+    "family": [
+      [
+        "responsible",
+        "có trách nhiệm; chịu trách nhiệm"
+      ],
+      [
+        "responsibility",
+        "trách nhiệm"
+      ],
+      [
+        "responsibly",
+        "một cách có trách nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "rely",
+    "pos": "v",
+    "vi": "dựa vào; tin cậy",
+    "family": [
+      [
+        "rely on",
+        "dựa vào; trông cậy vào"
+      ],
+      [
+        "reliable",
+        "đáng tin cậy"
+      ],
+      [
+        "reliability",
+        "độ tin cậy"
+      ],
+      [
+        "reliably",
+        "một cách đáng tin cậy"
+      ],
+      [
+        "unreliable",
+        "không đáng tin cậy"
+      ]
+    ]
+  },
+  {
+    "term": "rely on",
+    "pos": "phrasal v.",
+    "vi": "dựa vào; trông cậy vào",
+    "family": [
+      [
+        "rely",
+        "dựa vào; tin cậy"
+      ],
+      [
+        "reliable",
+        "đáng tin cậy"
+      ],
+      [
+        "reliability",
+        "độ tin cậy"
+      ],
+      [
+        "reliably",
+        "một cách đáng tin cậy"
+      ],
+      [
+        "unreliable",
+        "không đáng tin cậy"
+      ]
+    ]
+  },
+  {
+    "term": "reliable",
+    "pos": "adj",
+    "vi": "đáng tin cậy",
+    "family": [
+      [
+        "rely",
+        "dựa vào; tin cậy"
+      ],
+      [
+        "rely on",
+        "dựa vào; trông cậy vào"
+      ],
+      [
+        "reliability",
+        "độ tin cậy"
+      ],
+      [
+        "reliably",
+        "một cách đáng tin cậy"
+      ],
+      [
+        "unreliable",
+        "không đáng tin cậy"
+      ]
+    ]
+  },
+  {
+    "term": "reliability",
+    "pos": "n",
+    "vi": "độ tin cậy",
+    "family": [
+      [
+        "rely",
+        "dựa vào; tin cậy"
+      ],
+      [
+        "rely on",
+        "dựa vào; trông cậy vào"
+      ],
+      [
+        "reliable",
+        "đáng tin cậy"
+      ],
+      [
+        "reliably",
+        "một cách đáng tin cậy"
+      ],
+      [
+        "unreliable",
+        "không đáng tin cậy"
+      ]
+    ]
+  },
+  {
+    "term": "reliably",
+    "pos": "adv",
+    "vi": "một cách đáng tin cậy",
+    "family": [
+      [
+        "rely",
+        "dựa vào; tin cậy"
+      ],
+      [
+        "rely on",
+        "dựa vào; trông cậy vào"
+      ],
+      [
+        "reliable",
+        "đáng tin cậy"
+      ],
+      [
+        "reliability",
+        "độ tin cậy"
+      ],
+      [
+        "unreliable",
+        "không đáng tin cậy"
+      ]
+    ]
+  },
+  {
+    "term": "unreliable",
+    "pos": "adj",
+    "vi": "không đáng tin cậy",
+    "family": [
+      [
+        "rely",
+        "dựa vào; tin cậy"
+      ],
+      [
+        "rely on",
+        "dựa vào; trông cậy vào"
+      ],
+      [
+        "reliable",
+        "đáng tin cậy"
+      ],
+      [
+        "reliability",
+        "độ tin cậy"
+      ],
+      [
+        "reliably",
+        "một cách đáng tin cậy"
+      ]
+    ]
+  },
+  {
+    "term": "vary",
+    "pos": "v",
+    "vi": "thay đổi; khác nhau",
+    "family": [
+      [
+        "variation",
+        "sự biến đổi"
+      ],
+      [
+        "variety",
+        "sự đa dạng; loại"
+      ],
+      [
+        "various",
+        "nhiều loại khác nhau"
+      ],
+      [
+        "variable",
+        "có thể thay đổi"
+      ],
+      [
+        "variable",
+        "biến số"
+      ]
+    ]
+  },
+  {
+    "term": "variation",
+    "pos": "n",
+    "vi": "sự biến đổi",
+    "family": [
+      [
+        "vary",
+        "thay đổi; khác nhau"
+      ],
+      [
+        "variety",
+        "sự đa dạng; loại"
+      ],
+      [
+        "various",
+        "nhiều loại khác nhau"
+      ],
+      [
+        "variable",
+        "có thể thay đổi"
+      ],
+      [
+        "variable",
+        "biến số"
+      ]
+    ]
+  },
+  {
+    "term": "variety",
+    "pos": "n",
+    "vi": "sự đa dạng; loại",
+    "family": [
+      [
+        "vary",
+        "thay đổi; khác nhau"
+      ],
+      [
+        "variation",
+        "sự biến đổi"
+      ],
+      [
+        "various",
+        "nhiều loại khác nhau"
+      ],
+      [
+        "variable",
+        "có thể thay đổi"
+      ],
+      [
+        "variable",
+        "biến số"
+      ]
+    ]
+  },
+  {
+    "term": "various",
+    "pos": "adj",
+    "vi": "nhiều loại khác nhau",
+    "family": [
+      [
+        "vary",
+        "thay đổi; khác nhau"
+      ],
+      [
+        "variation",
+        "sự biến đổi"
+      ],
+      [
+        "variety",
+        "sự đa dạng; loại"
+      ],
+      [
+        "variable",
+        "có thể thay đổi"
+      ],
+      [
+        "variable",
+        "biến số"
+      ]
+    ]
+  },
+  {
+    "term": "variable",
+    "pos": "adj",
+    "vi": "có thể thay đổi",
+    "family": [
+      [
+        "vary",
+        "thay đổi; khác nhau"
+      ],
+      [
+        "variation",
+        "sự biến đổi"
+      ],
+      [
+        "variety",
+        "sự đa dạng; loại"
+      ],
+      [
+        "various",
+        "nhiều loại khác nhau"
+      ]
+    ]
+  },
+  {
+    "term": "variable",
+    "pos": "n",
+    "vi": "biến số",
+    "family": [
+      [
+        "vary",
+        "thay đổi; khác nhau"
+      ],
+      [
+        "variation",
+        "sự biến đổi"
+      ],
+      [
+        "variety",
+        "sự đa dạng; loại"
+      ],
+      [
+        "various",
+        "nhiều loại khác nhau"
+      ]
+    ]
+  },
+  {
+    "term": "consider",
+    "pos": "v",
+    "vi": "cân nhắc",
+    "family": [
+      [
+        "consideration",
+        "sự cân nhắc"
+      ],
+      [
+        "considerate",
+        "chu đáo, biết nghĩ đến người khác"
+      ],
+      [
+        "considerately",
+        "một cách chu đáo"
+      ],
+      [
+        "considerable",
+        "đáng kể"
+      ],
+      [
+        "considerably",
+        "đáng kể"
+      ],
+      [
+        "considered",
+        "được cân nhắc kỹ"
+      ]
+    ]
+  },
+  {
+    "term": "consideration",
+    "pos": "n",
+    "vi": "sự cân nhắc",
+    "family": [
+      [
+        "consider",
+        "cân nhắc"
+      ],
+      [
+        "considerate",
+        "chu đáo, biết nghĩ đến người khác"
+      ],
+      [
+        "considerately",
+        "một cách chu đáo"
+      ],
+      [
+        "considerable",
+        "đáng kể"
+      ],
+      [
+        "considerably",
+        "đáng kể"
+      ],
+      [
+        "considered",
+        "được cân nhắc kỹ"
+      ]
+    ]
+  },
+  {
+    "term": "considerate",
+    "pos": "adj",
+    "vi": "chu đáo, biết nghĩ đến người khác",
+    "family": [
+      [
+        "consider",
+        "cân nhắc"
+      ],
+      [
+        "consideration",
+        "sự cân nhắc"
+      ],
+      [
+        "considerately",
+        "một cách chu đáo"
+      ],
+      [
+        "considerable",
+        "đáng kể"
+      ],
+      [
+        "considerably",
+        "đáng kể"
+      ],
+      [
+        "considered",
+        "được cân nhắc kỹ"
+      ]
+    ]
+  },
+  {
+    "term": "considerately",
+    "pos": "adv",
+    "vi": "một cách chu đáo",
+    "family": [
+      [
+        "consider",
+        "cân nhắc"
+      ],
+      [
+        "consideration",
+        "sự cân nhắc"
+      ],
+      [
+        "considerate",
+        "chu đáo, biết nghĩ đến người khác"
+      ],
+      [
+        "considerable",
+        "đáng kể"
+      ],
+      [
+        "considerably",
+        "đáng kể"
+      ],
+      [
+        "considered",
+        "được cân nhắc kỹ"
+      ]
+    ]
+  },
+  {
+    "term": "considerable",
+    "pos": "adj",
+    "vi": "đáng kể",
+    "family": [
+      [
+        "consider",
+        "cân nhắc"
+      ],
+      [
+        "consideration",
+        "sự cân nhắc"
+      ],
+      [
+        "considerate",
+        "chu đáo, biết nghĩ đến người khác"
+      ],
+      [
+        "considerately",
+        "một cách chu đáo"
+      ],
+      [
+        "considerably",
+        "đáng kể"
+      ],
+      [
+        "considered",
+        "được cân nhắc kỹ"
+      ]
+    ]
+  },
+  {
+    "term": "considerably",
+    "pos": "adv",
+    "vi": "đáng kể",
+    "family": [
+      [
+        "consider",
+        "cân nhắc"
+      ],
+      [
+        "consideration",
+        "sự cân nhắc"
+      ],
+      [
+        "considerate",
+        "chu đáo, biết nghĩ đến người khác"
+      ],
+      [
+        "considerately",
+        "một cách chu đáo"
+      ],
+      [
+        "considerable",
+        "đáng kể"
+      ],
+      [
+        "considered",
+        "được cân nhắc kỹ"
+      ]
+    ]
+  },
+  {
+    "term": "considered",
+    "pos": "adj",
+    "vi": "được cân nhắc kỹ",
+    "family": [
+      [
+        "consider",
+        "cân nhắc"
+      ],
+      [
+        "consideration",
+        "sự cân nhắc"
+      ],
+      [
+        "considerate",
+        "chu đáo, biết nghĩ đến người khác"
+      ],
+      [
+        "considerately",
+        "một cách chu đáo"
+      ],
+      [
+        "considerable",
+        "đáng kể"
+      ],
+      [
+        "considerably",
+        "đáng kể"
+      ]
+    ]
+  },
+  {
+    "term": "benefit",
+    "pos": "n",
+    "vi": "lợi ích; phúc lợi",
+    "family": [
+      [
+        "beneficial",
+        "có lợi"
+      ],
+      [
+        "beneficially",
+        "theo cách có lợi"
+      ],
+      [
+        "beneficiary",
+        "người thụ hưởng"
+      ],
+      [
+        "benefit from",
+        "được hưởng lợi từ"
+      ]
+    ]
+  },
+  {
+    "term": "benefit",
+    "pos": "v",
+    "vi": "đem lại lợi ích; được hưởng lợi",
+    "family": [
+      [
+        "beneficial",
+        "có lợi"
+      ],
+      [
+        "beneficially",
+        "theo cách có lợi"
+      ],
+      [
+        "beneficiary",
+        "người thụ hưởng"
+      ],
+      [
+        "benefit from",
+        "được hưởng lợi từ"
+      ]
+    ]
+  },
+  {
+    "term": "beneficial",
+    "pos": "adj",
+    "vi": "có lợi",
+    "family": [
+      [
+        "benefit",
+        "lợi ích; phúc lợi"
+      ],
+      [
+        "benefit",
+        "đem lại lợi ích; được hưởng lợi"
+      ],
+      [
+        "beneficially",
+        "theo cách có lợi"
+      ],
+      [
+        "beneficiary",
+        "người thụ hưởng"
+      ],
+      [
+        "benefit from",
+        "được hưởng lợi từ"
+      ]
+    ]
+  },
+  {
+    "term": "beneficially",
+    "pos": "adv",
+    "vi": "theo cách có lợi",
+    "family": [
+      [
+        "benefit",
+        "lợi ích; phúc lợi"
+      ],
+      [
+        "benefit",
+        "đem lại lợi ích; được hưởng lợi"
+      ],
+      [
+        "beneficial",
+        "có lợi"
+      ],
+      [
+        "beneficiary",
+        "người thụ hưởng"
+      ],
+      [
+        "benefit from",
+        "được hưởng lợi từ"
+      ]
+    ]
+  },
+  {
+    "term": "beneficiary",
+    "pos": "n",
+    "vi": "người thụ hưởng",
+    "family": [
+      [
+        "benefit",
+        "lợi ích; phúc lợi"
+      ],
+      [
+        "benefit",
+        "đem lại lợi ích; được hưởng lợi"
+      ],
+      [
+        "beneficial",
+        "có lợi"
+      ],
+      [
+        "beneficially",
+        "theo cách có lợi"
+      ],
+      [
+        "benefit from",
+        "được hưởng lợi từ"
+      ]
+    ]
+  },
+  {
+    "term": "benefit from",
+    "pos": "v. phrase",
+    "vi": "được hưởng lợi từ",
+    "family": [
+      [
+        "benefit",
+        "lợi ích; phúc lợi"
+      ],
+      [
+        "benefit",
+        "đem lại lợi ích; được hưởng lợi"
+      ],
+      [
+        "beneficial",
+        "có lợi"
+      ],
+      [
+        "beneficially",
+        "theo cách có lợi"
+      ],
+      [
+        "beneficiary",
+        "người thụ hưởng"
+      ]
+    ]
+  },
+  {
+    "term": "compare",
+    "pos": "v",
+    "vi": "so sánh",
+    "family": [
+      [
+        "comparison",
+        "sự so sánh"
+      ],
+      [
+        "comparable",
+        "có thể so sánh; tương đương"
+      ],
+      [
+        "comparably",
+        "theo cách tương đương"
+      ],
+      [
+        "comparative",
+        "mang tính so sánh; tương đối"
+      ],
+      [
+        "comparatively",
+        "tương đối; khi so sánh"
+      ]
+    ]
+  },
+  {
+    "term": "comparison",
+    "pos": "n",
+    "vi": "sự so sánh",
+    "family": [
+      [
+        "compare",
+        "so sánh"
+      ],
+      [
+        "comparable",
+        "có thể so sánh; tương đương"
+      ],
+      [
+        "comparably",
+        "theo cách tương đương"
+      ],
+      [
+        "comparative",
+        "mang tính so sánh; tương đối"
+      ],
+      [
+        "comparatively",
+        "tương đối; khi so sánh"
+      ]
+    ]
+  },
+  {
+    "term": "comparable",
+    "pos": "adj",
+    "vi": "có thể so sánh; tương đương",
+    "family": [
+      [
+        "compare",
+        "so sánh"
+      ],
+      [
+        "comparison",
+        "sự so sánh"
+      ],
+      [
+        "comparably",
+        "theo cách tương đương"
+      ],
+      [
+        "comparative",
+        "mang tính so sánh; tương đối"
+      ],
+      [
+        "comparatively",
+        "tương đối; khi so sánh"
+      ]
+    ]
+  },
+  {
+    "term": "comparably",
+    "pos": "adv",
+    "vi": "theo cách tương đương",
+    "family": [
+      [
+        "compare",
+        "so sánh"
+      ],
+      [
+        "comparison",
+        "sự so sánh"
+      ],
+      [
+        "comparable",
+        "có thể so sánh; tương đương"
+      ],
+      [
+        "comparative",
+        "mang tính so sánh; tương đối"
+      ],
+      [
+        "comparatively",
+        "tương đối; khi so sánh"
+      ]
+    ]
+  },
+  {
+    "term": "comparative",
+    "pos": "adj",
+    "vi": "mang tính so sánh; tương đối",
+    "family": [
+      [
+        "compare",
+        "so sánh"
+      ],
+      [
+        "comparison",
+        "sự so sánh"
+      ],
+      [
+        "comparable",
+        "có thể so sánh; tương đương"
+      ],
+      [
+        "comparably",
+        "theo cách tương đương"
+      ],
+      [
+        "comparatively",
+        "tương đối; khi so sánh"
+      ]
+    ]
+  },
+  {
+    "term": "comparatively",
+    "pos": "adv",
+    "vi": "tương đối; khi so sánh",
+    "family": [
+      [
+        "compare",
+        "so sánh"
+      ],
+      [
+        "comparison",
+        "sự so sánh"
+      ],
+      [
+        "comparable",
+        "có thể so sánh; tương đương"
+      ],
+      [
+        "comparably",
+        "theo cách tương đương"
+      ],
+      [
+        "comparative",
+        "mang tính so sánh; tương đối"
+      ]
+    ]
+  },
+  {
+    "term": "use",
+    "pos": "v",
+    "vi": "sử dụng",
+    "family": [
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "use",
+    "pos": "n",
+    "vi": "việc sử dụng; công dụng",
+    "family": [
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "user",
+    "pos": "n",
+    "vi": "người sử dụng",
+    "family": [
+      [
+        "use",
+        "sử dụng"
+      ],
+      [
+        "use",
+        "việc sử dụng; công dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "usage",
+    "pos": "n",
+    "vi": "cách dùng; mức sử dụng",
+    "family": [
+      [
+        "use",
+        "sử dụng"
+      ],
+      [
+        "use",
+        "việc sử dụng; công dụng"
+      ],
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "useful",
+    "pos": "adj",
+    "vi": "hữu ích",
+    "family": [
+      [
+        "use",
+        "sử dụng"
+      ],
+      [
+        "use",
+        "việc sử dụng; công dụng"
+      ],
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "usefully",
+    "pos": "adv",
+    "vi": "một cách hữu ích",
+    "family": [
+      [
+        "use",
+        "sử dụng"
+      ],
+      [
+        "use",
+        "việc sử dụng; công dụng"
+      ],
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "useless",
+    "pos": "adj",
+    "vi": "vô ích",
+    "family": [
+      [
+        "use",
+        "sử dụng"
+      ],
+      [
+        "use",
+        "việc sử dụng; công dụng"
+      ],
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "unused",
+        "chưa được sử dụng"
+      ]
+    ]
+  },
+  {
+    "term": "unused",
+    "pos": "adj",
+    "vi": "chưa được sử dụng",
+    "family": [
+      [
+        "use",
+        "sử dụng"
+      ],
+      [
+        "use",
+        "việc sử dụng; công dụng"
+      ],
+      [
+        "user",
+        "người sử dụng"
+      ],
+      [
+        "usage",
+        "cách dùng; mức sử dụng"
+      ],
+      [
+        "useful",
+        "hữu ích"
+      ],
+      [
+        "usefully",
+        "một cách hữu ích"
+      ],
+      [
+        "useless",
+        "vô ích"
+      ]
+    ]
+  },
+  {
+    "term": "efficient",
+    "pos": "adj",
+    "vi": "hiệu quả; ít lãng phí",
+    "family": [
+      [
+        "efficiency",
+        "hiệu suất"
+      ],
+      [
+        "efficiently",
+        "một cách hiệu quả"
+      ],
+      [
+        "inefficient",
+        "kém hiệu quả"
+      ],
+      [
+        "inefficiency",
+        "sự kém hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "efficiency",
+    "pos": "n",
+    "vi": "hiệu suất",
+    "family": [
+      [
+        "efficient",
+        "hiệu quả; ít lãng phí"
+      ],
+      [
+        "efficiently",
+        "một cách hiệu quả"
+      ],
+      [
+        "inefficient",
+        "kém hiệu quả"
+      ],
+      [
+        "inefficiency",
+        "sự kém hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "efficiently",
+    "pos": "adv",
+    "vi": "một cách hiệu quả",
+    "family": [
+      [
+        "efficient",
+        "hiệu quả; ít lãng phí"
+      ],
+      [
+        "efficiency",
+        "hiệu suất"
+      ],
+      [
+        "inefficient",
+        "kém hiệu quả"
+      ],
+      [
+        "inefficiency",
+        "sự kém hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "inefficient",
+    "pos": "adj",
+    "vi": "kém hiệu quả",
+    "family": [
+      [
+        "efficient",
+        "hiệu quả; ít lãng phí"
+      ],
+      [
+        "efficiency",
+        "hiệu suất"
+      ],
+      [
+        "efficiently",
+        "một cách hiệu quả"
+      ],
+      [
+        "inefficiency",
+        "sự kém hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "inefficiency",
+    "pos": "n",
+    "vi": "sự kém hiệu quả",
+    "family": [
+      [
+        "efficient",
+        "hiệu quả; ít lãng phí"
+      ],
+      [
+        "efficiency",
+        "hiệu suất"
+      ],
+      [
+        "efficiently",
+        "một cách hiệu quả"
+      ],
+      [
+        "inefficient",
+        "kém hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "effective",
+    "pos": "adj",
+    "vi": "có hiệu quả; có hiệu lực",
+    "family": [
+      [
+        "effect",
+        "tác động; hiệu quả"
+      ],
+      [
+        "effectively",
+        "một cách hiệu quả"
+      ],
+      [
+        "effectiveness",
+        "tính hiệu quả"
+      ],
+      [
+        "ineffective",
+        "không hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "effect",
+    "pos": "n",
+    "vi": "tác động; hiệu quả",
+    "family": [
+      [
+        "effective",
+        "có hiệu quả; có hiệu lực"
+      ],
+      [
+        "effectively",
+        "một cách hiệu quả"
+      ],
+      [
+        "effectiveness",
+        "tính hiệu quả"
+      ],
+      [
+        "ineffective",
+        "không hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "effectively",
+    "pos": "adv",
+    "vi": "một cách hiệu quả",
+    "family": [
+      [
+        "effective",
+        "có hiệu quả; có hiệu lực"
+      ],
+      [
+        "effect",
+        "tác động; hiệu quả"
+      ],
+      [
+        "effectiveness",
+        "tính hiệu quả"
+      ],
+      [
+        "ineffective",
+        "không hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "effectiveness",
+    "pos": "n",
+    "vi": "tính hiệu quả",
+    "family": [
+      [
+        "effective",
+        "có hiệu quả; có hiệu lực"
+      ],
+      [
+        "effect",
+        "tác động; hiệu quả"
+      ],
+      [
+        "effectively",
+        "một cách hiệu quả"
+      ],
+      [
+        "ineffective",
+        "không hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "ineffective",
+    "pos": "adj",
+    "vi": "không hiệu quả",
+    "family": [
+      [
+        "effective",
+        "có hiệu quả; có hiệu lực"
+      ],
+      [
+        "effect",
+        "tác động; hiệu quả"
+      ],
+      [
+        "effectively",
+        "một cách hiệu quả"
+      ],
+      [
+        "effectiveness",
+        "tính hiệu quả"
+      ]
+    ]
+  },
+  {
+    "term": "accurate",
+    "pos": "adj",
+    "vi": "chính xác",
+    "family": [
+      [
+        "accuracy",
+        "độ chính xác"
+      ],
+      [
+        "accurately",
+        "một cách chính xác"
+      ],
+      [
+        "inaccurate",
+        "không chính xác"
+      ]
+    ]
+  },
+  {
+    "term": "accuracy",
+    "pos": "n",
+    "vi": "độ chính xác",
+    "family": [
+      [
+        "accurate",
+        "chính xác"
+      ],
+      [
+        "accurately",
+        "một cách chính xác"
+      ],
+      [
+        "inaccurate",
+        "không chính xác"
+      ]
+    ]
+  },
+  {
+    "term": "accurately",
+    "pos": "adv",
+    "vi": "một cách chính xác",
+    "family": [
+      [
+        "accurate",
+        "chính xác"
+      ],
+      [
+        "accuracy",
+        "độ chính xác"
+      ],
+      [
+        "inaccurate",
+        "không chính xác"
+      ]
+    ]
+  },
+  {
+    "term": "inaccurate",
+    "pos": "adj",
+    "vi": "không chính xác",
+    "family": [
+      [
+        "accurate",
+        "chính xác"
+      ],
+      [
+        "accuracy",
+        "độ chính xác"
+      ],
+      [
+        "accurately",
+        "một cách chính xác"
+      ]
+    ]
+  },
+  {
+    "term": "approve",
+    "pos": "v",
+    "vi": "phê duyệt; tán thành",
+    "family": [
+      [
+        "approval",
+        "sự phê duyệt"
+      ],
+      [
+        "approved",
+        "được phê duyệt"
+      ],
+      [
+        "disapprove",
+        "không tán thành"
+      ],
+      [
+        "disapproval",
+        "sự không tán thành"
+      ]
+    ]
+  },
+  {
+    "term": "approval",
+    "pos": "n",
+    "vi": "sự phê duyệt",
+    "family": [
+      [
+        "approve",
+        "phê duyệt; tán thành"
+      ],
+      [
+        "approved",
+        "được phê duyệt"
+      ],
+      [
+        "disapprove",
+        "không tán thành"
+      ],
+      [
+        "disapproval",
+        "sự không tán thành"
+      ]
+    ]
+  },
+  {
+    "term": "approved",
+    "pos": "adj",
+    "vi": "được phê duyệt",
+    "family": [
+      [
+        "approve",
+        "phê duyệt; tán thành"
+      ],
+      [
+        "approval",
+        "sự phê duyệt"
+      ],
+      [
+        "disapprove",
+        "không tán thành"
+      ],
+      [
+        "disapproval",
+        "sự không tán thành"
+      ]
+    ]
+  },
+  {
+    "term": "disapprove",
+    "pos": "v",
+    "vi": "không tán thành",
+    "family": [
+      [
+        "approve",
+        "phê duyệt; tán thành"
+      ],
+      [
+        "approval",
+        "sự phê duyệt"
+      ],
+      [
+        "approved",
+        "được phê duyệt"
+      ],
+      [
+        "disapproval",
+        "sự không tán thành"
+      ]
+    ]
+  },
+  {
+    "term": "disapproval",
+    "pos": "n",
+    "vi": "sự không tán thành",
+    "family": [
+      [
+        "approve",
+        "phê duyệt; tán thành"
+      ],
+      [
+        "approval",
+        "sự phê duyệt"
+      ],
+      [
+        "approved",
+        "được phê duyệt"
+      ],
+      [
+        "disapprove",
+        "không tán thành"
+      ]
+    ]
+  },
+  {
+    "term": "arrange",
+    "pos": "v",
+    "vi": "sắp xếp; thu xếp",
+    "family": [
+      [
+        "arrangement",
+        "sự sắp xếp; thỏa thuận"
+      ],
+      [
+        "rearrange",
+        "sắp xếp lại"
+      ]
+    ]
+  },
+  {
+    "term": "arrangement",
+    "pos": "n",
+    "vi": "sự sắp xếp; thỏa thuận",
+    "family": [
+      [
+        "arrange",
+        "sắp xếp; thu xếp"
+      ],
+      [
+        "rearrange",
+        "sắp xếp lại"
+      ]
+    ]
+  },
+  {
+    "term": "rearrange",
+    "pos": "v",
+    "vi": "sắp xếp lại",
+    "family": [
+      [
+        "arrange",
+        "sắp xếp; thu xếp"
+      ],
+      [
+        "arrangement",
+        "sự sắp xếp; thỏa thuận"
+      ]
+    ]
+  },
+  {
+    "term": "attend",
+    "pos": "v",
+    "vi": "tham dự; có mặt",
+    "family": [
+      [
+        "attendance",
+        "sự tham dự"
+      ],
+      [
+        "attendee",
+        "người tham dự"
+      ]
+    ]
+  },
+  {
+    "term": "attendance",
+    "pos": "n",
+    "vi": "sự tham dự",
+    "family": [
+      [
+        "attend",
+        "tham dự; có mặt"
+      ],
+      [
+        "attendee",
+        "người tham dự"
+      ]
+    ]
+  },
+  {
+    "term": "attendee",
+    "pos": "n",
+    "vi": "người tham dự",
+    "family": [
+      [
+        "attend",
+        "tham dự; có mặt"
+      ],
+      [
+        "attendance",
+        "sự tham dự"
+      ]
+    ]
+  },
+  {
+    "term": "available",
+    "pos": "adj",
+    "vi": "có sẵn; rảnh",
+    "family": [
+      [
+        "availability",
+        "tình trạng có sẵn"
+      ],
+      [
+        "unavailable",
+        "không có sẵn; không rảnh"
+      ]
+    ]
+  },
+  {
+    "term": "availability",
+    "pos": "n",
+    "vi": "tình trạng có sẵn",
+    "family": [
+      [
+        "available",
+        "có sẵn; rảnh"
+      ],
+      [
+        "unavailable",
+        "không có sẵn; không rảnh"
+      ]
+    ]
+  },
+  {
+    "term": "unavailable",
+    "pos": "adj",
+    "vi": "không có sẵn; không rảnh",
+    "family": [
+      [
+        "available",
+        "có sẵn; rảnh"
+      ],
+      [
+        "availability",
+        "tình trạng có sẵn"
+      ]
+    ]
+  },
+  {
+    "term": "improve",
+    "pos": "v",
+    "vi": "cải thiện",
+    "family": [
+      [
+        "improvement",
+        "sự cải thiện"
+      ],
+      [
+        "improved",
+        "đã được cải thiện"
+      ]
+    ]
+  },
+  {
+    "term": "improvement",
+    "pos": "n",
+    "vi": "sự cải thiện",
+    "family": [
+      [
+        "improve",
+        "cải thiện"
+      ],
+      [
+        "improved",
+        "đã được cải thiện"
+      ]
+    ]
+  },
+  {
+    "term": "improved",
+    "pos": "adj",
+    "vi": "đã được cải thiện",
+    "family": [
+      [
+        "improve",
+        "cải thiện"
+      ],
+      [
+        "improvement",
+        "sự cải thiện"
+      ]
+    ]
+  },
+  {
+    "term": "talk",
+    "pos": "v",
+    "vi": "nói chuyện"
+  },
+  {
+    "term": "talk",
+    "pos": "n",
+    "vi": "cuộc trò chuyện; bài nói"
+  },
+  {
+    "term": "talk on the phone",
+    "pos": "v. phrase",
+    "vi": "nói chuyện qua điện thoại"
+  },
+  {
+    "term": "phone",
+    "pos": "n",
+    "vi": "điện thoại"
+  },
+  {
+    "term": "phone",
+    "pos": "v",
+    "vi": "gọi điện"
+  },
+  {
+    "term": "hold the line",
+    "pos": "v. phrase",
+    "vi": "giữ máy, chờ điện thoại"
+  },
+  {
+    "term": "read",
+    "pos": "v",
+    "vi": "đọc",
+    "family": [
+      [
+        "reader",
+        "người đọc"
+      ],
+      [
+        "reading",
+        "việc đọc; bài đọc"
+      ]
+    ]
+  },
+  {
+    "term": "reader",
+    "pos": "n",
+    "vi": "người đọc",
+    "family": [
+      [
+        "read",
+        "đọc"
+      ],
+      [
+        "reading",
+        "việc đọc; bài đọc"
+      ]
+    ]
+  },
+  {
+    "term": "reading",
+    "pos": "n",
+    "vi": "việc đọc; bài đọc",
+    "family": [
+      [
+        "read",
+        "đọc"
+      ],
+      [
+        "reader",
+        "người đọc"
+      ]
+    ]
+  },
+  {
+    "term": "write",
+    "pos": "v",
+    "vi": "viết",
+    "family": [
+      [
+        "writer",
+        "người viết"
+      ],
+      [
+        "writing",
+        "việc viết; văn bản"
+      ],
+      [
+        "written",
+        "bằng văn bản"
+      ]
+    ]
+  },
+  {
+    "term": "writer",
+    "pos": "n",
+    "vi": "người viết",
+    "family": [
+      [
+        "write",
+        "viết"
+      ],
+      [
+        "writing",
+        "việc viết; văn bản"
+      ],
+      [
+        "written",
+        "bằng văn bản"
+      ]
+    ]
+  },
+  {
+    "term": "writing",
+    "pos": "n",
+    "vi": "việc viết; văn bản",
+    "family": [
+      [
+        "write",
+        "viết"
+      ],
+      [
+        "writer",
+        "người viết"
+      ],
+      [
+        "written",
+        "bằng văn bản"
+      ]
+    ]
+  },
+  {
+    "term": "written",
+    "pos": "adj",
+    "vi": "bằng văn bản",
+    "family": [
+      [
+        "write",
+        "viết"
+      ],
+      [
+        "writer",
+        "người viết"
+      ],
+      [
+        "writing",
+        "việc viết; văn bản"
+      ]
+    ]
+  },
+  {
+    "term": "listen",
+    "pos": "v",
+    "vi": "lắng nghe",
+    "family": [
+      [
+        "listener",
+        "người nghe"
+      ],
+      [
+        "listening",
+        "việc nghe"
+      ],
+      [
+        "listen to",
+        "lắng nghe"
+      ]
+    ]
+  },
+  {
+    "term": "listener",
+    "pos": "n",
+    "vi": "người nghe",
+    "family": [
+      [
+        "listen",
+        "lắng nghe"
+      ],
+      [
+        "listening",
+        "việc nghe"
+      ],
+      [
+        "listen to",
+        "lắng nghe"
+      ]
+    ]
+  },
+  {
+    "term": "listening",
+    "pos": "n",
+    "vi": "việc nghe",
+    "family": [
+      [
+        "listen",
+        "lắng nghe"
+      ],
+      [
+        "listener",
+        "người nghe"
+      ],
+      [
+        "listen to",
+        "lắng nghe"
+      ]
+    ]
+  },
+  {
+    "term": "listen to",
+    "pos": "v. phrase",
+    "vi": "lắng nghe",
+    "family": [
+      [
+        "listen",
+        "lắng nghe"
+      ],
+      [
+        "listener",
+        "người nghe"
+      ],
+      [
+        "listening",
+        "việc nghe"
+      ]
+    ]
+  },
+  {
+    "term": "speak",
+    "pos": "v",
+    "vi": "nói; phát biểu",
+    "family": [
+      [
+        "speaker",
+        "người nói; loa"
+      ],
+      [
+        "speaking",
+        "việc nói"
+      ],
+      [
+        "spoken",
+        "bằng lời nói"
+      ]
+    ]
+  },
+  {
+    "term": "speaker",
+    "pos": "n",
+    "vi": "người nói; loa",
+    "family": [
+      [
+        "speak",
+        "nói; phát biểu"
+      ],
+      [
+        "speaking",
+        "việc nói"
+      ],
+      [
+        "spoken",
+        "bằng lời nói"
+      ]
+    ]
+  },
+  {
+    "term": "speaking",
+    "pos": "n",
+    "vi": "việc nói",
+    "family": [
+      [
+        "speak",
+        "nói; phát biểu"
+      ],
+      [
+        "speaker",
+        "người nói; loa"
+      ],
+      [
+        "spoken",
+        "bằng lời nói"
+      ]
+    ]
+  },
+  {
+    "term": "spoken",
+    "pos": "adj",
+    "vi": "bằng lời nói",
+    "family": [
+      [
+        "speak",
+        "nói; phát biểu"
+      ],
+      [
+        "speaker",
+        "người nói; loa"
+      ],
+      [
+        "speaking",
+        "việc nói"
+      ]
+    ]
+  },
+  {
+    "term": "look",
+    "pos": "v",
+    "vi": "nhìn; có vẻ",
+    "family": [
+      [
+        "look at",
+        "nhìn vào"
+      ],
+      [
+        "look for",
+        "tìm kiếm"
+      ],
+      [
+        "look after",
+        "chăm sóc"
+      ],
+      [
+        "look into",
+        "xem xét, điều tra"
+      ],
+      [
+        "look forward to",
+        "mong chờ"
+      ]
+    ]
+  },
+  {
+    "term": "look",
+    "pos": "n",
+    "vi": "cái nhìn; vẻ ngoài",
+    "family": [
+      [
+        "look at",
+        "nhìn vào"
+      ],
+      [
+        "look for",
+        "tìm kiếm"
+      ],
+      [
+        "look after",
+        "chăm sóc"
+      ],
+      [
+        "look into",
+        "xem xét, điều tra"
+      ],
+      [
+        "look forward to",
+        "mong chờ"
+      ]
+    ]
+  },
+  {
+    "term": "look at",
+    "pos": "v. phrase",
+    "vi": "nhìn vào",
+    "family": [
+      [
+        "look",
+        "nhìn; có vẻ"
+      ],
+      [
+        "look",
+        "cái nhìn; vẻ ngoài"
+      ],
+      [
+        "look for",
+        "tìm kiếm"
+      ],
+      [
+        "look after",
+        "chăm sóc"
+      ],
+      [
+        "look into",
+        "xem xét, điều tra"
+      ],
+      [
+        "look forward to",
+        "mong chờ"
+      ]
+    ]
+  },
+  {
+    "term": "look for",
+    "pos": "phrasal v.",
+    "vi": "tìm kiếm",
+    "family": [
+      [
+        "look",
+        "nhìn; có vẻ"
+      ],
+      [
+        "look",
+        "cái nhìn; vẻ ngoài"
+      ],
+      [
+        "look at",
+        "nhìn vào"
+      ],
+      [
+        "look after",
+        "chăm sóc"
+      ],
+      [
+        "look into",
+        "xem xét, điều tra"
+      ],
+      [
+        "look forward to",
+        "mong chờ"
+      ]
+    ]
+  },
+  {
+    "term": "look after",
+    "pos": "phrasal v.",
+    "vi": "chăm sóc",
+    "family": [
+      [
+        "look",
+        "nhìn; có vẻ"
+      ],
+      [
+        "look",
+        "cái nhìn; vẻ ngoài"
+      ],
+      [
+        "look at",
+        "nhìn vào"
+      ],
+      [
+        "look for",
+        "tìm kiếm"
+      ],
+      [
+        "look into",
+        "xem xét, điều tra"
+      ],
+      [
+        "look forward to",
+        "mong chờ"
+      ]
+    ]
+  },
+  {
+    "term": "look into",
+    "pos": "phrasal v.",
+    "vi": "xem xét, điều tra",
+    "family": [
+      [
+        "look",
+        "nhìn; có vẻ"
+      ],
+      [
+        "look",
+        "cái nhìn; vẻ ngoài"
+      ],
+      [
+        "look at",
+        "nhìn vào"
+      ],
+      [
+        "look for",
+        "tìm kiếm"
+      ],
+      [
+        "look after",
+        "chăm sóc"
+      ],
+      [
+        "look forward to",
+        "mong chờ"
+      ]
+    ]
+  },
+  {
+    "term": "look forward to",
+    "pos": "phrasal v.",
+    "vi": "mong chờ",
+    "family": [
+      [
+        "look",
+        "nhìn; có vẻ"
+      ],
+      [
+        "look",
+        "cái nhìn; vẻ ngoài"
+      ],
+      [
+        "look at",
+        "nhìn vào"
+      ],
+      [
+        "look for",
+        "tìm kiếm"
+      ],
+      [
+        "look after",
+        "chăm sóc"
+      ],
+      [
+        "look into",
+        "xem xét, điều tra"
+      ]
+    ]
+  },
+  {
+    "term": "be",
+    "pos": "v",
+    "vi": "là; thì; ở"
+  },
+  {
+    "term": "have",
+    "pos": "v",
+    "vi": "có; dùng (trợ động từ)"
+  },
+  {
+    "term": "do",
+    "pos": "v",
+    "vi": "làm; thực hiện"
+  },
+  {
+    "term": "make",
+    "pos": "v",
+    "vi": "làm; tạo ra"
+  },
+  {
+    "term": "take",
+    "pos": "v",
+    "vi": "lấy; mang; mất (thời gian)"
+  },
+  {
+    "term": "get",
+    "pos": "v",
+    "vi": "nhận; lấy; trở nên"
+  },
+  {
+    "term": "go",
+    "pos": "v",
+    "vi": "đi"
+  },
+  {
+    "term": "come",
+    "pos": "v",
+    "vi": "đến"
+  },
+  {
+    "term": "put",
+    "pos": "v",
+    "vi": "đặt; để"
+  },
+  {
+    "term": "give",
+    "pos": "v",
+    "vi": "cho; đưa"
+  },
+  {
+    "term": "see",
+    "pos": "v",
+    "vi": "nhìn thấy; gặp"
+  },
+  {
+    "term": "know",
+    "pos": "v",
+    "vi": "biết"
+  },
+  {
+    "term": "think",
+    "pos": "v",
+    "vi": "nghĩ"
+  },
+  {
+    "term": "say",
+    "pos": "v",
+    "vi": "nói"
+  },
+  {
+    "term": "tell",
+    "pos": "v",
+    "vi": "kể; bảo"
+  },
+  {
+    "term": "find",
+    "pos": "v",
+    "vi": "tìm thấy"
+  },
+  {
+    "term": "want",
+    "pos": "v",
+    "vi": "muốn"
+  },
+  {
+    "term": "need",
+    "pos": "v",
+    "vi": "cần"
+  },
+  {
+    "term": "need",
+    "pos": "n",
+    "vi": "nhu cầu"
+  },
+  {
+    "term": "let",
+    "pos": "v",
+    "vi": "cho phép; để"
+  },
+  {
+    "term": "keep",
+    "pos": "v",
+    "vi": "giữ; tiếp tục"
+  },
+  {
+    "term": "leave",
+    "pos": "v",
+    "vi": "rời đi; để lại"
+  },
+  {
+    "term": "leave",
+    "pos": "n",
+    "vi": "nghỉ phép"
+  },
+  {
+    "term": "call",
+    "pos": "v",
+    "vi": "gọi; gọi điện"
+  },
+  {
+    "term": "call",
+    "pos": "n",
+    "vi": "cuộc gọi"
+  },
+  {
+    "term": "ask",
+    "pos": "v",
+    "vi": "hỏi; yêu cầu"
+  },
+  {
+    "term": "help",
+    "pos": "n",
+    "vi": "sự giúp đỡ"
+  },
+  {
+    "term": "help",
+    "pos": "v",
+    "vi": "giúp đỡ"
+  },
+  {
+    "term": "start",
+    "pos": "v",
+    "vi": "bắt đầu"
+  },
+  {
+    "term": "stop",
+    "pos": "v",
+    "vi": "dừng lại"
+  },
+  {
+    "term": "move",
+    "pos": "v",
+    "vi": "di chuyển"
+  },
+  {
+    "term": "meet",
+    "pos": "v",
+    "vi": "gặp; đáp ứng"
+  },
+  {
+    "term": "pay",
+    "pos": "v",
+    "vi": "trả tiền",
+    "family": [
+      [
+        "payment",
+        "khoản thanh toán"
+      ],
+      [
+        "payable",
+        "phải trả"
+      ],
+      [
+        "paid",
+        "đã được thanh toán; có trả lương"
+      ],
+      [
+        "unpaid",
+        "chưa thanh toán; không lương"
+      ]
+    ]
+  },
+  {
+    "term": "pay",
+    "pos": "n",
+    "vi": "tiền lương"
+  },
+  {
+    "term": "buy",
+    "pos": "v",
+    "vi": "mua"
+  },
+  {
+    "term": "sell",
+    "pos": "v",
+    "vi": "bán"
+  },
+  {
+    "term": "send",
+    "pos": "v",
+    "vi": "gửi"
+  },
+  {
+    "term": "receive",
+    "pos": "v",
+    "vi": "nhận"
+  },
+  {
+    "term": "bring",
+    "pos": "v",
+    "vi": "mang đến"
+  },
+  {
+    "term": "wait",
+    "pos": "v",
+    "vi": "chờ"
+  },
+  {
+    "term": "arrive",
+    "pos": "v",
+    "vi": "đến nơi"
+  },
+  {
+    "term": "return",
+    "pos": "v",
+    "vi": "quay lại; trả lại"
+  },
+  {
+    "term": "return",
+    "pos": "n",
+    "vi": "sự trở lại; tiền hoàn trả"
+  },
+  {
+    "term": "open",
+    "pos": "v",
+    "vi": "mở"
+  },
+  {
+    "term": "open",
+    "pos": "adj",
+    "vi": "đang mở"
+  },
+  {
+    "term": "close",
+    "pos": "v",
+    "vi": "đóng"
+  },
+  {
+    "term": "close",
+    "pos": "adj",
+    "vi": "gần; thân thiết"
+  },
+  {
+    "term": "early",
+    "pos": "adj",
+    "vi": "sớm"
+  },
+  {
+    "term": "early",
+    "pos": "adv",
+    "vi": "sớm"
+  },
+  {
+    "term": "late",
+    "pos": "adj",
+    "vi": "muộn"
+  },
+  {
+    "term": "late",
+    "pos": "adv",
+    "vi": "muộn"
+  },
+  {
+    "term": "before",
+    "pos": "prep",
+    "vi": "trước"
+  },
+  {
+    "term": "before",
+    "pos": "conj",
+    "vi": "trước khi"
+  },
+  {
+    "term": "before",
+    "pos": "adv",
+    "vi": "trước đó"
+  },
+  {
+    "term": "after",
+    "pos": "prep",
+    "vi": "sau"
+  },
+  {
+    "term": "after",
+    "pos": "conj",
+    "vi": "sau khi"
+  },
+  {
+    "term": "during",
+    "pos": "prep",
+    "vi": "trong suốt"
+  },
+  {
+    "term": "until",
+    "pos": "prep",
+    "vi": "cho đến"
+  },
+  {
+    "term": "until",
+    "pos": "conj",
+    "vi": "cho đến khi"
+  },
+  {
+    "term": "since",
+    "pos": "prep",
+    "vi": "kể từ"
+  },
+  {
+    "term": "since",
+    "pos": "conj",
+    "vi": "kể từ khi; vì"
+  },
+  {
+    "term": "although",
+    "pos": "conj",
+    "vi": "mặc dù"
+  },
+  {
+    "term": "however",
+    "pos": "adv",
+    "vi": "tuy nhiên"
+  },
+  {
+    "term": "therefore",
+    "pos": "adv",
+    "vi": "do đó"
+  },
+  {
+    "term": "unless",
+    "pos": "conj",
+    "vi": "trừ khi"
+  },
+  {
+    "term": "while",
+    "pos": "conj",
+    "vi": "trong khi"
+  },
+  {
+    "term": "because",
+    "pos": "conj",
+    "vi": "bởi vì"
+  },
+  {
+    "term": "with",
+    "pos": "prep",
+    "vi": "với"
+  },
+  {
+    "term": "without",
+    "pos": "prep",
+    "vi": "không có; không kèm"
+  },
+  {
+    "term": "between",
+    "pos": "prep",
+    "vi": "giữa"
+  },
+  {
+    "term": "among",
+    "pos": "prep",
+    "vi": "giữa; trong số"
+  },
+  {
+    "term": "through",
+    "pos": "prep",
+    "vi": "qua; xuyên qua"
+  },
+  {
+    "term": "across",
+    "pos": "prep",
+    "vi": "qua; ngang qua"
+  },
+  {
+    "term": "within",
+    "pos": "prep",
+    "vi": "trong phạm vi; trong vòng"
+  },
+  {
+    "term": "toward",
+    "pos": "prep",
+    "vi": "hướng về"
+  },
+  {
+    "term": "against",
+    "pos": "prep",
+    "vi": "chống lại; dựa vào"
+  },
+  {
+    "term": "despite",
+    "pos": "prep",
+    "vi": "mặc dù"
+  },
+  {
+    "term": "instead of",
+    "pos": "prep. phrase",
+    "vi": "thay vì"
+  },
+  {
+    "term": "according to",
+    "pos": "prep. phrase",
+    "vi": "theo"
+  },
+  {
+    "term": "because of",
+    "pos": "prep. phrase",
+    "vi": "vì; do"
+  },
+  {
+    "term": "in advance",
+    "pos": "adv. phrase",
+    "vi": "trước; trước thời hạn"
+  },
+  {
+    "term": "on time",
+    "pos": "adv. phrase",
+    "vi": "đúng giờ"
+  },
+  {
+    "term": "in time",
+    "pos": "adv. phrase",
+    "vi": "kịp lúc"
+  },
+  {
+    "term": "as soon as",
+    "pos": "conj",
+    "vi": "ngay khi"
+  },
+  {
+    "term": "each",
+    "pos": "det",
+    "vi": "mỗi"
+  },
+  {
+    "term": "either",
+    "pos": "det",
+    "vi": "một trong hai"
+  },
+  {
+    "term": "neither",
+    "pos": "det",
+    "vi": "không cái nào trong hai"
+  },
+  {
+    "term": "both",
+    "pos": "det",
+    "vi": "cả hai"
+  },
+  {
+    "term": "several",
+    "pos": "det",
+    "vi": "một vài"
+  },
+  {
+    "term": "any",
+    "pos": "det",
+    "vi": "bất kỳ; một chút nào"
+  },
+  {
+    "term": "some",
+    "pos": "det",
+    "vi": "một vài; một ít"
+  },
+  {
+    "term": "it",
+    "pos": "pron",
+    "vi": "nó"
+  },
+  {
+    "term": "they",
+    "pos": "pron",
+    "vi": "họ; chúng"
+  },
+  {
+    "term": "we",
+    "pos": "pron",
+    "vi": "chúng tôi; chúng ta"
+  },
+  {
+    "term": "you",
+    "pos": "pron",
+    "vi": "bạn; các bạn"
+  },
+  {
+    "term": "who",
+    "pos": "pron",
+    "vi": "ai; người mà"
+  },
+  {
+    "term": "which",
+    "pos": "pron",
+    "vi": "cái nào; cái mà"
+  },
+  {
+    "term": "what",
+    "pos": "pron",
+    "vi": "cái gì; điều mà"
+  },
+  {
+    "term": "where",
+    "pos": "adv",
+    "vi": "ở đâu; nơi mà"
+  },
+  {
+    "term": "when",
+    "pos": "adv",
+    "vi": "khi nào"
+  },
+  {
+    "term": "why",
+    "pos": "adv",
+    "vi": "tại sao"
+  },
+  {
+    "term": "how",
+    "pos": "adv",
+    "vi": "như thế nào"
+  },
+  {
+    "term": "qualify",
+    "pos": "v",
+    "vi": "đủ điều kiện; làm cho đủ điều kiện",
+    "family": [
+      [
+        "qualified",
+        "đủ trình độ; có chuyên môn"
+      ],
+      [
+        "qualification",
+        "bằng cấp; tiêu chuẩn chuyên môn"
+      ],
+      [
+        "qualifying",
+        "đáp ứng điều kiện"
+      ]
+    ]
+  },
+  {
+    "term": "qualified",
+    "pos": "adj",
+    "vi": "đủ trình độ; có chuyên môn",
+    "family": [
+      [
+        "qualify",
+        "đủ điều kiện; làm cho đủ điều kiện"
+      ],
+      [
+        "qualification",
+        "bằng cấp; tiêu chuẩn chuyên môn"
+      ],
+      [
+        "qualifying",
+        "đáp ứng điều kiện"
+      ]
+    ]
+  },
+  {
+    "term": "qualification",
+    "pos": "n",
+    "vi": "bằng cấp; tiêu chuẩn chuyên môn",
+    "family": [
+      [
+        "qualify",
+        "đủ điều kiện; làm cho đủ điều kiện"
+      ],
+      [
+        "qualified",
+        "đủ trình độ; có chuyên môn"
+      ],
+      [
+        "qualifying",
+        "đáp ứng điều kiện"
+      ]
+    ]
+  },
+  {
+    "term": "qualifying",
+    "pos": "adj",
+    "vi": "đáp ứng điều kiện",
+    "family": [
+      [
+        "qualify",
+        "đủ điều kiện; làm cho đủ điều kiện"
+      ],
+      [
+        "qualified",
+        "đủ trình độ; có chuyên môn"
+      ],
+      [
+        "qualification",
+        "bằng cấp; tiêu chuẩn chuyên môn"
+      ]
+    ]
+  },
+  {
+    "term": "require",
+    "pos": "v",
+    "vi": "yêu cầu; đòi hỏi",
+    "family": [
+      [
+        "required",
+        "bắt buộc; được yêu cầu"
+      ],
+      [
+        "requirement",
+        "yêu cầu; điều kiện"
+      ]
+    ]
+  },
+  {
+    "term": "required",
+    "pos": "adj",
+    "vi": "bắt buộc; được yêu cầu",
+    "family": [
+      [
+        "require",
+        "yêu cầu; đòi hỏi"
+      ],
+      [
+        "requirement",
+        "yêu cầu; điều kiện"
+      ]
+    ]
+  },
+  {
+    "term": "requirement",
+    "pos": "n",
+    "vi": "yêu cầu; điều kiện",
+    "family": [
+      [
+        "require",
+        "yêu cầu; đòi hỏi"
+      ],
+      [
+        "required",
+        "bắt buộc; được yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "prerequisite",
+    "pos": "n",
+    "vi": "điều kiện tiên quyết"
+  },
+  {
+    "term": "recruit",
+    "pos": "v",
+    "vi": "tuyển dụng",
+    "family": [
+      [
+        "recruiter",
+        "người tuyển dụng"
+      ],
+      [
+        "recruitment",
+        "sự tuyển dụng"
+      ]
+    ]
+  },
+  {
+    "term": "recruiter",
+    "pos": "n",
+    "vi": "người tuyển dụng",
+    "family": [
+      [
+        "recruit",
+        "tuyển dụng"
+      ],
+      [
+        "recruitment",
+        "sự tuyển dụng"
+      ]
+    ]
+  },
+  {
+    "term": "recruitment",
+    "pos": "n",
+    "vi": "sự tuyển dụng",
+    "family": [
+      [
+        "recruit",
+        "tuyển dụng"
+      ],
+      [
+        "recruiter",
+        "người tuyển dụng"
+      ]
+    ]
+  },
+  {
+    "term": "train",
+    "pos": "v",
+    "vi": "đào tạo; huấn luyện",
+    "family": [
+      [
+        "training",
+        "việc đào tạo"
+      ],
+      [
+        "trainer",
+        "người đào tạo"
+      ],
+      [
+        "trainee",
+        "người đang được đào tạo"
+      ],
+      [
+        "trained",
+        "đã qua đào tạo"
+      ]
+    ]
+  },
+  {
+    "term": "training",
+    "pos": "n",
+    "vi": "việc đào tạo",
+    "family": [
+      [
+        "train",
+        "đào tạo; huấn luyện"
+      ],
+      [
+        "trainer",
+        "người đào tạo"
+      ],
+      [
+        "trainee",
+        "người đang được đào tạo"
+      ],
+      [
+        "trained",
+        "đã qua đào tạo"
+      ]
+    ]
+  },
+  {
+    "term": "trainer",
+    "pos": "n",
+    "vi": "người đào tạo",
+    "family": [
+      [
+        "train",
+        "đào tạo; huấn luyện"
+      ],
+      [
+        "training",
+        "việc đào tạo"
+      ],
+      [
+        "trainee",
+        "người đang được đào tạo"
+      ],
+      [
+        "trained",
+        "đã qua đào tạo"
+      ]
+    ]
+  },
+  {
+    "term": "trainee",
+    "pos": "n",
+    "vi": "người đang được đào tạo",
+    "family": [
+      [
+        "train",
+        "đào tạo; huấn luyện"
+      ],
+      [
+        "training",
+        "việc đào tạo"
+      ],
+      [
+        "trainer",
+        "người đào tạo"
+      ],
+      [
+        "trained",
+        "đã qua đào tạo"
+      ]
+    ]
+  },
+  {
+    "term": "trained",
+    "pos": "adj",
+    "vi": "đã qua đào tạo",
+    "family": [
+      [
+        "train",
+        "đào tạo; huấn luyện"
+      ],
+      [
+        "training",
+        "việc đào tạo"
+      ],
+      [
+        "trainer",
+        "người đào tạo"
+      ],
+      [
+        "trainee",
+        "người đang được đào tạo"
+      ]
+    ]
+  },
+  {
+    "term": "promote",
+    "pos": "v",
+    "vi": "thăng chức; quảng bá",
+    "family": [
+      [
+        "promotion",
+        "sự thăng chức; chương trình khuyến mãi"
+      ],
+      [
+        "promotional",
+        "mang tính quảng bá"
+      ],
+      [
+        "promoted",
+        "được thăng chức; được quảng bá"
+      ]
+    ]
+  },
+  {
+    "term": "promotion",
+    "pos": "n",
+    "vi": "sự thăng chức; chương trình khuyến mãi",
+    "family": [
+      [
+        "promote",
+        "thăng chức; quảng bá"
+      ],
+      [
+        "promotional",
+        "mang tính quảng bá"
+      ],
+      [
+        "promoted",
+        "được thăng chức; được quảng bá"
+      ]
+    ]
+  },
+  {
+    "term": "promotional",
+    "pos": "adj",
+    "vi": "mang tính quảng bá",
+    "family": [
+      [
+        "promote",
+        "thăng chức; quảng bá"
+      ],
+      [
+        "promotion",
+        "sự thăng chức; chương trình khuyến mãi"
+      ],
+      [
+        "promoted",
+        "được thăng chức; được quảng bá"
+      ]
+    ]
+  },
+  {
+    "term": "promoted",
+    "pos": "adj",
+    "vi": "được thăng chức; được quảng bá",
+    "family": [
+      [
+        "promote",
+        "thăng chức; quảng bá"
+      ],
+      [
+        "promotion",
+        "sự thăng chức; chương trình khuyến mãi"
+      ],
+      [
+        "promotional",
+        "mang tính quảng bá"
+      ]
+    ]
+  },
+  {
+    "term": "compete",
+    "pos": "v",
+    "vi": "cạnh tranh",
+    "family": [
+      [
+        "competition",
+        "sự cạnh tranh; cuộc thi"
+      ],
+      [
+        "competitive",
+        "có tính cạnh tranh"
+      ],
+      [
+        "competitively",
+        "một cách cạnh tranh"
+      ],
+      [
+        "competitor",
+        "đối thủ cạnh tranh"
+      ],
+      [
+        "competitiveness",
+        "khả năng cạnh tranh"
+      ]
+    ]
+  },
+  {
+    "term": "competition",
+    "pos": "n",
+    "vi": "sự cạnh tranh; cuộc thi",
+    "family": [
+      [
+        "compete",
+        "cạnh tranh"
+      ],
+      [
+        "competitive",
+        "có tính cạnh tranh"
+      ],
+      [
+        "competitively",
+        "một cách cạnh tranh"
+      ],
+      [
+        "competitor",
+        "đối thủ cạnh tranh"
+      ],
+      [
+        "competitiveness",
+        "khả năng cạnh tranh"
+      ]
+    ]
+  },
+  {
+    "term": "competitive",
+    "pos": "adj",
+    "vi": "có tính cạnh tranh",
+    "family": [
+      [
+        "compete",
+        "cạnh tranh"
+      ],
+      [
+        "competition",
+        "sự cạnh tranh; cuộc thi"
+      ],
+      [
+        "competitively",
+        "một cách cạnh tranh"
+      ],
+      [
+        "competitor",
+        "đối thủ cạnh tranh"
+      ],
+      [
+        "competitiveness",
+        "khả năng cạnh tranh"
+      ]
+    ]
+  },
+  {
+    "term": "competitively",
+    "pos": "adv",
+    "vi": "một cách cạnh tranh",
+    "family": [
+      [
+        "compete",
+        "cạnh tranh"
+      ],
+      [
+        "competition",
+        "sự cạnh tranh; cuộc thi"
+      ],
+      [
+        "competitive",
+        "có tính cạnh tranh"
+      ],
+      [
+        "competitor",
+        "đối thủ cạnh tranh"
+      ],
+      [
+        "competitiveness",
+        "khả năng cạnh tranh"
+      ]
+    ]
+  },
+  {
+    "term": "competitor",
+    "pos": "n",
+    "vi": "đối thủ cạnh tranh",
+    "family": [
+      [
+        "compete",
+        "cạnh tranh"
+      ],
+      [
+        "competition",
+        "sự cạnh tranh; cuộc thi"
+      ],
+      [
+        "competitive",
+        "có tính cạnh tranh"
+      ],
+      [
+        "competitively",
+        "một cách cạnh tranh"
+      ],
+      [
+        "competitiveness",
+        "khả năng cạnh tranh"
+      ]
+    ]
+  },
+  {
+    "term": "competitiveness",
+    "pos": "n",
+    "vi": "khả năng cạnh tranh",
+    "family": [
+      [
+        "compete",
+        "cạnh tranh"
+      ],
+      [
+        "competition",
+        "sự cạnh tranh; cuộc thi"
+      ],
+      [
+        "competitive",
+        "có tính cạnh tranh"
+      ],
+      [
+        "competitively",
+        "một cách cạnh tranh"
+      ],
+      [
+        "competitor",
+        "đối thủ cạnh tranh"
+      ]
+    ]
+  },
+  {
+    "term": "negotiate",
+    "pos": "v",
+    "vi": "đàm phán",
+    "family": [
+      [
+        "negotiation",
+        "cuộc đàm phán"
+      ],
+      [
+        "negotiator",
+        "người đàm phán"
+      ],
+      [
+        "negotiable",
+        "có thể thương lượng"
+      ],
+      [
+        "nonnegotiable",
+        "không thể thương lượng"
+      ]
+    ]
+  },
+  {
+    "term": "negotiation",
+    "pos": "n",
+    "vi": "cuộc đàm phán",
+    "family": [
+      [
+        "negotiate",
+        "đàm phán"
+      ],
+      [
+        "negotiator",
+        "người đàm phán"
+      ],
+      [
+        "negotiable",
+        "có thể thương lượng"
+      ],
+      [
+        "nonnegotiable",
+        "không thể thương lượng"
+      ]
+    ]
+  },
+  {
+    "term": "negotiator",
+    "pos": "n",
+    "vi": "người đàm phán",
+    "family": [
+      [
+        "negotiate",
+        "đàm phán"
+      ],
+      [
+        "negotiation",
+        "cuộc đàm phán"
+      ],
+      [
+        "negotiable",
+        "có thể thương lượng"
+      ],
+      [
+        "nonnegotiable",
+        "không thể thương lượng"
+      ]
+    ]
+  },
+  {
+    "term": "negotiable",
+    "pos": "adj",
+    "vi": "có thể thương lượng",
+    "family": [
+      [
+        "negotiate",
+        "đàm phán"
+      ],
+      [
+        "negotiation",
+        "cuộc đàm phán"
+      ],
+      [
+        "negotiator",
+        "người đàm phán"
+      ],
+      [
+        "nonnegotiable",
+        "không thể thương lượng"
+      ]
+    ]
+  },
+  {
+    "term": "nonnegotiable",
+    "pos": "adj",
+    "vi": "không thể thương lượng",
+    "family": [
+      [
+        "negotiate",
+        "đàm phán"
+      ],
+      [
+        "negotiation",
+        "cuộc đàm phán"
+      ],
+      [
+        "negotiator",
+        "người đàm phán"
+      ],
+      [
+        "negotiable",
+        "có thể thương lượng"
+      ]
+    ]
+  },
+  {
+    "term": "contract",
+    "pos": "n",
+    "vi": "hợp đồng",
+    "family": [
+      [
+        "contractor",
+        "nhà thầu"
+      ],
+      [
+        "contractual",
+        "thuộc hợp đồng"
+      ],
+      [
+        "contractually",
+        "theo quy định hợp đồng"
+      ]
+    ]
+  },
+  {
+    "term": "contract",
+    "pos": "v",
+    "vi": "ký hợp đồng; thu hẹp",
+    "family": [
+      [
+        "contractor",
+        "nhà thầu"
+      ],
+      [
+        "contractual",
+        "thuộc hợp đồng"
+      ],
+      [
+        "contractually",
+        "theo quy định hợp đồng"
+      ]
+    ]
+  },
+  {
+    "term": "contractor",
+    "pos": "n",
+    "vi": "nhà thầu",
+    "family": [
+      [
+        "contract",
+        "hợp đồng"
+      ],
+      [
+        "contract",
+        "ký hợp đồng; thu hẹp"
+      ],
+      [
+        "contractual",
+        "thuộc hợp đồng"
+      ],
+      [
+        "contractually",
+        "theo quy định hợp đồng"
+      ]
+    ]
+  },
+  {
+    "term": "contractual",
+    "pos": "adj",
+    "vi": "thuộc hợp đồng",
+    "family": [
+      [
+        "contract",
+        "hợp đồng"
+      ],
+      [
+        "contract",
+        "ký hợp đồng; thu hẹp"
+      ],
+      [
+        "contractor",
+        "nhà thầu"
+      ],
+      [
+        "contractually",
+        "theo quy định hợp đồng"
+      ]
+    ]
+  },
+  {
+    "term": "contractually",
+    "pos": "adv",
+    "vi": "theo quy định hợp đồng",
+    "family": [
+      [
+        "contract",
+        "hợp đồng"
+      ],
+      [
+        "contract",
+        "ký hợp đồng; thu hẹp"
+      ],
+      [
+        "contractor",
+        "nhà thầu"
+      ],
+      [
+        "contractual",
+        "thuộc hợp đồng"
+      ]
+    ]
+  },
+  {
+    "term": "agree",
+    "pos": "v",
+    "vi": "đồng ý; thỏa thuận",
+    "family": [
+      [
+        "agreement",
+        "thỏa thuận"
+      ],
+      [
+        "agreeable",
+        "dễ chịu; có thể chấp nhận"
+      ],
+      [
+        "disagree",
+        "không đồng ý"
+      ],
+      [
+        "disagreement",
+        "sự bất đồng"
+      ]
+    ]
+  },
+  {
+    "term": "agreement",
+    "pos": "n",
+    "vi": "thỏa thuận",
+    "family": [
+      [
+        "agree",
+        "đồng ý; thỏa thuận"
+      ],
+      [
+        "agreeable",
+        "dễ chịu; có thể chấp nhận"
+      ],
+      [
+        "disagree",
+        "không đồng ý"
+      ],
+      [
+        "disagreement",
+        "sự bất đồng"
+      ]
+    ]
+  },
+  {
+    "term": "agreeable",
+    "pos": "adj",
+    "vi": "dễ chịu; có thể chấp nhận",
+    "family": [
+      [
+        "agree",
+        "đồng ý; thỏa thuận"
+      ],
+      [
+        "agreement",
+        "thỏa thuận"
+      ],
+      [
+        "disagree",
+        "không đồng ý"
+      ],
+      [
+        "disagreement",
+        "sự bất đồng"
+      ]
+    ]
+  },
+  {
+    "term": "disagree",
+    "pos": "v",
+    "vi": "không đồng ý",
+    "family": [
+      [
+        "agree",
+        "đồng ý; thỏa thuận"
+      ],
+      [
+        "agreement",
+        "thỏa thuận"
+      ],
+      [
+        "agreeable",
+        "dễ chịu; có thể chấp nhận"
+      ],
+      [
+        "disagreement",
+        "sự bất đồng"
+      ]
+    ]
+  },
+  {
+    "term": "disagreement",
+    "pos": "n",
+    "vi": "sự bất đồng",
+    "family": [
+      [
+        "agree",
+        "đồng ý; thỏa thuận"
+      ],
+      [
+        "agreement",
+        "thỏa thuận"
+      ],
+      [
+        "agreeable",
+        "dễ chịu; có thể chấp nhận"
+      ],
+      [
+        "disagree",
+        "không đồng ý"
+      ]
+    ]
+  },
+  {
+    "term": "authorize",
+    "pos": "v",
+    "vi": "ủy quyền; cho phép",
+    "family": [
+      [
+        "authorization",
+        "sự cho phép; giấy ủy quyền"
+      ],
+      [
+        "authorized",
+        "được ủy quyền; được phép"
+      ],
+      [
+        "unauthorized",
+        "không được phép"
+      ]
+    ]
+  },
+  {
+    "term": "authorization",
+    "pos": "n",
+    "vi": "sự cho phép; giấy ủy quyền",
+    "family": [
+      [
+        "authorize",
+        "ủy quyền; cho phép"
+      ],
+      [
+        "authorized",
+        "được ủy quyền; được phép"
+      ],
+      [
+        "unauthorized",
+        "không được phép"
+      ]
+    ]
+  },
+  {
+    "term": "authorized",
+    "pos": "adj",
+    "vi": "được ủy quyền; được phép",
+    "family": [
+      [
+        "authorize",
+        "ủy quyền; cho phép"
+      ],
+      [
+        "authorization",
+        "sự cho phép; giấy ủy quyền"
+      ],
+      [
+        "unauthorized",
+        "không được phép"
+      ]
+    ]
+  },
+  {
+    "term": "unauthorized",
+    "pos": "adj",
+    "vi": "không được phép",
+    "family": [
+      [
+        "authorize",
+        "ủy quyền; cho phép"
+      ],
+      [
+        "authorization",
+        "sự cho phép; giấy ủy quyền"
+      ],
+      [
+        "authorized",
+        "được ủy quyền; được phép"
+      ]
+    ]
+  },
+  {
+    "term": "comply",
+    "pos": "v",
+    "vi": "tuân thủ",
+    "family": [
+      [
+        "compliance",
+        "sự tuân thủ"
+      ],
+      [
+        "compliant",
+        "tuân thủ"
+      ],
+      [
+        "noncompliance",
+        "sự không tuân thủ"
+      ]
+    ]
+  },
+  {
+    "term": "compliance",
+    "pos": "n",
+    "vi": "sự tuân thủ",
+    "family": [
+      [
+        "comply",
+        "tuân thủ"
+      ],
+      [
+        "compliant",
+        "tuân thủ"
+      ],
+      [
+        "noncompliance",
+        "sự không tuân thủ"
+      ]
+    ]
+  },
+  {
+    "term": "compliant",
+    "pos": "adj",
+    "vi": "tuân thủ",
+    "family": [
+      [
+        "comply",
+        "tuân thủ"
+      ],
+      [
+        "compliance",
+        "sự tuân thủ"
+      ],
+      [
+        "noncompliance",
+        "sự không tuân thủ"
+      ]
+    ]
+  },
+  {
+    "term": "noncompliance",
+    "pos": "n",
+    "vi": "sự không tuân thủ",
+    "family": [
+      [
+        "comply",
+        "tuân thủ"
+      ],
+      [
+        "compliance",
+        "sự tuân thủ"
+      ],
+      [
+        "compliant",
+        "tuân thủ"
+      ]
+    ]
+  },
+  {
+    "term": "regulate",
+    "pos": "v",
+    "vi": "quản lý bằng quy định",
+    "family": [
+      [
+        "regulation",
+        "quy định"
+      ],
+      [
+        "regulatory",
+        "thuộc quản lý, điều tiết"
+      ],
+      [
+        "regulated",
+        "được quản lý theo quy định"
+      ]
+    ]
+  },
+  {
+    "term": "regulation",
+    "pos": "n",
+    "vi": "quy định",
+    "family": [
+      [
+        "regulate",
+        "quản lý bằng quy định"
+      ],
+      [
+        "regulatory",
+        "thuộc quản lý, điều tiết"
+      ],
+      [
+        "regulated",
+        "được quản lý theo quy định"
+      ]
+    ]
+  },
+  {
+    "term": "regulatory",
+    "pos": "adj",
+    "vi": "thuộc quản lý, điều tiết",
+    "family": [
+      [
+        "regulate",
+        "quản lý bằng quy định"
+      ],
+      [
+        "regulation",
+        "quy định"
+      ],
+      [
+        "regulated",
+        "được quản lý theo quy định"
+      ]
+    ]
+  },
+  {
+    "term": "regulated",
+    "pos": "adj",
+    "vi": "được quản lý theo quy định",
+    "family": [
+      [
+        "regulate",
+        "quản lý bằng quy định"
+      ],
+      [
+        "regulation",
+        "quy định"
+      ],
+      [
+        "regulatory",
+        "thuộc quản lý, điều tiết"
+      ]
+    ]
+  },
+  {
+    "term": "liable",
+    "pos": "adj",
+    "vi": "chịu trách nhiệm pháp lý",
+    "family": [
+      [
+        "liability",
+        "trách nhiệm pháp lý; khoản nợ phải trả"
+      ]
+    ]
+  },
+  {
+    "term": "liability",
+    "pos": "n",
+    "vi": "trách nhiệm pháp lý; khoản nợ phải trả",
+    "family": [
+      [
+        "liable",
+        "chịu trách nhiệm pháp lý"
+      ]
+    ]
+  },
+  {
+    "term": "payment",
+    "pos": "n",
+    "vi": "khoản thanh toán",
+    "family": [
+      [
+        "pay",
+        "trả tiền"
+      ],
+      [
+        "payable",
+        "phải trả"
+      ],
+      [
+        "paid",
+        "đã được thanh toán; có trả lương"
+      ],
+      [
+        "unpaid",
+        "chưa thanh toán; không lương"
+      ]
+    ]
+  },
+  {
+    "term": "payable",
+    "pos": "adj",
+    "vi": "phải trả",
+    "family": [
+      [
+        "pay",
+        "trả tiền"
+      ],
+      [
+        "payment",
+        "khoản thanh toán"
+      ],
+      [
+        "paid",
+        "đã được thanh toán; có trả lương"
+      ],
+      [
+        "unpaid",
+        "chưa thanh toán; không lương"
+      ]
+    ]
+  },
+  {
+    "term": "payroll",
+    "pos": "n",
+    "vi": "bảng lương; quỹ lương"
+  },
+  {
+    "term": "paid",
+    "pos": "adj",
+    "vi": "đã được thanh toán; có trả lương",
+    "family": [
+      [
+        "pay",
+        "trả tiền"
+      ],
+      [
+        "payment",
+        "khoản thanh toán"
+      ],
+      [
+        "payable",
+        "phải trả"
+      ],
+      [
+        "unpaid",
+        "chưa thanh toán; không lương"
+      ]
+    ]
+  },
+  {
+    "term": "unpaid",
+    "pos": "adj",
+    "vi": "chưa thanh toán; không lương",
+    "family": [
+      [
+        "pay",
+        "trả tiền"
+      ],
+      [
+        "payment",
+        "khoản thanh toán"
+      ],
+      [
+        "payable",
+        "phải trả"
+      ],
+      [
+        "paid",
+        "đã được thanh toán; có trả lương"
+      ]
+    ]
+  },
+  {
+    "term": "invest",
+    "pos": "v",
+    "vi": "đầu tư",
+    "family": [
+      [
+        "investment",
+        "khoản đầu tư"
+      ],
+      [
+        "investor",
+        "nhà đầu tư"
+      ],
+      [
+        "invested",
+        "đã được đầu tư"
+      ]
+    ]
+  },
+  {
+    "term": "investment",
+    "pos": "n",
+    "vi": "khoản đầu tư",
+    "family": [
+      [
+        "invest",
+        "đầu tư"
+      ],
+      [
+        "investor",
+        "nhà đầu tư"
+      ],
+      [
+        "invested",
+        "đã được đầu tư"
+      ]
+    ]
+  },
+  {
+    "term": "investor",
+    "pos": "n",
+    "vi": "nhà đầu tư",
+    "family": [
+      [
+        "invest",
+        "đầu tư"
+      ],
+      [
+        "investment",
+        "khoản đầu tư"
+      ],
+      [
+        "invested",
+        "đã được đầu tư"
+      ]
+    ]
+  },
+  {
+    "term": "invested",
+    "pos": "adj",
+    "vi": "đã được đầu tư",
+    "family": [
+      [
+        "invest",
+        "đầu tư"
+      ],
+      [
+        "investment",
+        "khoản đầu tư"
+      ],
+      [
+        "investor",
+        "nhà đầu tư"
+      ]
+    ]
+  },
+  {
+    "term": "finance",
+    "pos": "n",
+    "vi": "tài chính",
+    "family": [
+      [
+        "financial",
+        "thuộc tài chính"
+      ],
+      [
+        "financially",
+        "về mặt tài chính"
+      ],
+      [
+        "financing",
+        "việc cấp vốn"
+      ]
+    ]
+  },
+  {
+    "term": "finance",
+    "pos": "v",
+    "vi": "tài trợ vốn",
+    "family": [
+      [
+        "financial",
+        "thuộc tài chính"
+      ],
+      [
+        "financially",
+        "về mặt tài chính"
+      ],
+      [
+        "financing",
+        "việc cấp vốn"
+      ]
+    ]
+  },
+  {
+    "term": "financial",
+    "pos": "adj",
+    "vi": "thuộc tài chính",
+    "family": [
+      [
+        "finance",
+        "tài chính"
+      ],
+      [
+        "finance",
+        "tài trợ vốn"
+      ],
+      [
+        "financially",
+        "về mặt tài chính"
+      ],
+      [
+        "financing",
+        "việc cấp vốn"
+      ]
+    ]
+  },
+  {
+    "term": "financially",
+    "pos": "adv",
+    "vi": "về mặt tài chính",
+    "family": [
+      [
+        "finance",
+        "tài chính"
+      ],
+      [
+        "finance",
+        "tài trợ vốn"
+      ],
+      [
+        "financial",
+        "thuộc tài chính"
+      ],
+      [
+        "financing",
+        "việc cấp vốn"
+      ]
+    ]
+  },
+  {
+    "term": "financing",
+    "pos": "n",
+    "vi": "việc cấp vốn",
+    "family": [
+      [
+        "finance",
+        "tài chính"
+      ],
+      [
+        "finance",
+        "tài trợ vốn"
+      ],
+      [
+        "financial",
+        "thuộc tài chính"
+      ],
+      [
+        "financially",
+        "về mặt tài chính"
+      ]
+    ]
+  },
+  {
+    "term": "economy",
+    "pos": "n",
+    "vi": "nền kinh tế; sự tiết kiệm",
+    "family": [
+      [
+        "economic",
+        "thuộc kinh tế"
+      ],
+      [
+        "economical",
+        "tiết kiệm"
+      ],
+      [
+        "economically",
+        "về mặt kinh tế; một cách tiết kiệm"
+      ],
+      [
+        "economist",
+        "nhà kinh tế học"
+      ]
+    ]
+  },
+  {
+    "term": "economic",
+    "pos": "adj",
+    "vi": "thuộc kinh tế",
+    "family": [
+      [
+        "economy",
+        "nền kinh tế; sự tiết kiệm"
+      ],
+      [
+        "economical",
+        "tiết kiệm"
+      ],
+      [
+        "economically",
+        "về mặt kinh tế; một cách tiết kiệm"
+      ],
+      [
+        "economist",
+        "nhà kinh tế học"
+      ]
+    ]
+  },
+  {
+    "term": "economical",
+    "pos": "adj",
+    "vi": "tiết kiệm",
+    "family": [
+      [
+        "economy",
+        "nền kinh tế; sự tiết kiệm"
+      ],
+      [
+        "economic",
+        "thuộc kinh tế"
+      ],
+      [
+        "economically",
+        "về mặt kinh tế; một cách tiết kiệm"
+      ],
+      [
+        "economist",
+        "nhà kinh tế học"
+      ]
+    ]
+  },
+  {
+    "term": "economically",
+    "pos": "adv",
+    "vi": "về mặt kinh tế; một cách tiết kiệm",
+    "family": [
+      [
+        "economy",
+        "nền kinh tế; sự tiết kiệm"
+      ],
+      [
+        "economic",
+        "thuộc kinh tế"
+      ],
+      [
+        "economical",
+        "tiết kiệm"
+      ],
+      [
+        "economist",
+        "nhà kinh tế học"
+      ]
+    ]
+  },
+  {
+    "term": "economist",
+    "pos": "n",
+    "vi": "nhà kinh tế học",
+    "family": [
+      [
+        "economy",
+        "nền kinh tế; sự tiết kiệm"
+      ],
+      [
+        "economic",
+        "thuộc kinh tế"
+      ],
+      [
+        "economical",
+        "tiết kiệm"
+      ],
+      [
+        "economically",
+        "về mặt kinh tế; một cách tiết kiệm"
+      ]
+    ]
+  },
+  {
+    "term": "profit",
+    "pos": "n",
+    "vi": "lợi nhuận",
+    "family": [
+      [
+        "profitable",
+        "có lợi nhuận"
+      ],
+      [
+        "profitably",
+        "một cách sinh lời"
+      ],
+      [
+        "profitability",
+        "khả năng sinh lời"
+      ],
+      [
+        "unprofitable",
+        "không sinh lời"
+      ]
+    ]
+  },
+  {
+    "term": "profit",
+    "pos": "v",
+    "vi": "thu lợi",
+    "family": [
+      [
+        "profitable",
+        "có lợi nhuận"
+      ],
+      [
+        "profitably",
+        "một cách sinh lời"
+      ],
+      [
+        "profitability",
+        "khả năng sinh lời"
+      ],
+      [
+        "unprofitable",
+        "không sinh lời"
+      ]
+    ]
+  },
+  {
+    "term": "profitable",
+    "pos": "adj",
+    "vi": "có lợi nhuận",
+    "family": [
+      [
+        "profit",
+        "lợi nhuận"
+      ],
+      [
+        "profit",
+        "thu lợi"
+      ],
+      [
+        "profitably",
+        "một cách sinh lời"
+      ],
+      [
+        "profitability",
+        "khả năng sinh lời"
+      ],
+      [
+        "unprofitable",
+        "không sinh lời"
+      ]
+    ]
+  },
+  {
+    "term": "profitably",
+    "pos": "adv",
+    "vi": "một cách sinh lời",
+    "family": [
+      [
+        "profit",
+        "lợi nhuận"
+      ],
+      [
+        "profit",
+        "thu lợi"
+      ],
+      [
+        "profitable",
+        "có lợi nhuận"
+      ],
+      [
+        "profitability",
+        "khả năng sinh lời"
+      ],
+      [
+        "unprofitable",
+        "không sinh lời"
+      ]
+    ]
+  },
+  {
+    "term": "profitability",
+    "pos": "n",
+    "vi": "khả năng sinh lời",
+    "family": [
+      [
+        "profit",
+        "lợi nhuận"
+      ],
+      [
+        "profit",
+        "thu lợi"
+      ],
+      [
+        "profitable",
+        "có lợi nhuận"
+      ],
+      [
+        "profitably",
+        "một cách sinh lời"
+      ],
+      [
+        "unprofitable",
+        "không sinh lời"
+      ]
+    ]
+  },
+  {
+    "term": "unprofitable",
+    "pos": "adj",
+    "vi": "không sinh lời",
+    "family": [
+      [
+        "profit",
+        "lợi nhuận"
+      ],
+      [
+        "profit",
+        "thu lợi"
+      ],
+      [
+        "profitable",
+        "có lợi nhuận"
+      ],
+      [
+        "profitably",
+        "một cách sinh lời"
+      ],
+      [
+        "profitability",
+        "khả năng sinh lời"
+      ]
+    ]
+  },
+  {
+    "term": "expense",
+    "pos": "n",
+    "vi": "chi phí",
+    "family": [
+      [
+        "expensive",
+        "đắt tiền"
+      ],
+      [
+        "expensively",
+        "với chi phí cao"
+      ],
+      [
+        "inexpensive",
+        "không đắt"
+      ]
+    ]
+  },
+  {
+    "term": "expensive",
+    "pos": "adj",
+    "vi": "đắt tiền",
+    "family": [
+      [
+        "expense",
+        "chi phí"
+      ],
+      [
+        "expensively",
+        "với chi phí cao"
+      ],
+      [
+        "inexpensive",
+        "không đắt"
+      ]
+    ]
+  },
+  {
+    "term": "expensively",
+    "pos": "adv",
+    "vi": "với chi phí cao",
+    "family": [
+      [
+        "expense",
+        "chi phí"
+      ],
+      [
+        "expensive",
+        "đắt tiền"
+      ],
+      [
+        "inexpensive",
+        "không đắt"
+      ]
+    ]
+  },
+  {
+    "term": "inexpensive",
+    "pos": "adj",
+    "vi": "không đắt",
+    "family": [
+      [
+        "expense",
+        "chi phí"
+      ],
+      [
+        "expensive",
+        "đắt tiền"
+      ],
+      [
+        "expensively",
+        "với chi phí cao"
+      ]
+    ]
+  },
+  {
+    "term": "afford",
+    "pos": "v",
+    "vi": "có đủ khả năng chi trả",
+    "family": [
+      [
+        "affordable",
+        "có giá phải chăng"
+      ],
+      [
+        "affordability",
+        "khả năng chi trả"
+      ],
+      [
+        "unaffordable",
+        "quá đắt, không đủ khả năng chi trả"
+      ]
+    ]
+  },
+  {
+    "term": "affordable",
+    "pos": "adj",
+    "vi": "có giá phải chăng",
+    "family": [
+      [
+        "afford",
+        "có đủ khả năng chi trả"
+      ],
+      [
+        "affordability",
+        "khả năng chi trả"
+      ],
+      [
+        "unaffordable",
+        "quá đắt, không đủ khả năng chi trả"
+      ]
+    ]
+  },
+  {
+    "term": "affordability",
+    "pos": "n",
+    "vi": "khả năng chi trả",
+    "family": [
+      [
+        "afford",
+        "có đủ khả năng chi trả"
+      ],
+      [
+        "affordable",
+        "có giá phải chăng"
+      ],
+      [
+        "unaffordable",
+        "quá đắt, không đủ khả năng chi trả"
+      ]
+    ]
+  },
+  {
+    "term": "unaffordable",
+    "pos": "adj",
+    "vi": "quá đắt, không đủ khả năng chi trả",
+    "family": [
+      [
+        "afford",
+        "có đủ khả năng chi trả"
+      ],
+      [
+        "affordable",
+        "có giá phải chăng"
+      ],
+      [
+        "affordability",
+        "khả năng chi trả"
+      ]
+    ]
+  },
+  {
+    "term": "purchase",
+    "pos": "n",
+    "vi": "món hàng mua; việc mua",
+    "family": [
+      [
+        "purchaser",
+        "người mua"
+      ],
+      [
+        "purchasing",
+        "hoạt động thu mua"
+      ]
+    ]
+  },
+  {
+    "term": "purchase",
+    "pos": "v",
+    "vi": "mua",
+    "family": [
+      [
+        "purchaser",
+        "người mua"
+      ],
+      [
+        "purchasing",
+        "hoạt động thu mua"
+      ]
+    ]
+  },
+  {
+    "term": "purchaser",
+    "pos": "n",
+    "vi": "người mua",
+    "family": [
+      [
+        "purchase",
+        "món hàng mua; việc mua"
+      ],
+      [
+        "purchase",
+        "mua"
+      ],
+      [
+        "purchasing",
+        "hoạt động thu mua"
+      ]
+    ]
+  },
+  {
+    "term": "purchasing",
+    "pos": "n",
+    "vi": "hoạt động thu mua",
+    "family": [
+      [
+        "purchase",
+        "món hàng mua; việc mua"
+      ],
+      [
+        "purchase",
+        "mua"
+      ],
+      [
+        "purchaser",
+        "người mua"
+      ]
+    ]
+  },
+  {
+    "term": "deliver",
+    "pos": "v",
+    "vi": "giao hàng; chuyển giao",
+    "family": [
+      [
+        "delivery",
+        "việc giao hàng"
+      ],
+      [
+        "deliverable",
+        "sản phẩm hoặc hạng mục phải bàn giao"
+      ],
+      [
+        "deliverable",
+        "có thể giao được"
+      ]
+    ]
+  },
+  {
+    "term": "delivery",
+    "pos": "n",
+    "vi": "việc giao hàng",
+    "family": [
+      [
+        "deliver",
+        "giao hàng; chuyển giao"
+      ],
+      [
+        "deliverable",
+        "sản phẩm hoặc hạng mục phải bàn giao"
+      ],
+      [
+        "deliverable",
+        "có thể giao được"
+      ]
+    ]
+  },
+  {
+    "term": "deliverable",
+    "pos": "n",
+    "vi": "sản phẩm hoặc hạng mục phải bàn giao",
+    "family": [
+      [
+        "deliver",
+        "giao hàng; chuyển giao"
+      ],
+      [
+        "delivery",
+        "việc giao hàng"
+      ]
+    ]
+  },
+  {
+    "term": "deliverable",
+    "pos": "adj",
+    "vi": "có thể giao được",
+    "family": [
+      [
+        "deliver",
+        "giao hàng; chuyển giao"
+      ],
+      [
+        "delivery",
+        "việc giao hàng"
+      ]
+    ]
+  },
+  {
+    "term": "ship",
+    "pos": "v",
+    "vi": "gửi hàng; vận chuyển",
+    "family": [
+      [
+        "shipment",
+        "lô hàng; việc gửi hàng"
+      ],
+      [
+        "shipping",
+        "việc vận chuyển; phí vận chuyển"
+      ],
+      [
+        "shipper",
+        "người hoặc đơn vị gửi hàng"
+      ]
+    ]
+  },
+  {
+    "term": "ship",
+    "pos": "n",
+    "vi": "tàu thủy",
+    "family": [
+      [
+        "shipment",
+        "lô hàng; việc gửi hàng"
+      ],
+      [
+        "shipping",
+        "việc vận chuyển; phí vận chuyển"
+      ],
+      [
+        "shipper",
+        "người hoặc đơn vị gửi hàng"
+      ]
+    ]
+  },
+  {
+    "term": "shipment",
+    "pos": "n",
+    "vi": "lô hàng; việc gửi hàng",
+    "family": [
+      [
+        "ship",
+        "gửi hàng; vận chuyển"
+      ],
+      [
+        "ship",
+        "tàu thủy"
+      ],
+      [
+        "shipping",
+        "việc vận chuyển; phí vận chuyển"
+      ],
+      [
+        "shipper",
+        "người hoặc đơn vị gửi hàng"
+      ]
+    ]
+  },
+  {
+    "term": "shipping",
+    "pos": "n",
+    "vi": "việc vận chuyển; phí vận chuyển",
+    "family": [
+      [
+        "ship",
+        "gửi hàng; vận chuyển"
+      ],
+      [
+        "ship",
+        "tàu thủy"
+      ],
+      [
+        "shipment",
+        "lô hàng; việc gửi hàng"
+      ],
+      [
+        "shipper",
+        "người hoặc đơn vị gửi hàng"
+      ]
+    ]
+  },
+  {
+    "term": "shipper",
+    "pos": "n",
+    "vi": "người hoặc đơn vị gửi hàng",
+    "family": [
+      [
+        "ship",
+        "gửi hàng; vận chuyển"
+      ],
+      [
+        "ship",
+        "tàu thủy"
+      ],
+      [
+        "shipment",
+        "lô hàng; việc gửi hàng"
+      ],
+      [
+        "shipping",
+        "việc vận chuyển; phí vận chuyển"
+      ]
+    ]
+  },
+  {
+    "term": "distribute",
+    "pos": "v",
+    "vi": "phân phối",
+    "family": [
+      [
+        "distribution",
+        "sự phân phối"
+      ],
+      [
+        "distributor",
+        "nhà phân phối"
+      ],
+      [
+        "distributed",
+        "được phân phối"
+      ]
+    ]
+  },
+  {
+    "term": "distribution",
+    "pos": "n",
+    "vi": "sự phân phối",
+    "family": [
+      [
+        "distribute",
+        "phân phối"
+      ],
+      [
+        "distributor",
+        "nhà phân phối"
+      ],
+      [
+        "distributed",
+        "được phân phối"
+      ]
+    ]
+  },
+  {
+    "term": "distributor",
+    "pos": "n",
+    "vi": "nhà phân phối",
+    "family": [
+      [
+        "distribute",
+        "phân phối"
+      ],
+      [
+        "distribution",
+        "sự phân phối"
+      ],
+      [
+        "distributed",
+        "được phân phối"
+      ]
+    ]
+  },
+  {
+    "term": "distributed",
+    "pos": "adj",
+    "vi": "được phân phối",
+    "family": [
+      [
+        "distribute",
+        "phân phối"
+      ],
+      [
+        "distribution",
+        "sự phân phối"
+      ],
+      [
+        "distributor",
+        "nhà phân phối"
+      ]
+    ]
+  },
+  {
+    "term": "supply",
+    "pos": "n",
+    "vi": "nguồn cung; vật tư",
+    "family": [
+      [
+        "supplier",
+        "nhà cung cấp"
+      ]
+    ]
+  },
+  {
+    "term": "supply",
+    "pos": "v",
+    "vi": "cung cấp",
+    "family": [
+      [
+        "supplier",
+        "nhà cung cấp"
+      ]
+    ]
+  },
+  {
+    "term": "supplier",
+    "pos": "n",
+    "vi": "nhà cung cấp",
+    "family": [
+      [
+        "supply",
+        "nguồn cung; vật tư"
+      ],
+      [
+        "supply",
+        "cung cấp"
+      ]
+    ]
+  },
+  {
+    "term": "specify",
+    "pos": "v",
+    "vi": "nêu rõ; chỉ định",
+    "family": [
+      [
+        "specific",
+        "cụ thể"
+      ],
+      [
+        "specifically",
+        "cụ thể; riêng biệt"
+      ],
+      [
+        "specification",
+        "thông số kỹ thuật; yêu cầu chi tiết"
+      ]
+    ]
+  },
+  {
+    "term": "specific",
+    "pos": "adj",
+    "vi": "cụ thể",
+    "family": [
+      [
+        "specify",
+        "nêu rõ; chỉ định"
+      ],
+      [
+        "specifically",
+        "cụ thể; riêng biệt"
+      ],
+      [
+        "specification",
+        "thông số kỹ thuật; yêu cầu chi tiết"
+      ]
+    ]
+  },
+  {
+    "term": "specifically",
+    "pos": "adv",
+    "vi": "cụ thể; riêng biệt",
+    "family": [
+      [
+        "specify",
+        "nêu rõ; chỉ định"
+      ],
+      [
+        "specific",
+        "cụ thể"
+      ],
+      [
+        "specification",
+        "thông số kỹ thuật; yêu cầu chi tiết"
+      ]
+    ]
+  },
+  {
+    "term": "specification",
+    "pos": "n",
+    "vi": "thông số kỹ thuật; yêu cầu chi tiết",
+    "family": [
+      [
+        "specify",
+        "nêu rõ; chỉ định"
+      ],
+      [
+        "specific",
+        "cụ thể"
+      ],
+      [
+        "specifically",
+        "cụ thể; riêng biệt"
+      ]
+    ]
+  },
+  {
+    "term": "inspect",
+    "pos": "v",
+    "vi": "kiểm tra; thanh tra",
+    "family": [
+      [
+        "inspection",
+        "cuộc kiểm tra"
+      ],
+      [
+        "inspector",
+        "nhân viên kiểm tra"
+      ]
+    ]
+  },
+  {
+    "term": "inspection",
+    "pos": "n",
+    "vi": "cuộc kiểm tra",
+    "family": [
+      [
+        "inspect",
+        "kiểm tra; thanh tra"
+      ],
+      [
+        "inspector",
+        "nhân viên kiểm tra"
+      ]
+    ]
+  },
+  {
+    "term": "inspector",
+    "pos": "n",
+    "vi": "nhân viên kiểm tra",
+    "family": [
+      [
+        "inspect",
+        "kiểm tra; thanh tra"
+      ],
+      [
+        "inspection",
+        "cuộc kiểm tra"
+      ]
+    ]
+  },
+  {
+    "term": "maintain",
+    "pos": "v",
+    "vi": "duy trì; bảo trì",
+    "family": [
+      [
+        "maintenance",
+        "việc bảo trì; sự duy trì"
+      ],
+      [
+        "maintainable",
+        "có thể bảo trì"
+      ]
+    ]
+  },
+  {
+    "term": "maintenance",
+    "pos": "n",
+    "vi": "việc bảo trì; sự duy trì",
+    "family": [
+      [
+        "maintain",
+        "duy trì; bảo trì"
+      ],
+      [
+        "maintainable",
+        "có thể bảo trì"
+      ]
+    ]
+  },
+  {
+    "term": "maintainable",
+    "pos": "adj",
+    "vi": "có thể bảo trì",
+    "family": [
+      [
+        "maintain",
+        "duy trì; bảo trì"
+      ],
+      [
+        "maintenance",
+        "việc bảo trì; sự duy trì"
+      ]
+    ]
+  },
+  {
+    "term": "operate",
+    "pos": "v",
+    "vi": "vận hành; hoạt động",
+    "family": [
+      [
+        "operation",
+        "hoạt động; việc vận hành"
+      ],
+      [
+        "operator",
+        "người vận hành"
+      ],
+      [
+        "operational",
+        "đang hoạt động; thuộc vận hành"
+      ],
+      [
+        "operationally",
+        "về mặt vận hành"
+      ]
+    ]
+  },
+  {
+    "term": "operation",
+    "pos": "n",
+    "vi": "hoạt động; việc vận hành",
+    "family": [
+      [
+        "operate",
+        "vận hành; hoạt động"
+      ],
+      [
+        "operator",
+        "người vận hành"
+      ],
+      [
+        "operational",
+        "đang hoạt động; thuộc vận hành"
+      ],
+      [
+        "operationally",
+        "về mặt vận hành"
+      ]
+    ]
+  },
+  {
+    "term": "operator",
+    "pos": "n",
+    "vi": "người vận hành",
+    "family": [
+      [
+        "operate",
+        "vận hành; hoạt động"
+      ],
+      [
+        "operation",
+        "hoạt động; việc vận hành"
+      ],
+      [
+        "operational",
+        "đang hoạt động; thuộc vận hành"
+      ],
+      [
+        "operationally",
+        "về mặt vận hành"
+      ]
+    ]
+  },
+  {
+    "term": "operational",
+    "pos": "adj",
+    "vi": "đang hoạt động; thuộc vận hành",
+    "family": [
+      [
+        "operate",
+        "vận hành; hoạt động"
+      ],
+      [
+        "operation",
+        "hoạt động; việc vận hành"
+      ],
+      [
+        "operator",
+        "người vận hành"
+      ],
+      [
+        "operationally",
+        "về mặt vận hành"
+      ]
+    ]
+  },
+  {
+    "term": "operationally",
+    "pos": "adv",
+    "vi": "về mặt vận hành",
+    "family": [
+      [
+        "operate",
+        "vận hành; hoạt động"
+      ],
+      [
+        "operation",
+        "hoạt động; việc vận hành"
+      ],
+      [
+        "operator",
+        "người vận hành"
+      ],
+      [
+        "operational",
+        "đang hoạt động; thuộc vận hành"
+      ]
+    ]
+  },
+  {
+    "term": "schedule",
+    "pos": "n",
+    "vi": "lịch trình",
+    "family": [
+      [
+        "scheduled",
+        "được lên lịch"
+      ],
+      [
+        "reschedule",
+        "đổi lịch"
+      ]
+    ]
+  },
+  {
+    "term": "schedule",
+    "pos": "v",
+    "vi": "lên lịch",
+    "family": [
+      [
+        "scheduled",
+        "được lên lịch"
+      ],
+      [
+        "reschedule",
+        "đổi lịch"
+      ]
+    ]
+  },
+  {
+    "term": "scheduled",
+    "pos": "adj",
+    "vi": "được lên lịch",
+    "family": [
+      [
+        "schedule",
+        "lịch trình"
+      ],
+      [
+        "schedule",
+        "lên lịch"
+      ],
+      [
+        "reschedule",
+        "đổi lịch"
+      ]
+    ]
+  },
+  {
+    "term": "reschedule",
+    "pos": "v",
+    "vi": "đổi lịch",
+    "family": [
+      [
+        "schedule",
+        "lịch trình"
+      ],
+      [
+        "schedule",
+        "lên lịch"
+      ],
+      [
+        "scheduled",
+        "được lên lịch"
+      ]
+    ]
+  },
+  {
+    "term": "reserve",
+    "pos": "v",
+    "vi": "đặt trước; dự trữ",
+    "family": [
+      [
+        "reservation",
+        "việc đặt chỗ; sự dè dặt"
+      ],
+      [
+        "reserved",
+        "đã được đặt trước"
+      ]
+    ]
+  },
+  {
+    "term": "reservation",
+    "pos": "n",
+    "vi": "việc đặt chỗ; sự dè dặt",
+    "family": [
+      [
+        "reserve",
+        "đặt trước; dự trữ"
+      ],
+      [
+        "reserved",
+        "đã được đặt trước"
+      ]
+    ]
+  },
+  {
+    "term": "reserved",
+    "pos": "adj",
+    "vi": "đã được đặt trước",
+    "family": [
+      [
+        "reserve",
+        "đặt trước; dự trữ"
+      ],
+      [
+        "reservation",
+        "việc đặt chỗ; sự dè dặt"
+      ]
+    ]
+  },
+  {
+    "term": "appoint",
+    "pos": "v",
+    "vi": "bổ nhiệm; chỉ định",
+    "family": [
+      [
+        "appointment",
+        "cuộc hẹn; sự bổ nhiệm"
+      ],
+      [
+        "appointee",
+        "người được bổ nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "appointment",
+    "pos": "n",
+    "vi": "cuộc hẹn; sự bổ nhiệm",
+    "family": [
+      [
+        "appoint",
+        "bổ nhiệm; chỉ định"
+      ],
+      [
+        "appointee",
+        "người được bổ nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "appointee",
+    "pos": "n",
+    "vi": "người được bổ nhiệm",
+    "family": [
+      [
+        "appoint",
+        "bổ nhiệm; chỉ định"
+      ],
+      [
+        "appointment",
+        "cuộc hẹn; sự bổ nhiệm"
+      ]
+    ]
+  },
+  {
+    "term": "confirm",
+    "pos": "v",
+    "vi": "xác nhận",
+    "family": [
+      [
+        "confirmation",
+        "sự xác nhận"
+      ],
+      [
+        "confirmed",
+        "đã được xác nhận"
+      ]
+    ]
+  },
+  {
+    "term": "confirmation",
+    "pos": "n",
+    "vi": "sự xác nhận",
+    "family": [
+      [
+        "confirm",
+        "xác nhận"
+      ],
+      [
+        "confirmed",
+        "đã được xác nhận"
+      ]
+    ]
+  },
+  {
+    "term": "confirmed",
+    "pos": "adj",
+    "vi": "đã được xác nhận",
+    "family": [
+      [
+        "confirm",
+        "xác nhận"
+      ],
+      [
+        "confirmation",
+        "sự xác nhận"
+      ]
+    ]
+  },
+  {
+    "term": "announce",
+    "pos": "v",
+    "vi": "thông báo",
+    "family": [
+      [
+        "announcement",
+        "thông báo"
+      ],
+      [
+        "announcer",
+        "phát thanh viên"
+      ]
+    ]
+  },
+  {
+    "term": "announcement",
+    "pos": "n",
+    "vi": "thông báo",
+    "family": [
+      [
+        "announce",
+        "thông báo"
+      ],
+      [
+        "announcer",
+        "phát thanh viên"
+      ]
+    ]
+  },
+  {
+    "term": "announcer",
+    "pos": "n",
+    "vi": "phát thanh viên",
+    "family": [
+      [
+        "announce",
+        "thông báo"
+      ],
+      [
+        "announcement",
+        "thông báo"
+      ]
+    ]
+  },
+  {
+    "term": "notify",
+    "pos": "v",
+    "vi": "thông báo",
+    "family": [
+      [
+        "notification",
+        "thông báo"
+      ],
+      [
+        "notifiable",
+        "phải được thông báo"
+      ]
+    ]
+  },
+  {
+    "term": "notification",
+    "pos": "n",
+    "vi": "thông báo",
+    "family": [
+      [
+        "notify",
+        "thông báo"
+      ],
+      [
+        "notifiable",
+        "phải được thông báo"
+      ]
+    ]
+  },
+  {
+    "term": "notifiable",
+    "pos": "adj",
+    "vi": "phải được thông báo",
+    "family": [
+      [
+        "notify",
+        "thông báo"
+      ],
+      [
+        "notification",
+        "thông báo"
+      ]
+    ]
+  },
+  {
+    "term": "invite",
+    "pos": "v",
+    "vi": "mời",
+    "family": [
+      [
+        "invitation",
+        "lời mời"
+      ],
+      [
+        "invitee",
+        "người được mời"
+      ]
+    ]
+  },
+  {
+    "term": "invitation",
+    "pos": "n",
+    "vi": "lời mời",
+    "family": [
+      [
+        "invite",
+        "mời"
+      ],
+      [
+        "invitee",
+        "người được mời"
+      ]
+    ]
+  },
+  {
+    "term": "invitee",
+    "pos": "n",
+    "vi": "người được mời",
+    "family": [
+      [
+        "invite",
+        "mời"
+      ],
+      [
+        "invitation",
+        "lời mời"
+      ]
+    ]
+  },
+  {
+    "term": "participate",
+    "pos": "v",
+    "vi": "tham gia",
+    "family": [
+      [
+        "participant",
+        "người tham gia"
+      ],
+      [
+        "participation",
+        "sự tham gia"
+      ]
+    ]
+  },
+  {
+    "term": "participant",
+    "pos": "n",
+    "vi": "người tham gia",
+    "family": [
+      [
+        "participate",
+        "tham gia"
+      ],
+      [
+        "participation",
+        "sự tham gia"
+      ]
+    ]
+  },
+  {
+    "term": "participation",
+    "pos": "n",
+    "vi": "sự tham gia",
+    "family": [
+      [
+        "participate",
+        "tham gia"
+      ],
+      [
+        "participant",
+        "người tham gia"
+      ]
+    ]
+  },
+  {
+    "term": "prepare",
+    "pos": "v",
+    "vi": "chuẩn bị",
+    "family": [
+      [
+        "preparation",
+        "sự chuẩn bị"
+      ],
+      [
+        "prepared",
+        "đã chuẩn bị; sẵn sàng"
+      ],
+      [
+        "preparatory",
+        "mang tính chuẩn bị"
+      ]
+    ]
+  },
+  {
+    "term": "preparation",
+    "pos": "n",
+    "vi": "sự chuẩn bị",
+    "family": [
+      [
+        "prepare",
+        "chuẩn bị"
+      ],
+      [
+        "prepared",
+        "đã chuẩn bị; sẵn sàng"
+      ],
+      [
+        "preparatory",
+        "mang tính chuẩn bị"
+      ]
+    ]
+  },
+  {
+    "term": "prepared",
+    "pos": "adj",
+    "vi": "đã chuẩn bị; sẵn sàng",
+    "family": [
+      [
+        "prepare",
+        "chuẩn bị"
+      ],
+      [
+        "preparation",
+        "sự chuẩn bị"
+      ],
+      [
+        "preparatory",
+        "mang tính chuẩn bị"
+      ]
+    ]
+  },
+  {
+    "term": "preparatory",
+    "pos": "adj",
+    "vi": "mang tính chuẩn bị",
+    "family": [
+      [
+        "prepare",
+        "chuẩn bị"
+      ],
+      [
+        "preparation",
+        "sự chuẩn bị"
+      ],
+      [
+        "prepared",
+        "đã chuẩn bị; sẵn sàng"
+      ]
+    ]
+  },
+  {
+    "term": "recommend",
+    "pos": "v",
+    "vi": "đề xuất; giới thiệu",
+    "family": [
+      [
+        "recommendation",
+        "lời đề xuất; lời giới thiệu"
+      ],
+      [
+        "recommended",
+        "được khuyến nghị"
+      ]
+    ]
+  },
+  {
+    "term": "recommendation",
+    "pos": "n",
+    "vi": "lời đề xuất; lời giới thiệu",
+    "family": [
+      [
+        "recommend",
+        "đề xuất; giới thiệu"
+      ],
+      [
+        "recommended",
+        "được khuyến nghị"
+      ]
+    ]
+  },
+  {
+    "term": "recommended",
+    "pos": "adj",
+    "vi": "được khuyến nghị",
+    "family": [
+      [
+        "recommend",
+        "đề xuất; giới thiệu"
+      ],
+      [
+        "recommendation",
+        "lời đề xuất; lời giới thiệu"
+      ]
+    ]
+  },
+  {
+    "term": "assist",
+    "pos": "v",
+    "vi": "hỗ trợ",
+    "family": [
+      [
+        "assistance",
+        "sự hỗ trợ"
+      ],
+      [
+        "assistant",
+        "trợ lý"
+      ]
+    ]
+  },
+  {
+    "term": "assistance",
+    "pos": "n",
+    "vi": "sự hỗ trợ",
+    "family": [
+      [
+        "assist",
+        "hỗ trợ"
+      ],
+      [
+        "assistant",
+        "trợ lý"
+      ]
+    ]
+  },
+  {
+    "term": "assistant",
+    "pos": "n",
+    "vi": "trợ lý",
+    "family": [
+      [
+        "assist",
+        "hỗ trợ"
+      ],
+      [
+        "assistance",
+        "sự hỗ trợ"
+      ]
+    ]
+  },
+  {
+    "term": "satisfy",
+    "pos": "v",
+    "vi": "làm hài lòng; đáp ứng",
+    "family": [
+      [
+        "satisfaction",
+        "sự hài lòng"
+      ],
+      [
+        "satisfied",
+        "hài lòng"
+      ],
+      [
+        "satisfactory",
+        "đạt yêu cầu"
+      ],
+      [
+        "satisfactorily",
+        "một cách đạt yêu cầu"
+      ],
+      [
+        "unsatisfactory",
+        "không đạt yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "satisfaction",
+    "pos": "n",
+    "vi": "sự hài lòng",
+    "family": [
+      [
+        "satisfy",
+        "làm hài lòng; đáp ứng"
+      ],
+      [
+        "satisfied",
+        "hài lòng"
+      ],
+      [
+        "satisfactory",
+        "đạt yêu cầu"
+      ],
+      [
+        "satisfactorily",
+        "một cách đạt yêu cầu"
+      ],
+      [
+        "unsatisfactory",
+        "không đạt yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "satisfied",
+    "pos": "adj",
+    "vi": "hài lòng",
+    "family": [
+      [
+        "satisfy",
+        "làm hài lòng; đáp ứng"
+      ],
+      [
+        "satisfaction",
+        "sự hài lòng"
+      ],
+      [
+        "satisfactory",
+        "đạt yêu cầu"
+      ],
+      [
+        "satisfactorily",
+        "một cách đạt yêu cầu"
+      ],
+      [
+        "unsatisfactory",
+        "không đạt yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "satisfactory",
+    "pos": "adj",
+    "vi": "đạt yêu cầu",
+    "family": [
+      [
+        "satisfy",
+        "làm hài lòng; đáp ứng"
+      ],
+      [
+        "satisfaction",
+        "sự hài lòng"
+      ],
+      [
+        "satisfied",
+        "hài lòng"
+      ],
+      [
+        "satisfactorily",
+        "một cách đạt yêu cầu"
+      ],
+      [
+        "unsatisfactory",
+        "không đạt yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "satisfactorily",
+    "pos": "adv",
+    "vi": "một cách đạt yêu cầu",
+    "family": [
+      [
+        "satisfy",
+        "làm hài lòng; đáp ứng"
+      ],
+      [
+        "satisfaction",
+        "sự hài lòng"
+      ],
+      [
+        "satisfied",
+        "hài lòng"
+      ],
+      [
+        "satisfactory",
+        "đạt yêu cầu"
+      ],
+      [
+        "unsatisfactory",
+        "không đạt yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "unsatisfactory",
+    "pos": "adj",
+    "vi": "không đạt yêu cầu",
+    "family": [
+      [
+        "satisfy",
+        "làm hài lòng; đáp ứng"
+      ],
+      [
+        "satisfaction",
+        "sự hài lòng"
+      ],
+      [
+        "satisfied",
+        "hài lòng"
+      ],
+      [
+        "satisfactory",
+        "đạt yêu cầu"
+      ],
+      [
+        "satisfactorily",
+        "một cách đạt yêu cầu"
+      ]
+    ]
+  },
+  {
+    "term": "complain",
+    "pos": "v",
+    "vi": "phàn nàn",
+    "family": [
+      [
+        "complaint",
+        "lời phàn nàn; khiếu nại"
+      ],
+      [
+        "complainant",
+        "người khiếu nại"
+      ]
+    ]
+  },
+  {
+    "term": "complaint",
+    "pos": "n",
+    "vi": "lời phàn nàn; khiếu nại",
+    "family": [
+      [
+        "complain",
+        "phàn nàn"
+      ],
+      [
+        "complainant",
+        "người khiếu nại"
+      ]
+    ]
+  },
+  {
+    "term": "complainant",
+    "pos": "n",
+    "vi": "người khiếu nại",
+    "family": [
+      [
+        "complain",
+        "phàn nàn"
+      ],
+      [
+        "complaint",
+        "lời phàn nàn; khiếu nại"
+      ]
+    ]
+  },
+  {
+    "term": "resolve",
+    "pos": "v",
+    "vi": "giải quyết; quyết tâm",
+    "family": [
+      [
+        "resolution",
+        "sự giải quyết; nghị quyết"
+      ],
+      [
+        "resolved",
+        "đã được giải quyết"
+      ]
+    ]
+  },
+  {
+    "term": "resolution",
+    "pos": "n",
+    "vi": "sự giải quyết; nghị quyết",
+    "family": [
+      [
+        "resolve",
+        "giải quyết; quyết tâm"
+      ],
+      [
+        "resolved",
+        "đã được giải quyết"
+      ]
+    ]
+  },
+  {
+    "term": "resolved",
+    "pos": "adj",
+    "vi": "đã được giải quyết",
+    "family": [
+      [
+        "resolve",
+        "giải quyết; quyết tâm"
+      ],
+      [
+        "resolution",
+        "sự giải quyết; nghị quyết"
+      ]
+    ]
+  },
+  {
+    "term": "inquire",
+    "pos": "v",
+    "vi": "hỏi thông tin",
+    "family": [
+      [
+        "inquiry",
+        "yêu cầu cung cấp thông tin; cuộc điều tra"
+      ],
+      [
+        "enquire",
+        "hỏi thông tin (cách viết Anh)"
+      ],
+      [
+        "enquiry",
+        "yêu cầu cung cấp thông tin (cách viết Anh)"
+      ]
+    ]
+  },
+  {
+    "term": "inquiry",
+    "pos": "n",
+    "vi": "yêu cầu cung cấp thông tin; cuộc điều tra",
+    "family": [
+      [
+        "inquire",
+        "hỏi thông tin"
+      ],
+      [
+        "enquire",
+        "hỏi thông tin (cách viết Anh)"
+      ],
+      [
+        "enquiry",
+        "yêu cầu cung cấp thông tin (cách viết Anh)"
+      ]
+    ]
+  },
+  {
+    "term": "enquire",
+    "pos": "v",
+    "vi": "hỏi thông tin (cách viết Anh)",
+    "family": [
+      [
+        "inquire",
+        "hỏi thông tin"
+      ],
+      [
+        "inquiry",
+        "yêu cầu cung cấp thông tin; cuộc điều tra"
+      ],
+      [
+        "enquiry",
+        "yêu cầu cung cấp thông tin (cách viết Anh)"
+      ]
+    ]
+  },
+  {
+    "term": "enquiry",
+    "pos": "n",
+    "vi": "yêu cầu cung cấp thông tin (cách viết Anh)",
+    "family": [
+      [
+        "inquire",
+        "hỏi thông tin"
+      ],
+      [
+        "inquiry",
+        "yêu cầu cung cấp thông tin; cuộc điều tra"
+      ],
+      [
+        "enquire",
+        "hỏi thông tin (cách viết Anh)"
+      ]
+    ]
+  },
+  {
+    "term": "access",
+    "pos": "n",
+    "vi": "quyền truy cập; lối vào",
+    "family": [
+      [
+        "accessible",
+        "có thể tiếp cận"
+      ],
+      [
+        "accessibility",
+        "khả năng tiếp cận"
+      ],
+      [
+        "inaccessible",
+        "không thể tiếp cận"
+      ]
+    ]
+  },
+  {
+    "term": "access",
+    "pos": "v",
+    "vi": "truy cập; tiếp cận",
+    "family": [
+      [
+        "accessible",
+        "có thể tiếp cận"
+      ],
+      [
+        "accessibility",
+        "khả năng tiếp cận"
+      ],
+      [
+        "inaccessible",
+        "không thể tiếp cận"
+      ]
+    ]
+  },
+  {
+    "term": "accessible",
+    "pos": "adj",
+    "vi": "có thể tiếp cận",
+    "family": [
+      [
+        "access",
+        "quyền truy cập; lối vào"
+      ],
+      [
+        "access",
+        "truy cập; tiếp cận"
+      ],
+      [
+        "accessibility",
+        "khả năng tiếp cận"
+      ],
+      [
+        "inaccessible",
+        "không thể tiếp cận"
+      ]
+    ]
+  },
+  {
+    "term": "accessibility",
+    "pos": "n",
+    "vi": "khả năng tiếp cận",
+    "family": [
+      [
+        "access",
+        "quyền truy cập; lối vào"
+      ],
+      [
+        "access",
+        "truy cập; tiếp cận"
+      ],
+      [
+        "accessible",
+        "có thể tiếp cận"
+      ],
+      [
+        "inaccessible",
+        "không thể tiếp cận"
+      ]
+    ]
+  },
+  {
+    "term": "inaccessible",
+    "pos": "adj",
+    "vi": "không thể tiếp cận",
+    "family": [
+      [
+        "access",
+        "quyền truy cập; lối vào"
+      ],
+      [
+        "access",
+        "truy cập; tiếp cận"
+      ],
+      [
+        "accessible",
+        "có thể tiếp cận"
+      ],
+      [
+        "accessibility",
+        "khả năng tiếp cận"
+      ]
+    ]
+  },
+  {
+    "term": "convenient",
+    "pos": "adj",
+    "vi": "thuận tiện",
+    "family": [
+      [
+        "convenience",
+        "sự thuận tiện"
+      ],
+      [
+        "conveniently",
+        "một cách thuận tiện"
+      ],
+      [
+        "inconvenient",
+        "bất tiện"
+      ]
+    ]
+  },
+  {
+    "term": "convenience",
+    "pos": "n",
+    "vi": "sự thuận tiện",
+    "family": [
+      [
+        "convenient",
+        "thuận tiện"
+      ],
+      [
+        "conveniently",
+        "một cách thuận tiện"
+      ],
+      [
+        "inconvenient",
+        "bất tiện"
+      ]
+    ]
+  },
+  {
+    "term": "conveniently",
+    "pos": "adv",
+    "vi": "một cách thuận tiện",
+    "family": [
+      [
+        "convenient",
+        "thuận tiện"
+      ],
+      [
+        "convenience",
+        "sự thuận tiện"
+      ],
+      [
+        "inconvenient",
+        "bất tiện"
+      ]
+    ]
+  },
+  {
+    "term": "inconvenient",
+    "pos": "adj",
+    "vi": "bất tiện",
+    "family": [
+      [
+        "convenient",
+        "thuận tiện"
+      ],
+      [
+        "convenience",
+        "sự thuận tiện"
+      ],
+      [
+        "conveniently",
+        "một cách thuận tiện"
+      ]
+    ]
+  },
+  {
+    "term": "timely",
+    "pos": "adj",
+    "vi": "kịp thời"
+  },
+  {
+    "term": "punctual",
+    "pos": "adj",
+    "vi": "đúng giờ"
+  },
+  {
+    "term": "punctually",
+    "pos": "adv",
+    "vi": "đúng giờ"
+  },
+  {
+    "term": "punctuality",
+    "pos": "n",
+    "vi": "tính đúng giờ"
+  },
+  {
+    "term": "annual",
+    "pos": "adj",
+    "vi": "hằng năm"
+  },
+  {
+    "term": "annually",
+    "pos": "adv",
+    "vi": "hằng năm"
+  },
+  {
+    "term": "quarterly",
+    "pos": "adj",
+    "vi": "hằng quý"
+  },
+  {
+    "term": "quarterly",
+    "pos": "adv",
+    "vi": "hằng quý"
+  },
+  {
+    "term": "monthly",
+    "pos": "adj",
+    "vi": "hằng tháng"
+  },
+  {
+    "term": "monthly",
+    "pos": "adv",
+    "vi": "hằng tháng"
+  },
+  {
+    "term": "approximately",
+    "pos": "adv",
+    "vi": "xấp xỉ; khoảng",
+    "family": [
+      [
+        "approximate",
+        "xấp xỉ"
+      ],
+      [
+        "approximate",
+        "ước tính gần đúng"
+      ],
+      [
+        "approximation",
+        "sự ước tính gần đúng"
+      ]
+    ]
+  },
+  {
+    "term": "approximate",
+    "pos": "adj",
+    "vi": "xấp xỉ",
+    "family": [
+      [
+        "approximately",
+        "xấp xỉ; khoảng"
+      ],
+      [
+        "approximation",
+        "sự ước tính gần đúng"
+      ]
+    ]
+  },
+  {
+    "term": "approximate",
+    "pos": "v",
+    "vi": "ước tính gần đúng",
+    "family": [
+      [
+        "approximately",
+        "xấp xỉ; khoảng"
+      ],
+      [
+        "approximation",
+        "sự ước tính gần đúng"
+      ]
+    ]
+  },
+  {
+    "term": "approximation",
+    "pos": "n",
+    "vi": "sự ước tính gần đúng",
+    "family": [
+      [
+        "approximately",
+        "xấp xỉ; khoảng"
+      ],
+      [
+        "approximate",
+        "xấp xỉ"
+      ],
+      [
+        "approximate",
+        "ước tính gần đúng"
+      ]
+    ]
+  },
+  {
+    "term": "differ",
+    "pos": "v",
+    "vi": "khác nhau",
+    "family": [
+      [
+        "difference",
+        "sự khác biệt"
+      ],
+      [
+        "different",
+        "khác"
+      ],
+      [
+        "differently",
+        "theo cách khác"
+      ]
+    ]
+  },
+  {
+    "term": "difference",
+    "pos": "n",
+    "vi": "sự khác biệt",
+    "family": [
+      [
+        "differ",
+        "khác nhau"
+      ],
+      [
+        "different",
+        "khác"
+      ],
+      [
+        "differently",
+        "theo cách khác"
+      ]
+    ]
+  },
+  {
+    "term": "different",
+    "pos": "adj",
+    "vi": "khác",
+    "family": [
+      [
+        "differ",
+        "khác nhau"
+      ],
+      [
+        "difference",
+        "sự khác biệt"
+      ],
+      [
+        "differently",
+        "theo cách khác"
+      ]
+    ]
+  },
+  {
+    "term": "differently",
+    "pos": "adv",
+    "vi": "theo cách khác",
+    "family": [
+      [
+        "differ",
+        "khác nhau"
+      ],
+      [
+        "difference",
+        "sự khác biệt"
+      ],
+      [
+        "different",
+        "khác"
+      ]
+    ]
+  },
+  {
+    "term": "frequent",
+    "pos": "adj",
+    "vi": "thường xuyên",
+    "family": [
+      [
+        "frequency",
+        "tần suất"
+      ],
+      [
+        "frequently",
+        "thường xuyên"
+      ],
+      [
+        "infrequent",
+        "không thường xuyên"
+      ]
+    ]
+  },
+  {
+    "term": "frequency",
+    "pos": "n",
+    "vi": "tần suất",
+    "family": [
+      [
+        "frequent",
+        "thường xuyên"
+      ],
+      [
+        "frequently",
+        "thường xuyên"
+      ],
+      [
+        "infrequent",
+        "không thường xuyên"
+      ]
+    ]
+  },
+  {
+    "term": "frequently",
+    "pos": "adv",
+    "vi": "thường xuyên",
+    "family": [
+      [
+        "frequent",
+        "thường xuyên"
+      ],
+      [
+        "frequency",
+        "tần suất"
+      ],
+      [
+        "infrequent",
+        "không thường xuyên"
+      ]
+    ]
+  },
+  {
+    "term": "infrequent",
+    "pos": "adj",
+    "vi": "không thường xuyên",
+    "family": [
+      [
+        "frequent",
+        "thường xuyên"
+      ],
+      [
+        "frequency",
+        "tần suất"
+      ],
+      [
+        "frequently",
+        "thường xuyên"
+      ]
+    ]
+  },
+  {
+    "term": "significant",
+    "pos": "adj",
+    "vi": "đáng kể; quan trọng",
+    "family": [
+      [
+        "significance",
+        "tầm quan trọng; ý nghĩa"
+      ],
+      [
+        "significantly",
+        "đáng kể"
+      ]
+    ]
+  },
+  {
+    "term": "significance",
+    "pos": "n",
+    "vi": "tầm quan trọng; ý nghĩa",
+    "family": [
+      [
+        "significant",
+        "đáng kể; quan trọng"
+      ],
+      [
+        "significantly",
+        "đáng kể"
+      ]
+    ]
+  },
+  {
+    "term": "significantly",
+    "pos": "adv",
+    "vi": "đáng kể",
+    "family": [
+      [
+        "significant",
+        "đáng kể; quan trọng"
+      ],
+      [
+        "significance",
+        "tầm quan trọng; ý nghĩa"
+      ]
+    ]
+  },
+  {
+    "term": "appropriate",
+    "pos": "adj",
+    "vi": "phù hợp",
+    "family": [
+      [
+        "appropriately",
+        "một cách phù hợp"
+      ],
+      [
+        "inappropriate",
+        "không phù hợp"
+      ],
+      [
+        "appropriateness",
+        "tính phù hợp"
+      ]
+    ]
+  },
+  {
+    "term": "appropriately",
+    "pos": "adv",
+    "vi": "một cách phù hợp",
+    "family": [
+      [
+        "appropriate",
+        "phù hợp"
+      ],
+      [
+        "inappropriate",
+        "không phù hợp"
+      ],
+      [
+        "appropriateness",
+        "tính phù hợp"
+      ]
+    ]
+  },
+  {
+    "term": "inappropriate",
+    "pos": "adj",
+    "vi": "không phù hợp",
+    "family": [
+      [
+        "appropriate",
+        "phù hợp"
+      ],
+      [
+        "appropriately",
+        "một cách phù hợp"
+      ],
+      [
+        "appropriateness",
+        "tính phù hợp"
+      ]
+    ]
+  },
+  {
+    "term": "appropriateness",
+    "pos": "n",
+    "vi": "tính phù hợp",
+    "family": [
+      [
+        "appropriate",
+        "phù hợp"
+      ],
+      [
+        "appropriately",
+        "một cách phù hợp"
+      ],
+      [
+        "inappropriate",
+        "không phù hợp"
+      ]
+    ]
+  },
+  {
+    "term": "legal",
+    "pos": "adj",
+    "vi": "hợp pháp; thuộc pháp luật",
+    "family": [
+      [
+        "legally",
+        "hợp pháp; theo pháp luật"
+      ],
+      [
+        "illegal",
+        "bất hợp pháp"
+      ],
+      [
+        "illegally",
+        "bất hợp pháp"
+      ],
+      [
+        "legality",
+        "tính hợp pháp"
+      ]
+    ]
+  },
+  {
+    "term": "legally",
+    "pos": "adv",
+    "vi": "hợp pháp; theo pháp luật",
+    "family": [
+      [
+        "legal",
+        "hợp pháp; thuộc pháp luật"
+      ],
+      [
+        "illegal",
+        "bất hợp pháp"
+      ],
+      [
+        "illegally",
+        "bất hợp pháp"
+      ],
+      [
+        "legality",
+        "tính hợp pháp"
+      ]
+    ]
+  },
+  {
+    "term": "illegal",
+    "pos": "adj",
+    "vi": "bất hợp pháp",
+    "family": [
+      [
+        "legal",
+        "hợp pháp; thuộc pháp luật"
+      ],
+      [
+        "legally",
+        "hợp pháp; theo pháp luật"
+      ],
+      [
+        "illegally",
+        "bất hợp pháp"
+      ],
+      [
+        "legality",
+        "tính hợp pháp"
+      ]
+    ]
+  },
+  {
+    "term": "illegally",
+    "pos": "adv",
+    "vi": "bất hợp pháp",
+    "family": [
+      [
+        "legal",
+        "hợp pháp; thuộc pháp luật"
+      ],
+      [
+        "legally",
+        "hợp pháp; theo pháp luật"
+      ],
+      [
+        "illegal",
+        "bất hợp pháp"
+      ],
+      [
+        "legality",
+        "tính hợp pháp"
+      ]
+    ]
+  },
+  {
+    "term": "legality",
+    "pos": "n",
+    "vi": "tính hợp pháp",
+    "family": [
+      [
+        "legal",
+        "hợp pháp; thuộc pháp luật"
+      ],
+      [
+        "legally",
+        "hợp pháp; theo pháp luật"
+      ],
+      [
+        "illegal",
+        "bất hợp pháp"
+      ],
+      [
+        "illegally",
+        "bất hợp pháp"
+      ]
+    ]
+  },
+  {
+    "term": "meet a deadline",
+    "pos": "v. phrase",
+    "vi": "đáp ứng thời hạn",
+    "en": "Please submit the cost estimate today to meet the deadline.",
+    "exampleVi": "Vui lòng nộp bản dự toán chi phí hôm nay để kịp thời hạn."
+  },
+  {
+    "term": "submit an application",
+    "pos": "v. phrase",
+    "vi": "nộp đơn đăng ký",
+    "en": "Applicants must submit an application before Friday.",
+    "exampleVi": "Ứng viên phải nộp đơn trước thứ Sáu."
+  },
+  {
+    "term": "make a reservation",
+    "pos": "v. phrase",
+    "vi": "đặt chỗ trước",
+    "en": "Could you make a reservation for six guests?",
+    "exampleVi": "Bạn có thể đặt chỗ cho sáu khách không?"
+  },
+  {
+    "term": "reschedule an appointment",
+    "pos": "v. phrase",
+    "vi": "đổi lịch cuộc hẹn",
+    "en": "The technician called to reschedule an appointment.",
+    "exampleVi": "Kỹ thuật viên gọi để đổi lịch cuộc hẹn."
+  },
+  {
+    "term": "issue an invoice",
+    "pos": "v. phrase",
+    "vi": "phát hành hóa đơn",
+    "en": "The accounting team will issue an invoice after the delivery.",
+    "exampleVi": "Bộ phận kế toán sẽ phát hành hóa đơn sau khi giao hàng."
+  },
+  {
+    "term": "process a refund",
+    "pos": "v. phrase",
+    "vi": "xử lý khoản hoàn tiền",
+    "en": "We will process a refund within three business days.",
+    "exampleVi": "Chúng tôi sẽ xử lý hoàn tiền trong vòng ba ngày làm việc."
+  },
+  {
+    "term": "place an order",
+    "pos": "v. phrase",
+    "vi": "đặt hàng",
+    "en": "Customers can place an order through our website.",
+    "exampleVi": "Khách hàng có thể đặt hàng qua trang web của chúng tôi."
+  },
+  {
+    "term": "sign a contract",
+    "pos": "v. phrase",
+    "vi": "ký hợp đồng",
+    "en": "The supplier is ready to sign a contract.",
+    "exampleVi": "Nhà cung cấp đã sẵn sàng ký hợp đồng."
+  },
+  {
+    "term": "comply with regulations",
+    "pos": "v. phrase",
+    "vi": "tuân thủ các quy định",
+    "en": "All operators must comply with safety regulations.",
+    "exampleVi": "Mọi nhân viên vận hành phải tuân thủ các quy định an toàn."
+  },
+  {
+    "term": "conduct an inspection",
+    "pos": "v. phrase",
+    "vi": "tiến hành kiểm tra",
+    "en": "The maintenance crew will conduct an inspection on Monday.",
+    "exampleVi": "Đội bảo trì sẽ tiến hành kiểm tra vào thứ Hai."
+  },
+  {
+    "term": "customer satisfaction",
+    "pos": "n. phrase",
+    "vi": "sự hài lòng của khách hàng",
+    "en": "The new service desk has improved customer satisfaction.",
+    "exampleVi": "Quầy dịch vụ mới đã cải thiện sự hài lòng của khách hàng."
+  },
+  {
+    "term": "annual revenue",
+    "pos": "n. phrase",
+    "vi": "doanh thu hằng năm",
+    "en": "The finance department reported higher annual revenue.",
+    "exampleVi": "Bộ phận tài chính báo cáo doanh thu hằng năm cao hơn."
+  },
+  {
+    "term": "operating expenses",
+    "pos": "n. phrase",
+    "vi": "chi phí hoạt động",
+    "en": "Operating expenses fell after the equipment upgrade.",
+    "exampleVi": "Chi phí hoạt động giảm sau khi nâng cấp thiết bị."
+  },
+  {
+    "term": "qualified candidate",
+    "pos": "n. phrase",
+    "vi": "ứng viên đủ tiêu chuẩn",
+    "en": "Our team interviewed three qualified candidates.",
+    "exampleVi": "Nhóm của chúng tôi đã phỏng vấn ba ứng viên đủ tiêu chuẩn."
+  },
+  {
+    "term": "attend a conference",
+    "pos": "v. phrase",
+    "vi": "tham dự hội nghị",
+    "en": "Ms. Chen will attend a conference next month.",
+    "exampleVi": "Bà Chen sẽ tham dự hội nghị vào tháng tới."
+  },
+  {
+    "term": "be eligible for",
+    "pos": "v. phrase",
+    "vi": "đủ điều kiện nhận hoặc tham gia",
+    "en": "Employees are eligible for the training after six months.",
+    "exampleVi": "Nhân viên đủ điều kiện tham gia đào tạo sau sáu tháng."
+  },
+  {
+    "term": "in accordance with",
+    "pos": "prep. phrase",
+    "vi": "phù hợp với; theo",
+    "en": "The policy was revised in accordance with the new rules.",
+    "exampleVi": "Chính sách đã được sửa đổi phù hợp với quy định mới."
+  },
+  {
+    "term": "on behalf of",
+    "pos": "prep. phrase",
+    "vi": "thay mặt cho",
+    "en": "I am writing on behalf of the service team.",
+    "exampleVi": "Tôi viết thư thay mặt nhóm dịch vụ."
+  },
+  {
+    "term": "prior to",
+    "pos": "prep. phrase",
+    "vi": "trước khi; trước",
+    "en": "Please check all items prior to shipment.",
+    "exampleVi": "Vui lòng kiểm tra toàn bộ mặt hàng trước khi gửi."
+  },
+  {
+    "term": "as a result of",
+    "pos": "prep. phrase",
+    "vi": "do; là kết quả của",
+    "en": "The store will close early as a result of repairs.",
+    "exampleVi": "Cửa hàng sẽ đóng cửa sớm do sửa chữa."
+  },
+  {
+    "term": "at your earliest convenience",
+    "pos": "adv. phrase",
+    "vi": "sớm nhất khi thuận tiện",
+    "en": "Please return the signed form at your earliest convenience.",
+    "exampleVi": "Vui lòng gửi lại biểu mẫu đã ký sớm nhất khi thuận tiện."
+  },
+  {
+    "term": "take into account",
+    "pos": "v. phrase",
+    "vi": "tính đến; xem xét",
+    "en": "The manager will take shipping costs into account.",
+    "exampleVi": "Người quản lý sẽ tính đến chi phí vận chuyển."
+  },
+  {
+    "term": "keep track of",
+    "pos": "v. phrase",
+    "vi": "theo dõi",
+    "en": "Use this spreadsheet to keep track of orders.",
+    "exampleVi": "Dùng bảng tính này để theo dõi đơn hàng."
+  },
+  {
+    "term": "follow up on",
+    "pos": "v. phrase",
+    "vi": "theo dõi hoặc hỏi tiếp về",
+    "en": "I will follow up on your service request tomorrow.",
+    "exampleVi": "Tôi sẽ hỏi tiếp về yêu cầu dịch vụ của anh vào ngày mai."
+  },
+  {
+    "term": "out of stock",
+    "pos": "adj. phrase",
+    "vi": "hết hàng",
+    "en": "The replacement cartridges are currently out of stock.",
+    "exampleVi": "Các hộp mực thay thế hiện đang hết hàng."
+  },
+  {
+    "term": "subject to change",
+    "pos": "adj. phrase",
+    "vi": "có thể thay đổi",
+    "en": "The proposed schedule is subject to change.",
+    "exampleVi": "Lịch dự kiến có thể thay đổi."
+  },
+  {
+    "term": "in charge of",
+    "pos": "adj. phrase",
+    "vi": "chịu trách nhiệm về",
+    "en": "Who is in charge of the warehouse?",
+    "exampleVi": "Ai chịu trách nhiệm về kho hàng?"
+  },
+  {
+    "term": "look into a complaint",
+    "pos": "v. phrase",
+    "vi": "xem xét một khiếu nại",
+    "en": "Our supervisor will look into the complaint today.",
+    "exampleVi": "Giám sát viên của chúng tôi sẽ xem xét khiếu nại hôm nay."
+  },
+  {
+    "term": "take advantage of",
+    "pos": "v. phrase",
+    "vi": "tận dụng",
+    "en": "Members can take advantage of the discount through June.",
+    "exampleVi": "Thành viên có thể tận dụng ưu đãi đến hết tháng Sáu."
+  },
+  {
+    "term": "in response to",
+    "pos": "prep. phrase",
+    "vi": "để đáp lại; nhằm phản hồi",
+    "en": "The firm issued a statement in response to customer feedback.",
+    "exampleVi": "Công ty đã ra thông báo để phản hồi ý kiến khách hàng."
+  },
+  {
+    "term": "advance registration",
+    "pos": "n. phrase",
+    "vi": "việc đăng ký trước",
+    "en": "Advance registration is recommended for the workshop.",
+    "exampleVi": "Nên đăng ký trước cho buổi hội thảo."
+  },
+  {
+    "term": "produce market",
+    "pos": "n. phrase",
+    "vi": "chợ nông sản",
+    "en": "Local growers sell fresh fruit at the produce market.",
+    "exampleVi": "Những người trồng trọt địa phương bán trái cây tươi ở chợ nông sản."
+  }
+]

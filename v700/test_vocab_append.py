@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse,json
 from build_vocab_search import norm,normpos
-p=argparse.ArgumentParser();p.add_argument('previous',type=Path);p.add_argument('current',type=Path);args=p.parse_args()
+p=argparse.ArgumentParser();p.add_argument('previous',type=Path);p.add_argument('current',type=Path);p.add_argument('--word-families',action='store_true');args=p.parse_args()
 def read(p):
     return json.loads(p.read_text(encoding='utf-8'))
 old=read(args.previous);new=read(args.current)
@@ -10,8 +10,17 @@ assert old['schema']==new['schema']==1
 a,b=old['stats'],new['stats']
 assert a['releasedExams']<=b['releasedExams'] and a['courseDays']==b['courseDays']==120
 # Only the packed bank and dynamic exam catalog are append-only data inputs.
-assert set(a['sourceFiles'])==set(b['sourceFiles'])
-assert all(h==b['sourceFiles'][f] for f,h in a['sourceFiles'].items() if f not in ('v86/v86-toeic.json','v700/exam-bank.js')),'Original dictionary/course/skill source changed'
+if args.word_families:
+    import hashlib
+    expected={'v700/vocab-word-families.json'}
+    assert set(b['sourceFiles'])-set(a['sourceFiles'])==expected
+    assert set(a['sourceFiles'])<=set(b['sourceFiles'])
+    assert b['sourceFiles']['v700/vocab-word-families.json']==hashlib.sha256(Path(__file__).with_name('vocab-word-families.json').read_bytes()).hexdigest()
+    assert a['releasedExams']==b['releasedExams']==50
+else:
+    assert set(a['sourceFiles'])==set(b['sourceFiles'])
+
+assert all(h==b['sourceFiles'][f] for f,h in a['sourceFiles'].items() if args.word_families or f not in ('v86/v86-toeic.json','v700/exam-bank.js')),'Original dictionary/course/skill source changed'
 rows={e['key']:e for e in new['entries']}
 assert len(rows)==len(new['entries'])==b['headwords']
 pairs=typed=0

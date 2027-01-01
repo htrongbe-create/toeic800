@@ -142,6 +142,13 @@ class Index:
     mini=json.JSONDecoder().raw_decode(raw.split(anchor,1)[1].lstrip())[0]
     for q in mini['questions']:
         for r in q.get('vocab',[]):self.row(r,'V700 · Đọc nhanh · '+q['id'],'Kỹ năng','word')
+    # Hand-authored common TOEIC and word-family forms. Never infer POS for
+    # unmatched existing senses. Keep the source separate from the SRS deck.
+    supplement=Path(__file__).with_name('vocab-word-families.json').read_bytes()
+    self.files['v700/vocab-word-families.json']=hash_(supplement)
+    for i,r in enumerate(json.loads(supplement)):
+        assert r.get('term') and r.get('vi') and r.get('pos'),r
+        self.row(r,f'V700 · Từ loại và họ từ bổ sung · {i+1}','Từ điển chi tiết',relations=False)
     # Require complete current published LR bank and actual catalog alignment.
     cat=self.js('v700/exam-bank.js','window.EC700ExamBank=')
     exams=cat['ids'];assert exams==[f'LR{i:02d}' for i in range(1,len(exams)+1)]

@@ -41,6 +41,19 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
 
   await search.click();await page.locator('#ec700vs-scope').selectOption('all');
   await query('produce','produce',['rau quả','sản xuất']);if(process.env.EC_VOCAB_SCREENSHOT)await page.screenshot({path:process.env.EC_VOCAB_SCREENSHOT});
+  await page.locator('#ec700vs-pos').selectOption('n');await query('produce','produce',['rau quả']);
+  assert.ok(!(await list.locator('.ec700vs-entry').first().innerText()).includes('sản xuất'),'Noun filter includes verb meaning');
+  await page.locator('#ec700vs-pos').selectOption('v');await query('produce','produce',['sản xuất']);
+  assert.ok(!(await list.locator('.ec700vs-entry').first().innerText()).includes('rau quả'),'Verb filter includes noun meaning');
+  await page.locator('#ec700vs-pos').selectOption('adj');await query('productive','productive',['có năng suất']);
+  await page.locator('#ec700vs-pos').selectOption('adv');await query('productively','productively',['có năng suất']);
+  await page.locator('#ec700vs-pos').selectOption('prep');await query('in accordance with','in accordance with',['phù hợp với']);
+  await page.locator('#ec700vs-pos').selectOption('all');
+  await query('productively','productively',['có năng suất']);
+  await list.locator('[data-related-term="productive"]').first().click();
+  await page.waitForFunction(()=>document.querySelector('#ec700vs-input').value==='productive');
+  await query('productive','productive',['có năng suất']);
+  console.log('PASS POS sense filters, authored TOEIC word forms and family navigation');
   await query('swing','swing',['xích đu']);
   await query('carton','carton',['hộp bìa']);
   await query('hop bia','carton',['hộp bìa']);
@@ -54,20 +67,59 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   // "produce" is actually present in LR01 Reading Part 7 group 9 source.
   await page.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=7&mode=questions&group=9');
   const inline=page.locator('main [data-ec240-word="produce"]').first();await inline.waitFor({timeout:45000});await inline.click();
+  await page.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+  await page.locator('#ec700q-body').getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
+  await page.locator('#ec700q-body').getByText('sản xuất',{exact:false}).first().waitFor({timeout:45000});
+  assert.ok(await page.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
+  await page.locator('#ec700q-more').click();
   await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});await page.locator('#ec700vs-list .ec700vs-entry').first().getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
   assert.equal(await inp.inputValue(),'produce');assert.ok(await noOverflow());assert.deepEqual(await stored(),seeds);console.log('PASS inline actual LR01 reading word opens full indexed senses');
   await page.locator('#ec700vs-close').click();
+  // Selectionchange is how touch selection handles and keyboard selection are reported.
+  await page.evaluate(()=>{const start=[...document.querySelectorAll('main [data-ec240-word]')].find(x=>x.dataset.ec240Word==='Advance'&&x.nextElementSibling?.dataset.ec240Word==='registration');
+   if(!start)throw Error('Expected actual text from LR01 P7');
+   const end=start.nextElementSibling;const r=document.createRange();r.setStart(start.firstChild,0);r.setEnd(end.firstChild,end.textContent.length);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);
+  });
+  await page.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+  await page.locator('#ec700q-body').getByText('việc đăng ký trước',{exact:false}).first().waitFor({timeout:45000});
+  assert.match(await page.locator('#ec700q-title').innerText(),/Advance registration/i);
+  assert.equal(await page.locator('#ec700-vocab-search[open]').count(),0);
+  await page.locator('#ec700q-close').click();await page.waitForTimeout(500);
+  assert.equal(await page.locator('#ec700-quick:not([hidden])').count(),0,'dismissed selection reopened');
+  await page.evaluate(()=>getSelection().removeAllRanges());
+  // Real desktop drag across two known words, not a direct lookup API invocation.
+  await page.setViewportSize({width:1100,height:800});
+  const start=page.locator('main [data-ec240-word="produce"]').first();await start.scrollIntoViewIfNeeded();
+  const end=start.locator('xpath=following-sibling::span[1]');assert.equal(await end.getAttribute('data-ec240-word'),'market');
+  const a=await start.boundingBox(),b=await end.boundingBox();
+  await page.mouse.move(a.x+0.5,a.y+a.height/2);await page.mouse.down();await page.mouse.move(b.x+b.width-0.3,b.y+b.height/2,{steps:12});await page.mouse.up();
+  await page.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+  await page.locator('#ec700q-body').getByText('chợ nông sản',{exact:false}).first().waitFor({timeout:45000});
+  assert.match(await page.locator('#ec700q-title').innerText(),/produce market/i);
+  await page.locator('#ec700q-close').click();await page.evaluate(()=>getSelection().removeAllRanges());
+  await page.setViewportSize({width:320,height:700});
+  await page.goto(base+'/v201/v700.html?skill=listening&exam=LR50&part=4&mode=full&group=1');
+  const word=page.locator('main [data-ec240-word="contractors"]').first();
+  await word.waitFor({timeout:45000});await word.click();
+  await page.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+  await page.locator('#ec700q-body').getByText('nhà thầu',{exact:false}).first().waitFor({timeout:45000});
+  assert.ok(await page.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1&&e.scrollWidth<=e.clientWidth+1}));
+  await page.locator('#ec700q-close').click();
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(base+'/v700/index.html#vocab');await page.locator('main [data-full-vocab]').click();await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});
+  assert.equal(await browse.getAttribute('aria-selected'),'true');await page.locator('#ec700vs-close').click();
+  console.log('PASS actual mobile selection in LR01, desktop drag phrase, latest real Listening script and direct whole glossary');
   // Dedicated study view links the whole searchable resource without changing its SRS pool.
   await page.goto(base+'/v700/vocab-study.html');await page.locator('[data-full-vocab]').waitFor({timeout:45000});await page.locator('[data-full-vocab]').click();
   await page.locator('#ec700-vocab-search[open]').waitFor();await page.waitForFunction(()=>document.querySelectorAll('.ec700vs-entry').length===16,{},{timeout:45000});assert.equal(await browse.getAttribute('aria-selected'),'true');assert.ok(await noOverflow());await page.locator('#ec700vs-close').click();console.log('PASS vocabulary study view links complete browsing');
   // Strict and guided exam views do not expose newly added lookup.
   const oldreq=reqs.length;
-  await page.goto(base+'/v600/strict.html?exam=LR35');await page.waitForFunction(()=>document.querySelector('#exam')?.value==='LR35',{},{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button').count(),0);
-  assert.equal(await page.evaluate(()=>typeof window.EC700VocabSearch),'undefined');
+  await page.goto(base+'/v600/strict.html?exam=LR35');await page.waitForFunction(()=>document.querySelector('#exam')?.value==='LR35',{},{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);
+  assert.equal(await page.evaluate(()=>typeof window.EC700VocabSearch),'undefined');await page.evaluate(()=>{const el=document.querySelector('main')||document.body;const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)});await page.waitForTimeout(450);assert.equal(await page.locator('#ec700-quick').count(),0);
   await page.goto(base+'/v120/v700.html?tab=exams&exam=LR35');await page.waitForFunction(()=>document.querySelector('main')?.innerText.includes('LR35'),{},{timeout:45000});
-  assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')));
-  await page.goto(base+'/v600/strict.html?exam='+latest);await page.waitForFunction(id=>document.querySelector('#exam')?.value===id,latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button').count(),0);
-  await page.goto(base+'/v120/v700.html?tab=exams&exam='+latest);await page.waitForFunction(id=>document.querySelector('main')?.innerText.includes(id),latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')));
+  assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')));
+  await page.goto(base+'/v600/strict.html?exam='+latest);await page.waitForFunction(id=>document.querySelector('#exam')?.value===id,latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);
+  await page.goto(base+'/v120/v700.html?tab=exams&exam='+latest);await page.waitForFunction(id=>document.querySelector('main')?.innerText.includes(id),latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')));
   assert.deepEqual(await stored(),seeds,'Existing history changed by lookup');
   console.log('PASS strict and guided no vocabulary module/lookup; all seeded histories unchanged');
   await page.goto(base+'/v700/index.html#home');await page.locator('.ec260-lookup-button').click();await page.locator('#ec700-vocab-search[open]').waitFor();await query('obstruct','obstruct',['cản trở']);

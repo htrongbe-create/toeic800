@@ -46,7 +46,7 @@ jobs:
   assemble:
     name: Assemble and test unified English Compass
     needs: smoke
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]'))) && !contains(github.event.head_commit.message, '[vocab-maintenance]')
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     permissions:
@@ -365,3 +365,101 @@ jobs:
 
 
 
+
+  assemble_vocab:
+    name: Apply and test vocabulary maintenance on verified LR50
+    needs: smoke
+    if: github.event_name == 'push' && contains(github.event.head_commit.message, '[vocab-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: |
+            v700
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact baseline and limited maintenance change set
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          base='bd5c4d1428804f47d7c97257275436fc7e03f289'
+          allowed={'.github/workflows/v700-release.yml','v700/app.js','v700/vocab-study.js','v700/vocab-search.js','v700/vocab-search.css','v700/build_vocab_search.py','v700/install_vocab_search.py','v700/vocab-word-families.json','v700/test_vocab_search.cjs','v700/test_vocab_append.py','v700/apply_vocab_maintenance.py'}
+          changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
+          assert changed==allowed,(changed-allowed,allowed-changed)
+          repo=os.environ['GITHUB_REPOSITORY']
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/52962523105'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']==base
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18329156450'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==52962523105
+          assert art['digest']=='sha256:7422f78f759921b5b89ea94f9921a27be47ab242d6c624b5b2b1b6a554071c13'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 52962523105
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Apply only dictionary and lookup UI files; retain all previous lessons and MP3
+        run: |
+          python - <<'PY'
+          import os, tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
+              t.extractall(site,filter='data')
+          PY
+          python v700/apply_vocab_maintenance.py "$RUNNER_TEMP/site" "$RUNNER_TEMP/old-vocab.json"
+          python v700/test_vocab_append.py "$RUNNER_TEMP/old-vocab.json" "$RUNNER_TEMP/site/v700/vocab-search-index.json" --word-families
+          python v700/test_vocab_index.py "$RUNNER_TEMP/site"
+      - name: Verify site entrypoints and real practice using Chromium
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/smoke.cjs "$RUNNER_TEMP/site"
+          node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
+          node v700/integration.cjs "$RUNNER_TEMP/site"
+          node v700/shadowing-test.cjs "$RUNNER_TEMP/site"
+          node v700/dictation-test.cjs "$RUNNER_TEMP/site"
+          node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
+          node v700/sentence-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR01 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
+          node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
+          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
+          node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
+      - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: ${{ runner.temp }}/site
+          retention-days: 30
+  deploy_vocab:
+    name: Publish verified vocabulary maintenance
+    needs: assemble_vocab
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
