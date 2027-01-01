@@ -9,7 +9,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  assert.equal(q.correct,2);assert.equal(q.options[q.correct].en,'while');assert.ok(q.options.every(o=>o.why?.length>20));assert.ok(q.options[0].why.includes('Despite'));assert.ok(q.options[3].why.includes('During'));
  const authored=context.window.EC700QualityRows;let checked=0;
  for(const g of bank.lessons){for(const raw of g.questions||[]){if(!Object.hasOwn(authored,raw.id))continue;const rich=view(raw);assert.notEqual(rich,raw);assert.equal(rich.correct,raw.correct);assert.equal(rich.en,raw.en);assert.equal(rich.vi,raw.vi);assert.deepEqual(Array.from(rich.options,o=>[o.en,o.vi]),raw.options.map(o=>[o.en,o.vi]));assert.ok(rich.options.every(o=>o.why?.length>20));checked++}}
- assert.equal(checked,report.newlyReviewedCount+report.historicalReviewedCount);assert.equal(checked,647);
+ assert.equal(checked,report.newlyReviewedCount+report.historicalReviewedCount);assert.equal(checked,722);
  const sample=view(bank.lessons.find(g=>g.exam==='LR25'&&g.part===2).questions[0]);assert.ok(sample.options.every(o=>o.why?.length>10));
  assert.ok(view(bank.lessons.find(g=>g.exam==='LR01'&&g.part===2).questions[0]).options.every(o=>o.why?.length>10));
  console.log('PASS quality audited report for all 50 forms, LR01 55 new explanations and 650 shared Part2 option explanations; original keys preserved');
