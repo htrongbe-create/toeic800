@@ -1,0 +1,332 @@
+# Curated exact dictionary headwords; optional |Vietnamese meaning fragment disambiguates a sense.
+# Topic sections: id | Vietnamese title | description
+[office|Công việc & văn phòng|Công việc hằng ngày, tài liệu, lịch và trách nhiệm trong công ty]
+office; workplace; colleague; coworker; staff; employee; employer; supervisor; manager; department; receptionist; reception; administration; administrative; assistant; task; assignment; project; deadline; schedule; reschedule; prioritize; priority; responsibility; responsible; delegate; delegation; workload; procedure; policy; guideline; memo; memorandum; agenda; appointment; document; file|hồ sơ; report; photocopy; printer; stationery; supplies; organize; coordinate; coordination; efficient; efficiency; productivity; accomplish; completion; progress; outstanding|chưa; submit; submission; approval; approve; authorization; attendance; absent; archive; confidential; brief; distribute; correspondence
+[hr|Tuyển dụng & nhân sự|Tuyển người, phỏng vấn, quyền lợi và phát triển nghề nghiệp]
+recruit; recruitment; hire; hiring; applicant; application|đơn; apply|nộp đơn; candidate; qualified; qualification; resume|sơ yếu; résumé; curriculum vitae; interview; interviewer; interviewee; vacancy; job opening; position|vị trí; job offer; reference|tham chiếu; experience; experienced; requirement; eligibility; eligible; probation; probationary period; orientation; training; trainee; personnel; human resources; employee benefits; benefit; compensation; salary; wage; payroll; overtime; full-time; part-time; temporary; permanent; employment; unemployment; promotion|thăng chức; promote|thăng; resign; resignation; retirement; retire; pension; performance; performance review; appraisal; evaluation; incentive; bonus; annual leave; sick leave; maternity leave; leave of absence; transfer|chuyển; dismissal; termination; workforce; labor; staff turnover
+[meeting|Họp & sự kiện|Hội họp, hội nghị, trình bày, đặt lịch và tổ chức]
+meeting; minutes|biên bản; conference; convention; seminar; workshop; session; symposium; presentation; presenter; speaker; keynote; keynote speaker; participant; participation; register|đăng ký; registration; attendee; attend; venue; auditorium; assembly; exhibition; exhibit; trade show; booth; invitation; invite; RSVP; announcement; agenda; schedule; reschedule; postpone; postponement; cancellation; cancel; confirm; confirmation; arrangement; arrange; accommodate; accommodation|chỗ; organizer; organize; coordination; coordinator; discuss; discussion; proposal; propose; motion; resolution; vote; feedback; brainstorm; distribute; handout; brief; briefing; refreshments; break|nghỉ; panel discussion; moderator; audience; seating; seating arrangement
+[travel|Du lịch & hàng không|Đặt chuyến, sân bay, lịch trình và thủ tục hành khách]
+itinerary; trip; business trip; journey; tour; tourist; tourism; destination; departure; arrival; depart; arrive; flight; airline; airplane; airport; airfare; ticket; boarding pass; boarding; gate|cổng; terminal|nhà ga; departure gate; check in|đăng ký; check-in; luggage; baggage; carry-on; baggage claim; baggage allowance; passport; visa; customs|hải quan; immigration; security check; passenger; fare; round trip; one-way; layover; connecting flight; direct flight; delay; delayed; cancellation; boarding time; departure time; reservation|đặt chỗ; booking; book|đặt; travel agency; tour guide; guided tour; sightseeing; excursion; international; domestic; travel insurance
+[hotel|Khách sạn & nghỉ dưỡng|Lưu trú, đặt phòng, dịch vụ khách sạn và tiện nghi]
+hotel; accommodation|chỗ ở; lodging; guest; hospitality; receptionist; reception; concierge; reservation|đặt chỗ; booking; available; availability; vacancy; occupancy; check in|nhận phòng; check out|trả phòng; check-in; check-out; front desk; guest room; single room; double room; suite; room service; housekeeping; housekeeping service; amenity; amenities; facility; facilities; complimentary; continental breakfast; breakfast; breakfast buffet; buffet; swimming pool; fitness center; fitness facility; elevator; key card; luggage storage; deposit|đặt cọc; surcharge; rate|giá; nightly rate; room rate; refundable; nonrefundable; refund; cancellation; late checkout; extend; stay|lưu trú; occupancy rate; reservation confirmation; guest satisfaction
+[logistics|Vận tải & kho vận|Vận chuyển hàng hoá, kho, giao nhận và thời hạn]
+shipping; shipment; dispatch; dispatching; deliver; delivery; courier; carrier; freight; cargo; cargo shipment; transportation; transit; logistics; warehouse; storage; storehouse; inventory; stock|hàng tồn; stockroom; stocktaking; stockpile; stocking; supplier; supply chain; distribution; distribute; distribution center; manufacturer; manufacturing; merchandise; goods; package; parcel; packaging; pack; packing; container; carton; loading; unload; loading dock; dock; forklift; pallet; tracking; tracking number; shipment tracking; delivery address; delivery date; dispatch note; overdue; delay; expedited; expedite; estimated arrival; customs clearance; clearance; customs|hải quan; import; export; return|trả; route; routing; local delivery; delivery confirmation; pick up; pickup; handling; fragile; bulk; wholesale; quantity
+[transport|Phương tiện & đi lại|Xe buýt, tàu, taxi, đường sá và giao thông hằng ngày]
+commute; commuter; transportation; public transportation; transit; transit pass; bus; bus stop; shuttle; shuttle service; train|tàu; railway; railroad; station; platform|sân ga; ticket; fare; timetable; schedule; route; destination; passenger; transfer|chuyển; vehicle; driver; driving; parking; parking lot; parking garage; parking space; parking permit; traffic; traffic congestion; traffic jam; detour; intersection; highway; motorway; roadwork; road construction; lane; sidewalk; pedestrian; pedestrian crossing; bicycle; rental car; car rental; taxi; cab; ride|chuyến; commute time; rush hour; express train; local train; departure; arrival; delay; delayed; accessible; accessibility; ramp; underground; subway; service interruption
+[sales|Bán hàng & mua sắm|Đơn hàng, giá cả, bán lẻ, khuyến mại và đổi trả]
+retail; retailer; wholesale; wholesaler; checkout; cashier; cash register; purchase; purchaser; purchasing; shopping; shopper; customer; consumer; merchandise; product; inventory; stock|hàng; out of stock; in stock; restock; order|đơn hàng; purchase order; order form; item; receipt; sale; sales; discount; promotional; promotion|khuyến mãi; coupon; voucher; rebate; bargain; deal|thỏa thuận; special offer; clearance sale; price; pricing; price list; quotation; quote; markup; markdown; payment; cash; credit card; debit card; refund; return|trả; exchange; defective; damaged; warranty; guarantee; replacement; satisfaction; loyalty program; loyalty card; membership; membership fee; sales representative; sales associate; commission|hoa hồng; online store; cart|giỏ; checkout counter; restocking fee
+[finance|Tài chính & kế toán|Ngân sách, hóa đơn, giao dịch, thuế và các báo cáo tài chính]
+account|tài khoản; accounting; accountant; financial; finance; budget; budgetary; expenditure; expense; spending; cost; cost-effective; revenue; profit; profitable; loss; earnings; income; turnover|doanh thu; audit; auditor; audited; estimate; estimation; forecast; projection|dự báo; invoice; bill|hóa đơn; billing; statement|sao kê; receipt; payment; payable; receivable; deposit|tiền gửi; withdrawal; withdraw; transfer|chuyển; balance|số dư; balance sheet; installment; instalment; interest|lãi; interest rate; loan; mortgage; credit|tín dụng; debit; debt; indebted; overdue; settlement; transaction; tax; taxpayer; taxable; taxation; surcharge; fee; charge|phí; reimbursement; reimburse; deduction; deduct; allowance; refund; currency; exchange rate; cash flow; financial statement; accountant; quarterly; annual; fiscal year; financial report
+[contracts|Hợp đồng & pháp lý|Thoả thuận, điều khoản, quy định và đàm phán]
+contract|hợp đồng; agreement; negotiate; negotiation; terms; conditions; terms and conditions; clause; provision; stipulation; stipulate; obligation; obligated; liability; liable; comply; compliance; compliant; regulation; regulatory; policy; legislation; law; legal; legally; unlawful; authorize; authorization; approve; approval; consent; license|giấy phép; permit; permission; certificate; certification; validate; valid; validity; invalid; enforce; enforcement; execute|thực hiện; effective date; expiration; expiry; expire; renew; renewal; amend; amendment; revision; revise; terminate; termination; cancellation; breach; breach of contract; confidentiality; confidential; disclosure; disclose; signatory; signature; sign|ký; signed; guarantee; warranty; dispute; arbitration; settlement; claim|yêu cầu; compensation; penalty; appeal; binding; noncompliance; notice|thông báo
+[service|Dịch vụ khách hàng|Hỗ trợ, khiếu nại, phản hồi và giải quyết sự cố]
+customer; client; customer service; customer support; support; assistance; assist; inquiry; enquiry; inquire; request; respond; response; responsive; reply; complaint; complain; concern; feedback; satisfaction; satisfied; dissatisfied; apologize; apology; regret; inconvenience; issue|vấn đề; problem; troubleshoot; troubleshooting; resolve; resolution; solution; defective; defect; damaged; replacement; replace; exchange; refund; reimburse; reimbursement; compensation; warranty; guarantee; follow-up; follow up; contact; hotline; help desk; representative; service representative; operator; receptionist; service center; return|trả; repair; appointment; schedule; availability; service charge; escalation; expedite; priority; promptly; courtesy; courteous; polite; delay; immediate; immediately; feedback form; customer satisfaction
+[marketing|Tiếp thị & truyền thông|Quảng cáo, nghiên cứu thị trường, tiếp cận và phát triển thương hiệu]
+market; marketing; advertisement; advertising; advertise; advertiser; announcement; announce; campaign; promotional; promotion|khuyến mãi; promote|quảng bá; publicity; publicize; brochure; leaflet; flyer; catalog; catalogue; publication; publish; newsletter; media; press release; press conference; sponsor; sponsorship; sponsorship agreement; brand; branding; trademark; launch; product launch; target|mục tiêu; target audience; audience; consumer; customer; survey; questionnaire; market research; research; analysis; analyze; strategy; strategic; attract; attraction; appeal|thu hút; attractive; persuade; persuasive; competitor; competitive; competitiveness; competition; sales; revenue; growth; increase; decrease; trend; demand; supply; reach|tiếp cận; exposure; reputation; reputable; referral; recommendation; recommend; endorsement; testimonial; public relations
+[it|Công nghệ & thiết bị|Phần mềm, hệ thống, tài khoản, thiết bị và hỗ trợ kỹ thuật]
+computer; laptop; desktop; printer; scanner; photocopier; software; hardware; program|chương trình; application|ứng dụng; app; website; web site; webpage; network; internet; connection; connectivity; connect; disconnect; access|truy cập; account|tài khoản; username; password; log in; login; sign in; update; upgrade; installation; install; download; upload; attachment; attach; file|tệp; folder; document; data; database; backup; storage; server; system; operate; operation; operational; operating system; malfunction; troubleshoot; troubleshooting; technical support; technician; device; equipment; electronic; electronics; battery; power supply; cable; plug; outlet|ổ cắm; monitor|màn hình; display; keyboard; mouse; screen; wireless; Wi-Fi; secure; security; encryption; maintain; maintenance; repair; replace; replacement; compatible; compatibility
+[facility|Cơ sở vật chất & an toàn|Bảo trì, sửa chữa, an toàn và quản lý tòa nhà]
+building; premises; facility; facilities; property; premises; construction; renovation; renovate; refurbish; refurbishment; maintenance; maintain; repair; service|bảo trì; inspect; inspection; inspector; equipment; machinery; operate; operation; operator; safety; safety regulations; precaution; precautions; hazard; hazardous; warning; notice; mandatory; requirement; require; protective; protective equipment; helmet; hard hat; gloves; emergency; emergency exit; extinguisher; fire extinguisher; evacuation; evacuate; first aid; accident; incident; injury; damage; structural; electrical; plumbing; plumber; electrician; wiring; ventilation; air conditioning; air conditioner; heating; elevator; escalator; staircase; stairway; corridor; hallway; entrance; exit; access; accessible; accessibility; security; security guard; surveillance; cleaning; janitor; janitorial; sanitation; disposal; waste; recycling; recycle; cleanliness
+[food|Ăn uống & nhà hàng|Đặt bàn, thực đơn, phục vụ và thực phẩm]
+restaurant; cafeteria; café; cafe; dining; dining room; kitchen; chef; cook; menu; dish; cuisine; beverage; meal; appetizer; entree; entrée; main course; dessert; snack; refreshments; buffet; catering; cater; caterer; reservation|đặt chỗ; reserve; booking; waiter; waitress; server|phục vụ; serve; service; customer; guest; table; order|gọi món; special|đặc biệt; portion; serving; ingredient; ingredients; recipe; preparation; prepare; cook; baked; grilled; fresh; frozen; vegetarian; dietary; dietary requirements; allergy; allergic; food safety; perishables; perishable; storage; refrigerator; freezer; expiration date; expiration; receipt; bill|hóa đơn; tip|tiền boa; gratuity; complimentary; breakfast; lunch; dinner; brunch; takeout; takeaway; delivery; payment
+[training|Đào tạo & học tập|Khoá học, đào tạo, chứng chỉ, thư viện và tuyển sinh]
+training; train|đào tạo; trainee; trainer; education; educational; curriculum; course; coursework; lesson; class; classroom; instructor; instruction; teaching; lecturer; lecture; professor; professor; workshop; seminar; orientation; enroll; enrol; enrollment; enrolment; registration; register|đăng ký; admission; admit; applicant; application|đơn; requirement; prerequisite; qualification; qualified; certificate; certification; diploma; degree; examination; exam; test; assess; assessment; evaluation; evaluate; attendance; participant; participate; participation; tuition; tuition fee; scholarship; funding; library; librarian; materials; handout; textbook; reference|tham khảo; bibliography; deadline; assignment; assignment submission; submit; feedback; progress; completion; complete; graduation; graduate; skill; expertise; professional development; training program
+[health|Sức khỏe & dịch vụ y tế|Lịch hẹn, khám chữa bệnh, bảo hiểm và phúc lợi]
+health; healthcare; medical; medicine; clinic; hospital; patient; physician; doctor; nurse; dentist; dentistry; appointment; checkup; check-up; examination; examine; treatment; treat; prescription; prescribe; medication; pharmacy; pharmacist; diagnosis; diagnose; symptom; prevention; preventive; prevent; illness; disease; injury; injured; accident; emergency; first aid; allergy; allergic; insurance; coverage; policy; claim|yêu cầu; premium|phí; benefit; eligibility; eligibility requirements; reimburse; reimbursement; medical expense; healthcare provider; medical certificate; health insurance; sick leave; fitness; exercise; wellness; nutrition; diet; dietary; hygiene; sanitation; appointment reminder; referral; referral letter; recovery; recover; specialist
+[production|Sản xuất & chất lượng|Quy trình sản xuất, kiểm tra, nguyên vật liệu và năng suất]
+manufacture; manufacturing; manufacturer; production; produce|sản xuất; producer; product; production line; assembly; assemble; assembly line; machinery; equipment; operator; operation; raw material; raw materials; component; parts; material; supplier; supply; procurement; purchase; purchase order; capacity; production capacity; output; productivity; efficiency; efficient; process; processing; procedure; workflow; specification; specifications; standard; standards; quality; quality control; quality assurance; inspection; inspect; inspector; defect; defective; faulty; malfunction; troubleshoot; maintenance; repair; replace; replacement; durable; durability; durability test; measurement; measure; calibration; tolerance; inventory; warehouse; shipment; packaging; safety; hazard; hazardous; protective equipment; waste; disposal; recycling; sustainable; sustainability
+# Reviewed topic corrections: exact source meanings, no automatic context-only assignment.
+!office|chamber of commerce|n|phòng thương mại
+!office|backup sheet|n|phiếu dự phòng
+!office|confirmation email|n|email xác nhận
+!office|edition date|n|ngày ấn bản
+!office|editorial team|n|nhóm biên tập
+!office|ergonomic|adj|công thái học
+!office|handwritten|adj|viết tay
+!office|participation report|n|báo cáo tham gia
+!office|proposed correction|n|sửa đổi đề xuất
+!office|publisher|n|nhà xuất bản
+!office|remote work|n|làm từ xa
+!office|shared mailbox|n|hộp thư dùng chung
+!office|version date|n|ngày phiên bản
+!office|visitor log|n|nhật ký khách
+!hr|benefits adviser|n|cố vấn phúc lợi
+!hr|career development goal|n|mục tiêu phát triển nghề
+!hr|entry-level|adj|mới vào nghề
+!hr|freelance|adj|làm tự do
+!hr|scheduled shift|n|ca theo lịch
+!hr|shortlist|v|chọn vào danh sách vòng sau
+!hr|shortlisted|adj|vào danh sách rút gọn
+!hr|verify references|v|xác minh người tham chiếu
+!hr|volunteering program|n|chương trình tình nguyện
+!meeting|admission ticket|n|vé vào
+!meeting|attend in person|v|tham dự trực tiếp
+!meeting|captioning|n|việc tạo phụ đề
+!meeting|event-specific|adj|riêng sự kiện
+!meeting|etiquette|n|phép lịch sự, nghi thức
+!meeting|interpretation|n|phiên dịch
+!meeting|interpreter|n|phiên dịch viên
+!meeting|presentation slide|n|slide trình bày
+!meeting|recording|n|bản ghi
+!meeting|reunion|n|cuộc gặp mặt
+!meeting|session card|n|thẻ buổi
+!meeting|transcript|n|bản chép lời
+!travel|arrivals hall|n|sảnh đến
+!travel|daily reservation|n|đặt theo ngày
+!travel|guided|adj|có hướng dẫn
+!travel|reservation fee|n|phí đặt
+!travel|reserved seat|n|ghế dành
+!hotel|full house|n|kín chỗ, kín phòng
+!hotel|linen service|n|dịch vụ giặt đồ vải
+!hotel|occupied|adj|có người ở
+!logistics|careful handling|n|xử lý cẩn thận
+!logistics|chilled storage|n|kho lạnh
+!logistics|climate-controlled|adj|kiểm soát khí hậu
+!logistics|collection point|n|điểm nhận
+!logistics|conveyor|n|băng chuyền
+!logistics|distribution driver|n|tài xế phân phối
+!logistics|finish label|n|nhãn kiểu bề mặt
+!logistics|load space|n|khoang chở hàng
+!logistics|mailer|n|bao bì gửi thư
+!logistics|oversize|adj|quá khổ
+!logistics|padded|adj|có đệm
+!logistics|postal sorting facility|n|cơ sở phân loại bưu chính
+!logistics|refrigerated goods|n|hàng giữ lạnh
+!logistics|registered mail|n|thư bảo đảm
+!logistics|registered supplier|n|nhà cung cấp đăng ký
+!logistics|return label|n|nhãn trả hàng
+!logistics|return scheme|n|chương trình trả lại
+!logistics|returnable|adj|có thể trả lại
+!logistics|reusable|adj|có thể tái sử dụng
+!logistics|split an order|v|chia đơn
+!logistics|storage aisle|n|lối kho chứa
+!logistics|weight limit|n|giới hạn cân nặng
+!transport|alleviate congestion|v|giảm ùn
+!transport|curbside|n|cạnh lề đường
+!transport|designated car park|n|bãi đỗ chỉ định
+!transport|full tank|n|bình đầy
+!transport|motorway interchange|n|nút giao đường cao tốc
+!transport|resurfacing|n|làm lại mặt đường
+!transport|rider|n|người đi xe
+!transport|roadside|adj|ven đường
+!finance|bank transfer|n|chuyển khoản ngân hàng
+!finance|flat fee|n|phí cố định
+!finance|fuel receipt|n|biên lai nhiên liệu
+!finance|handling fee|n|phí xử lý
+!finance|labor charge|n|phí công
+!finance|printed receipt|n|biên lai in
+!finance|proceeds|n|tiền thu
+!finance|purchase-order number|n|số đơn mua hàng
+!finance|security deposit|n|cọc bảo đảm
+!contracts|amended|adj|đã sửa đổi
+!contracts|review|n|rà soát; đánh giá
+!sales|e-commerce|n|thương mại điện tử
+!sales|fitting room|n|phòng thử
+!sales|listed price|n|giá niêm yết
+!sales|marketplace|n|chợ, nền tảng mua bán
+!sales|redeem|v|đổi (phiếu, điểm)
+!sales|showroom|n|phòng trưng bày
+!sales|temporary shop|n|cửa hàng tạm
+!sales|vending machine|n|máy bán hàng tự động
+!marketing|focus group|n|nhóm khảo sát chuyên sâu
+!marketing|trade fair|n|hội chợ thương mại
+!it|adapter|n|bộ chuyển đổi
+!it|authentication|n|chứng thực
+!it|cartridge|n|hộp mực
+!it|charging socket|n|ổ cắm sạc
+!it|error message|n|thông báo lỗi
+!it|folder structure|n|cấu trúc thư mục
+!it|internal page|n|trang nội bộ
+!it|landline|n|điện thoại cố định
+!it|portable charging bank|n|pin sạc di động
+!it|power adapter|n|bộ nguồn
+!it|power socket|n|ổ điện
+!it|reset|v|đặt lại
+!it|screen reader|n|trình đọc màn hình
+!it|stream|v|phát trực tuyến
+!it|type|v|gõ chữ
+!it|typed|adj|đánh máy
+!facility|air purifier|n|máy lọc khí
+!facility|duct|n|ống dẫn
+!facility|ear defenders|n|chụp tai chống ồn
+!facility|equipment shed|n|nhà kho thiết bị
+!facility|flooring|n|vật liệu sàn
+!facility|hydraulic lift|n|bàn nâng thủy lực
+!facility|landscaping|n|chăm sóc cảnh quan
+!facility|partition|n|vách ngăn
+!facility|protected walkway|n|lối đi được bảo vệ
+!facility|tile-cutting machine|n|máy cắt gạch
+!facility|waste reduction|n|giảm rác thải
+!food|apricot|n|quả mơ
+!food|chilled|adj|được làm lạnh
+!food|diner|n|người dùng bữa
+!food|dish availability|n|tình trạng món có sẵn
+!food|ground coffee|n|cà phê xay
+!food|juice extractor|n|máy ép nước
+!food|measuring cup|n|cốc đong
+!food|tart|n|bánh tart
+!food|wilted|adj|bị héo
+!training|certification expires|v|chứng nhận hết hạn
+!training|equipment-handling course|n|khóa xử lý thiết bị
+!training|language exchange|n|trao đổi ngôn ngữ
+!training|parent association|n|hội phụ huynh
+!training|practical exercise|n|bài thực hành
+!training|refresher|n|khóa ôn lại
+!training|technical term|n|thuật ngữ kỹ thuật
+!training|terminology|n|thuật ngữ
+!health|vaccination|n|tiêm chủng
+!health|veterinary|adj|thú y
+!production|bearing|n|vòng bi
+!production|batch number|n|mã lô
+!production|flat-packed|adj|đóng hộp dạng tháo rời
+!production|modular|adj|lắp ghép theo mô-đun
+!production|purpose-built|adj|xây chuyên dụng
+!production|replacement part|n|phụ tùng thay
+!production|workmanship|n|tay nghề chế tạo
+!general|artifact|n|hiện vật
+!travel|out of town|phrase|ngoài thành phố
+!travel|within walking distance|phrase|trong khoảng đi bộ
+!logistics|addressed to|phrase|gửi tới
+!contracts|come up for renewal|phrase|đến kỳ gia hạn
+!facility|out of service|phrase|ngừng hoạt động
+# Independent high-value general/business terms added after comparing headword
+# coverage. These are meanings and POS already in English Compass, not copied
+# from the reference PDF. Format: @topic|headword|required POS|optional sense hint.
+@office|communication|n
+@office|headquarters|n
+@office|resource|n
+@office|executive|n
+@office|administer|v
+@office|collaborate|v
+@office|fill out|v
+@office|convey|v
+@office|managerial|adj
+@office|comment|n
+@office|remark|n
+@hr|recognition|n
+@hr|advancement|n
+@hr|achievement|n
+@hr|motivation|n
+@hr|tenure|n
+@hr|discipline|n
+@hr|diversity|n
+@hr|downsize|v
+@finance|accrue|v
+@finance|asset|n
+@finance|bond|n|trái phiếu
+@finance|capital|n|vốn
+@finance|equity|n
+@finance|inflation|n
+@finance|invest|v
+@finance|investment|n
+@finance|investor|n
+@finance|shareholder|n
+@finance|afford|v|chi trả
+@finance|wealth|n
+@finance|merger|n
+@contracts|acceptance|n
+@contracts|affiliation|n
+@contracts|compromise|n
+@contracts|impose|v
+@contracts|lawyer|n
+@contracts|negotiable|adj
+@contracts|negotiator|n
+@contracts|obligatory|adj
+@contracts|unauthorized|adj
+@contracts|entitle|v
+@marketing|impression|n
+@marketing|persuasion|n
+@marketing|diversify|v
+@marketing|innovation|n
+@marketing|journalist|n
+@marketing|franchise|n
+@it|browser|n
+@it|patch|n|bản vá
+@logistics|back order|n
+@logistics|accelerate|v
+@production|benchmark|n
+@production|measurable|adj
+@production|rectify|v
+@general|adapt|v
+@general|alert|v
+@general|alter|v
+@general|anticipate|v
+@general|argument|n
+@general|assure|v
+@general|attain|v
+@general|attentive|adj
+@general|beneficial|adj
+@general|capable|adj
+@general|careful|adj
+@general|categorize|v
+@general|cautious|adj
+@general|challenge|n
+@general|comparatively|adv
+@general|conclude|v
+@general|conclusion|n
+@general|conservative|adj
+@general|context|n
+@general|credible|adj
+@general|critical|adj
+@general|crucial|adj
+@general|define|v
+@general|deny|v
+@general|detect|v
+@general|disagree|v
+@general|disappear|v
+@general|distract|v
+@general|dynamic|adj
+@general|effort|n
+@general|enhance|v
+@general|equivalent|adj
+@general|establish|v
+@general|exclusive|adj
+@general|expert|n
+@general|expression|n
+@general|extent|n
+@general|failure|n
+@general|fulfill|v
+@general|fundamental|adj
+@general|genuine|adj
+@general|gradually|adv
+@general|hesitate|v
+@general|impact|n
+@general|imply|v
+@general|infer|v
+@general|inference|n
+@general|initiate|v
+@general|instruct|v
+@general|irrelevant|adj
+@general|justify|v
+@general|look forward to|v
+@general|look into|v
+@general|merge|v
+@general|perceive|v
+@general|perspective|n
+@general|predict|v
+@general|pursue|v
+@general|put off|v
+@general|rarely|adv
+@general|reflect|v
+@general|reinforce|v
+@general|rely|v
+@general|represent|v
+@general|rigorous|adj
+@general|significance|n
+@general|sincerely|adv
+@general|speed|n
+@general|strengthen|v
+@general|succeed|v
+@general|success|n
+@general|systematically|adv
+@general|tentative|adj
+@general|ultimately|adv
+@general|uncertainty|n
+@general|unify|v
+@general|unsatisfactory|adj
+@general|utilize|v
+@general|variation|n
+@general|various|adj
+@general|versatile|adj
+@general|viable|adj

@@ -1,4 +1,3 @@
-# Quality releases must carry [quality-maintenance] and [deploy-v700] in the commit message.
 name: English Compass - test and release
 on:
   push:
@@ -853,7 +852,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 2933 remaining Listening explanations; retained revisions
+    name: Test 34 clarified Reading questions and all core routes
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -879,21 +878,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='28e8c18e2d121b65e7adaabb41d75033e0ec5170'
-          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_listening_metadata.cjs','v700/apply_all_listening_metadata.py'} | {f'v700/quality/LR{n:02d}-p{p}.json' for n in list(range(25,51))+[2,3,4,5,15,16,17,18,19,20,21,22,23,24] for p in [3,4]} | {f'v700/quality/LR{n:02d}-p2.json' for n in [7,8,9,10,11,13,14]}
+          base='7636ad99ca31166c7038a424ab20bd30254c0265'
+          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_clarity.py','v700/apply_reading_clarity.py','v700/test_reading_clarity.cjs','v700/install_vocab_search.py'} | {'v700/reading-final-ambiguities/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/'+f for f in ['install_vocab_topics.py','test_vocab_topics.py','vocab-topics-curation.txt','vocab-topics-test.cjs','vocab-topics.css','vocab-topics.html','vocab-topics.js']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53135129162'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53143239011'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18400996022'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53135129162
-          assert art['digest']=='sha256:139f1e4da11b1d6e4de4157d1c7b398b2f8a15c67b06c55eb35ca7ad009e1b11'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18404362616'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53143239011
+          assert art['digest']=='sha256:c57b151895dba2ed2e3578d11c52d8443d824c7e129e35f9eb1b2d114ffc6a1c'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53135129162
+          run-id: 53143239011
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading and listening reviews
@@ -906,7 +905,8 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_all_listening_metadata.py "$RUNNER_TEMP/site"
+          python v700/apply_reading_clarity.py "$RUNNER_TEMP/site"
+          python v700/test_vocab_topics.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs --unit
@@ -916,6 +916,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/vocab-topics-test.cjs "$RUNNER_TEMP/site"
           node v700/test_pilot_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_quality.cjs "$RUNNER_TEMP/site"
@@ -932,6 +933,7 @@ jobs:
           node v700/test_lr14_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
+          node v700/test_reading_clarity.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"

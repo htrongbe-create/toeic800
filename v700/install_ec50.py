@@ -361,6 +361,9 @@ def install(site,root=SRC):
     if (root/'install_lr14_part7_quality_revisions.py').is_file():
         from install_lr14_part7_quality_revisions import install as install_lr14_part7_quality
         install_lr14_part7_quality(site,root)
+    if (root/'install_reading_clarity.py').is_file():
+        from install_reading_clarity import install as install_reading_clarity
+        install_reading_clarity(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -373,6 +376,9 @@ def install(site,root=SRC):
     if (root/'install_quality.py').is_file():
         from install_quality import install as install_quality_review
         install_quality_review(site,root)
+    if (root/'install_vocab_topics.py').is_file():
+        from install_vocab_topics import install as install_topic_vocab
+        install_topic_vocab(site)
     size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<970_000_000,'Assembled site exceeds 970 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 970 MB limit:',970_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
@@ -407,6 +413,9 @@ def publication_paths(root=SRC):
     if (root/'install_quality.py').is_file():
         from install_quality import PUBLIC_ADDED as quality_added
         result.update(quality_added)
+    if (root/'install_vocab_topics.py').is_file():
+        from install_vocab_topics import PUBLIC_ADDED as topic_public
+        result.update(topic_public)
     if (root/'install_quality_revisions.py').is_file():
         from install_quality_revisions import public_paths as pilot_paths
         result.update(pilot_paths(root/'quality-revisions'))
@@ -452,6 +461,9 @@ def publication_paths(root=SRC):
     if (root/'install_lr14_part7_quality_revisions.py').is_file():
         from install_lr14_part7_quality_revisions import REPORT as lr14_part7_report
         result.add(lr14_part7_report)
+    if (root/'install_reading_clarity.py').is_file():
+        from install_reading_clarity import REPORT as clarity_report
+        result.add(clarity_report)
     return result
 
 if __name__=='__main__':
