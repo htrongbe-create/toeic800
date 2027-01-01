@@ -370,6 +370,9 @@ def install(site,root=SRC):
     if (root/'install_reading_p5p6_next.py').is_file():
         from install_reading_p5p6_next import install as install_reading_p5p6_next
         install_reading_p5p6_next(site,root)
+    if (root/'install_reading_followup.py').is_file():
+        from install_reading_followup import install as install_reading_followup
+        install_reading_followup(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -476,6 +479,9 @@ def publication_paths(root=SRC):
     if (root/'install_reading_p5p6_next.py').is_file():
         from install_reading_p5p6_next import REPORT as next_p5p6_report
         result.add(next_p5p6_report)
+    if (root/'install_reading_followup.py').is_file():
+        from install_reading_followup import REPORT as followup_report
+        result.add(followup_report)
     return result
 
 if __name__=='__main__':
