@@ -83,7 +83,9 @@ const server=http.createServer((req,res)=>{try{const u=new URL(req.url,'http://l
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port;
  try{
   browser=await chromium.launch({headless:true,...(process.env.EC_CHROMIUM_PATH?{executablePath:process.env.EC_CHROMIUM_PATH}:{}),args:process.env.EC_CHROMIUM_ARGS?JSON.parse(process.env.EC_CHROMIUM_ARGS):[]});
-  const page=await browser.newPage({viewport:{width:320,height:720}}),errors=[],requests=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
+  // Explicit context is required for the same-origin second tab that exercises shared storage.
+  const context=await browser.newContext({viewport:{width:320,height:720}});
+  const page=await context.newPage(),errors=[],requests=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>requests.push(r.url()));
   await page.addInitScript(s=>{if(!localStorage.getItem('topic-test-seeded')){for(const [k,v] of Object.entries(s))localStorage.setItem(k,JSON.stringify(v));localStorage.setItem('topic-test-seeded','1')}},seed);
   const saved=()=>page.evaluate(keys=>Object.fromEntries(keys.map(k=>[k,JSON.parse(localStorage.getItem(k))])),Object.keys(seed));
   const noOverflow=()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1);
@@ -114,7 +116,7 @@ const server=http.createServer((req,res)=>{try{const u=new URL(req.url,'http://l
   await page.goto(url+'/v700/vocab-topics.html?family=finance&scope=new');await page.locator('#content').waitFor({state:'visible'});await page.locator('#quantity').selectOption('10');await page.locator('#start').click();
   const firstTerm=await page.locator('#practice .cardface strong').innerText();await page.locator('#reveal').click();await page.locator('#wrong').click();const secondTerm=await page.locator('#practice .cardface strong').innerText();
   await page.locator('#search').fill('no-matching-vocabulary-xyz');await page.locator('#family').selectOption('all');assert.match(await page.locator('#practice .score').innerText(),/Thẻ 2\/10/);assert.ok(await page.locator('#start').isDisabled());assert.ok(await page.locator('#roundStatus').isVisible());
-  const peer=await page.context().newPage();await peer.goto(url+'/v700/vocab-topics.html');await peer.locator('#content').waitFor({state:'visible'});
+  const peer=await context.newPage();await peer.goto(url+'/v700/vocab-topics.html');await peer.locator('#content').waitFor({state:'visible'});
   await peer.evaluate(()=>{const k='ec-v27-state',s=JSON.parse(localStorage.getItem(k));s.cards['other tab']={term:'other tab',vi:'giữ lại',due:123};s.plans.crossTab={done:true};localStorage.setItem(k,JSON.stringify(s));const b='ec-v700-dict-words-v1',o=JSON.parse(localStorage.getItem(b));o['other tab']={term:'other tab',vi:'giữ lại'};localStorage.setItem(b,JSON.stringify(o))});
   await page.waitForFunction(()=>EC27.S.cards['other tab']?.vi==='giữ lại');assert.match(await page.locator('#practice .score').innerText(),/Thẻ 2\/10/);assert.equal(await page.locator('#practice .cardface strong').innerText(),secondTerm);
   await page.locator('#reveal').click();await peer.evaluate(()=>{const k='ec-v27-state',s=JSON.parse(localStorage.getItem(k));s.cards['newer peer']={term:'newer peer',vi:'giữ lại',due:456};localStorage.setItem(k,JSON.stringify(s))});
