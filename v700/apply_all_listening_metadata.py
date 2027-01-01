@@ -7,6 +7,8 @@ def digest(p):
 def snapshot(site):return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
 def apply(site):
  before=snapshot(site)
+ before_bytes=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
+ assert before_bytes<980_000_000, ('Prior verified release unexpectedly large',before_bytes)
  assert before['v86/v86-toeic.json']=='0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3'
  assert before['v700/revision-data.js']=='53f7e4bfe3552a488cd25c339d14c597f437232f0ae4e6c86e2e0f36a616badc'
  assert before['v700/vocab-search-index.json']=='99ed56dc00f5532d485705cd4492fd24ff6d8fd939bdbe67ba8f7711a4174254'
@@ -25,7 +27,11 @@ def apply(site):
  assert q['questionCount']==10000 and q['examCount']==50 and q['newlyReviewedCount']==4746 and q['historicalReviewedCount']==50 and q['optionReasonsCount']==10000
  assert q['parts']['3']['newlyReviewed']==1950 and q['parts']['3']['evidenceVi']==1950 and q['parts']['3']['withOptionReasons']==1950
  assert q['parts']['4']['newlyReviewed']==1500 and q['parts']['4']['evidenceVi']==1500 and q['parts']['4']['withOptionReasons']==1500
- assert sum(f.stat().st_size for f in site.rglob('*') if f.is_file())<970_000_000
+ # GitHub Pages published site limit: 1 GB. Keep a 20 MB margin; only text grows.
+ after_bytes=sum(f.stat().st_size for f in site.rglob('*') if f.is_file())
+ print(f'Pages byte budget: before={before_bytes:,}, after={after_bytes:,}, growth={after_bytes-before_bytes:,}, headroom={1_000_000_000-after_bytes:,}')
+ assert 0<after_bytes-before_bytes<4_000_000,(before_bytes,after_bytes)
+ assert after_bytes<980_000_000,('Pages published-site safety budget exceeded',after_bytes)
  assert q['parts']['2']['newlyReviewed']==198 and q['parts']['2']['withOptionReasons']==1250 and q['part2ReasonsSharedAcrossReviewRoutes']==650
  print('PASS All remaining 2933 new exact bilingual listening explanations, no changes to questions, answers, audio, photos, dictionaries or historical records.')
 if __name__=='__main__':
