@@ -955,7 +955,7 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           base='b0c16679ef67ad7c0f8d36e10ce918b7dac7f107'
-          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality_revisions.py','v700/apply_audio_quality_maintenance.py','v700/apply_quality_maintenance.py','v700/test_pilot_quality.cjs','v700/revisions/revision-test.cjs'} | {'v700/quality-revisions/'+x for x in ['manifest.json','candidate-audio-groups.json','audio-manifest.json','asr-raw.json','asr-final.json','qa-final.json']+[f'pilot-audio-{i:02d}.zip' for i in range(1,12)]}
+          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality_revisions.py','v700/apply_audio_quality_maintenance.py','v700/apply_quality_maintenance.py','v700/test_pilot_quality.cjs','v700/revisions/revision-test.cjs','v700/build_listening_manifest.py'} | {'v700/quality-revisions/'+x for x in ['manifest.json','candidate-audio-groups.json','audio-manifest.json','asr-raw.json','asr-final.json','qa-final.json']+[f'pilot-audio-{i:02d}.zip' for i in range(1,12)]}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']

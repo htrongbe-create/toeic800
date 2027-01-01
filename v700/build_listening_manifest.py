@@ -97,10 +97,26 @@ def build(site: Path, allow_missing: bool = False) -> dict:
     missing = []
     lessons=data["lessons"]
     if (site/"v700/revision-data.js").is_file():
-        sys.path.insert(0,str(Path(__file__).parent/"revisions"));from install_revisions import active_bank
-        lessons=active_bank(site,lessons)
-        from install_revisions import verify_duration_proof
-        verify_duration_proof(site,Path(__file__).parent/'revisions',lessons,strict=not allow_missing)
+        root=Path(__file__).parent/'revisions'
+        sys.path.insert(0,str(root));from install_revisions import active_bank,read_published,registry,verify_duration_proof
+        published=read_published(site)
+        baseline=lessons
+        lessons=active_bank(site,baseline)
+        if published.get('qualityAudioRevisions'):
+            # Old timing proof still describes archived r1; verify its unchanged clips
+            # against that exact historical registry, never the new r2 plan.
+            old=json.loads((root/'manifest.json').read_bytes())
+            historical,_=registry(baseline,old)
+            assert published['revisions'][:len(old['revisions'])]==old['revisions']
+            verify_duration_proof(site,root,historical,strict=not allow_missing)
+            report=json.loads((site/'v700/quality-listening-report.json').read_bytes())
+            if not allow_missing:
+                assert report['fullTimingVerified'] is True
+                assert all(x['actualFiles']>200 and x['scheduledSeconds']<2700 for x in report['strictTiming'].values())
+            assert report['groups']==published['qualityAudioRevisions']['newGroups']
+            assert report['audioClips']==published['qualityAudioRevisions']['newAudioCount']
+        else:
+            verify_duration_proof(site,root,lessons,strict=not allow_missing)
     for group in lessons:
         part = group.get("part")
         if group.get("exam_type") != "LR" or group.get("track") != "toeic" or part not in [1, 2, 3, 4]:
