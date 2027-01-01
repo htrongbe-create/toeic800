@@ -33,7 +33,12 @@ async function localRead(p){try{return await fs.readFile(p)}catch(e){const rel=p
   for(const c of cases.filter(c=>c.e===e)){
    const group=parsed.groups.find(g=>g.id===c.old.id);
    for(const old of group.questions){
-    const el=page.locator('#review .s-explain').filter({has:page.getByRole('heading',{name:old.number+'. '+old.en,exact:true})}).first();
+    // Archived review groups use collapsed <details>, so ARIA heading roles may be hidden.
+    // Match the complete DOM heading including its official number and original stem.
+    const headings=await page.locator('#review .s-explain h4').allTextContents();
+    const matches=headings.map((value,i)=>[value,i]).filter(([value])=>value===old.number+'. '+old.en);
+    assert.equal(matches.length,1,'exact archived heading '+old.number+' '+old.en);
+    const el=page.locator('#review .s-explain').nth(matches[0][1]);
     assert.ok((await el.textContent()).includes(old.en));for(const option of old.options)assert.ok((await el.textContent()).includes(option.en));
    }
   }
