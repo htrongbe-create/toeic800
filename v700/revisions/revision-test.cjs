@@ -29,7 +29,14 @@ async function localRead(p){try{return await fs.readFile(p)}catch(e){const rel=p
  const stored=k=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)||'{}'),k);
  for(const e of Object.keys(strict)){
   await goto('/v600/strict.html?exam='+e);await page.locator('[data-revision="base"]').waitFor({timeout:45000});await page.locator('[data-revision="base"]').click();await page.locator('#review h2').waitFor();assert.match(await page.locator('#review').textContent(),/Bản lưu trữ/);
-  for(const c of cases.filter(c=>c.e===e)){const old=c.old.questions[0],el=page.locator('#review .s-explain').filter({has:page.locator('h4').filter({hasText:old.en})}).first();assert.ok((await el.textContent()).includes(old.en));for(const option of old.options)assert.ok((await el.textContent()).includes(option.en));if(c.n.questions[0].en!==old.en)assert.ok(!(await page.locator('#review').textContent()).includes(c.n.questions[0].en))}
+  const parsed=core.ECExam86.parseExam(view.resolve(e,'base'),e);
+  for(const c of cases.filter(c=>c.e===e)){
+   const group=parsed.groups.find(g=>g.id===c.old.id);
+   for(const old of group.questions){
+    const el=page.locator('#review .s-explain').filter({has:page.getByRole('heading',{name:old.number+'. '+old.en,exact:true})}).first();
+    assert.ok((await el.textContent()).includes(old.en));for(const option of old.options)assert.ok((await el.textContent()).includes(option.en));
+   }
+  }
  }
  assert.deepEqual(await stored('ec-v600-strict-1'),strict);console.log('PASS archived strict results and exact old questions across '+Object.keys(strict).length+' affected exams, old records unchanged');
  for(const c of cases){const {e,old,n}=c,part=old.part,index=view.resolve(e,'base').filter(g=>g.part===part).findIndex(g=>g.id===old.id)+1,skill=part===2?'listening':'reading';
@@ -39,7 +46,7 @@ async function localRead(p){try{return await fs.readFile(p)}catch(e){const rel=p
   }
   await goto('/v201/v700.html?skill='+skill+'&exam='+e+'&part='+part+'&mode=questions&group='+index);await page.locator('[data-q]').first().waitFor({timeout:45000});assert.equal(await page.locator('[data-q]').first().getAttribute('data-q'),n.questions[0].id);
   if(part===5&&e==='LR24'){await page.locator('[data-q]').nth((n.questions[0].correct+1)%4).check();await page.getByRole('button',{name:'Kiểm tra đáp án'}).click();await page.locator('.answer-note').first().waitFor();assert.equal((await stored('ec-v201-exam-drill-v1')).groups[n.id].correct,0);await page.locator('#retry').click();}
-  await page.locator('[data-q]').nth(n.questions[0].correct).check();await page.getByRole('button',{name:'Kiểm tra đáp án'}).click();await page.locator('.answer-note').first().waitFor();assert.ok((await page.locator('main').textContent()).includes(n.questions[0].options[n.questions[0].correct].en));
+  for(const q of n.questions)await page.locator('[data-q="'+q.id+'"]').nth(q.correct).check();await page.getByRole('button',{name:'Kiểm tra đáp án'}).click();await page.locator('.answer-note').first().waitFor();assert.ok((await page.locator('main').textContent()).includes(n.questions[0].options[n.questions[0].correct].en));
   await goto('/v201/v700.html?skill='+skill+'&review=1');await page.getByRole('link',{name:e+' · Part '+part+' · Nhóm '+index+' · Bản lưu trữ'}).first().waitFor();const h=await page.getByRole('link',{name:e+' · Part '+part+' · Nhóm '+index+' · Bản lưu trữ'}).first().getAttribute('href');assert.match(h,/revision=base/);
   await goto('/v201/v700.html?skill='+skill+'&exam='+e+'&part='+part+'&mode=questions&group='+index+'&revision=base');await page.locator('[data-q]').first().waitFor();assert.equal(await page.locator('[data-q]').first().getAttribute('data-q'),old.questions[0].id);assert.ok((await page.locator('main').textContent()).includes('Bản lưu trữ'));
   if(part===2&&(!process.argv.includes('--sparse')||process.argv.includes('--full-revision-preflight'))){await goto('/v201/v700.html?skill=listening&exam='+e+'&part=2&mode=check&group='+index+'&line=1&revision=base');await page.locator('#focus-main-play').waitFor({timeout:45000});await page.locator('#focus-main-play').click();await page.waitForFunction(n=>{let a=document.querySelector('audio');return a?.src.endsWith(n)&&a.currentTime>.08&&!a.paused},path.basename(old.source[0].plannedAudio),{timeout:20000});await page.locator('#focus-main-play').click();console.log('PASS original archived P2 MP3 '+e)}
@@ -51,7 +58,7 @@ async function localRead(p){try{return await fs.readFile(p)}catch(e){const rel=p
    await goto('/v201/v700.html?skill=listening&exam=LR12&part=2&mode=check&group=17&line=1&revision=r1');await page.locator('#focus-main-play').waitFor({timeout:45000});await page.locator('#focus-main-play').click();await page.waitForFunction(n=>{let a=document.querySelector('audio');return a?.src.endsWith(n)&&a.currentTime>.08&&!a.paused},oldR1.source[0].plannedAudio,{timeout:20000});await page.locator('#focus-main-play').click();
    console.log('PASS LR12 r1 archived question and actual audio preserved while r2 is current');
  }
- const after=await stored('ec-v201-exam-drill-v1');for(const [k,v] of Object.entries(drill.groups))assert.deepEqual(after.groups[k],v);for(const c of cases)assert.equal(after.groups[c.n.id].correct,1);console.log('PASS all active replacement groups have new IDs/options and correct explanations, old marked answers retain archived route and old progress');
+ const after=await stored('ec-v201-exam-drill-v1');for(const [k,v] of Object.entries(drill.groups))assert.deepEqual(after.groups[k],v);for(const c of cases)assert.equal(after.groups[c.n.id].correct,c.n.questions.length);console.log('PASS all active replacement groups have new IDs/options and correct explanations, old marked answers retain archived route and old progress');
  for(const e of Object.keys(guided.exams)){
   await goto('/v120/v700.html?tab=exams&exam='+e+'&revision=base');await page.locator('#main .qnav').waitFor({timeout:45000});assert.ok((await page.locator('#main').textContent()).includes('Bản lưu trữ'));const first=cases.filter(c=>c.e===e).at(-1);assert.ok((await page.locator('#main').textContent()).includes(first.old.questions[0].options[first.old.questions[0].correct].en));
  }

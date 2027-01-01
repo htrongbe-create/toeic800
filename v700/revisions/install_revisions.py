@@ -22,20 +22,38 @@ def registry(base,m,draft=False):
   for p in v['replacements']:
    k=p['baseGroupId'];g=p['group'];prior=old.get(k,groups.get(k));anchor=groups.get(k);check(anchor and anchor['exam']==e and prior['id']==p['replacesId'] and k not in seen,'Wrong replacement anchor');seen.add(k)
    check(sha_obj(prior)==p['oldGroupSha256'] and sha_obj(g)==p['newGroupSha256'],'Changed revision group hash: '+k)
-   check(all(g[x]==anchor[x] for x in ('exam','part','exam_type','track','examDuration')) and g['part'] in (2,5),'Wrong exam structure')
-   check(len(g['questions'])==len(anchor['questions'])==1 and len(g['source'])==len(anchor['source'])==(4 if g['part']==2 else 0),'Wrong group shape')
+   part=g['part']
+   check(all(g[x]==anchor[x] for x in ('exam','part','exam_type','track','examDuration')) and part in (2,5,6,7),'Wrong exam structure')
+   check(len(g['questions'])==len(anchor['questions']) and len(g['source'])==len(anchor['source']),'Wrong group shape')
+   if part in (2,5):
+    check(len(g['questions'])==1 and len(g['source'])==(4 if part==2 else 0),'Wrong single-question group shape')
+   elif part==6:
+    check(len(g['questions'])==4 and len(g['source'])>0,'Wrong Part 6 group shape')
+    check(g.get('documentCount')==anchor.get('documentCount'),'Changed Part 6 document count')
+   else:
+    check(2<=len(g['questions'])<=5 and g['documentCount']==anchor['documentCount'] and g.get('multiple')==anchor.get('multiple'),'Wrong Part 7 group shape')
    check(draft or g['contentReview']=='passed' and g['releaseApproved'] is True,'Unapproved revision group '+g['id'])
-   code=anchor['id'].rsplit('-',1)[-1];prefix=f'v700-repair-{r}-{e.lower()}-p{g["part"]}-{code}';check(g['id']==prefix and g['questions'][0]['id']==prefix+'-q1','Invalid revision stable ID')
-   q=g['questions'][0];check(q['part']==g['part'] and len(q['options'])==(3 if g['part']==2 else 4) and q['correct']==anchor['questions'][0]['correct'] and 0<=q['correct']<len(q['options']),'Wrong answer structure')
-   check(all(q.get(x) for x in ('en','vi','why','evidence','evidenceVi')) and all(o.get('en') and o.get('vi') and o.get('why') for o in q['options']),'Missing bilingual explanations')
-   check(len(set(o['en'].casefold() for o in q['options']))==len(q['options']),'Repeated answer options')
+   code=anchor['id'].rsplit('-',1)[-1];prefix=f'v700-repair-{r}-{e.lower()}-p{part}-{code}';check(g['id']==prefix,'Invalid revision stable ID')
+   for j,(q,aq) in enumerate(zip(g['questions'],anchor['questions'])):
+    check(q['id']==prefix+f'-q{j+1}','Invalid revised question stable ID')
+    check(q['part']==part and len(q['options'])==(3 if part==2 else 4) and q['correct']==aq['correct'] and 0<=q['correct']<len(q['options']),'Wrong answer structure')
+    check(all(q.get(x) for x in ('en','vi','why','evidence','evidenceVi')) and all(o.get('en') and o.get('vi') and o.get('why') for o in q['options']),'Missing bilingual explanations')
+    check(len(set(o['en'].casefold() for o in q['options']))==len(q['options']),'Repeated answer options')
+    if part==7:
+     fragments=[v.strip() for v in re.split(r'…|\.{3}',q['evidence']) if v.strip()]
+     check(bool(fragments) and all(any(v in src['en'] for src in g['source']) for v in fragments),'Part 7 evidence not verbatim in source')
    for i in identities(g):
     check(i not in ids,'Duplicate revision identity '+i);ids.add(i)
-   for j,s in enumerate(g['source']):
-    check(s['id']==prefix+f'-s{j+1}' and revision_audio_ref(e,s['id'],s['plannedAudio']),'Wrong revision audio namespace')
-    text=q if j==0 else q['options'][j-1]
-    check(s['en']==text['en'] and s['vi']==text['vi'],'Actual source/option inconsistency')
-    check(s['plannedAudio'] not in audio,'Duplicate audio reference');audio[s['plannedAudio']]=(s,j)
+   for j,src in enumerate(g['source']):
+    check(src['id']==prefix+f'-s{j+1}','Wrong source stable ID')
+    if part==2:
+     check(revision_audio_ref(e,src['id'],src['plannedAudio']),'Wrong revision audio namespace')
+     q=g['questions'][0];text=q if j==0 else q['options'][j-1]
+     check(src['en']==text['en'] and src['vi']==text['vi'],'Actual source/option inconsistency')
+     check(src['plannedAudio'] not in audio,'Duplicate audio reference');audio[src['plannedAudio']]=(src,j)
+    else:
+     check(src.get('en') and src.get('vi'),'Missing bilingual reading source')
+     check({k:v for k,v in src.items() if k not in ('id','en','vi')}=={k:v for k,v in anchor['source'][j].items() if k not in ('id','en','vi')},'Reading source assets changed')
    new[k]=g
   check(bool(seen),'Empty revision');active[e]=r;versions[e,r]=new
  effective=[versions[g['exam'],active[g['exam']]].get(g['id'],g) if g.get('exam_type')=='LR' and g.get('track')=='toeic' else g for g in base]

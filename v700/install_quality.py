@@ -171,6 +171,7 @@ def install(site,root=ROOT):
     assert historical==archived_allowed
     report=coverage(active,site,{qid:row for qid,row in rows.items() if qid not in historical});report['part2ReasonsSharedAcrossReviewRoutes']=len(synced)
     report['historicalReviewedCount']=len(historical);report['activeReadingRevisions']=pub_registry.get('readingQualityRevisions',{}).get('newGroups',0)
+    report['activePart7Revisions']=pub_registry.get('part7QualityRevisions',{}).get('questions',0)
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)

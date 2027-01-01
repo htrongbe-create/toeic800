@@ -2,8 +2,8 @@
 const {chromium}=require('playwright'), assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),http=require('node:http'),vm=require('node:vm');
 const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-8','.js':'application/javascript; charset=utf-8','.json':'application/json','.css':'text/css; charset=utf-8','.mp3':'audio/mpeg','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp'};
 (async()=>{
- let bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons;
- try{const m={window:{}};vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-data.js'),'utf8'),m);vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-core.js'),'utf8'),m);bank=m.ECRevisionBank.build(bank,m.window.EC700Revisions).allCurrent()}catch(e){if(e.code!=='ENOENT')throw e}
+ let revisionView;let bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons;
+ try{const m={window:{}};vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-data.js'),'utf8'),m);vm.runInNewContext(await fs.readFile(path.join(root,'v700/revision-core.js'),'utf8'),m);revisionView=m.ECRevisionBank.build(bank,m.window.EC700Revisions);bank=revisionView.allCurrent()}catch(e){if(e.code!=='ENOENT')throw e}
  const sandbox={window:{}};vm.runInNewContext(await fs.readFile(path.join(root,'v700/exam-bank.js'),'utf8'),sandbox);
  const ids=Array.from(sandbox.window.EC700ExamBank.ids);
  assert.deepEqual(ids,Array.from({length:ids.length},(_,i)=>'LR'+String(i+1).padStart(2,'0')));assert.ok(ids.length>=25&&ids.length<=50);
@@ -59,7 +59,13 @@ const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-
   await page.locator('[data-q]').first().check();assert.equal(await page.locator('#answered').innerText(),'1/200 đã trả lời');
   await page.locator('#end').click();await page.getByRole('heading',{name:'Kết quả '+id}).waitFor();assert.match(await page.locator('#review').innerText(),/chưa hoàn thành đúng quy trình/);
   const records=await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v600-strict-1')));
-  for(const k of Object.keys(legacy))assert.deepEqual(records[k],legacy[k]);assert.equal(records[id].interrupted,true);assert.equal(Object.keys(records[id].answers).length,1);
+  for(const k of Object.keys(legacy))assert.deepEqual(records[k],legacy[k]);
+  const rev=revisionView?.current(id)||'base';let result=records[id];
+  if(rev!=='base'){
+   assert.equal(records[id],undefined,'new revision must not overwrite archived strict result');
+   const stored=await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v600-strict-revisions-1')||'{}'));result=stored[rev]?.[id];assert.equal(result.bankRevision,rev);
+  }
+  assert.equal(result.interrupted,true);assert.equal(Object.keys(result.answers).length,1);
   await page.setViewportSize({width:1366,height:900});await go('/v700/index.html#exam');await page.locator('#examGrid').waitFor();assert.ok(await fit());assert.equal(await page.locator('.exam-card').count(),ids.length);
   assert.deepEqual(errors,[]);console.log('PASS expansion UI '+id+': hub/picker, Part 1–7, real photo and MP3, strict MP3 checks/playback, guided exam, all other exam results preserved, mobile and desktop.');
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}

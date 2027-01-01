@@ -6,7 +6,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  for(const file of ['v86/exam-v86-core.js','v700/revision-data.js','v700/revision-core.js','v700/quality-reviewed.js','v700/quality-engine.js'])vm.runInContext(await fs.readFile(path.join(root,file),'utf8'),context);
  const m=context.window.EC700Revisions,view=context.ECRevisionBank.build(bank,m),readm=m.readingQualityRevisions;
  assert.equal(readm.newGroups,17);assert.equal(readm.preservedArchivedQualityRows[0],'v89-lr07-p5-30-q1');
- const last=m.revisions.slice(-7);assert.equal(last.flatMap(v=>v.replacements).length,17);
+ const last=m.revisions.filter(v=>[['LR07','r1'],['LR09','r1'],['LR10','r2'],['LR11','r1'],['LR12','r3'],['LR13','r1'],['LR14','r2']].some(([e,r])=>v.exam===e&&v.id===r));assert.equal(last.flatMap(v=>v.replacements).length,17);
  assert.equal(view.allCurrent().filter(g=>g.exam_type==='LR').flatMap(g=>g.questions).length,10000);
  for(const v of last){
   assert.equal(view.current(v.exam),v.id);
