@@ -439,6 +439,7 @@ jobs:
           python v700/test_vocab_topics.py plan/site
           node v700/test_reading_p7_next.cjs plan/site --static
           node v700/test_completed_reading.cjs plan/site --static-only
+          node v700/test_reading_p5p6_next.cjs plan/site --static
           node v700/test_topic_audio_reuse.cjs plan/site --static-only
           echo "Fresh full-source assembly passed without rebuilding original media."
   deploy:
@@ -858,7 +859,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 324 Part 7 questions, 11 audited pronunciation links and all core routes
+    name: Test 359 Part 5/6 questions, 124 bilingual passage anchors and all core routes
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -884,21 +885,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='addedddb3d4ec60e839a5d558ce41b719b1d58dc'
-          allowed={'.github/workflows/v700-release.yml','v700/apply_p7_audio_reuse.py','v700/apply_topic_audio_reuse.py','v700/install_quality.py','v700/install_vocab_topics.py','v700/quality/LR15-p7.json','v700/quality/LR16-p7.json','v700/quality/LR17-p7.json','v700/quality/LR18-p7.json','v700/quality/LR19-p7.json','v700/quality/LR20-p7.json','v700/test_completed_reading.cjs','v700/test_quality.cjs','v700/test_reading_bounded.cjs','v700/test_reading_p7_next.cjs','v700/test_topic_audio_reuse.cjs','v700/test_vocab_topics.py','v700/vocab-topic-audio-reuse.json','v700/vocab-topics.js'}
+          base='bf4c8019c4c79cefef37a2c354f3b210e2bf74c1'
+          allowed={'.github/workflows/v700-release.yml','v700/apply_reading_p5p6_next.py','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_p5p6_next.py','v700/quality/LR33-p5.json','v700/quality/LR33-p6.json','v700/quality/LR34-p5.json','v700/quality/LR34-p6.json','v700/quality/LR35-p5.json','v700/quality/LR35-p6.json','v700/quality/LR36-p5.json','v700/quality/LR36-p6.json','v700/quality/LR37-p5.json','v700/quality/LR37-p6.json','v700/quality/LR38-p5.json','v700/quality/LR38-p6.json','v700/quality/LR39-p5.json','v700/quality/LR39-p6.json','v700/quality/LR40-p5.json','v700/quality/LR40-p6.json','v700/reading-p5p6-next/candidates.json','v700/reading-p5p6-next/manifest.json','v700/reading-p5p6-next/qa.json','v700/test_quality.cjs','v700/test_reading_bounded.cjs','v700/test_reading_clarity.cjs','v700/test_reading_p5p6_next.cjs','v700/test_reading_p7_next.cjs','v700/test_reading_quality.cjs'}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53174441875'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53188559349'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18416774409'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53174441875
-          assert art['digest']=='sha256:7c8b3fed64f9058950b1bfcc43fc056fcc112b9fcf06ddd9226f1165e541b072'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18422799127'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53188559349
+          assert art['digest']=='sha256:86a8b01f5b36aa8bd9b5b2b7f55551532a63d4aed80f47447e2d936dd09ffa4b'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53174441875
+          run-id: 53188559349
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading and listening reviews
@@ -911,8 +912,9 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_p7_audio_reuse.py "$RUNNER_TEMP/site"
+          python v700/apply_reading_p5p6_next.py "$RUNNER_TEMP/site"
           node v700/test_completed_reading.cjs "$RUNNER_TEMP/site" --static-only
+          node v700/test_reading_p5p6_next.cjs "$RUNNER_TEMP/site" --static
           node v700/test_reading_p7_next.cjs "$RUNNER_TEMP/site" --static
           node v700/test_topic_audio_reuse.cjs "$RUNNER_TEMP/site" --static-only
           node v700/test_release_preflight.cjs "$RUNNER_TEMP/site"
@@ -949,6 +951,7 @@ jobs:
           node v700/test_reading_clarity.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_bounded.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_p7_next.cjs "$RUNNER_TEMP/site"
+          node v700/test_reading_p5p6_next.cjs "$RUNNER_TEMP/site"
           node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"

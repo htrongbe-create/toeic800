@@ -8,6 +8,8 @@ REPORT='v700/quality-report.json'
 DATA='v700/quality-reviewed.js'
 ENGINE='v700/quality-engine.js'
 PART_COUNTS={1:6,2:25,3:39,4:30,5:30,6:16,7:54}
+# New Part 6 rows carry independently checked bilingual anchors. Existing older sidecars remain byte-identical.
+P6_EVIDENCE_EXAMS={f'LR{i:02d}' for i in range(33,41)}
 SOURCE='v201/v700-app.js';GRAMMAR='v700/grammar-practice.js'
 MODIFIED={SOURCE,GRAMMAR,'v201/v700.html','v700/grammar-practice.html','v600/strict.js','v600/strict.html','v120/v700-app.js','v120/v700.html'}
 PUBLIC_ADDED={REPORT,DATA,ENGINE}
@@ -51,7 +53,7 @@ def rows_from_sources(root):
             assert len(r['why'].split())>=8 and all(len(t.split())>=6 for t in r['reasons'])
             if d['part']==1:
                 assert re.fullmatch(r'[a-f0-9]{64}',r['imageSha256']) and r['imagePath'].lower().endswith(('.jpg','.jpeg','.png','.webp'))
-            if d['part'] in (3,4,7):
+            if d['part'] in (3,4,7) or (d['part']==6 and d['exam'] in P6_EVIDENCE_EXAMS):
                 assert isinstance(r.get('evidence'),str) and r['evidence'].strip() and isinstance(r.get('evidenceVi'),str) and r['evidenceVi'].strip()
                 if 'graphicSha256' in r:assert re.fullmatch(r'[a-f0-9]{64}',r['graphicSha256'])
             out[qid]=(d['exam'],d['part'],r)
@@ -186,7 +188,7 @@ def install(site,root=ROOT):
     active,archived=current_groups(data,site);validate_groups(active);rows=rows_from_sources(root)
     orig={q['id']:(g,q) for g in data['lessons'] if str(g.get('exam','')).startswith('LR') for q in g['questions']}
     generated={};historical=set();pub_registry=parse_js(site/'v700/revision-data.js')
-    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepRevisions',{}).get('preservedArchivedQualityRows',[]))
+    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepBatchRevisions',{}).get('preservedArchivedQualityRows',[]))
     for qid,(exam,part,row) in rows.items():
         g,q=orig[qid];assert g['id'] not in archived or qid in archived_allowed,'Archived scoring groups immutable'
         assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
@@ -197,7 +199,7 @@ def install(site,root=ROOT):
             assert expected==row['imagePath'],(qid,expected)
             image=(site/expected).resolve()
             assert image.is_relative_to(site.resolve()) and digest_bytes(image.read_bytes())==row['imageSha256'],qid
-        if part in (3,4,7):
+        if part in (3,4,7) or (part==6 and exam in P6_EVIDENCE_EXAMS):
             if g.get('graphic'):
                 assert row['graphicSha256']==digest_bytes(json.dumps(g['graphic'],ensure_ascii=False,separators=(',',':'),sort_keys=True).encode()),qid
             else:assert 'graphicSha256' not in row,qid
@@ -206,7 +208,7 @@ def install(site,root=ROOT):
             generated[qid]['evidence']=row['evidence'];generated[qid]['evidenceVi']=row['evidenceVi']
         if g['id'] in archived: historical.add(qid);continue
         q['why']=row['why']
-        if part in (3,4,7):q['evidence']=row['evidence'];q['evidenceVi']=row['evidenceVi']
+        if part in (3,4,7) or (part==6 and exam in P6_EVIDENCE_EXAMS):q['evidence']=row['evidence'];q['evidenceVi']=row['evidenceVi']
         for o,r in zip(q['options'],row['reasons']):o['why']=r
     # Reuse old P2 exact-match reasons, not duplicated in the generated asset.
     side=parse_js(site/'v700/part2-option-reasons.js');synced=set()
@@ -238,6 +240,7 @@ def install(site,root=ROOT):
     report['activeLR14Part7Revisions']=pub_registry.get('lr14Part7QualityRevisions',{}).get('questions',0)
     if 'readingClarityRevisions' in pub_registry:report['activeReadingClarityRevisions']=pub_registry['readingClarityRevisions']['questions']
     if 'readingDeepRevisions' in pub_registry:report['activeReadingDeepRevisions']=pub_registry['readingDeepRevisions']['questions']
+    if 'readingDeepBatchRevisions' in pub_registry:report['activeReadingDeepBatchRevisions']=pub_registry['readingDeepBatchRevisions']['questions']
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app_labels,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar_labels,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)

@@ -10,11 +10,11 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  const original=new Set(['LR31:r1','LR34:r1','LR36:r1','LR39:r1','LR40:r1','LR43:r1','LR45:r1','LR46:r1','LR47:r1','LR48:r1','LR49:r1','LR25:r2','LR35:r1']);
  const revisions=m.revisions.filter(r=>original.has(r.exam+':'+r.id)),groups=[];assert.equal(revisions.length,13);let checked=0;
  for(const r of revisions){
-  assert.equal(v.current(r.exam),r.id);const older=v.resolve(r.exam,r.parent),now=v.resolve(r.exam,r.id);
+  assert.ok(v.versions(r.exam).includes(r.id));const older=v.resolve(r.exam,r.parent),now=v.resolve(r.exam,r.id),current=v.resolve(r.exam);
   assert.equal(ctx.ECExam86.parseExam(now,r.exam).total,200);
   assert.deepEqual(older.filter(g=>g.part<=4),now.filter(g=>g.part<=4));
   for(const p of r.replacements){
-   const old=older.find(g=>g.id===p.replacesId),g=now.find(g=>g.id===p.group.id);assert.ok(old&&g);
+   const old=older.find(g=>g.id===p.replacesId),g=now.find(g=>g.id===p.group.id);assert.ok(old&&g);assert.deepEqual(current.find(x=>x.id===g.id),g,"Prior clarified group must remain active and identical");
    assert.deepEqual(Array.from(old.questions,q=>q.correct),Array.from(g.questions,q=>q.correct));assert.ok(g.questions.every(q=>q.evidenceVi&&q.options.every(o=>o.why.length>20)));
    if(g.part===6)assert.ok(g.questions.every(q=>g.source.some(s=>s.en.includes(q.evidence))));
    groups.push({r,old,g,num:now.filter(x=>x.part===g.part).findIndex(x=>x.id===g.id)+1});checked+=g.questions.length;
