@@ -148,7 +148,7 @@ def install(site,root=ROOT):
     active,archived=current_groups(data,site);validate_groups(active);rows=rows_from_sources(root)
     orig={q['id']:(g,q) for g in data['lessons'] if str(g.get('exam','')).startswith('LR') for q in g['questions']}
     generated={};historical=set();pub_registry=parse_js(site/'v700/revision-data.js')
-    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[]))
+    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[]))
     for qid,(exam,part,row) in rows.items():
         g,q=orig[qid];assert g['id'] not in archived or qid in archived_allowed,'Archived scoring groups immutable'
         assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
@@ -172,6 +172,8 @@ def install(site,root=ROOT):
     report=coverage(active,site,{qid:row for qid,row in rows.items() if qid not in historical});report['part2ReasonsSharedAcrossReviewRoutes']=len(synced)
     report['historicalReviewedCount']=len(historical);report['activeReadingRevisions']=pub_registry.get('readingQualityRevisions',{}).get('newGroups',0)
     report['activePart7Revisions']=pub_registry.get('part7QualityRevisions',{}).get('questions',0)
+    report['activePart6Revisions']=pub_registry.get('part6QualityRevisions',{}).get('questions',0)
+    report['part6RepairedAmbiguities']=pub_registry.get('part6QualityRevisions',{}).get('repairedAmbiguities',0)
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)

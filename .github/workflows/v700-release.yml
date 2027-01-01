@@ -827,11 +827,11 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 25 revised multi-passage questions and 70 reviewed explanations
+    name: Test 19 ambiguous Part 6 repairs across 17 versioned document groups
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 55
     permissions:
       contents: read
       actions: read
@@ -853,21 +853,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='47559c1ec9192617177427102592f107cb4de8db'
-          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_reading_quality.cjs','v700/test_part7_quality.cjs','v700/ec50-test.cjs','v700/revisions/revision-test.cjs','v700/revisions/install_revisions.py','v700/install_ec50.py','v700/install_quality.py','v700/install_part7_quality_revisions.py','v700/apply_part7_quality_maintenance.py'} | {'v700/part7-quality-revisions/'+f for f in ['manifest.json','candidates.json','qa.json']} | {'v700/quality/'+e+'-p6.json' for e in ['LR10','LR11','LR12','LR13','LR14']}
+          base='6f577e207e6d64141c0b8cb0de150f0090582373'
+          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_reading_quality.cjs','v700/test_part6_quality.cjs','v700/adaptive-test.cjs','v700/install_ec50.py','v700/install_quality.py','v700/install_part6_quality_revisions.py','v700/apply_part6_quality_maintenance.py'} | {'v700/part6-quality-revisions/'+f for f in ['manifest.json','candidates.json','qa.json']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53101735829'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53105362612'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18386029423'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53101735829
-          assert art['digest']=='sha256:67a9c93df35df912a0e6c2a5547c34347e27ae4b3ad8b9356272e145ff52ec0b'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18389075011'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53105362612
+          assert art['digest']=='sha256:1761be2bd3bba26a73a5372aedf525aac34ea0c4f37b753f60630f8582f70a50'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53101735829
+          run-id: 53105362612
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading repairs
@@ -880,7 +880,7 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_part7_quality_maintenance.py "$RUNNER_TEMP/site"
+          python v700/apply_part6_quality_maintenance.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs --unit
@@ -894,6 +894,7 @@ jobs:
           node v700/test_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"
           node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"

@@ -9,13 +9,13 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  const last=m.revisions.filter(v=>[['LR07','r1'],['LR09','r1'],['LR10','r2'],['LR11','r1'],['LR12','r3'],['LR13','r1'],['LR14','r2']].some(([e,r])=>v.exam===e&&v.id===r));assert.equal(last.flatMap(v=>v.replacements).length,17);
  assert.equal(view.allCurrent().filter(g=>g.exam_type==='LR').flatMap(g=>g.questions).length,10000);
  for(const v of last){
-  assert.equal(view.current(v.exam),v.id);
+  assert.ok(view.versions(v.exam).includes(v.id));assert.deepEqual(view.resolve(v.exam).filter(g=>g.part===5),view.resolve(v.exam,v.id).filter(g=>g.part===5));
   assert.deepEqual(view.resolve(v.exam,v.parent).filter(g=>g.part<=4),view.resolve(v.exam,v.id).filter(g=>g.part<=4));
   for(const p of v.replacements){const old=bank.find(g=>g.id===p.baseGroupId);assert.ok(old&&old.part===5);assert.equal(old.questions[0].correct,p.group.questions[0].correct);assert.notEqual(old.questions[0].id,p.group.questions[0].id);assert.ok(view.archivedIdentity(old.questions[0].id));assert.equal(p.group.questions[0].options.length,4);assert.ok(p.group.questions[0].options.every(o=>o.why?.length>20))}
  }
- assert.equal(view.current('LR12'),'r3');assert.equal(view.current('LR10'),'r2');assert.equal(view.current('LR14'),'r2');
+ assert.ok(view.versions('LR12').includes('r3'));assert.ok(view.versions('LR10').includes('r2'));assert.ok(view.versions('LR14').includes('r2'));
  const old=bank.find(g=>g.id==='v89-lr07-p5-30').questions[0];assert.ok(context.window.EC700Quality.view(old).options.every(o=>o.why?.length>20));
- const report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));assert.equal(report.parts['5'].withOptionReasons,1500);assert.equal(report.activeReadingRevisions,17);assert.equal(report.historicalReviewedCount,1);
+ const report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));assert.equal(report.parts['5'].withOptionReasons,1500);assert.equal(report.activeReadingRevisions,17);assert.equal(report.historicalReviewedCount,50);
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser;
  try{
   browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));

@@ -325,6 +325,9 @@ def install(site,root=SRC):
     if (root/'install_part7_quality_revisions.py').is_file():
         from install_part7_quality_revisions import install as install_part7_quality
         install_part7_quality(site,root)
+    if (root/'install_part6_quality_revisions.py').is_file():
+        from install_part6_quality_revisions import install as install_part6_quality
+        install_part6_quality(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -380,6 +383,9 @@ def publication_paths(root=SRC):
     if (root/'install_part7_quality_revisions.py').is_file():
         from install_part7_quality_revisions import REPORT as part7_report
         result.add(part7_report)
+    if (root/'install_part6_quality_revisions.py').is_file():
+        from install_part6_quality_revisions import REPORT as part6_report
+        result.add(part6_report)
     return result
 
 if __name__=='__main__':

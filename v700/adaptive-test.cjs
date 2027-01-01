@@ -23,7 +23,7 @@ function makeAttempt(exam,revision,when,keep=5,interrupted=false){
  const qs=gs.flatMap(g=>g.qs);
  return {id:exam,bankRevision:revision,submitted:when,audioCompleted:true,interrupted,answers:Object.fromEntries(qs.slice(0,keep).map(q=>[q.id,q.correct]))};
 }
-const revExam=ids.find(id=>reg.exams.get(id).active!=='base'),rev=reg.exams.get(revExam).active;assert.equal(rev,'r1');
+const revExam=ids.find(id=>!['LR01','LR02','LR03','LR04','LR05'].includes(id)&&reg.exams.get(id).active==='r1');assert.ok(revExam,'Independent revised exam fixture');const rev=reg.exams.get(revExam).active;assert.equal(rev,'r1');
 const base={
  [revExam]:makeAttempt(revExam,'base',now+1,200),LR01:makeAttempt('LR01','base',now+4,10,true),LR02:makeAttempt('LR02','base',now+3,10),
  LR03:makeAttempt('LR03','base',now+6,4),LR04:makeAttempt('LR04','base',now+2,6)
