@@ -364,6 +364,9 @@ def install(site,root=SRC):
     if (root/'install_reading_clarity.py').is_file():
         from install_reading_clarity import install as install_reading_clarity
         install_reading_clarity(site,root)
+    if (root/'install_reading_bounded.py').is_file():
+        from install_reading_bounded import install as install_reading_bounded
+        install_reading_bounded(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -464,6 +467,9 @@ def publication_paths(root=SRC):
     if (root/'install_reading_clarity.py').is_file():
         from install_reading_clarity import REPORT as clarity_report
         result.add(clarity_report)
+    if (root/'install_reading_bounded.py').is_file():
+        from install_reading_bounded import REPORT as bounded_report
+        result.add(bounded_report)
     return result
 
 if __name__=='__main__':

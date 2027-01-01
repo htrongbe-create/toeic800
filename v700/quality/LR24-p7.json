@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR24",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v600-lr24-p7-01-q1": {
+      "sha": "08df4c15a08c8498f9892c84c9de586b62f8a60d89601f4a5ff49dea7219ead5",
+      "why": "thông báo đổi quy trình lấy đơn mua online, từ quầy thu ngân chính sang quầy dịch vụ cạnh cửa đông, kèm hướng dẫn nhận đơn.",
+      "reasons": [
+        "Quầy dịch vụ là địa điểm nhận đơn mới, không quảng cáo tuyển nhân viên.",
+        "Không đề cập thay đổi hình thức thanh toán.",
+        "Đúng: thông báo đổi quy trình lấy đơn mua online, từ quầy thu ngân chính sang quầy dịch vụ cạnh cửa đông, kèm hướng dẫn nhận đơn.",
+        "Không quảng cáo chương trình giảm giá theo mùa."
+      ],
+      "evidence": "From 2 July, orders placed through our website for in-store collection will be prepared at the service desk near the east entrance, rather than at the main cash registers. … Customers will receive a text message when their orders are ready.",
+      "evidenceVi": "Từ ngày 2/7, đơn đặt trên web đến nhận tại cửa hàng được chuẩn bị tại quầy dịch vụ cạnh lối vào phía đông thay vì quầy thu ngân chính; khách nhận tin nhắn khi đơn sẵn sàng."
+    },
+    "v600-lr24-p7-01-q2": {
+      "sha": "b57fcc5ea03bb01ec06fe91b638de288028dad4af827965d04f17ce31dcdb2ae",
+      "why": "quầy dịch vụ mở 9 giờ sáng, sớm hơn khu bán hàng một giờ, nên khu bán hàng mở 10 giờ sáng.",
+      "reasons": [
+        "Đúng: quầy dịch vụ mở 9 giờ sáng, sớm hơn khu bán hàng một giờ, nên khu bán hàng mở 10 giờ sáng.",
+        "9 giờ là giờ mở quầy dịch vụ nhận hàng, không phải khu bán hàng.",
+        "11 giờ muộn hai giờ so với 9 giờ, không phải một giờ.",
+        "8 giờ còn sớm hơn quầy dịch vụ, trái quan hệ thời gian."
+      ],
+      "evidence": "The service desk opens at 9 A.M., one hour before the sales floor.",
+      "evidenceVi": "Quầy dịch vụ mở lúc 9 giờ sáng, trước khu bán hàng một giờ."
+    },
+    "v600-lr24-p7-01-q3": {
+      "sha": "4d4c266d4fa8fc11c9d9e2f99f60d9ec1d11a46d5e8673b24f2cf8282b296ecb",
+      "why": "nếu cần thêm thời gian, khách trả lời tin nhắn thông báo trước khi hết năm ngày.",
+      "reasons": [
+        "Không cần đặt lại ngay; có thể xin thêm thời gian nhận đơn hiện tại.",
+        "Quy trình đổi sang quầy dịch vụ phía đông, không yêu cầu tới quầy thu ngân chính.",
+        "Không cần chờ hoàn tiền; nên phản hồi trước hết năm ngày để tránh hoàn tự động.",
+        "Đúng: nếu cần thêm thời gian, khách trả lời tin nhắn thông báo trước khi hết năm ngày."
+      ],
+      "evidence": "Orders not collected within five days will be returned to stock and refunded automatically. If you need extra time, reply to the notification before the five-day period ends.",
+      "evidenceVi": "Đơn không nhận trong năm ngày được nhập lại kho và hoàn tiền tự động; nếu cần thêm thời gian, hãy trả lời thông báo trước khi hết năm ngày."
+    },
+    "v600-lr24-p7-02-q1": {
+      "sha": "cfb9b1b78e2f5f0d1170a983117644f04e2a322264cf2c99e8601e1ed33d836a",
+      "why": "initiatives trong ngữ cảnh là các sáng kiến/dự án mới được triển khai; gần nghĩa projects.",
+      "reasons": [
+        "Expenses là các khoản chi, không phù hợp ý hoạt động mới được triển khai.",
+        "Photographs là ảnh đã nộp tuần trước, không đồng nghĩa initiatives.",
+        "Deadlines là hạn chót, không phải những hoạt động vừa khởi động.",
+        "Đúng: initiatives trong ngữ cảnh là các sáng kiến/dự án mới được triển khai; gần nghĩa projects."
+      ],
+      "evidence": "the online version will include a feature on initiatives launched during the final quarter. If you managed an initiative that began after October 1, please send a short account of its results by March 5.",
+      "evidenceVi": "Bản online sẽ có bài chuyên đề về các sáng kiến triển khai trong quý cuối; nếu quản lý sáng kiến bắt đầu sau 1/10, hãy gửi bản tóm tắt kết quả trước hoặc vào 5/3."
+    },
+    "v600-lr24-p7-02-q2": {
+      "sha": "51bf12e5de44067ea73f670342ad98a8aa9b3fb527548c5e410b796cc2efbd5b",
+      "why": "người phụ trách sáng kiến bắt đầu sau ngày 1/10 được yêu cầu gửi thêm nội dung về kết quả.",
+      "reasons": [
+        "Người mua bản in không được yêu cầu gửi dự án.",
+        "Đúng: người phụ trách sáng kiến bắt đầu sau ngày 1/10 được yêu cầu gửi thêm nội dung về kết quả.",
+        "Không yêu cầu tất cả nhân viên gia nhập tháng Ba, chỉ người quản lý dự án mới.",
+        "Không giao kỹ thuật viên nhà in cung cấp nội dung chuyên đề."
+      ],
+      "evidence": "If you managed an initiative that began after October 1, please send a short account of its results by March 5.",
+      "evidenceVi": "Nếu bạn quản lý sáng kiến bắt đầu sau 1/10, hãy gửi bản tóm tắt ngắn về kết quả chậm nhất 5/3."
+    },
+    "v600-lr24-p7-02-q3": {
+      "sha": "e7963d098295dbba16286f431f5f54008b1d4d1dbca4db8a40b1502f4abc501a",
+      "why": "theo đáp án gốc, [1] ngay sau short account of its results, giới hạn khoảng 150 từ rồi giải thích không cần thống kê trang trọng.",
+      "reasons": [
+        "Đúng: theo đáp án gốc, [1] ngay sau short account of its results, giới hạn khoảng 150 từ rồi giải thích không cần thống kê trang trọng.",
+        "[3] sau thông tin biên tập viên sẽ liên hệ, xa phần hướng dẫn độ dài hơn.",
+        "[2] cũng có thể nối tự nhiên sau câu nêu nội dung phản hồi; tuy nhiên [1] trực tiếp cụ thể hóa short account trước các hướng dẫn chi tiết, nên là vị trí được đề ưu tiên, không nên coi [2] tuyệt đối vô lý.",
+        "[4] sau thời điểm xuất bản, chuyển ngược từ lịch sang độ dài nội dung không hợp mạch."
+      ],
+      "evidence": "If you managed an initiative that began after October 1, please send a short account of its results by March 5. [1] It does not need to contain formal statistics; a brief description of the participants' feedback will be sufficient. [2]",
+      "evidenceVi": "Nếu quản lý sáng kiến sau 1/10, gửi tóm tắt kết quả chậm nhất 5/3; [1] đứng trước hướng dẫn không cần thống kê chính thức, chỉ mô tả ngắn phản hồi người tham gia; [2] đứng sau hướng dẫn đó."
+    },
+    "v600-lr24-p7-03-q1": {
+      "sha": "e45ac0775f67fd10510c41c93617933f497c5bbfb1b08de12cdec5150bdf04d6",
+      "why": "thuê xe thường bốn giờ gồm $8 cho hai giờ đầu và 2×$3 cho giờ thêm, tổng $14.",
+      "reasons": [
+        "$18 không phải tổng hai giờ đầu $8 cộng hai giờ thêm $3.",
+        "$11 chỉ là giá ba giờ, tức cộng một giờ thêm.",
+        "$44 gồm $14 phí thuê cộng $30 cọc, nhưng câu hỏi loại trừ cọc.",
+        "Đúng: thuê xe thường bốn giờ gồm $8 cho hai giờ đầu và 2×$3 cho giờ thêm, tổng $14."
+      ],
+      "evidence": "Standard bicycle: $8 for the first two hours; $3 each additional hour. … A refundable $30 deposit is required.",
+      "evidenceVi": "Xe đạp thường giá $8 hai giờ đầu, thêm $3 mỗi giờ; cần đặt cọc hoàn lại $30."
+    },
+    "v600-lr24-p7-03-q2": {
+      "sha": "2b7a188ef735c26e93331805d73e20bd70b9d3ab3c4f4dd26d5e9ead4951a419",
+      "why": "mọi lượt thuê bao gồm khóa và mũ bảo hiểm.",
+      "reasons": [
+        "Không có bộ dụng cụ sửa xe trong danh mục đồ kèm.",
+        "Không cung cấp áo mưa theo thông tin thuê.",
+        "Đúng: mọi lượt thuê bao gồm khóa và mũ bảo hiểm.",
+        "Không nêu giỏ xe là đồ được cấp với mọi lượt thuê."
+      ],
+      "evidence": "All rentals include a lock and helmet.",
+      "evidenceVi": "Mọi lượt thuê đều có khóa và mũ bảo hiểm."
+    },
+    "v600-lr24-p7-03-q3": {
+      "sha": "47b073de08293921fa3deee5c6aa27d0cda8326217cfe2877a0ad4c263ab6ad4",
+      "why": "theo đáp án gốc, chi nhánh chợ đóng 5 giờ chiều Chủ nhật, sớm hơn giới hạn trả xe chung 7 giờ và giờ đóng 8 giờ ở chi nhánh ven sông; giờ đóng cửa thông thường của riêng chi nhánh chợ không nêu rõ, nên chỉ có thể hiểu là mốc Chủ nhật sớm.",
+      "reasons": [
+        "Cọc hoàn lại $30 áp dụng mọi lượt thuê; không nêu miễn cọc Chủ nhật.",
+        "Đúng: theo đáp án gốc, chi nhánh chợ đóng 5 giờ chiều Chủ nhật, sớm hơn giới hạn trả xe chung 7 giờ và giờ đóng 8 giờ ở chi nhánh ven sông; giờ đóng cửa thông thường của riêng chi nhánh chợ không nêu rõ, nên chỉ có thể hiểu là mốc Chủ nhật sớm.",
+        "Xe phải trả về nơi thuê ban đầu, không nhận xe từ mọi chi nhánh.",
+        "Không quy định chi nhánh chợ chỉ cho thuê xe điện."
+      ],
+      "evidence": "Rentals must be returned to the original location by 7 P.M. On Sundays, the riverside branch stays open until 8 P.M., but the market branch closes at 5 P.M.",
+      "evidenceVi": "Xe thuê phải trả về đúng nơi thuê chậm nhất 7 giờ tối; Chủ nhật chi nhánh ven sông mở đến 8 giờ tối còn chi nhánh chợ đóng 5 giờ chiều."
+    },
+    "v600-lr24-p7-04-q1": {
+      "sha": "38324e2a2c57b410d4db9ee60c3a234fd8493bdac1f2a5b75b73f2faf56845e1",
+      "why": "tòa trước đây là văn phòng bán vé đường sắt, nay chuyển thành xưởng gốm chung.",
+      "reasons": [
+        "Đúng: tòa trước đây là văn phòng bán vé đường sắt, nay chuyển thành xưởng gốm chung.",
+        "Mina đề xuất với hội đồng địa phương, không nói tòa từng là nơi làm việc của nhân viên hội đồng.",
+        "Lớp buổi tối là kế hoạch có thể mở năm tới, không phải công dụng trước đây.",
+        "Tòa bỏ trống bảy năm, không nói từng là kho gốm thành phẩm."
+      ],
+      "evidence": "A former railway ticket office in Bellford has reopened as a shared ceramics studio.",
+      "evidenceVi": "Văn phòng bán vé đường sắt cũ ở Bellford đã mở lại dưới dạng xưởng gốm chung."
+    },
+    "v600-lr24-p7-04-q2": {
+      "sha": "d5f62ce9eba8affac8d91e514dbb674e5c781d8a6a4b5e7345865d5b62accad3",
+      "why": "bán từng gói mười giờ thay vì tiền thuê tháng cố định để người có lịch làm việc không đều dùng linh hoạt.",
+      "reasons": [
+        "Không nói bán gói giờ để tránh trả tiền giảng viên.",
+        "Đường sắt chỉ là công dụng cũ của tòa, không liên quan giá vé đi tàu.",
+        "Xưởng tổ chức triển lãm cuối tuần để có doanh thu, không nói gói giờ nhằm giới hạn khách triển lãm.",
+        "Đúng: bán từng gói mười giờ thay vì tiền thuê tháng cố định để người có lịch làm việc không đều dùng linh hoạt."
+      ],
+      "evidence": "Rather than charge a fixed monthly rent, the studio sells blocks of ten hours, allowing people with irregular work schedules to use the facilities.",
+      "evidenceVi": "Thay vì thu tiền thuê tháng cố định, xưởng bán gói mười giờ để người có lịch làm việc không đều có thể dùng cơ sở vật chất."
+    },
+    "v600-lr24-p7-04-q3": {
+      "sha": "ee762f430c86f442334b16cc310035be6f5975668d68abd892e98d6cb891bfd3",
+      "why": "hội viên phải làm buổi hướng dẫn an toàn ngắn trước khi vận hành lò nung.",
+      "reasons": [
+        "Gói mười giờ không có nghĩa phải làm mười giờ liên tục trước khi dùng lò.",
+        "Đúng: hội viên phải làm buổi hướng dẫn an toàn ngắn trước khi vận hành lò nung.",
+        "Tuyển đủ giảng viên là điều kiện mở lớp tối năm tới, không phải yêu cầu dùng lò.",
+        "Không yêu cầu bán được tác phẩm ở triển lãm trước khi dùng lò."
+      ],
+      "evidence": "Members must complete a short safety introduction before operating the kiln.",
+      "evidenceVi": "Hội viên phải hoàn thành buổi hướng dẫn an toàn ngắn trước khi vận hành lò nung."
+    },
+    "v600-lr24-p7-05-q1": {
+      "sha": "ba0c15aded3bc3b3793f5045b8f557aea916d05571102577f256ab3c1399db6b",
+      "why": "Luis tìm thùng thẻ tên đã in dùng cho buổi tiếp đón ngày mai.",
+      "reasons": [
+        "Luis hỏi thùng thẻ tên, không hỏi mẫu đăng ký khách.",
+        "Emma nói thẻ đã đóng trong thùng dưới bàn, nhưng đó không phải thư mời.",
+        "Máy in nhãn dùng bổ sung bốn thẻ, không phải vật Luis tìm lúc đầu.",
+        "Đúng: Luis tìm thùng thẻ tên đã in dùng cho buổi tiếp đón ngày mai."
+      ],
+      "evidence": "Has anyone seen the box of printed name badges for tomorrow's reception? I checked the supply cabinet.",
+      "evidenceVi": "Có ai thấy thùng thẻ tên đã in cho buổi tiếp đón ngày mai không? Tôi đã tìm trong tủ vật tư."
+    },
+    "v600-lr24-p7-05-q2": {
+      "sha": "b3b10b6315074f82f12aa119c3da7dc16ec69df58016e2c2660c71d67988deb5",
+      "why": "bốn khách đăng ký sáng nay sau khi nhà in hoàn thành đơn hôm qua, nên chưa có thẻ tên.",
+      "reasons": [
+        "Đúng: bốn khách đăng ký sáng nay sau khi nhà in hoàn thành đơn hôm qua, nên chưa có thẻ tên.",
+        "Không nói hư hỏng bốn thẻ; cần in cho khách mới.",
+        "Không báo lỗi chính tả của nhà in, số khách phát sinh là nguyên nhân.",
+        "Bốn người là khách đăng ký mới, không phải nhân viên quên thẻ."
+      ],
+      "evidence": "Do they include the four guests who registered this morning? … No, the printer finished the order yesterday. I can print those four on the label printer here.",
+      "evidenceVi": "Có gồm bốn khách đăng ký sáng nay không? Không, nhà in hoàn thành đơn hôm qua; Emma có thể in thêm bốn thẻ bằng máy in nhãn tại đây."
+    },
+    "v600-lr24-p7-05-q3": {
+      "sha": "bf8b2e08787699324fd5fcd7f543d99a5ddc9d0c120f50f3bed96095d0f2cd97",
+      "why": "hãy dùng vỏ đựng thẻ cùng loại cho bốn thẻ bổ sung, có sẵn trong ngăn kéo lễ tân.",
+      "reasons": [
+        "Nick chỉ nói về phụ kiện thẻ, không đề nghị đổi phòng tiếp đón.",
+        "Hai mươi là số vỏ thẻ chưa dùng có sẵn, không cần đặt thêm 20 thẻ.",
+        "Emma sẽ mang thùng tới sảnh chiều nay, Nick không yêu cầu lấy ngay.",
+        "Đúng: hãy dùng vỏ đựng thẻ cùng loại cho bốn thẻ bổ sung, có sẵn trong ngăn kéo lễ tân."
+      ],
+      "evidence": "Please use the same badge holders. There are twenty unused ones in the reception drawer.",
+      "evidenceVi": "Hãy dùng cùng loại vỏ đựng thẻ; có 20 chiếc chưa dùng trong ngăn kéo lễ tân."
+    },
+    "v600-lr24-p7-06-q1": {
+      "sha": "0c8caf1c22d43a5705e42a96923304d8c21d1a8bd77588f4a0ba0d5bacedcfec",
+      "why": "ứng viên cần thoải mái hiểu chỉ dẫn địa điểm bằng văn bản để vẽ bản đồ đơn giản.",
+      "reasons": [
+        "Không yêu cầu lái xe giao hàng đối với nghệ sĩ minh họa.",
+        "Đúng: ứng viên cần thoải mái hiểu chỉ dẫn địa điểm bằng văn bản để vẽ bản đồ đơn giản.",
+        "Phỏng vấn qua video, không cần chỉnh sửa video.",
+        "Không yêu cầu dạy địa lý; kinh nghiệm bản đồ học còn không bắt buộc."
+      ],
+      "evidence": "Experience with cartography is not required, but applicants should be comfortable interpreting written directions.",
+      "evidenceVi": "Không bắt buộc kinh nghiệm bản đồ học, nhưng ứng viên cần có khả năng hiểu chỉ dẫn bằng văn bản."
+    },
+    "v600-lr24-p7-06-q2": {
+      "sha": "62c852f543e06ec5b0e68eb5a76d0b63841cb1d1e8b4b480d26e6910e2181492",
+      "why": "công việc giao theo từng dự án, thỏa thuận tiền công trước mỗi nhiệm vụ.",
+      "reasons": [
+        "Đúng: công việc giao theo từng dự án, thỏa thuận tiền công trước mỗi nhiệm vụ.",
+        "Không đợi đến khi sách hướng dẫn xuất bản mới quyết định tiền công.",
+        "Phỏng vấn video để tuyển chọn, không nói chỉ thỏa thuận tiền ở đó.",
+        "Không quyết định thù lao vào cuối từng năm."
+      ],
+      "evidence": "Work is assigned on a project-by-project basis, with payment agreed before each assignment.",
+      "evidenceVi": "Công việc được giao theo từng dự án, tiền công thỏa thuận trước mỗi nhiệm vụ."
+    },
+    "v600-lr24-p7-06-q3": {
+      "sha": "558a3575cedc26c3568e5431518ee2e1b20ffad23e114b608451e0e49c39e345",
+      "why": "không sáng tác tác phẩm mới chỉ riêng cho lần ứng tuyển này.",
+      "reasons": [
+        "Mẫu tác phẩm đã có là yêu cầu ứng tuyển, không bị cấm.",
+        "Hạn nộp 12/8, nộp đúng hạn là điều được yêu cầu.",
+        "Đúng: không sáng tác tác phẩm mới chỉ riêng cho lần ứng tuyển này.",
+        "Cần nêu ngắn gọn thời gian có thể nhận việc, không cấm."
+      ],
+      "evidence": "To apply, send three samples of your existing illustrations and a brief statement of availability. Please do not create new artwork specifically for this application.",
+      "evidenceVi": "Để ứng tuyển, gửi ba mẫu minh họa đã có và mô tả ngắn thời gian có thể làm việc; không tạo tác phẩm mới chỉ cho hồ sơ này."
+    },
+    "v600-lr24-p7-07-q1": {
+      "sha": "c58147b2683e3f5ef55cb9aa8b80603be6e237a07fe72b46a225f3551411e63d",
+      "why": "dọn hết vật dụng khỏi chiếc tủ bị ảnh hưởng trước thời gian hẹn.",
+      "reasons": [
+        "Không yêu cầu chuyển căn hộ vì tủ bếp lỗi.",
+        "Không yêu cầu tự tháo cánh tủ, việc sửa do nhà thầu.",
+        "Đúng: dọn hết vật dụng khỏi chiếc tủ bị ảnh hưởng trước thời gian hẹn.",
+        "Sửa chữa này không thu phí trừ hư hại cố ý; không yêu cầu trả trước."
+      ],
+      "evidence": "Please remove any items from the affected cabinet before the appointment.",
+      "evidenceVi": "Vui lòng dọn mọi vật dụng khỏi tủ bị ảnh hưởng trước cuộc hẹn."
+    },
+    "v600-lr24-p7-07-q2": {
+      "sha": "64e1b0e6ca2dc721eb02311e449b76f795dafd667e344958fedfee2f6a92fa3f",
+      "why": "authorize nghĩa cho phép/ủy quyền quản lý tòa nhà cung cấp quyền vào căn hộ; gần nhất permit.",
+      "reasons": [
+        "Inspect nghĩa kiểm tra, không phải trao quyền vào căn hộ.",
+        "Remind nghĩa nhắc nhở, không cho phép thay mặt cư dân.",
+        "Đúng: authorize nghĩa cho phép/ủy quyền quản lý tòa nhà cung cấp quyền vào căn hộ; gần nhất permit.",
+        "Replace nghĩa thay thế, không diễn đạt cấp quyền tiếp cận."
+      ],
+      "evidence": "If you are unavailable, you may authorize the building manager to provide access by completing the attached consent form.",
+      "evidenceVi": "Nếu không có mặt, bạn có thể ủy quyền quản lý tòa nhà cho phép vào căn hộ bằng cách hoàn thành mẫu đồng ý đính kèm."
+    },
+    "v600-lr24-p7-07-q3": {
+      "sha": "33927991ba35b72594f090be8dc67ef1b9270687bc29efeafd1c444c5cfb8321",
+      "why": "gửi yêu cầu bảo trì riêng qua cổng thông tin cư dân cho vấn đề không khẩn.",
+      "reasons": [
+        "Chỉ vấn đề khẩn mới có thể thêm trong ngày hẹn; không khẩn thì gửi yêu cầu riêng.",
+        "Không cần bỏ qua tới năm sau; có kênh gửi yêu cầu khác.",
+        "Không nói phải gọi quản lý mỗi ngày để báo vấn đề.",
+        "Đúng: gửi yêu cầu bảo trì riêng qua cổng thông tin cư dân cho vấn đề không khẩn."
+      ],
+      "evidence": "Additional problems cannot be added to this request on the day of the visit unless they are urgent; submit a separate request through the resident portal.",
+      "evidenceVi": "Không thể thêm vấn đề khác vào yêu cầu này ngay ngày hẹn trừ khi khẩn cấp; hãy gửi yêu cầu riêng qua cổng cư dân."
+    },
+    "v600-lr24-p7-08-q1": {
+      "sha": "9815555ef546d106c0994ef54685248fba12fed2b836ede10d8129643375e4c4",
+      "why": "quyền vào bốn di tích có hiệu lực 30 ngày kể từ lần đầu sử dụng thẻ.",
+      "reasons": [
+        "Đúng: quyền vào bốn di tích có hiệu lực 30 ngày kể từ lần đầu sử dụng thẻ.",
+        "Hoàn tất bốn di tích là điều kiện nhận đồ uống, không phải lúc bắt đầu hiệu lực.",
+        "Mua online tạo phiếu điện tử, thời hạn không bắt đầu ngay lúc mua.",
+        "Hiệu lực theo lần đầu dùng, không theo ngày đầu tháng."
+      ],
+      "evidence": "The Harrow Heritage Pass grants entry to four historic properties for thirty days from the date of first use.",
+      "evidenceVi": "Thẻ Harrow Heritage cho vào bốn di tích trong 30 ngày kể từ ngày sử dụng lần đầu."
+    },
+    "v600-lr24-p7-08-q2": {
+      "sha": "544a56e0595c8c89d9ee30dfac6de8f2daa61201bc4a9325bf2552109e2b4d67",
+      "why": "không dùng thẻ để vào các buổi hòa nhạc buổi tối có vé riêng.",
+      "reasons": [
+        "Sách hướng dẫn khách in sẵn được bao gồm trong thẻ.",
+        "Quyền vào bốn di tích là lợi ích chính của thẻ.",
+        "Người hoàn thành cả bốn chuyến thăm có cơ hội nhận đồ uống nóng miễn phí.",
+        "Đúng: không dùng thẻ để vào các buổi hòa nhạc buổi tối có vé riêng."
+      ],
+      "evidence": "The pass is not transferable and cannot be used to attend separately ticketed evening concerts. A printed visitor guide is included. Holders who complete visits to all four properties may present their stamped pass at any property café for a complimentary hot drink.",
+      "evidenceVi": "Thẻ không chuyển nhượng và không dùng cho hòa nhạc tối bán vé riêng; có sách hướng dẫn in, người thăm đủ bốn di tích có thể xuất trình thẻ đã đóng dấu để nhận đồ uống nóng miễn phí."
+    },
+    "v600-lr24-p7-08-q3": {
+      "sha": "3c0827d5c60654866d92749c24dbdb2df4e052848a190c164b3ab27107f58589",
+      "why": "người mua online nhận phiếu điện tử, cần đổi phiếu lấy thẻ ở địa điểm đầu tiên ghé.",
+      "reasons": [
+        "Không yêu cầu gửi thẻ qua bưu điện tới ban tổ chức.",
+        "Không cần tới cùng một di tích hai lần để đổi thẻ.",
+        "Đúng: người mua online nhận phiếu điện tử, cần đổi phiếu lấy thẻ ở địa điểm đầu tiên ghé.",
+        "Không yêu cầu in bốn bản phiếu để vào bốn địa điểm."
+      ],
+      "evidence": "Online purchases generate a digital voucher, which must be exchanged for the pass at the first property visited.",
+      "evidenceVi": "Mua online tạo phiếu điện tử; cần đổi lấy thẻ tại di tích được ghé đầu tiên."
+    },
+    "v600-lr24-p7-09-q1": {
+      "sha": "b1fd53a77cf6b1fc6251a4c0603161b285d0bd78e65154076bb05d819890ef6f",
+      "why": "hai sơ đồ còn quy trình lỗi thời cần thay, nên hoãn phân phát bản mới chính thức.",
+      "reasons": [
+        "Không có thông báo hết giấy in.",
+        "PDF được bảo vệ bằng mật khẩu, không phải quên mật khẩu.",
+        "Đúng: hai sơ đồ còn quy trình lỗi thời cần thay, nên hoãn phân phát bản mới chính thức.",
+        "Không nói các chi nhánh sẽ đóng cửa."
+      ],
+      "evidence": "However, a final review revealed that two diagrams still show an outdated workflow. Rather than distribute a document that will immediately require correction, we will send the current version to branch managers as a password-protected PDF for review purposes only.",
+      "evidenceVi": "Rà soát cuối phát hiện hai sơ đồ vẫn mô tả quy trình lỗi thời; thay vì phát tài liệu phải sửa ngay, sẽ gửi PDF có mật khẩu cho quản lý chi nhánh chỉ để rà soát."
+    },
+    "v600-lr24-p7-09-q2": {
+      "sha": "a52a9790652bfadae26b0b0d716a853248c2230e63ba9199a843498f29fc4238",
+      "why": "tiếp tục dùng sổ tay hiện tại cho đến khi nhận thông báo phát hành chính thức.",
+      "reasons": [
+        "PDF chỉ gửi quản lý để rà soát, không được in cho tất cả.",
+        "Đúng: tiếp tục dùng sổ tay hiện tại cho đến khi nhận thông báo phát hành chính thức.",
+        "Nhóm phát hành sẽ thay sơ đồ, không yêu cầu điều phối viên tự thiết kế.",
+        "Chi nhánh vẫn có thể tổ chức lớp, xin tài liệu tạm nếu cần."
+      ],
+      "evidence": "Please continue to use the existing handbook until you receive our formal release notice.",
+      "evidenceVi": "Vui lòng tiếp tục sử dụng sổ tay hiện hành cho tới khi nhận thông báo phát hành chính thức."
+    },
+    "v600-lr24-p7-09-q3": {
+      "sha": "f0341ae64c8e3ac3ccc5d62aa60950823f4659a3fe667aa27e49a6a049fcbe79",
+      "why": "nếu có buổi đào tạo tuần tới, chi nhánh có thể xin tài liệu phát tay tạm thời về quy trình đã chỉnh.",
+      "reasons": [
+        "Đúng: nếu có buổi đào tạo tuần tới, chi nhánh có thể xin tài liệu phát tay tạm thời về quy trình đã chỉnh.",
+        "Không gửi riêng sơ đồ lỗi thời; mục đích tài liệu tạm là cung cấp quy trình sửa đổi.",
+        "Không xin thay quản lý vì sổ tay chậm.",
+        "Không đề cập hoàn tiền khóa học."
+      ],
+      "evidence": "If your branch has a training session next week, you may request a temporary handout covering the revised procedures.",
+      "evidenceVi": "Nếu chi nhánh có buổi đào tạo tuần tới, có thể xin tài liệu phát tay tạm thời về quy trình đã chỉnh sửa."
+    },
+    "v600-lr24-p7-10-q1": {
+      "sha": "5d403c835ddb983e1ab68f20b856a04db8b4bc8907d42fd93ac2a7df8509ddc0",
+      "why": "khách ăn suất trưa tại quán lúc 12 giờ đáp ứng cả thời gian và quy định ăn tại chỗ, có thể mua thêm súp giá $2.",
+      "reasons": [
+        "Mua mang đi lúc trưa không đủ điều kiện vì ưu đãi chỉ ăn tại quán.",
+        "3 giờ chiều ngoài khung 11:30–14:00, và mua riêng súp không phải mua suất trưa.",
+        "Bữa tối ngoài giờ ưu đãi suất trưa.",
+        "Đúng: khách ăn suất trưa tại quán lúc 12 giờ đáp ứng cả thời gian và quy định ăn tại chỗ, có thể mua thêm súp giá $2."
+      ],
+      "evidence": "At Olive Yard Café, customers who order a lunch set between 11:30 A.M. and 2 P.M. may add a bowl of soup for $2. The offer applies to meals eaten on the premises only.",
+      "evidenceVi": "Khách mua suất trưa từ 11:30 tới 14 giờ được thêm bát súp giá $2; ưu đãi chỉ áp dụng suất ăn tại quán."
+    },
+    "v600-lr24-p7-10-q2": {
+      "sha": "f11fcaa42ec26ec212355b3a63552bdaca3d42ab342fb54540d1dc88b3df51f8",
+      "why": "một số bàn được bỏ để lối đi rộng hơn, nên nhóm từ sáu người được khuyến khích đặt bàn trước.",
+      "reasons": [
+        "Thực đơn đầy đủ vẫn phục vụ suốt ngày, không phải nguyên nhân đặt trước.",
+        "Đúng: một số bàn được bỏ để lối đi rộng hơn, nên nhóm từ sáu người được khuyến khích đặt bàn trước.",
+        "Không nói rút ngắn giờ phục vụ trưa.",
+        "Không có điều kiện hội viên để mua súp."
+      ],
+      "evidence": "Groups of six or more are encouraged to reserve a table by calling the café, since several tables have been removed to create wider aisles.",
+      "evidenceVi": "Nhóm từ sáu người được khuyến khích gọi điện đặt bàn vì một số bàn đã bỏ để tạo lối đi rộng hơn."
+    },
+    "v600-lr24-p7-11-q1": {
+      "sha": "6467a23d36c4f863d3e777e1fa4fa1792babb71050c4d1970abbd330ea1861ad",
+      "why": "giá đặt phòng bao gồm 15 phút chuẩn bị trước khoảng thời gian thuê có tính phí.",
+      "reasons": [
+        "Không nói cung cấp trợ lý nhiếp ảnh trong giá.",
+        "Đúng: giá đặt phòng bao gồm 15 phút chuẩn bị trước khoảng thời gian thuê có tính phí.",
+        "Không được đổi lịch không giới hạn; thay đổi muộn có phí hành chính.",
+        "Khách tự có sản phẩm để chụp; không nói studio cấp sản phẩm."
+      ],
+      "evidence": "Bookings include fifteen minutes for setup before the paid session.",
+      "evidenceVi": "Đặt phòng bao gồm 15 phút chuẩn bị trước thời gian thuê có tính phí."
+    },
+    "v600-lr24-p7-11-q2": {
+      "sha": "7c99c2adae610b339c3ee32ab5e1f899ddc4ea300e32efb4f117eeab21849f0a",
+      "why": "Silver chứa 12 người, có đèn điều chỉnh; nhóm 7+2=9 người đáp ứng cả hai yêu cầu.",
+      "reasons": [
+        "White chỉ chứa bốn người, không đủ chín người, chỉ có ánh sáng tự nhiên.",
+        "Slate chứa tối đa tám người, nhóm mới chín nên không đủ.",
+        "Cả White và Slate đều không đủ chỗ, không thể chọn một trong hai.",
+        "Đúng: Silver chứa 12 người, có đèn điều chỉnh; nhóm 7+2=9 người đáp ứng cả hai yêu cầu."
+      ],
+      "evidence": "Room White: $55/hour, daylight, capacity 4. … Room Slate: $70/hour, adjustable lights, capacity 8. … Room Silver: $90/hour, adjustable lights and soundproofing, capacity 12. … We now have two additional participants joining our original group of seven. We need adjustable lights for photographing the new products",
+      "evidenceVi": "White chứa bốn, Slate tám và có đèn điều chỉnh, Silver 12 và có đèn điều chỉnh; nhóm bảy thêm hai, cần đèn điều chỉnh để chụp sản phẩm."
+    },
+    "v600-lr24-p7-11-q3": {
+      "sha": "105b1ea9774ae7dd37fdc5e680c59ef8dea560ef5b949342058e8f920556f956",
+      "why": "Silver $90/giờ so với Slate $70/giờ, chênh $20 mỗi giờ trong hai giờ = $40.",
+      "reasons": [
+        "Đúng: Silver $90/giờ so với Slate $70/giờ, chênh $20 mỗi giờ trong hai giờ = $40.",
+        "$20 là chênh một giờ, chưa nhân hai giờ.",
+        "$70 là đơn giá Slate ban đầu, không phải chi phí bổ sung hai giờ.",
+        "$180 là toàn phí mới hai giờ Silver, không phải phần tăng."
+      ],
+      "evidence": "Room Slate: $70/hour, adjustable lights, capacity 8. … Room Silver: $90/hour, adjustable lights and soundproofing, capacity 12. … I reserved Room Slate for two hours on Thursday at 2 P.M. … We now have two additional participants joining our original group of seven. We need adjustable lights for photographing the new products",
+      "evidenceVi": "Slate $70/giờ, chứa tám; Silver $90/giờ, chứa 12, có đèn điều chỉnh; Mila đã đặt Slate hai giờ thứ Năm 14 giờ; nay nhóm chín người và cần đèn điều chỉnh."
+    },
+    "v600-lr24-p7-11-q4": {
+      "sha": "ab80c37dc469f4e763e8747c2926945e1e9156c505684737b0f832c816b56872",
+      "why": "yêu cầu thứ Hai cho buổi thứ Năm 14 giờ luôn còn hơn 48 giờ, được đổi không phí hành chính.",
+      "reasons": [
+        "Mila chỉ nói đã trả tiền cọc, không nói trả toàn bộ, và điều này không quyết định miễn phí đổi.",
+        "Nhóm tăng từ bảy lên chín người; số người không phải điều kiện miễn phí hành chính.",
+        "Đúng: yêu cầu thứ Hai cho buổi thứ Năm 14 giờ luôn còn hơn 48 giờ, được đổi không phí hành chính.",
+        "Giữ nguyên thời gian, chỉ đổi phòng, không hủy đặt chỗ."
+      ],
+      "evidence": "Changes made at least 48 hours before the session are free. For later changes, a $20 administration fee applies. … I reserved Room Slate for two hours on Thursday at 2 P.M. … Today is Monday, and we can keep the same time.",
+      "evidenceVi": "Đổi trước buổi ít nhất 48 giờ không mất phí, đổi muộn hơn chịu $20; Mila đặt thứ Năm 14 giờ và yêu cầu thứ Hai, vẫn giữ giờ đó."
+    },
+    "v600-lr24-p7-11-q5": {
+      "sha": "b59f4f79d8236f5942f30bc55639434e8d364c94c429841a50f375fc68beff92",
+      "why": "nhóm ban đầu tăng hai người, Mila muốn chuyển phòng đủ chín người và giữ nguyên giờ.",
+      "reasons": [
+        "Đã có đặt chỗ ban đầu, không sắp xếp sự kiện hoàn toàn mới.",
+        "Đúng: nhóm ban đầu tăng hai người, Mila muốn chuyển phòng đủ chín người và giữ nguyên giờ.",
+        "Cần phòng có đèn điều chỉnh, không hỏi thuê riêng bộ đèn.",
+        "Không yêu cầu hủy hay hoàn cọc; hỏi chi phí tăng và có cần tăng cọc không."
+      ],
+      "evidence": "I reserved Room Slate for two hours on Thursday at 2 P.M. and paid the requested deposit. We now have two additional participants joining our original group of seven. We need adjustable lights for photographing the new products, so I would like to move to the room that can accommodate us all. Today is Monday, and we can keep the same time.",
+      "evidenceVi": "Mila đã đặt Slate hai giờ thứ Năm 14 giờ và trả cọc; nhóm bảy thêm hai, cần đèn điều chỉnh nên muốn phòng đủ chỗ, vẫn giữ giờ."
+    },
+    "v600-lr24-p7-12-q1": {
+      "sha": "34c20fbbb012f7ccf034f1a0f1d3f5c3c431416cc3485632d99634f46385bc0c",
+      "why": "chỉ cho xe vào quảng trường 7–8 giờ sáng để tránh ùn tắc.",
+      "reasons": [
+        "Đúng: chỉ cho xe vào quảng trường 7–8 giờ sáng để tránh ùn tắc.",
+        "Không nói giới hạn giờ xe nhằm kéo dài giờ mở chợ.",
+        "Không liên quan tiết kiệm điện; xe cộ được điều tiết để tránh tắc nghẽn.",
+        "Không nêu kiểm tra giấy phép người bán trong giờ xe ra vào."
+      ],
+      "evidence": "To avoid congestion, vehicles may enter the square only between 7 and 8 A.M.",
+      "evidenceVi": "Để tránh ùn tắc, xe chỉ được vào quảng trường từ 7 đến 8 giờ sáng."
+    },
+    "v600-lr24-p7-12-q2": {
+      "sha": "0682859b3c33900a5543a43fe3fb6a094460acda3145ab47d3d8922534f41676",
+      "why": "không nhận hồ sơ từ chuỗi bán lẻ toàn quốc, bao gồm chuỗi siêu thị lớn.",
+      "reasons": [
+        "Người nuôi ong địa phương thuộc nhóm nhà sản xuất được hoan nghênh.",
+        "Người trồng trái cây nhỏ là nhà sản xuất độc lập có thể nộp.",
+        "Đúng: không nhận hồ sơ từ chuỗi bán lẻ toàn quốc, bao gồm chuỗi siêu thị lớn.",
+        "Tiệm bánh độc lập thuộc nhóm doanh nghiệp thực phẩm được hoan nghênh."
+      ],
+      "evidence": "We welcome local producers and independent food businesses, but do not accept applications from national retail chains.",
+      "evidenceVi": "Chào đón nhà sản xuất địa phương và doanh nghiệp thực phẩm độc lập, nhưng không nhận hồ sơ từ chuỗi bán lẻ toàn quốc."
+    },
+    "v600-lr24-p7-12-q3": {
+      "sha": "4a95fc456662bb754bbd79729c0d266ddf834a8369dcdfaf54b723532f48f23f",
+      "why": "máy ép cần điện nên chọn gian có ổ cắm giá $95.",
+      "reasons": [
+        "$65 là gian tiêu chuẩn không ổ cắm, không đáp ứng máy ép cần điện.",
+        "$30 là chênh giữa giá gian có điện và tiêu chuẩn, không phải tổng phí.",
+        "Đúng: máy ép cần điện nên chọn gian có ổ cắm giá $95.",
+        "$160 là cộng hai loại gian, Owen chỉ cần một gian có điện."
+      ],
+      "evidence": "Standard stalls cost $65; stalls with electrical outlets cost $95. … Our juicer requires electricity, so we will select the appropriate stall type.",
+      "evidenceVi": "Gian tiêu chuẩn $65, gian có ổ cắm $95; máy ép của Owen cần điện nên chọn loại gian phù hợp."
+    },
+    "v600-lr24-p7-12-q4": {
+      "sha": "3d9080001cad47368ac3ae1051b1dd9214ec06d8ba234bc5b69cd45409ef4775",
+      "why": "trợ lý đến 8:20, sau khi hết khung xe vào lúc 8 giờ; cần xe đẩy để cùng chuyển thiết bị.",
+      "reasons": [
+        "Owen bán nước ép, không nêu bán bàn ở chợ.",
+        "Yêu cầu điện là cho máy ép tại chợ, không nói nguồn điện ở nhà.",
+        "Không đề cập xe của Owen bị hỏng.",
+        "Đúng: trợ lý đến 8:20, sau khi hết khung xe vào lúc 8 giờ; cần xe đẩy để cùng chuyển thiết bị."
+      ],
+      "evidence": "vehicles may enter the square only between 7 and 8 A.M. Our team will provide carts for vendors arriving later. … My assistant cannot arrive until 8:20 A.M., and I will need her help transporting our equipment. Could we use one of the carts mentioned in your invitation?",
+      "evidenceVi": "Xe chỉ vào quảng trường 7–8 giờ, ban tổ chức cấp xe đẩy cho người đến muộn hơn; trợ lý của Owen đến 8:20 và cần giúp vận chuyển thiết bị, nên hỏi dùng xe đẩy."
+    },
+    "v600-lr24-p7-12-q5": {
+      "sha": "ebf43baf9ddd005492b0c3069879df7d2b16af8bbd7ec045f192ab7891a7ec90",
+      "why": "gian phân theo thứ tự thanh toán, Owen sẵn sàng trả ngay nếu còn gian có điện.",
+      "reasons": [
+        "Owen đã nộp đơn online, không phải nộp lại bằng giấy.",
+        "Người bán phải tự mang bàn, không yêu cầu điều phối viên mua bàn.",
+        "Đúng: gian phân theo thứ tự thanh toán, Owen sẵn sàng trả ngay nếu còn gian có điện.",
+        "Trợ lý không thể đến trước 8:20 và thời điểm đến không phải điều kiện thanh toán giữ chỗ."
+      ],
+      "evidence": "Stall spaces are allocated on a first-come, first-served basis after payment. … I have already submitted the application online and can pay today if an electrical stall is still available.",
+      "evidenceVi": "Gian được phân theo thứ tự đến trước phục vụ trước sau thanh toán; Owen đã nộp đơn online và có thể trả hôm nay nếu còn gian có điện."
+    },
+    "v600-lr24-p7-13-q1": {
+      "sha": "e1b65a5a5e7dd1a2d34a3abfe9f3a4daa4daef2197ba3dfcbdb47c07c91bfaca",
+      "why": "tài liệu in được bao gồm trong phí mọi workshop.",
+      "reasons": [
+        "Không nói cung cấp máy tính di động khi học.",
+        "Đúng: tài liệu in được bao gồm trong phí mọi workshop.",
+        "Không bao gồm chỗ ở khách sạn.",
+        "Không nêu chi phí đưa đón đến địa điểm được bao gồm."
+      ],
+      "evidence": "Printed materials are included. A digital certificate is issued after attendance.",
+      "evidenceVi": "Tài liệu in đã bao gồm trong phí; chứng chỉ điện tử được cấp sau khi tham dự."
+    },
+    "v600-lr24-p7-13-q2": {
+      "sha": "64ac8450648ca1d74e150b96cf57845ec5f6e652bceab21a33e332fa8865a315",
+      "why": "buổi thiết kế bài trình bày sáng 8/10 trùng cuộc họp nhóm định kỳ của Isabelle.",
+      "reasons": [
+        "Đúng: buổi thiết kế bài trình bày sáng 8/10 trùng cuộc họp nhóm định kỳ của Isabelle.",
+        "Không nói giá $80 quá cao, lý do là trùng lịch.",
+        "Không có thông báo lớp 8/10 bị hủy.",
+        "Giám sát duyệt hai lớp cô chọn, không nói bác lớp thiết kế."
+      ],
+      "evidence": "October 8: Presentation Design (9 A.M.–noon), $80. … I have a regular team meeting on the morning of October 8, so the presentation course is not possible for me.",
+      "evidenceVi": "Lớp thiết kế trình bày sáng 8/10 từ 9 tới trưa, giá $80; Isabelle có họp nhóm định kỳ sáng 8/10 nên không tham dự được."
+    },
+    "v600-lr24-p7-13-q3": {
+      "sha": "f2559efdce4fb1bb82b44f946feb320c6d912b41a00800e6252720bb47f1153d",
+      "why": "Negotiation Skills diễn ra 9/10, trước Spreadsheet Reporting 10/10.",
+      "reasons": [
+        "Hai buổi đã chọn vào hai ngày khác nhau 9 và 10/10.",
+        "Đúng: Negotiation Skills diễn ra 9/10, trước Spreadsheet Reporting 10/10.",
+        "Presentation Design ngày 8/10 trùng lịch và không được đăng ký.",
+        "Spreadsheet Reporting diễn ra ngày 10/10, sau lớp đàm phán một ngày."
+      ],
+      "evidence": "October 9: Negotiation Skills (1–4 P.M.), $95. … October 10: Spreadsheet Reporting (9 A.M.–noon), $90. … I would like to attend the negotiation and spreadsheet workshops.",
+      "evidenceVi": "Negotiation Skills diễn ra chiều 9/10, Spreadsheet Reporting sáng 10/10; Isabelle muốn dự hai lớp này."
+    },
+    "v600-lr24-p7-13-q4": {
+      "sha": "87fac06b00637040664dffb40f3db8e60abd2d8ad3d0cd83f724eead17933697",
+      "why": "chọn hai khóa, đủ điều kiện giảm 15% tổng phí kết hợp; $185×15%=$27.75.",
+      "reasons": [
+        "Không nói Isabelle từng là giảng viên, không có ưu đãi này.",
+        "Tài liệu in đã gồm trong phí, không vì công ty cô cung cấp tài liệu.",
+        "30/9 là hạn thanh toán, không nói trả sớm được giảm.",
+        "Đúng: chọn hai khóa, đủ điều kiện giảm 15% tổng phí kết hợp; $185×15%=$27.75."
+      ],
+      "evidence": "Participants enrolling in two or more workshops receive 15 percent off their combined course fees. … Combined fee: $185.00 … Multi-course discount: −$27.75",
+      "evidenceVi": "Người đăng ký từ hai lớp được giảm 15% tổng phí; hóa đơn ghi tổng phí $185 và giảm nhiều khóa $27.75."
+    },
+    "v600-lr24-p7-13-q5": {
+      "sha": "f56a5ae84fc47116aa0e72b2bf92f43ed1f9e8b349565b4c84e1efb329fe7fa7",
+      "why": "lớp 9/10 là lớp đầu tiên cô đăng ký, cần mang xác nhận đăng ký làm minh chứng.",
+      "reasons": [
+        "Hóa đơn nêu rõ mang xác nhận đăng ký, không mang hóa đơn này.",
+        "Buổi đánh giá hiệu suất là nơi cô sẽ mang chứng chỉ sau khóa, không phải giấy cần mang tới lớp.",
+        "Chứng chỉ cấp sau khi dự, chưa có để mang buổi đầu.",
+        "Đúng: lớp 9/10 là lớp đầu tiên cô đăng ký, cần mang xác nhận đăng ký làm minh chứng."
+      ],
+      "evidence": "October 9: Negotiation Skills (1–4 P.M.), $95. … October 10: Spreadsheet Reporting (9 A.M.–noon), $90. … Negotiation Skills: $95.00 … Spreadsheet Reporting: $90.00 … Please bring the registration confirmation, not this invoice, to the first workshop.",
+      "evidenceVi": "Hai lớp đã đăng ký là đàm phán 9/10 và báo cáo bảng tính 10/10; mang xác nhận đăng ký, không mang hóa đơn, tới buổi đầu."
+    },
+    "v600-lr24-p7-14-q1": {
+      "sha": "f0e6439dd8cfd0c4554c79f236e1c2ec21c30c53d037decd82a9835a2d2fe728",
+      "why": "24 bản English at Work cùng một ấn bản ≥20, đạt giảm 10% số lượng.",
+      "reasons": [
+        "12 cuốn Basic Writing Handbook không đạt ngưỡng 20 cuốn giống nhau.",
+        "Đơn có 24 bản English at Work nên có một đầu sách đủ điều kiện.",
+        "Số 36 là tổng hai đầu sách, không áp dụng giảm riêng cho đầu sách chỉ 12 bản.",
+        "Đúng: 24 bản English at Work cùng một ấn bản ≥20, đạt giảm 10% số lượng."
+      ],
+      "evidence": "Orders of twenty or more identical books qualify for a 10 percent quantity discount. … English at Work, second edition: 24 copies at $16 each. … Basic Writing Handbook: 12 copies at $12 each.",
+      "evidenceVi": "Đơn từ 20 cuốn giống nhau được giảm 10%; English at Work ấn bản hai có 24 cuốn giá $16/cuốn, Basic Writing Handbook 12 cuốn giá $12/cuốn."
+    },
+    "v600-lr24-p7-14-q2": {
+      "sha": "26a7581f4976fdafd65f877c943c7f894c8267f438cf913d40cbe522d61700d5",
+      "why": "đặt trước trưa thứ Hai 4/3 thì thường gửi ngày làm việc tiếp theo là thứ Ba 5/3.",
+      "reasons": [
+        "Đúng: đặt trước trưa thứ Hai 4/3 thì thường gửi ngày làm việc tiếp theo là thứ Ba 5/3.",
+        "Thứ Sáu 8/3 là ngày hàng tới, không phải ngày dự kiến gửi.",
+        "18/3 là ngày khóa học bắt đầu, không phải ngày gửi hàng.",
+        "4/3 là ngày đặt, chính sách gửi ngày làm việc tiếp theo."
+      ],
+      "evidence": "Orders placed before noon are normally dispatched the following business day. … Placed: Monday, March 4, 10:20 A.M.",
+      "evidenceVi": "Đơn trước trưa thường được xuất ngày làm việc tiếp theo; đơn này đặt thứ Hai 4/3 lúc 10:20 sáng."
+    },
+    "v600-lr24-p7-14-q3": {
+      "sha": "a09503c3fe233e023d083a767dcb0071ddf412071432edf74e900146afbef668",
+      "why": "đặt 24 English at Work, nhận 22, thiếu hai; 12 handbook đầy đủ.",
+      "reasons": [
+        "22 là số bản English at Work đã nhận, không phải thiếu.",
+        "14 không phải chênh lệch giữa đặt và nhận; Writing Handbook đủ.",
+        "Đúng: đặt 24 English at Work, nhận 22, thiếu hai; 12 handbook đầy đủ.",
+        "12 là số handbook đã đủ, không phải số thiếu."
+      ],
+      "evidence": "English at Work, second edition: 24 copies at $16 each. … our staff counted only twenty-two copies of English at Work. All twelve writing handbooks are present.",
+      "evidenceVi": "Đặt 24 English at Work ấn bản hai; nhân viên đếm chỉ 22, cả 12 cuốn hướng dẫn viết đều có mặt."
+    },
+    "v600-lr24-p7-14-q4": {
+      "sha": "8b8cc3493469a2df13b77d60fda46cae99bc6cdd1d20c7b886e739de31cb9806",
+      "why": "báo thiếu ngay ngày hàng đến 8/3, trong hạn hai ngày làm việc, và giữ phiếu đóng gói.",
+      "reasons": [
+        "Không hủy đơn, chỉ yêu cầu gửi bù sách thiếu.",
+        "Đúng: báo thiếu ngay ngày hàng đến 8/3, trong hạn hai ngày làm việc, và giữ phiếu đóng gói.",
+        "Đơn chọn giao tiêu chuẩn, không trả thêm giao nhanh.",
+        "Giữ phiếu đóng gói và báo thiếu, không hoàn lại cả lô."
+      ],
+      "evidence": "If a shipment arrives incomplete, report the missing items within two business days and keep the packing slip until the issue is resolved. … Your shipment arrived today, Friday, March 8. … I have kept the packing slip",
+      "evidenceVi": "Nếu lô thiếu hàng, báo trong hai ngày làm việc và giữ phiếu đóng gói tới khi xử lý xong; hàng đến hôm nay thứ Sáu 8/3, Gomez đã giữ phiếu."
+    },
+    "v600-lr24-p7-14-q5": {
+      "sha": "bd4af25ffbe3742d2f68076d6877b17a226eee9566a0c4a2f90b73243520e318",
+      "why": "yêu cầu gửi hai cuốn còn thiếu càng sớm càng tốt để kịp lớp đầu.",
+      "reasons": [
+        "Không xin hóa đơn mới cho toàn bộ sách, cần bổ sung hàng.",
+        "Ngày bắt đầu khóa 18/3 là lý do cần sách sớm, không xin đổi lịch.",
+        "Không yêu cầu đổi ấn bản đã chọn.",
+        "Đúng: yêu cầu gửi hai cuốn còn thiếu càng sớm càng tốt để kịp lớp đầu."
+      ],
+      "evidence": "Since our first class is approaching, could you send the missing copies as soon as possible?",
+      "evidenceVi": "Vì buổi học đầu sắp đến, quý vị có thể gửi các bản còn thiếu càng sớm càng tốt không?"
+    },
+    "v600-lr24-p7-15-q1": {
+      "sha": "2908e32f45dc697f1a00d71dfe01067ae9f1677f6f62b6f227ce915ea7678496",
+      "why": "Sketching Outdoors yêu cầu người dự mang bút chì và sổ phác họa.",
+      "reasons": [
+        "Portrait Drawing đã gồm vật liệu cơ bản, không yêu cầu tự mang.",
+        "Ngoại lệ chỉ Sketching Outdoors, không phải cả ba lớp.",
+        "Watercolor Basics đã gồm vật liệu cần thiết, không phải lớp yêu cầu mang sổ và bút.",
+        "Đúng: Sketching Outdoors yêu cầu người dự mang bút chì và sổ phác họa."
+      ],
+      "evidence": "All courses include basic materials, except Sketching Outdoors, for which participants must bring a pencil and sketchbook.",
+      "evidenceVi": "Mọi lớp gồm vật liệu cơ bản ngoại trừ Sketching Outdoors, người dự cần mang bút chì và sổ phác họa."
+    },
+    "v600-lr24-p7-15-q2": {
+      "sha": "e17380b4fb0e9f7ffa7be6272f91abe8eb4847e0e895ea2c1cb5ca7f0cfb8b2d",
+      "why": "Noah được yêu cầu làm việc sáng thứ Bảy, trùng giờ lớp Sketching Outdoors.",
+      "reasons": [
+        "Không thông báo lớp ngoài trời bị hủy.",
+        "Biên nhận ghi đã trả $45, không nói bị thu hai lần.",
+        "Đúng: Noah được yêu cầu làm việc sáng thứ Bảy, trùng giờ lớp Sketching Outdoors.",
+        "Anh hỏi về vật liệu khi chuyển lớp, không nói mất bút chì."
+      ],
+      "evidence": "Sketching Outdoors: Saturday, 9 A.M.–noon, $45; meet at front entrance. … My employer has asked me to work on Saturday morning.",
+      "evidenceVi": "Sketching Outdoors sáng thứ Bảy 9 giờ tới trưa, giá $45; chủ lao động yêu cầu Noah làm việc sáng thứ Bảy."
+    },
+    "v600-lr24-p7-15-q3": {
+      "sha": "48ba9b2e37346422c5338efacf954a2a725b9a1e1dee2ac6b04a3cedf260b2bf",
+      "why": "Watercolor Basics là lớp chiều thứ Bảy 13–16 giờ, còn hai suất và Noah xác nhận chuyển.",
+      "reasons": [
+        "Đúng: Watercolor Basics là lớp chiều thứ Bảy 13–16 giờ, còn hai suất và Noah xác nhận chuyển.",
+        "Không có lớp Sketching khác được đề xuất; lớp ban đầu diễn ra sáng thứ Bảy.",
+        "Portrait Drawing học Chủ nhật, Noah đi thăm họ hàng ngày đó.",
+        "Noah muốn lớp cuối tuần, không chuyển sang ngày thường."
+      ],
+      "evidence": "Watercolor Basics: Saturday, 1–4 P.M., $60; Studio 2. … I am visiting relatives on Sunday. … The Saturday afternoon class has two places left. We can move your registration if you confirm today. … Please do that.",
+      "evidenceVi": "Watercolor Basics chiều thứ Bảy 13–16 giờ, $60 tại Studio 2; Noah thăm họ hàng Chủ nhật; trường còn hai chỗ lớp chiều và đồng ý chuyển nếu xác nhận trong ngày, Noah đồng ý."
+    },
+    "v600-lr24-p7-15-q4": {
+      "sha": "f3de5336adb8d921c03b27ff3f08b1b31d9cd1fd84aa0c8f5affdc5f2445525b",
+      "why": "xác nhận chuyển thứ Tư trước hạn thứ Năm 17 giờ, miễn phí chuyển; Watercolor $60 trừ $45 đã trả = $15.",
+      "reasons": [
+        "$45 là phí lớp ban đầu đã trả, không phải phần tăng.",
+        "$60 là toàn giá lớp mới, không cần trả lại toàn bộ.",
+        "Đúng: xác nhận chuyển thứ Tư trước hạn thứ Năm 17 giờ, miễn phí chuyển; Watercolor $60 trừ $45 đã trả = $15.",
+        "$10 là chênh lệch với Portrait Drawing $55, không phải lớp chiều thứ Bảy."
+      ],
+      "evidence": "Watercolor Basics: Saturday, 1–4 P.M., $60; Studio 2. … Class transfers are permitted at no extra cost if requested by Thursday at 5 P.M. If a replacement course costs more, the difference must be paid … Course: Sketching Outdoors … Payment received: $45 … Wednesday, May 8 — message exchange … The Saturday afternoon class has two places left. We can move your registration if you confirm today. … Please do that.",
+      "evidenceVi": "Watercolor chiều thứ Bảy $60; chuyển trước hạn thứ Năm 17 giờ không phí, khóa mới đắt hơn trả chênh lệch; Noah đã trả Sketching $45, xác nhận chuyển lớp chiều thứ Tư 8/5."
+    },
+    "v600-lr24-p7-15-q5": {
+      "sha": "03734c16d6a54f6b948b4cd361552a0458268b772cc84201cdbff7f349c90313",
+      "why": "lớp mới đã cung cấp các vật liệu/thiết bị cần thiết nên Noah không cần mang bút chì và sổ như lớp cũ.",
+      "reasons": [
+        "Không cần mua sổ mới; trường cung cấp mọi thứ cần cho lớp chiều.",
+        "Đúng: lớp mới đã cung cấp các vật liệu/thiết bị cần thiết nên Noah không cần mang bút chì và sổ như lớp cũ.",
+        "Lớp mới đắt hơn nên anh phải trả thêm, không được hoàn tiền.",
+        "Lớp chiều còn hai chỗ, đã nhận yêu cầu chuyển, không hết chỗ."
+      ],
+      "evidence": "Will I need to bring the pencil and sketchbook listed for my original course? … No, everything needed for the afternoon class is provided.",
+      "evidenceVi": "Tôi có cần mang bút chì và sổ phác họa ghi cho khóa ban đầu không? Không, mọi thứ cần thiết cho lớp chiều đều được cung cấp."
+    }
+  }
+}

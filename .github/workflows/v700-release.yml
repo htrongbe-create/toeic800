@@ -9,8 +9,9 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: toeic-mp3-pages
-  cancel-in-progress: false
+  # Preview may supersede only a preview. Main/manual publishing keeps the shared production lease.
+  group: ${{ github.ref == 'refs/heads/v700-study-hub' && 'toeic-v700-preview' || 'toeic-mp3-pages' }}
+  cancel-in-progress: ${{ github.ref == 'refs/heads/v700-study-hub' }}
 jobs:
   smoke:
     name: Test V700 in Chromium
@@ -434,6 +435,8 @@ jobs:
           node --check plan/site/v700/sentence-cues.js
           if [ -f plan/site/v700/part2-option-reasons.js ]; then node --check plan/site/v700/part2-option-reasons.js; fi
           if [ -f plan/site/v700/vocab-search-index.json ]; then python v700/test_vocab_index.py plan/site; fi
+          node v700/test_release_preflight.cjs plan/site
+          python v700/test_vocab_topics.py plan/site
           echo "Fresh full-source assembly passed without rebuilding original media."
   deploy:
     name: Publish verified English Compass
@@ -852,7 +855,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 34 clarified Reading questions and all core routes
+    name: Test 292 Reading questions, vocabulary round safety and all core routes
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -878,21 +881,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='7636ad99ca31166c7038a424ab20bd30254c0265'
-          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_clarity.py','v700/apply_reading_clarity.py','v700/test_reading_clarity.cjs','v700/install_vocab_search.py','v700/test_part6_quality.cjs','v700/revisions/revision-test.cjs'} | {'v700/reading-final-ambiguities/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/'+f for f in ['install_vocab_topics.py','test_vocab_topics.py','vocab-topics-curation.txt','vocab-topics-test.cjs','vocab-topics.css','vocab-topics.html','vocab-topics.js']}
+          base='e7f54fb822626142b0b088e6cef95547f4870ae4'
+          allowed={'.github/workflows/v700-release.yml','v700/apply_reading_bounded.py','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_bounded.py','v700/quality/LR02-p5.json','v700/quality/LR02-p6.json','v700/quality/LR03-p5.json','v700/quality/LR03-p6.json','v700/quality/LR04-p5.json','v700/quality/LR04-p6.json','v700/quality/LR05-p5.json','v700/quality/LR05-p6.json','v700/quality/LR22-p7.json','v700/quality/LR24-p7.json','v700/reading-bounded-recovery/candidate-drafts.json','v700/reading-bounded-recovery/manifest.json','v700/reading-bounded-recovery/qa.json','v700/test_quality.cjs','v700/test_reading_bounded.cjs','v700/test_reading_clarity.cjs','v700/test_reading_quality.cjs','v700/test_release_preflight.cjs','v700/vocab-topics-test.cjs','v700/vocab-topics.html','v700/vocab-topics.js'}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53143239011'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53159406596'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18404362616'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53143239011
-          assert art['digest']=='sha256:c57b151895dba2ed2e3578d11c52d8443d824c7e129e35f9eb1b2d114ffc6a1c'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18412200119'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53159406596
+          assert art['digest']=='sha256:084123e581b33f41a817c6f5b6ccd2405ccdbefaccc6b9dd1f33d8e8157bda69'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53143239011
+          run-id: 53159406596
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading and listening reviews
@@ -905,7 +908,8 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_reading_clarity.py "$RUNNER_TEMP/site"
+          python v700/apply_reading_bounded.py "$RUNNER_TEMP/site"
+          node v700/test_release_preflight.cjs "$RUNNER_TEMP/site"
           python v700/test_vocab_topics.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
@@ -916,6 +920,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_reading_bounded.cjs "$RUNNER_TEMP/site" --static
           node v700/vocab-topics-test.cjs "$RUNNER_TEMP/site"
           node v700/test_pilot_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_quality.cjs "$RUNNER_TEMP/site"
@@ -933,6 +938,7 @@ jobs:
           node v700/test_lr14_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_clarity.cjs "$RUNNER_TEMP/site"
+          node v700/test_reading_bounded.cjs "$RUNNER_TEMP/site"
           node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"

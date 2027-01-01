@@ -36,13 +36,40 @@ async function unitAndVm(){
  for(const [k,v] of Object.entries({scope:'all',order:'az',letter:'all',detailFilter:'all',quantity:'20',direction:'en',mode:'flash'}))elements[k].value=v;
  const storage=new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)]));
  const u={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
- const C={S:seed['ec-v27-state'],KEY:'ec-v27-state',storageOK:true};
- vm.runInNewContext(script,{document:{getElementById:k=>elements[k]||null,documentElement:{dataset:{}},addEventListener(){}},localStorage:u,EC27:C,URLSearchParams,location:{search:'',hash:''},addEventListener(){},fetch:async()=>({ok:true,json:async()=>data}),console});
+ const listeners={},docListeners={},dynamic={};let markup='';
+ Object.defineProperty(elements.practice,'innerHTML',{get:()=>markup,set:v=>{markup=v;for(const k of Object.keys(dynamic))delete dynamic[k];for(const m of v.matchAll(/\bid="([^"]+)"/g))dynamic[m[1]]={disabled:false}}});
+ const timers=new Map();let timerId=0,audios=[],utterances=[],voices=[],deviceCalls=0;
+ class FakeAudio{constructor(url){this.url=url;audios.push(this)}play(){return Promise.resolve()}pause(){this.paused=true}}
+ class FakeUtterance{constructor(text){this.text=text;utterances.push(this)}}
+ const math=Object.create(Math);math.random=()=>.417;
+ const context={document:{getElementById:k=>elements[k]||dynamic[k]||null,documentElement:{dataset:{}},addEventListener:(k,v)=>docListeners[k]=v},localStorage:u,URL,URLSearchParams,Math:math,location:{search:'',hash:'',origin:'http://localhost',href:'http://localhost/v700/vocab-topics.html',reload(){throw Error('Unexpected reload')}},addEventListener:(k,v)=>listeners[k]=v,fetch:async()=>({ok:true,json:async()=>data}),console,setTimeout:(f)=>{timers.set(++timerId,f);return timerId},clearTimeout:id=>timers.delete(id),Audio:FakeAudio,SpeechSynthesisUtterance:FakeUtterance,speechSynthesis:{getVoices:()=>voices,speak(){deviceCalls++},cancel(){}}};
+ context.window=context;vm.createContext(context);
+ vm.runInContext(fs.readFileSync(path.join(site,'compass-v27-core.js'),'utf8'),context);vm.runInContext(script,context);
  await new Promise(r=>setImmediate(r));assert.equal(elements.content.hidden,false);assert.equal(elements.loading.hidden,true);assert.match(elements.selection.textContent,/3[.]420/);
  assert.equal(elements.list.innerHTML.match(/class="word"/g).length,20);
  elements.family.value='finance';elements.family.onchange();assert.match(elements.selection.textContent,/Tài chính/);elements.search.value='hoa don';elements.search.oninput();assert.match(elements.list.innerHTML,/invoice/);
  assert.deepEqual(Object.fromEntries([...storage].map(([k,v])=>[k,JSON.parse(v)])),seed);
- console.log('PASS exact data, filter/search/letter/detail, due selected sense, unique rounds, additive basket, actual shipped JS initial render and no writes');
+ const click=(action,key)=>docListeners.click({target:{closest:()=>({dataset:{action,key},disabled:false})}});
+ const note=()=>elements.notice.hidden?'':elements.notice.textContent;
+ // Separate recorded and device audio. A resolved play promise alone is not
+ // a status claim; use actual onplaying. No voices is an honest limitation.
+ click('us','invoice');await Promise.resolve();assert.equal(audios.length,1);assert.equal(note(),'');audios[0].onplaying();assert.match(note(),/Đang phát MP3 US/);
+ click('us','abbreviation');assert.match(note(),/chưa có giọng tiếng Anh/);assert.equal(deviceCalls,0);assert.equal(audios.length,1);
+ click('example','abbreviation');assert.match(note(),/chưa có giọng tiếng Anh/);assert.equal(deviceCalls,0);
+ voices=[{lang:'en-GB',name:'Test British device'}];click('device-us','invoice');assert.equal(note(),'');assert.equal(deviceCalls,1);assert.equal(utterances.at(-1).lang,'en-GB');utterances.at(-1).onstart();assert.match(note(),/giọng thiết bị \(en-GB\).*Không phải MP3/);
+ click('example','abbreviation');assert.equal(note(),'');utterances.at(-1).onerror();assert.match(note(),/không phát được giọng đọc/);
+ click('us','invoice');assert.equal(note(),'');audios.at(-1).onerror();assert.match(note(),/MP3 trong kho không phát được/);assert.equal(deviceCalls,2); // no hidden fallback
+ click('us','abbreviation');assert.equal(note(),'');const timeout=[...timers.values()].at(-1);timeout();assert.match(note(),/không phát được giọng đọc/);
+ assert.deepEqual(Object.fromEntries([...storage].map(([k,v])=>[k,JSON.parse(v)])),seed);
+ elements.search.value='';elements.scope.value='new';elements.search.oninput();elements.quantity.value='10';elements.start.onclick();assert.match(markup,/Thẻ 1\/10/);const first=markup.match(/<strong>(.*?)<\/strong>/)[1];dynamic.reveal.onclick();dynamic.wrong.onclick();assert.match(markup,/Thẻ 2\/10/);
+ const second=markup.match(/<strong>(.*?)<\/strong>/)[1];elements.search.value='no-matching-vocabulary-xyz';elements.search.oninput();elements.family.value='travel';elements.family.onchange();assert.match(markup,/Thẻ 2\/10/);assert.ok(elements.start.disabled);assert.ok(!elements.roundStatus.hidden);
+ const state=JSON.parse(u.getItem('ec-v27-state'));state.cards['another tab']={term:'another tab',vi:'giữ lại',due:123};state.plans.other={done:true};u.setItem('ec-v27-state',JSON.stringify(state));listeners.storage({key:'ec-v27-state'});assert.match(markup,/Thẻ 2\/10/);listeners.pageshow({persisted:true});assert.match(markup,/Thẻ 2\/10/);
+ dynamic.reveal.onclick();const key=reg.rows.find(x=>x.term===second)?.key;assert.ok(key);
+ const later=JSON.parse(u.getItem('ec-v27-state'));later.cards['newer still']={term:'newer still',vi:'giữ lại',due:456};u.setItem('ec-v27-state',JSON.stringify(later));click('save-srs',key);
+ assert.deepEqual(JSON.parse(u.getItem('ec-v27-state')).cards['newer still'],later.cards['newer still']);assert.deepEqual(JSON.parse(u.getItem('ec-v27-state')).plans.other,{done:true});
+ const basketNew={...oldBasket,'another tab':{term:'another tab',vi:'giữ lại'}};u.setItem('ec-v700-dict-words-v1',JSON.stringify(basketNew));click('save-basket',key);assert.deepEqual(JSON.parse(u.getItem('ec-v700-dict-words-v1'))['another tab'],basketNew['another tab']);assert.match(markup,/Thẻ 2\/10/);
+ dynamic.right.onclick();for(let i=2;i<10;i++){dynamic.reveal.onclick();dynamic.right.onclick()}assert.match(markup,/9\/10 tự nhớ đúng/);elements.search.value='invoice';elements.search.oninput();assert.match(markup,/9\/10 tự nhớ đúng/);dynamic['retry-wrong'].onclick();assert.match(markup,/Thẻ 1\/1/);assert.equal(markup.match(/<strong>(.*?)<\/strong>/)[1],first);dynamic['cancel-round'].onclick();assert.match(markup,/Chọn bộ lọc/);assert.equal(elements.listSection.hidden,false);
+ console.log('PASS exact data and filters, real core VM: round pinned, 2/10 and retry retained, cross-tab latest-state writes preserve unrelated entries, explicit exit; recorded/device separate and actual start/error/timeout/no-voice statuses honest');
 }
 const types={'.html':'text/html; charset=utf-8','.json':'application/json; charset=utf-8','.js':'application/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.mp3':'audio/mpeg','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg'};
 const server=http.createServer((req,res)=>{try{const u=new URL(req.url,'http://localhost'),p=path.resolve(site,'.'+decodeURIComponent(u.pathname));if(!p.startsWith(site+path.sep))throw Error('path');const b=fs.readFileSync(p);
@@ -83,6 +110,28 @@ const server=http.createServer((req,res)=>{try{const u=new URL(req.url,'http://l
   await page.goto(url+'/v700/vocab-topics.html?family=finance&scope=due');await page.locator('#content').waitFor({state:'visible'});await page.locator('#start').click();await page.locator('#reveal').click();assert.match(await page.locator('#practice').innerText(),/invoice/);
   await page.locator('#practice [data-rating="good"]').click();assert.ok(await page.locator('#practice [data-rating="good"]').isDisabled());const rated=await saved();assert.equal(rated['ec-v27-state'].cards.invoice.reviews,oldCard.reviews+1);assert.ok(rated['ec-v27-state'].cards.invoice.due>now);assert.deepEqual(rated['ec-v27-state'].cards['old only'],otherCard);
   await page.locator('#right').click();assert.match(await page.locator('#practice').innerText(),/1\/1 tự nhớ đúng/);
+  // Mobile active round survives changes and another tab's actual writes.
+  await page.goto(url+'/v700/vocab-topics.html?family=finance&scope=new');await page.locator('#content').waitFor({state:'visible'});await page.locator('#quantity').selectOption('10');await page.locator('#start').click();
+  const firstTerm=await page.locator('#practice .cardface strong').innerText();await page.locator('#reveal').click();await page.locator('#wrong').click();const secondTerm=await page.locator('#practice .cardface strong').innerText();
+  await page.locator('#search').fill('no-matching-vocabulary-xyz');await page.locator('#family').selectOption('all');assert.match(await page.locator('#practice .score').innerText(),/Thẻ 2\/10/);assert.ok(await page.locator('#start').isDisabled());assert.ok(await page.locator('#roundStatus').isVisible());
+  const peer=await page.context().newPage();await peer.goto(url+'/v700/vocab-topics.html');await peer.locator('#content').waitFor({state:'visible'});
+  await peer.evaluate(()=>{const k='ec-v27-state',s=JSON.parse(localStorage.getItem(k));s.cards['other tab']={term:'other tab',vi:'giữ lại',due:123};s.plans.crossTab={done:true};localStorage.setItem(k,JSON.stringify(s));const b='ec-v700-dict-words-v1',o=JSON.parse(localStorage.getItem(b));o['other tab']={term:'other tab',vi:'giữ lại'};localStorage.setItem(b,JSON.stringify(o))});
+  await page.waitForFunction(()=>EC27.S.cards['other tab']?.vi==='giữ lại');assert.match(await page.locator('#practice .score').innerText(),/Thẻ 2\/10/);assert.equal(await page.locator('#practice .cardface strong').innerText(),secondTerm);
+  await page.locator('#reveal').click();await peer.evaluate(()=>{const k='ec-v27-state',s=JSON.parse(localStorage.getItem(k));s.cards['newer peer']={term:'newer peer',vi:'giữ lại',due:456};localStorage.setItem(k,JSON.stringify(s))});
+  await page.locator('#practice [data-action="save-srs"]').click();await page.locator('#practice [data-action="save-basket"]').click();
+  const cross=await saved();assert.equal(cross['ec-v27-state'].cards['newer peer'].vi,'giữ lại');assert.deepEqual(cross['ec-v27-state'].plans.crossTab,{done:true});assert.equal(cross['ec-v700-dict-words-v1']['other tab'].vi,'giữ lại');assert.equal(cross['ec-v27-state'].cards[T.norm(secondTerm)].vi,reg.rows.find(x=>x.term===secondTerm).vi);
+  await page.locator('#right').click();for(let i=2;i<10;i++){await page.locator('#reveal').click();await page.locator('#right').click()}
+  assert.match(await page.locator('#practice').innerText(),/9\/10 tự nhớ đúng/);await page.locator('#scope').selectOption('all');await page.locator('#search').fill('invoice');assert.match(await page.locator('#practice').innerText(),/9\/10 tự nhớ đúng/);await page.locator('#retry-wrong').click();assert.match(await page.locator('#practice .score').innerText(),/Thẻ 1\/1/);assert.equal(await page.locator('#practice .cardface strong').innerText(),firstTerm);await page.locator('#cancel-round').click();assert.ok(await page.locator('#listSection').isVisible());assert.ok(await page.locator('#start').isEnabled());assert.ok(await noOverflow());await peer.close();
+  // Quiz choice remains pinned if filters change after an incorrect answer.
+  await page.locator('#search').fill('');await page.locator('#family').selectOption('finance');await page.locator('#mode').selectOption('quiz');await page.locator('#start').click();
+  const qTerm=await page.locator('#practice .cardface strong').innerText(),qExpected=reg.byKey.get(qTerm).vi,qChoices=page.locator('#practice .quiz-options button'),qLabels=await qChoices.allTextContents();await qChoices.nth(qLabels.findIndex(x=>x.replace(/^[A-D]\.\s*/,'').trim()!==qExpected)).click();
+  await page.locator('#search').fill('unmatched-xyz');assert.equal(await page.locator('#practice .cardface strong').innerText(),qTerm);assert.match(await page.locator('#practice .quiz-feedback').innerText(),/Chưa đúng/);await page.locator('#quiz-next').click();assert.match(await page.locator('#practice .score').innerText(),/Câu 2\/10/);await page.locator('#cancel-round').click();
+  // Real no-device-voice branch, deliberately stubbed so this tests messaging,
+  // not claims that Chromium's or the user's installed speech voices work.
+  await page.goto(url+'/v700/vocab-topics.html');await page.locator('#content').waitFor({state:'visible'});await page.locator('#search').fill('abbreviation');
+  await page.evaluate(()=>Object.defineProperty(speechSynthesis,'getVoices',{configurable:true,value:()=>[]}));
+  const ab=entry('abbreviation');await ab.waitFor();assert.match(await ab.locator('[data-action="us"]').innerText(),/Thử giọng thiết bị US/);await ab.locator('[data-action="us"]').click();assert.match(await page.locator('#notice').innerText(),/chưa có giọng tiếng Anh/);
+  await ab.locator('summary').first().click();await ab.locator('[data-action="example"]').click();assert.match(await page.locator('#notice').innerText(),/chưa có giọng tiếng Anh/);assert.ok(await noOverflow());
   // Long source passages must remain collapsed by default and preserve both sides.
   const long=data.rows.find(x=>(x.example.length>500||x.exampleVi.length>500)&&T.filter(reg,{search:x.term}).findIndex(y=>y.key===x.key)<20);assert.ok(long);
   await page.goto(url+'/v700/vocab-topics.html');await page.locator('#content').waitFor({state:'visible'});await page.locator('#search').fill(long.term);const lr=entry(long.term);await lr.waitFor();await lr.locator('summary').first().click();
@@ -91,7 +140,7 @@ const server=http.createServer((req,res)=>{try{const u=new URL(req.url,'http://l
   // A representative actual dictionary-recorded MP3 in the complete assembled site.
   const audio=data.rows.find(x=>x.audioUS&&fs.existsSync(path.join(site,x.audioUS)));assert.ok(audio,'No representative source MP3 in complete assembled site');
   await page.goto(url+'/v700/vocab-topics.html');await page.locator('#content').waitFor({state:'visible'});await page.locator('#search').fill(audio.term);
-  const a=entry(audio.term);await a.waitFor();const req=page.waitForResponse(r=>r.url().includes('/'+audio.audioUS)&&r.ok(),{timeout:30000});await a.locator('[data-action="us"]').click();await req;
+  const a=entry(audio.term);await a.waitFor();assert.match(await a.locator('[data-action="us"]').innerText(),/MP3 US/);assert.match(await a.locator('[data-action="device-us"]').innerText(),/Thử giọng thiết bị US/);const req=page.waitForResponse(r=>r.url().includes('/'+audio.audioUS)&&r.ok(),{timeout:30000});await a.locator('[data-action="us"]').click();await req;await page.waitForFunction(()=>document.querySelector('#notice')?.textContent.includes('Đang phát MP3 US'),{},{timeout:12000});
   await page.setViewportSize({width:1280,height:900});assert.ok(await noOverflow());
   assert.deepEqual(errors,[]);assert.ok(requests.every(x=>x.startsWith(url+'/')),'Unexpected non-local resource request');
   console.log('PASS actual hub and vocabulary links, 320/393/1280 layout, topic/EN-VI/letter/detail, existing SRS and basket non-overwrite/additive save, explicit SRS due review, source MP3 request and one-answer topic quiz');

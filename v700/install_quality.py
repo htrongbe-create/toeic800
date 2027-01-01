@@ -175,7 +175,7 @@ def install(site,root=ROOT):
     active,archived=current_groups(data,site);validate_groups(active);rows=rows_from_sources(root)
     orig={q['id']:(g,q) for g in data['lessons'] if str(g.get('exam','')).startswith('LR') for q in g['questions']}
     generated={};historical=set();pub_registry=parse_js(site/'v700/revision-data.js')
-    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[]))
+    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepRevisions',{}).get('preservedArchivedQualityRows',[]))
     for qid,(exam,part,row) in rows.items():
         g,q=orig[qid];assert g['id'] not in archived or qid in archived_allowed,'Archived scoring groups immutable'
         assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
@@ -226,6 +226,7 @@ def install(site,root=ROOT):
     report['activeLR13Part7Revisions']=pub_registry.get('lr13Part7QualityRevisions',{}).get('questions',0)
     report['activeLR14Part7Revisions']=pub_registry.get('lr14Part7QualityRevisions',{}).get('questions',0)
     if 'readingClarityRevisions' in pub_registry:report['activeReadingClarityRevisions']=pub_registry['readingClarityRevisions']['questions']
+    if 'readingDeepRevisions' in pub_registry:report['activeReadingDeepRevisions']=pub_registry['readingDeepRevisions']['questions']
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app_labels,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar_labels,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)

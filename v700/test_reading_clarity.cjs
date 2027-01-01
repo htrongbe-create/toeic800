@@ -7,7 +7,8 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  const m=ctx.window.EC700Revisions,v=ctx.ECRevisionBank.build(bank,m),metadata=m.readingClarityRevisions;
  assert.equal(metadata.groups,22);assert.equal(metadata.questions,34);assert.equal(metadata.part5,18);assert.equal(metadata.part6,16);
  const qReport=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));assert.equal(qReport.optionReasonsCount,10000);assert.equal(qReport.activeReadingClarityRevisions,34);
- const revisions=m.revisions.slice(-13),groups=[];let checked=0;
+ const original=new Set(['LR31:r1','LR34:r1','LR36:r1','LR39:r1','LR40:r1','LR43:r1','LR45:r1','LR46:r1','LR47:r1','LR48:r1','LR49:r1','LR25:r2','LR35:r1']);
+ const revisions=m.revisions.filter(r=>original.has(r.exam+':'+r.id)),groups=[];assert.equal(revisions.length,13);let checked=0;
  for(const r of revisions){
   assert.equal(v.current(r.exam),r.id);const older=v.resolve(r.exam,r.parent),now=v.resolve(r.exam,r.id);
   assert.equal(ctx.ECExam86.parseExam(now,r.exam).total,200);
