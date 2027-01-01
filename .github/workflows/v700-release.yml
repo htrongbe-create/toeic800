@@ -233,6 +233,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Install FFmpeg duration verifier
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version
       - name: Install all original source packs and V700
         run: |
           set -euo pipefail
@@ -908,6 +915,13 @@ jobs:
           run-id: 53092563893
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
+      - name: Install FFmpeg duration verifier
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffprobe -version
       - name: Preserve 50 exams and past results; install 27 independently checked revisions and 108 MP3
         run: |
           python - <<'PY'
