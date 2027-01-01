@@ -853,21 +853,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='37168f82149244dca178d20fd7833b74c61f6071'
-          allowed={'.github/workflows/v700-release.yml','v700/install_quality.py','v700/test_quality.cjs','v700/quality/LR06-p5.json','v700/quality/LR07-p5.json','v700/quality/LR08-p5.json','v700/quality/LR09-p5.json'}
+          base='161a848f8e29ba59ce0c4446c564e6b731810f1e'
+          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/quality/LR10-p5.json','v700/quality/LR11-p5.json','v700/quality/LR12-p5.json','v700/quality/LR13-p5.json','v700/quality/LR14-p5.json','v700/quality/LR01-p6.json'}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53090987203'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53096892739'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18382785478'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53090987203
-          assert art['digest']=='sha256:59bda4806b52f2066b7007483cc716e4fe00c6d6c50eefb1e29e633f2318edb0'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18384113781'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53096892739
+          assert art['digest']=='sha256:fe69448906ac9539255bb0f85a1f737cdba2058de2ea15b4321b0119f3b848ba'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53090987203
+          run-id: 53096892739
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; improve review explanations
@@ -890,6 +890,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_pilot_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"
