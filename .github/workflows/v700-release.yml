@@ -852,7 +852,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 228 additional Reading and Listening reviews, 27 revised questions
+    name: Test 375 Listening reviews and 162 LR08–LR10 Part 7 questions
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -878,21 +878,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='54816432599e510e1d98fad12ce68dcc6857995f'
-          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_listening_metadata.cjs','v700/test_lr01_part7_quality.cjs','v700/test_lr06_part7_quality.cjs','v700/test_lr07_part7_quality.cjs','v700/test_lr06_part2_quality.cjs','v700/install_ec50.py','v700/install_quality.py','v700/install_lr01_part7_quality_revisions.py','v700/install_lr06_part7_quality_revisions.py','v700/install_lr07_part7_quality_revisions.py','v700/apply_reading_listening_combined.py'} | {'v700/lr'+e+'-part7-quality-revisions/'+f for e in ['01','06','07'] for f in ['manifest.json','candidates.json','qa.json']} | {'v700/quality/'+f+'.json' for f in ['LR01-p7','LR06-p7','LR07-p7','LR31-p1','LR32-p1','LR33-p1','LR34-p1','LR35-p1','LR36-p1','LR07-p4']}
+          base='e2a57f32c80c2f3fe05c080fccfe1a78be80b624'
+          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_listening_metadata.cjs','v700/apply_listening_metadata_5.py','v700/install_quality.py','v700/install_ec50.py','v700/install_lr08_part7_quality_revisions.py','v700/test_lr08_part7_quality.cjs','v700/install_lr09_part7_quality_revisions.py','v700/test_lr09_part7_quality.cjs','v700/install_lr10_part7_quality_revisions.py','v700/test_lr10_part7_quality.cjs'} | {'v700/lr08-part7-quality-revisions/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/lr09-part7-quality-revisions/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/lr10-part7-quality-revisions/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/quality/'+f+'.json' for f in ['LR37-p1','LR38-p1','LR39-p1','LR40-p1','LR41-p1','LR42-p1','LR08-p3','LR08-p4','LR43-p1','LR44-p1','LR45-p1','LR46-p1','LR47-p1','LR48-p1','LR49-p1','LR50-p1','LR09-p3','LR09-p4','LR02-p1','LR03-p1','LR04-p1','LR05-p1','LR15-p1','LR16-p1','LR17-p1','LR18-p1','LR19-p1','LR20-p1','LR21-p1','LR22-p1','LR23-p1','LR24-p1','LR10-p3','LR10-p4','LR08-p7','LR09-p7','LR10-p7']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53116698190'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53120197251'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18392358131'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53116698190
-          assert art['digest']=='sha256:fc704d5ebea813d89455b20c4b659755deb0f1367f9928052cf0ba206f4b9047'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18393419491'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53120197251
+          assert art['digest']=='sha256:052469b724a8aff9698a3e2096246eb101ce72445299dfd3c030b09294479179'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53116698190
+          run-id: 53120197251
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading repairs
@@ -905,7 +905,7 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_reading_listening_combined.py "$RUNNER_TEMP/site"
+          python v700/apply_listening_metadata_5.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs --unit
@@ -922,6 +922,9 @@ jobs:
           node v700/test_lr01_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_lr07_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr08_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr09_part7_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_lr10_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"

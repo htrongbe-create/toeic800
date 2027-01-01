@@ -340,6 +340,15 @@ def install(site,root=SRC):
     if (root/'install_lr07_part7_quality_revisions.py').is_file():
         from install_lr07_part7_quality_revisions import install as install_lr07_part7_quality
         install_lr07_part7_quality(site,root)
+    if (root/'install_lr08_part7_quality_revisions.py').is_file():
+        from install_lr08_part7_quality_revisions import install as install_lr08_part7_quality
+        install_lr08_part7_quality(site,root)
+    if (root/'install_lr09_part7_quality_revisions.py').is_file():
+        from install_lr09_part7_quality_revisions import install as install_lr09_part7_quality
+        install_lr09_part7_quality(site,root)
+    if (root/'install_lr10_part7_quality_revisions.py').is_file():
+        from install_lr10_part7_quality_revisions import install as install_lr10_part7_quality
+        install_lr10_part7_quality(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -410,6 +419,15 @@ def publication_paths(root=SRC):
     if (root/'install_lr07_part7_quality_revisions.py').is_file():
         from install_lr07_part7_quality_revisions import REPORT as lr07_part7_report
         result.add(lr07_part7_report)
+    if (root/'install_lr08_part7_quality_revisions.py').is_file():
+        from install_lr08_part7_quality_revisions import REPORT as lr08_part7_report
+        result.add(lr08_part7_report)
+    if (root/'install_lr09_part7_quality_revisions.py').is_file():
+        from install_lr09_part7_quality_revisions import REPORT as lr09_part7_report
+        result.add(lr09_part7_report)
+    if (root/'install_lr10_part7_quality_revisions.py').is_file():
+        from install_lr10_part7_quality_revisions import REPORT as lr10_part7_report
+        result.add(lr10_part7_report)
     return result
 
 if __name__=='__main__':

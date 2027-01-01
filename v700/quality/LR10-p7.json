@@ -1,0 +1,488 @@
+{
+  "schema": 1,
+  "exam": "LR10",
+  "part": 7,
+  "reviewed": 40,
+  "rows": {
+    "v90-lr10-p7-01-q1": {
+      "sha": "11ca02fab2b20e496c2a35a8a91f845497e41007fadc00a0aee5f6a974071223",
+      "why": "Mang đồng hồ cơ hoặc dùng pin đến để được đánh giá ban đầu miễn phí. Đúng: đánh giá ban đầu được miễn phí.",
+      "reasons": [
+        "Đúng: đánh giá ban đầu được miễn phí.",
+        "Cửa hàng không sửa đồng hồ thông minh.",
+        "Không nói pin thay mới được tặng miễn phí.",
+        "Linh kiện chuyên dụng có thể phát sinh chi phí."
+      ],
+      "evidence": "Bring in your mechanical or battery-operated watch for a free initial assessment.",
+      "evidenceVi": "Mang đồng hồ cơ hoặc dùng pin đến để được đánh giá ban đầu miễn phí."
+    },
+    "v90-lr10-p7-01-q2": {
+      "sha": "f93203b6be16a2f209090ef6900d6f30b23bfc309400b7a46f8b5990069d65ed",
+      "why": "thay pin đồng hồ thường không cần hẹn.",
+      "reasons": [
+        "Đúng: thay pin đồng hồ thường không cần hẹn.",
+        "Không nói đặt linh kiện chuyên dụng không cần hẹn.",
+        "Không nói sửa bộ máy cơ được làm không hẹn.",
+        "Cửa hàng không nhận sửa đồng hồ thông minh."
+      ],
+      "evidence": "A same-day battery-replacement service is available for most standard watches without an appointment.",
+      "evidenceVi": "Dịch vụ thay pin trong ngày dành cho hầu hết đồng hồ tiêu chuẩn không cần đặt hẹn."
+    },
+    "v90-lr10-p7-02-q1": {
+      "sha": "462e019bed997464ba36517ea8d4b5e0153f7688258b3d55b27e109c482a2285",
+      "why": "gửi yêu cầu trực tuyến trước khi gửi đồ.",
+      "reasons": [
+        "Đúng: gửi yêu cầu trực tuyến trước khi gửi đồ.",
+        "Nhãn gốc phải giữ nguyên, không được tháo.",
+        "Không yêu cầu khách đến cửa hàng trước.",
+        "Không yêu cầu liên hệ trực tiếp tài xế."
+      ],
+      "evidence": "Complete the return request in your account before posting the item.",
+      "evidenceVi": "Hoàn thành yêu cầu trả hàng trong tài khoản trước khi gửi bưu phẩm."
+    },
+    "v90-lr10-p7-02-q2": {
+      "sha": "f5ac6738ee2f9c1ff4002977391e1ec77c3a5d4cea0c5f4fa8b88e14978ae29c",
+      "why": "hàng lỗi hoặc giao sai được trả phí gửi.",
+      "reasons": [
+        "Quy định trả trong 21 ngày, không miễn phí vì quá hạn.",
+        "Quần áo đã mặc ngoài trời không được nhận.",
+        "Đổi ý không thuộc hai điều kiện miễn phí.",
+        "Đúng: hàng lỗi hoặc giao sai được trả phí gửi."
+      ],
+      "evidence": "You will receive a prepaid shipping label if the item is incorrect or defective. In every other case, return postage is paid by the customer.",
+      "evidenceVi": "Bạn nhận tem gửi hàng đã trả phí nếu sản phẩm sai hoặc bị lỗi. Mọi trường hợp khác khách tự trả phí gửi."
+    },
+    "v90-lr10-p7-03-q1": {
+      "sha": "1038e076626a8039981098f2ee636cf15f8d739fc015c5562794cb72bbfda1ec",
+      "why": "Inez đề xuất lùi nửa giờ, từ 7:00 thành 7:30.",
+      "reasons": [
+        "Không đề xuất rút ngắn thời gian bữa ăn.",
+        "Đúng: Inez đề xuất lùi nửa giờ, từ 7:00 thành 7:30.",
+        "6:30 là chuyển sớm hơn nửa giờ, không lùi.",
+        "Không định hủy lịch đặt tại nhà hàng."
+      ],
+      "evidence": "Our booking is at seven. I'll call the restaurant and push it back half an hour.",
+      "evidenceVi": "Lịch đặt của ta lúc bảy giờ. Tôi sẽ gọi nhà hàng lùi lại nửa giờ."
+    },
+    "v90-lr10-p7-03-q2": {
+      "sha": "b41abd798244f5219a14fa7a83ef99f0487ce283c73734841e7d583336568c2f",
+      "why": "hỏi nhà hàng về việc điều chỉnh thực đơn.",
+      "reasons": [
+        "Đúng: hỏi nhà hàng về việc điều chỉnh thực đơn.",
+        "Không yêu cầu thuê thêm người phục vụ.",
+        "Không hỏi thay đổi địa chỉ nhà hàng.",
+        "Không nói giảm tổng số lượng khách."
+      ],
+      "evidence": "Two of the guests don't eat seafood. Can you ask whether the tasting menu can be adapted?",
+      "evidenceVi": "Hai khách không ăn hải sản. Hỏi giúp thực đơn nếm thử có điều chỉnh được không?"
+    },
+    "v90-lr10-p7-04-q1": {
+      "sha": "1c1ec0d4a98302448f0699fc34ccf47afb5aa15581420499c178b7a819c2e8c9",
+      "why": "hai thành viên sẽ đi công việc bên ngoài.",
+      "reasons": [
+        "Không nói nền tảng không dùng được hôm đó.",
+        "Đúng: hai thành viên sẽ đi công việc bên ngoài.",
+        "Không nói phòng họp quá nhỏ.",
+        "Màn chiếu có sẵn, không nói bị hỏng."
+      ],
+      "evidence": "two members will be conducting supplier visits that day, and we would like them to participate in the demonstration.",
+      "evidenceVi": "Hai thành viên sẽ đi thăm nhà cung cấp hôm đó và chúng tôi muốn họ tham gia buổi trình diễn."
+    },
+    "v90-lr10-p7-04-q2": {
+      "sha": "700364a511fc5073c1f08edd7b58933e498d98df90e946b9b5bc8e73e7af5ed1",
+      "why": "Thứ Năm cùng giờ có thuận tiện thay thế không? Đúng: đề xuất thứ Năm cùng giờ.",
+      "reasons": [
+        "Thứ Hai là lịch ban đầu cần đổi.",
+        "Đúng: đề xuất thứ Năm cùng giờ.",
+        "Không đề xuất đổi sang thứ Ba.",
+        "Không đề xuất dời sang thứ Sáu."
+      ],
+      "evidence": "Would Thursday at the same time be suitable instead?",
+      "evidenceVi": "Thứ Năm cùng giờ có thuận tiện thay thế không?"
+    },
+    "v90-lr10-p7-04-q3": {
+      "sha": "0ee7d88c2e09e6acd99ee5ee0fb3e30b53f79f29e18e3bbcaf7bf8f09428c9c7",
+      "why": "Sau khi đọc trước, nhóm có thể đặt các câu hỏi cụ thể hơn khi trình diễn. Đúng: chuẩn bị câu hỏi trọng tâm hơn.",
+      "reasons": [
+        "Không yêu cầu in tài liệu quảng cáo.",
+        "Không nói sẽ cài đặt nền tảng ngay lập tức.",
+        "Đúng: chuẩn bị câu hỏi trọng tâm hơn.",
+        "Không liên quan tới so sánh giá phòng họp."
+      ],
+      "evidence": "Having read it beforehand, the team should be able to ask more specific questions during the demonstration.",
+      "evidenceVi": "Sau khi đọc trước, nhóm có thể đặt các câu hỏi cụ thể hơn khi trình diễn."
+    },
+    "v90-lr10-p7-05-q1": {
+      "sha": "418c15e1dd6cd9b0952dc2e299ae35dc32086b3ee0a5a74a4ede7b1d6e4faaf8",
+      "why": "vải tái sử dụng từ băng rôn quảng cáo.",
+      "reasons": [
+        "Không sử dụng bao bì giấy làm vật liệu.",
+        "Không nói dùng đồng phục bông mới.",
+        "Đúng: vải tái sử dụng từ băng rôn quảng cáo.",
+        "Túi nhỏ trước đây cũng dùng vải tái chế, không nói da."
+      ],
+      "evidence": "Sable Road Accessories has introduced a bag made from fabric recovered from discarded advertising banners.",
+      "evidenceVi": "Sable Road Accessories ra mắt túi làm từ vải thu hồi từ băng rôn quảng cáo bị bỏ đi."
+    },
+    "v90-lr10-p7-05-q2": {
+      "sha": "f92fb59d0c73d8735160b4ee7407b98cb9dafb3b00aa82871bff5c68ba341d96",
+      "why": "các họa tiết khác nhau giữa từng chiếc.",
+      "reasons": [
+        "Không nói kích thước túi được giữ bí mật.",
+        "Không nói chất vải trong suốt.",
+        "Không yêu cầu video quay từng sản phẩm.",
+        "Đúng: các họa tiết khác nhau giữa từng chiếc."
+      ],
+      "evidence": "the new bags differ in appearance because designers retain portions of the original banner patterns. The company therefore photographs each finished bag individually before listing it online.",
+      "evidenceVi": "Các túi mới khác nhau về hình dáng bên ngoài vì giữ phần họa tiết băng rôn gốc. Do vậy công ty chụp riêng từng chiếc trước khi đăng bán."
+    },
+    "v90-lr10-p7-05-q3": {
+      "sha": "7efbb5432ed136db46f8138bb3ddce3d9351c4b516c31c921c7e43d075e55c45",
+      "why": "phụ thuộc lượng vải thu hồi có sẵn.",
+      "reasons": [
+        "Có các nhà thiết kế giữ phần hoa văn gốc.",
+        "Công ty chụp mỗi túi, không thiếu máy ảnh.",
+        "Sản phẩm được đăng bán trên mạng.",
+        "Đúng: phụ thuộc lượng vải thu hồi có sẵn."
+      ],
+      "evidence": "Production is limited by the amount of fabric collected, so customers cannot currently request identical items in large quantities.",
+      "evidenceVi": "Sản xuất bị giới hạn bởi lượng vải thu gom, nên khách hiện không thể yêu cầu số lượng lớn sản phẩm giống hệt."
+    },
+    "v90-lr10-p7-06-q1": {
+      "sha": "076e1899bc263e8e0581ff12b8890307c0f52a6942f5245c78553711dc89acda",
+      "why": "bản điện tử trở thành hình thức mặc định.",
+      "reasons": [
+        "Không thông báo chi nhánh ngừng đón khách.",
+        "Bản giấy vẫn có thể được yêu cầu, không bị cấm.",
+        "Đúng: bản điện tử trở thành hình thức mặc định.",
+        "Không nói phí hội viên tăng kể từ ngày này."
+      ],
+      "evidence": "From October 1, members of the West Brook Credit Union will receive monthly account summaries electronically unless they request printed statements.",
+      "evidenceVi": "Từ ngày 1 tháng Mười, hội viên nhận bản tóm tắt tài khoản điện tử hàng tháng trừ khi yêu cầu bản in."
+    },
+    "v90-lr10-p7-06-q2": {
+      "sha": "7cebbaed375df88c409217947dfb0048dcc90de1a61ebf0048a8600d90052fff",
+      "why": "Hội viên chọn tiếp tục nhận sao kê qua bưu điện không phải trả phí cho dịch vụ đó. Đúng: không phát sinh phí nhận bản giấy.",
+      "reasons": [
+        "Không nói người nhận phải trả phí mở tài khoản.",
+        "Đúng: không phát sinh phí nhận bản giấy.",
+        "Không thu phí mỗi tháng cho dịch vụ.",
+        "Không có phí giao một lần được đề cập."
+      ],
+      "evidence": "Members who choose to continue receiving statements by post will not be charged for the service.",
+      "evidenceVi": "Hội viên chọn tiếp tục nhận sao kê qua bưu điện không phải trả phí cho dịch vụ đó."
+    },
+    "v90-lr10-p7-06-q3": {
+      "sha": "5b36be1bc24309a9676f153e1fad2b274e3dba3e89621cb46a2d18b11664d3ea",
+      "why": "Để giữ sao kê giấy, hãy cập nhật tùy chọn muộn nhất 20/9 hoặc đến chi nhánh mang theo thẻ hội viên. Đúng: mang thẻ hội viên tới chi nhánh.",
+      "reasons": [
+        "Không yêu cầu bản in của email.",
+        "Không yêu cầu mang theo một tờ báo cũ.",
+        "Không cần mang máy tính tới chi nhánh.",
+        "Đúng: mang thẻ hội viên tới chi nhánh."
+      ],
+      "evidence": "To retain paper statements, update your preferences by September 20 or visit a branch with your membership card.",
+      "evidenceVi": "Để giữ sao kê giấy, hãy cập nhật tùy chọn muộn nhất 20/9 hoặc đến chi nhánh mang theo thẻ hội viên."
+    },
+    "v90-lr10-p7-07-q1": {
+      "sha": "826e46727f61ce5b7a2e7d09337bc6383c72f523a7fa5ce72556aded8adb748d",
+      "why": "phải nói được ngôn ngữ khác ngoài Anh.",
+      "reasons": [
+        "Không yêu cầu phải có bằng du lịch.",
+        "Không quy định năm năm kinh nghiệm làm việc.",
+        "Hiểu địa phương là lợi thế, không đòi biết từng phố.",
+        "Đúng: phải nói được ngôn ngữ khác ngoài Anh."
+      ],
+      "evidence": "Applicants must speak English and at least one other language.",
+      "evidenceVi": "Ứng viên phải nói được tiếng Anh và ít nhất một ngôn ngữ khác."
+    },
+    "v90-lr10-p7-07-q2": {
+      "sha": "ffba45a9e84561dbdec28b1174dd97c1dce4411154541e27a314f9207044ea8b",
+      "why": "làm thứ Bảy cách tuần, không mỗi tuần.",
+      "reasons": [
+        "Không nói làm việc thứ Bảy tại nhà.",
+        "Đúng: làm thứ Bảy cách tuần, không mỗi tuần.",
+        "Alternate Saturdays nghĩa là cách tuần, không phải tất cả.",
+        "Vẫn có thứ Bảy phải làm việc."
+      ],
+      "evidence": "The successful candidate will work four days each week, including alternate Saturdays.",
+      "evidenceVi": "Ứng viên trúng tuyển làm bốn ngày mỗi tuần, gồm các thứ Bảy xen kẽ."
+    },
+    "v90-lr10-p7-07-q3": {
+      "sha": "08d196f585fbbeb167a480bee4c1a1a2428082f739f913975d895d0dd5781022",
+      "why": "được đào tạo định hướng về địa phương.",
+      "reasons": [
+        "Đây là vị trí tạm thời, không hợp đồng vĩnh viễn.",
+        "Không hứa sẽ cấp chứng chỉ ngôn ngữ.",
+        "Không đề cập cung cấp phương tiện miễn phí.",
+        "Đúng: được đào tạo định hướng về địa phương."
+      ],
+      "evidence": "a comprehensive local orientation will be provided.",
+      "evidenceVi": "Sẽ cung cấp hướng dẫn đầy đủ về địa phương."
+    },
+    "v90-lr10-p7-08-q1": {
+      "sha": "ed0dbf5d37ef09b4697bd237bc187a8615717dcc4785ca15ad48efcb5beb4017",
+      "why": "thay đổi việc mua văn phòng phẩm thường dùng.",
+      "reasons": [
+        "Không áp dụng cho hợp đồng thuê văn phòng.",
+        "Máy tính vẫn mua theo quy trình IT hiện tại.",
+        "Đúng: thay đổi việc mua văn phòng phẩm thường dùng.",
+        "Không đề cập tất cả vé phương tiện giao thông."
+      ],
+      "evidence": "The change affects only routine office supplies; computer equipment will continue to be purchased through the IT procurement team.",
+      "evidenceVi": "Thay đổi chỉ ảnh hưởng vật tư văn phòng thường dùng; thiết bị máy tính vẫn mua qua nhóm thu mua IT."
+    },
+    "v90-lr10-p7-08-q2": {
+      "sha": "129f1dd17ec22a247c6ecb97c19d85f2154fbf059f1755e5c57a73d8368810fd",
+      "why": "các đơn đã xác nhận sẽ đến đúng lịch.",
+      "reasons": [
+        "Không chuyển đơn đã xác nhận sang IT.",
+        "Yêu cầu rõ không phải nhập lại đơn cũ.",
+        "Không nói các đơn xác nhận bị hủy.",
+        "Đúng: các đơn đã xác nhận sẽ đến đúng lịch."
+      ],
+      "evidence": "Any orders already confirmed by Dawn will arrive as scheduled. Please do not duplicate existing orders in the new portal.",
+      "evidenceVi": "Đơn đã được Dawn xác nhận vẫn tới theo lịch. Không nhập trùng đơn cũ vào cổng mới."
+    },
+    "v90-lr10-p7-08-q3": {
+      "sha": "30b54ef80e062209b6a297e556bca2888c0c702bc9427a23f688ca502617f2fb",
+      "why": "video nằm trong khu tài nguyên nhân viên.",
+      "reasons": [
+        "Không chỉ học tại cửa hàng cũ.",
+        "Hóa đơn nhà cung cấp không phải tài liệu học được nêu.",
+        "Không tìm trong sổ tay sửa chữa máy tính.",
+        "Đúng: video nằm trong khu tài nguyên nhân viên."
+      ],
+      "evidence": "A short training video demonstrating the ordering process is now available in the staff resources section.",
+      "evidenceVi": "Video hướng dẫn ngắn minh họa quy trình đặt hàng hiện có trong mục tài nguyên nhân viên."
+    },
+    "v90-lr10-p7-10-q1": {
+      "sha": "131ce5eb730de90839b629cc8facdefc9c98c831fde2c0c7256f900ea81c8e8b",
+      "why": "gộp sản phẩm nhiều cửa hàng trong một lần giao.",
+      "reasons": [
+        "Mỗi cửa hàng vẫn xử lý đơn trực tuyến riêng.",
+        "Không nói mục đích chính là đào tạo tài xế.",
+        "Các cửa hàng bán nhiều nhóm sản phẩm khác nhau.",
+        "Đúng: gộp sản phẩm nhiều cửa hàng trong một lần giao."
+      ],
+      "evidence": "Three independent shops in Clearfield have started a joint delivery service, allowing customers to order from any of the businesses and receive everything in a single delivery.",
+      "evidenceVi": "Ba cửa hàng độc lập tại Clearfield mở dịch vụ giao chung, để khách đặt từ các cửa hàng và nhận tất cả trong một lần giao."
+    },
+    "v90-lr10-p7-10-q2": {
+      "sha": "a4f191f18d290cf59f9fa0dcd740254ae97600d52052cd9b18fec688e321670d",
+      "why": "dùng mã tham chiếu trên các trang web.",
+      "reasons": [
+        "Không yêu cầu gọi trực tiếp từng tài xế.",
+        "Không dùng danh sách viết tay để liên kết đơn.",
+        "Đúng: dùng mã tham chiếu trên các trang web.",
+        "Không yêu cầu dùng chung mật khẩu giữa cửa hàng."
+      ],
+      "evidence": "customers selecting the shared delivery option receive a reference code that can be entered on the other shops' websites.",
+      "evidenceVi": "Khách chọn giao chung nhận mã tham chiếu có thể nhập trên trang web cửa hàng khác."
+    },
+    "v90-lr10-p7-10-q3": {
+      "sha": "85c5c83e1227dde21f884e0aba3a69f65c2f9ff2f328fb11b8bd02ed7bc508d3",
+      "why": "thêm ngày thứ Ba vào lịch giao chung.",
+      "reasons": [
+        "Đúng: thêm ngày thứ Ba vào lịch giao chung.",
+        "Không thông báo thêm Chủ nhật vào lịch.",
+        "Thứ Tư đã có trong tháng đầu tiên.",
+        "Thứ Sáu đã có trong lịch ban đầu."
+      ],
+      "evidence": "The partners have announced that Tuesdays will be added in response to demand from customers who work from home early in the week.",
+      "evidenceVi": "Các đối tác thông báo thêm thứ Ba để đáp ứng khách làm việc tại nhà đầu tuần."
+    },
+    "v90-lr10-p7-10-q4": {
+      "sha": "faf61f2632b5f771fb7d434ad34289b869ac18cb2e2efc1fb75d08c5003491a3",
+      "why": "hiệu sách địa phương có thể tham gia sau.",
+      "reasons": [
+        "Không nói các nhà máy phần cứng tham gia.",
+        "Đúng: hiệu sách địa phương có thể tham gia sau.",
+        "Tiệm bánh đã là một đối tác hiện tại.",
+        "Cửa hàng rau quả đã là thành viên hiện tại."
+      ],
+      "evidence": "They are also considering allowing local bookshops to join, although details have not yet been agreed.",
+      "evidenceVi": "Họ cũng cân nhắc cho các hiệu sách địa phương tham gia, dù chi tiết chưa thống nhất."
+    },
+    "v90-lr10-p7-11-q1": {
+      "sha": "11c3ab31734328c56fa150915f34445ee37f65494e5b4ca05486230a8a2c0f19",
+      "why": "cần dịch giấy chứng nhận đăng ký ngay.",
+      "reasons": [
+        "Đúng: cần dịch giấy chứng nhận đăng ký ngay.",
+        "Tài liệu giới thiệu chưa cần được dịch.",
+        "Không yêu cầu dịch chương trình cuộc họp.",
+        "Không đề nghị dịch một bảng báo giá."
+      ],
+      "evidence": "Our client needs a certified translation of a 200-word registration certificate for a meeting on Wednesday morning. We do not need the company brochure translated yet.",
+      "evidenceVi": "Khách hàng cần bản dịch có chứng nhận giấy đăng ký 200 từ cho cuộc họp sáng thứ Tư. Chưa cần dịch tài liệu giới thiệu công ty."
+    },
+    "v90-lr10-p7-11-q2": {
+      "sha": "039cf789934bdeb3b5a0267fbd9dc7519fbccde9bb1f0c790b1f71328b8959c1",
+      "why": "nhận sáng thứ Hai trước 16 giờ, Priority bảo đảm ngày làm việc kế.",
+      "reasons": [
+        "Cần bản có chứng nhận và hoàn thành ngày kế, không tiêu chuẩn không chứng nhận.",
+        "Gói Standard có thời hạn tới ba ngày làm việc, không đảm bảo thứ Ba.",
+        "Giao qua bưu điện không quyết định thời gian dịch.",
+        "Đúng: nhận sáng thứ Hai trước 16 giờ, Priority bảo đảm ngày làm việc kế."
+      ],
+      "evidence": "Priority (next working day) $0.27 per word;… Documents received after 4 PM count as received the following business day.… To: Lingua Bridge, 10:15 AM Monday.… Please use the service that guarantees readiness on Tuesday",
+      "evidenceVi": "Gói ưu tiên ngày làm việc tiếp theo giá 0,27 đô mỗi từ… Tài liệu đến sau 4 giờ chiều tính sang ngày làm việc kế… Thư gửi lúc 10:15 thứ Hai… Cần dịch vụ bảo đảm hoàn thành thứ Ba."
+    },
+    "v90-lr10-p7-11-q3": {
+      "sha": "e726c4a88bc1076f9f9e71db948ce5c5407d249804355fe7f872499fe5825fa5",
+      "why": "Gói ưu tiên giá 0,27 đô mỗi từ, dịch chứng nhận thêm 12 đô mỗi tài liệu… Cần dịch chứng nhận giấy đăng ký 200 từ… Cần gói bảo đảm hoàn thành thứ Ba. Đúng: 200×0,27 +12 = 66 đô.",
+      "reasons": [
+        "48 đô bằng gói Standard 200×0,18 cộng 12, không đúng gói.",
+        "Đúng: 200×0,27 +12 = 66 đô.",
+        "36 đô là giá Standard chưa chứng nhận.",
+        "54 đô là giá dịch ưu tiên chưa cộng phí chứng nhận."
+      ],
+      "evidence": "Priority (next working day) $0.27 per word; Certified translations incur an additional $12 per document.… Our client needs a certified translation of a 200-word registration certificate for a meeting on Wednesday morning.… Please use the service that guarantees readiness on Tuesday",
+      "evidenceVi": "Gói ưu tiên giá 0,27 đô mỗi từ, dịch chứng nhận thêm 12 đô mỗi tài liệu… Cần dịch chứng nhận giấy đăng ký 200 từ… Cần gói bảo đảm hoàn thành thứ Ba."
+    },
+    "v90-lr10-p7-11-q4": {
+      "sha": "1ebaca1860637a5ac1f289c2b2a4e16008233cae9cc8f4fe7b388779911fd091",
+      "why": "Xin gửi email bản chứng nhận cuối thay vì gửi bưu điện được không? Đúng: gửi bản hoàn chỉnh qua email.",
+      "reasons": [
+        "Cô nói rõ không gửi qua bưu điện.",
+        "Không yêu cầu giao bằng xe chuyển phát.",
+        "Không yêu cầu đến lấy trực tiếp tại văn phòng.",
+        "Đúng: gửi bản hoàn chỉnh qua email."
+      ],
+      "evidence": "Could you also email the final certified copy rather than mailing it?",
+      "evidenceVi": "Xin gửi email bản chứng nhận cuối thay vì gửi bưu điện được không?"
+    },
+    "v90-lr10-p7-11-q5": {
+      "sha": "512db1bf397b3f6cb64453ee24c4cf54354099d5be76ec183664861a214bd22e",
+      "why": "trả tiền sau khi duyệt bản dịch cuối.",
+      "reasons": [
+        "Tài liệu giới thiệu chưa cần dịch, không phải mốc trả tiền.",
+        "Không yêu cầu thanh toán trước khi bắt đầu.",
+        "Cuộc họp là lúc cần bản dịch, không mốc thanh toán.",
+        "Đúng: trả tiền sau khi duyệt bản dịch cuối."
+      ],
+      "evidence": "Payment is due after the client approves the final text.",
+      "evidenceVi": "Thanh toán đến hạn sau khi khách duyệt văn bản cuối."
+    },
+    "v90-lr10-p7-12-q1": {
+      "sha": "954426ec2f22c29c96a47211e2bc2d095670c1f1d1ac01bed60fef8ac284b495",
+      "why": "học sinh chưa đủ tuổi tối thiểu 12.",
+      "reasons": [
+        "Đúng: học sinh chưa đủ tuổi tối thiểu 12.",
+        "Không nói buổi tham quan quá ngắn.",
+        "11:30 trước lúc rời đi 14:30.",
+        "Vé ngày bao gồm hai buổi, không nói này phải trả thêm."
+      ],
+      "evidence": "11:30 guided laboratory tour (ages 12+, 60 min)… All six members are eleven years old",
+      "evidenceVi": "11:30 tham quan phòng thí nghiệm, từ 12 tuổi, 60 phút… Cả sáu thành viên đều 11 tuổi."
+    },
+    "v90-lr10-p7-12-q2": {
+      "sha": "eaffbf97f53e12105a6e2d85138a2cff0a9621c25418eefef03ac21beedfccf7",
+      "why": "trình diễn quang học lúc 10 giờ, từ 8 tuổi.",
+      "reasons": [
+        "Xưởng năng lượng lúc 13 giờ, đã được chọn cho buổi chiều.",
+        "Phim thiên văn lúc 15 giờ, sau lúc rời đi.",
+        "Tham quan phòng thí nghiệm tối thiểu 12 tuổi.",
+        "Đúng: trình diễn quang học lúc 10 giờ, từ 8 tuổi."
+      ],
+      "evidence": "10:00 interactive optics demonstration (ages 8+, 45 min); 11:30 guided laboratory tour (ages 12+, 60 min); 13:00 renewable-energy model workshop (ages 10+, 75 min); 15:00 planetarium film (all ages, 40 min).… All six members are eleven years old,… Can you reserve one other age-appropriate activity in the morning as well?",
+      "evidenceVi": "10:00 trình diễn quang học từ 8 tuổi; 11:30 tham quan phòng thí nghiệm từ 12; 13:00 xưởng mô hình năng lượng từ 10; 15:00 phim thiên văn mọi tuổi… Cả sáu em 11 tuổi… Đặt thêm một hoạt động buổi sáng đúng độ tuổi được không?"
+    },
+    "v90-lr10-p7-12-q3": {
+      "sha": "a0f027bc8b7bbf39892d02056bae545a9276886e143e3a4e28d0f6fc5f6b37ec",
+      "why": "13:00 xưởng mô hình năng lượng tái tạo, từ 10 tuổi, 75 phút. Đúng: 13:00 +75 phút = 14:15.",
+      "reasons": [
+        "14:30 là giờ nhóm rời trung tâm, không giờ kết thúc xưởng.",
+        "13:45 chỉ cộng 45 phút, không đủ 75 phút.",
+        "Đúng: 13:00 +75 phút = 14:15.",
+        "15:00 là giờ phim thiên văn, không giờ xưởng xong."
+      ],
+      "evidence": "13:00 renewable-energy model workshop (ages 10+, 75 min)",
+      "evidenceVi": "13:00 xưởng mô hình năng lượng tái tạo, từ 10 tuổi, 75 phút."
+    },
+    "v90-lr10-p7-12-q4": {
+      "sha": "f1f4441299c1c242f3e701757552e971ebbc68453f2bd115fa78912a8d0fdac3",
+      "why": "Nan và một giáo viên khác, hai người lớn.",
+      "reasons": [
+        "Không chỉ một người, còn một giáo viên khác.",
+        "Tám là số cả nhóm gồm sáu em và hai người lớn.",
+        "Đúng: Nan và một giáo viên khác, hai người lớn.",
+        "Sáu là số thành viên học sinh, không giáo viên."
+      ],
+      "evidence": "I'll accompany them with another teacher.",
+      "evidenceVi": "Tôi sẽ cùng một giáo viên khác đi với các em."
+    },
+    "v90-lr10-p7-12-q5": {
+      "sha": "516a43e90286ad6da245b9963906b2429b42530f28af52608ccd261703ab97a8",
+      "why": "Vé ngày gồm quyền vào hai buổi bất kỳ; cần đặt trước. Đúng: vé vào hai buổi có đặt chỗ.",
+      "reasons": [
+        "Không bao gồm phương tiện về trường.",
+        "Không giới hạn vé chỉ vào một bộ phim.",
+        "Đúng: vé vào hai buổi có đặt chỗ.",
+        "Không bao gồm cả bốn buổi trong một vé."
+      ],
+      "evidence": "The day pass includes admission to any two sessions; reservations are required.",
+      "evidenceVi": "Vé ngày gồm quyền vào hai buổi bất kỳ; cần đặt trước."
+    },
+    "v90-lr10-p7-15-q1": {
+      "sha": "37e3b84d0495372ed34f4e265f989a7915244546f312fefa4ab53ef2c6a3806e",
+      "why": "Nhóm Làm vườn Redhill tổ chức lớp cuối tuần miễn phí về làm vườn ban công. Đúng: các buổi hướng dẫn làm vườn.",
+      "reasons": [
+        "Đúng: các buổi hướng dẫn làm vườn.",
+        "Không đề xuất khóa học về tiếp thị.",
+        "Không xin mua bất động sản hoặc tòa nhà.",
+        "Sự kiện miễn phí, không triển lãm thu phí."
+      ],
+      "evidence": "Redhill Garden Group, free weekend workshops on preparing balcony gardens.",
+      "evidenceVi": "Nhóm Làm vườn Redhill tổ chức lớp cuối tuần miễn phí về làm vườn ban công."
+    },
+    "v90-lr10-p7-15-q2": {
+      "sha": "5460edf694bafe69596c7cf81e8db3ccf180f5863fe22e1052bcca6f25438307",
+      "why": "chi phí quảng cáo in không hợp lệ.",
+      "reasons": [
+        "Đất và hạt giống là vật tư hợp lệ.",
+        "Thuê phòng là khoản địa điểm hợp lệ.",
+        "Chậu trồng là vật tư được tài trợ.",
+        "Đúng: chi phí quảng cáo in không hợp lệ."
+      ],
+      "evidence": "Eligible expenses include materials and venue rental, but not salaries or marketing fees.… printed advertising $90.… The amount requested for printed advertising is excluded under the fund's rules.",
+      "evidenceVi": "Chi phí hợp lệ gồm vật tư và thuê địa điểm, không gồm lương hoặc tiếp thị… Quảng cáo in 90 đô… Khoản quảng cáo in bị loại theo quy định quỹ."
+    },
+    "v90-lr10-p7-15-q3": {
+      "sha": "c3160d82751c291fd05016ff96af381fe1fec708cf1c781d2721dd37a839a7f0",
+      "why": "tổng ba mục hợp lệ là 290 + 160 + 240 = 690 đô.",
+      "reasons": [
+        "1.000 đô là trần tài trợ, không số tiền đã duyệt.",
+        "Đúng: tổng ba mục hợp lệ là 290 + 160 + 240 = 690 đô.",
+        "450 đô chỉ là chậu cộng đất và hạt, thiếu thuê phòng.",
+        "780 đô tính cả quảng cáo bị loại."
+      ],
+      "evidence": "Budget: planting containers $290, soil and seeds $160, community-room rental $240, printed advertising $90.… We are pleased to approve a grant covering the three eligible budget categories in full. The amount requested for printed advertising is excluded under the fund's rules.",
+      "evidenceVi": "Ngân sách: chậu 290 đô, đất và hạt 160, thuê phòng 240, quảng cáo in 90… Quỹ tài trợ toàn bộ ba mục hợp lệ; quảng cáo in bị loại."
+    },
+    "v90-lr10-p7-15-q4": {
+      "sha": "db79aef73912a8fd2f8490f1588cd8d594190d38c72bc629936f17f8105ea3cd",
+      "why": "đăng ký thông qua thư viện công cộng.",
+      "reasons": [
+        "Không đăng ký qua ngân hàng.",
+        "Đúng: đăng ký thông qua thư viện công cộng.",
+        "Không yêu cầu đến công ty quảng cáo để đăng ký.",
+        "Không phải trả tiền vì sự kiện miễn phí."
+      ],
+      "evidence": "All sessions open to residents without charge. Registration through the public library.",
+      "evidenceVi": "Tất cả buổi mở cho cư dân miễn phí. Đăng ký qua thư viện công cộng."
+    },
+    "v90-lr10-p7-15-q5": {
+      "sha": "d5f90df5016c07b23ffaff9d239e7d6118ff6d43c1321819b888f8a31bf36793",
+      "why": "báo cáo tham dự và kết quả cần nộp trong 30 ngày sau 13/7.",
+      "reasons": [
+        "Đúng: báo cáo tham dự và kết quả cần nộp trong 30 ngày sau 13/7.",
+        "Quảng cáo bị loại khỏi tài trợ, không yêu cầu sửa.",
+        "Lương không được tài trợ, không cần xin trả lương.",
+        "Hồ sơ đã được duyệt, không phải nộp đơn tài trợ mới."
+      ],
+      "evidence": "Proposed dates July 6 and 13.… A brief report describing attendance and lessons learned must be submitted within thirty days after the second workshop.",
+      "evidenceVi": "Ngày đề xuất 6 và 13 tháng Bảy… Nộp báo cáo ngắn về số người tham dự và bài học kinh nghiệm trong 30 ngày sau buổi thứ hai."
+    }
+  }
+}

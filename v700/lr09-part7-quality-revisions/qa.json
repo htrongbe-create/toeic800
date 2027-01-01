@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "review": "independent-reviewed-8-of-8",
+  "candidateSha256": "0266a77f25299a66d01eee1f3d2fee81b3238c222e5e0110409c85d837dbbcd7",
+  "answers": {
+    "v90-lr09-p7-08": [
+      0,
+      0,
+      3
+    ],
+    "v90-lr09-p7-12": [
+      0,
+      1,
+      2,
+      0,
+      0
+    ]
+  },
+  "notes": "Independent source-based review of original and revised answers. Reviewer previously audited originals; final revision review was not blind to original answers. All 54 exact EN fragments, 46 metadata reasons, two candidate groups, five translation/evidence improvements verified."
+}

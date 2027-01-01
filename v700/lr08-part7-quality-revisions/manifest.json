@@ -1,0 +1,559 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "2b74bb96b0049ef4538c351628f3c4bfca0a43f3007d5552ea501e2cb3674d49",
+  "revisions": [
+    {
+      "exam": "LR08",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v90-lr08-p7-02",
+          "replacesId": "v90-lr08-p7-02",
+          "oldGroupSha256": "b2a3cc3b5c7490fbe598db5a7f5d22fd879bd40cce76b80d579f96b39152764c",
+          "newGroupSha256": "0fbfcb32ca76b221fe0c1b604768700c41a722797507270f4e0e040f40c30942",
+          "group": {
+            "id": "v700-repair-r3-lr08-p7-02",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thông báo phòng giặt chung",
+            "level": "B2",
+            "topic": "Thông báo phòng giặt chung",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr08-p7-02-s1",
+                "en": "NOTICE — Beginning March 3, the washers in Building C will accept laundry cards only. Cards can be purchased at the residence office on weekdays, and additional credit can be added at the machine beside the elevators. Any wash cycle paid for before March 3 can be completed as usual. Until the change is completed, two washers in Building D will continue to accept coins for residents without cards.",
+                "vi": "THÔNG BÁO — Từ 3/3 máy giặt C chỉ nhận thẻ. Mua thẻ ở văn phòng cư trú ngày thường, nạp ở máy cạnh thang. Chu trình giặt đã thanh toán trước ngày 3/3 vẫn có thể hoàn thành như thường lệ. Trong chuyển đổi hai máy D vẫn nhận xu cho người chưa có thẻ."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr08-p7-02-q1",
+                "en": "Why was the notice posted?",
+                "vi": "Thông báo để làm gì?",
+                "options": [
+                  {
+                    "en": "To introduce laundry detergents",
+                    "vi": "Giới thiệu bột giặt",
+                    "why": "Không giới thiệu hoặc bán bột giặt mới."
+                  },
+                  {
+                    "en": "To report faulty elevators",
+                    "vi": "Báo hỏng thang",
+                    "why": "Thang máy được nhắc vì máy nạp thẻ đặt gần đó."
+                  },
+                  {
+                    "en": "To explain a change in payment",
+                    "vi": "Giải thích đổi thanh toán",
+                    "why": "Đúng: thông báo thay đổi phương thức thanh toán."
+                  },
+                  {
+                    "en": "To advertise apartments",
+                    "vi": "Quảng cáo căn hộ",
+                    "why": "Không quảng cáo các căn hộ cho thuê."
+                  }
+                ],
+                "correct": 2,
+                "why": "thông báo thay đổi phương thức thanh toán.",
+                "evidence": "Beginning March 3, the washers in Building C will accept laundry cards only.",
+                "evidenceVi": "Từ ngày 3 tháng Ba, máy giặt tại tòa C chỉ chấp nhận thẻ giặt.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-02-q2",
+                "en": "Where can residents add credit?",
+                "vi": "Nạp tiền đâu?",
+                "options": [
+                  {
+                    "en": "In the residence garden",
+                    "vi": "Vườn",
+                    "why": "Không nói có nơi nạp tiền ngoài vườn."
+                  },
+                  {
+                    "en": "At every washing machine",
+                    "vi": "Mọi máy giặt",
+                    "why": "Không nói mọi máy giặt đều nạp thẻ."
+                  },
+                  {
+                    "en": "At a bank branch",
+                    "vi": "Ngân hàng",
+                    "why": "Không cần tới một chi nhánh ngân hàng."
+                  },
+                  {
+                    "en": "At a machine near elevators",
+                    "vi": "Máy cạnh thang",
+                    "why": "Đúng: máy nạp đặt cạnh các thang máy."
+                  }
+                ],
+                "correct": 3,
+                "why": "Có thể nạp thêm tiền vào thẻ tại máy cạnh thang máy. Đúng: máy nạp đặt cạnh các thang máy.",
+                "evidence": "additional credit can be added at the machine beside the elevators.",
+                "evidenceVi": "Có thể nạp thêm tiền vào thẻ tại máy cạnh thang máy.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR08",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr08-p7-02"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v90-lr08-p7-06",
+          "replacesId": "v90-lr08-p7-06",
+          "oldGroupSha256": "e69c1247168748e096cf1d6f037ece25b2968607102ecf1453f887f0de1a0fa3",
+          "newGroupSha256": "a13b01a2b24084c99dc91f99368603657ee36b2caac8ff412d35c4b9133a3f1f",
+          "group": {
+            "id": "v700-repair-r3-lr08-p7-06",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thông tin ứng viên tuyển dụng",
+            "level": "B2",
+            "topic": "Thông tin ứng viên tuyển dụng",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr08-p7-06-s1",
+                "en": "PART-TIME EXHIBITION ASSISTANT — The Grayling Craft Museum requires two assistants for its summer textile exhibition, from June 10 through August 23. Duties include welcoming visitors, monitoring displays, and answering questions using the information provided in the exhibition manual. Applicants must be available on at least one weekend day each week. Experience in retail is desirable but not essential. Successful candidates will receive two paid training sessions before the exhibition opens. Email a résumé and a short statement explaining your interest by May 8; interviews will be conducted on May 16.",
+                "vi": "TRỢ LÝ TRIỂN LÃM BÁN THỜI GIAN — Grayling cần hai trợ lý triển lãm dệt hè 10/6–23/8. Đón khách, trông trưng bày, trả lời bằng sổ triển lãm. Phải rảnh ít nhất một ngày cuối tuần mỗi tuần. Kinh nghiệm bán lẻ mong muốn không bắt buộc. Hai buổi đào tạo có lương trước mở. Email CV và đoạn lý do muộn nhất ngày 8/5; phỏng vấn 16/5."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr08-p7-06-q1",
+                "en": "Which qualification is desirable but not required?",
+                "vi": "Tiêu chí nào được ưu tiên nhưng không bắt buộc?",
+                "options": [
+                  {
+                    "en": "Using an exhibition manual",
+                    "vi": "Dùng sổ",
+                    "why": "Sử dụng thông tin trong sổ tay là một nhiệm vụ."
+                  },
+                  {
+                    "en": "Availability on weekends",
+                    "vi": "Rảnh cuối tuần",
+                    "why": "Ứng viên bắt buộc có ít nhất một ngày cuối tuần rảnh."
+                  },
+                  {
+                    "en": "Previous retail experience",
+                    "vi": "Kinh nghiệm bán lẻ trước đây",
+                    "why": "Đúng: kinh nghiệm bán lẻ không phải yêu cầu bắt buộc."
+                  },
+                  {
+                    "en": "Greeting visitors",
+                    "vi": "Chào khách",
+                    "why": "Đón khách là nhiệm vụ của trợ lý triển lãm."
+                  }
+                ],
+                "correct": 2,
+                "why": "kinh nghiệm bán lẻ không phải yêu cầu bắt buộc.",
+                "evidence": "Experience in retail is desirable but not essential.",
+                "evidenceVi": "Kinh nghiệm làm việc bán lẻ là điều đáng mong muốn nhưng không bắt buộc.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-06-q2",
+                "en": "What will happen before the exhibition?",
+                "vi": "Trước triển lãm có gì?",
+                "options": [
+                  {
+                    "en": "The museum will move.",
+                    "vi": "Bảo tàng chuyển.",
+                    "why": "Không nói bảo tàng sẽ chuyển địa điểm."
+                  },
+                  {
+                    "en": "Assistants will receive paid training.",
+                    "vi": "Trợ lý đào tạo có lương.",
+                    "why": "Đúng: trợ lý nhận đào tạo có trả lương."
+                  },
+                  {
+                    "en": "Visitors will select employees.",
+                    "vi": "Khách chọn nhân viên.",
+                    "why": "Không có việc khách tham quan chọn nhân viên."
+                  },
+                  {
+                    "en": "Applicants will attend an unpaid exhibition.",
+                    "vi": "Dự không lương.",
+                    "why": "Không yêu cầu ứng viên dự triển lãm không lương."
+                  }
+                ],
+                "correct": 1,
+                "why": "trợ lý nhận đào tạo có trả lương.",
+                "evidence": "Successful candidates will receive two paid training sessions before the exhibition opens.",
+                "evidenceVi": "Ứng viên trúng tuyển được hai buổi đào tạo có trả lương trước khi triển lãm mở cửa.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-06-q3",
+                "en": "When must an application be submitted?",
+                "vi": "Nộp đơn khi nào?",
+                "options": [
+                  {
+                    "en": "By June 10",
+                    "vi": "10/6",
+                    "why": "Ngày 10 tháng Sáu là bắt đầu triển lãm."
+                  },
+                  {
+                    "en": "On August 23",
+                    "vi": "23/8",
+                    "why": "Ngày 23 tháng Tám là ngày kết thúc triển lãm."
+                  },
+                  {
+                    "en": "On May 16",
+                    "vi": "16/5",
+                    "why": "Ngày 16 tháng Năm là phỏng vấn, không hạn nộp."
+                  },
+                  {
+                    "en": "By May 8",
+                    "vi": "Muộn nhất ngày 8/5",
+                    "why": "Đúng: hạn nộp hồ sơ là ngày 8 tháng Năm."
+                  }
+                ],
+                "correct": 3,
+                "why": "hạn nộp hồ sơ là ngày 8 tháng Năm.",
+                "evidence": "Email a résumé and a short statement explaining your interest by May 8; interviews will be conducted on May 16.",
+                "evidenceVi": "Gửi CV và đoạn giải thích sự quan tâm qua email muộn nhất 8 tháng Năm; phỏng vấn diễn ra 16 tháng Năm.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR08",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr08-p7-06"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v90-lr08-p7-08",
+          "replacesId": "v90-lr08-p7-08",
+          "oldGroupSha256": "0094178dcf7cfc927c01f9a7a203eb98e5bf718671ae192f9129ed1577accb3e",
+          "newGroupSha256": "bacae2be40413e135897f1ff9a607c7291d5e3796d326c9d77f030145fd0d312",
+          "group": {
+            "id": "v700-repair-r3-lr08-p7-08",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thư phản hồi khách hàng",
+            "level": "B2",
+            "topic": "Thư phản hồi khách hàng",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr08-p7-08-s1",
+                "en": "Dear Mr. Santos, Thank you for reporting the unusual sound from your new desk fan. A replacement fan can be issued as soon as we receive the original unit. However, if you would prefer not to package it for collection, our authorized service partner on Market Road can examine it free of charge. Please take the purchase confirmation with you. We have attached a map and a reference number for this option. Should the partner determine that the unit needs replacing, the shop can provide a new one immediately as long as the same model is in stock. — Customer Support",
+                "vi": "Santos, cảm ơn báo tiếng lạ quạt bàn mới. Cấp quạt thay khi nhận đồ gốc. Nếu không muốn đóng gói lấy, đối tác ủy quyền Market Road kiểm miễn phí. Mang xác nhận mua. Đính bản đồ và mã. Nếu đối tác xác định cần thay, cấp ngay nếu có cùng mẫu. CSKH"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr08-p7-08-q1",
+                "en": "Why did Mr. Santos contact support?",
+                "vi": "Liên hệ vì sao?",
+                "options": [
+                  {
+                    "en": "A price was disputed.",
+                    "vi": "Tranh giá",
+                    "why": "Không có tranh chấp giá bán được nói đến."
+                  },
+                  {
+                    "en": "A fan is making an unusual noise.",
+                    "vi": "Quạt kêu lạ.",
+                    "why": "Đúng: quạt mới phát ra tiếng động bất thường."
+                  },
+                  {
+                    "en": "A map was incorrect.",
+                    "vi": "Bản đồ sai.",
+                    "why": "Bản đồ được gửi cùng hướng dẫn, không phải vấn đề."
+                  },
+                  {
+                    "en": "A parcel has not arrived.",
+                    "vi": "Kiện chưa đến.",
+                    "why": "Không nói khách chưa nhận được bưu kiện."
+                  }
+                ],
+                "correct": 1,
+                "why": "quạt mới phát ra tiếng động bất thường.",
+                "evidence": "Thank you for reporting the unusual sound from your new desk fan.",
+                "evidenceVi": "Cảm ơn ông đã báo cáo tiếng động bất thường từ chiếc quạt bàn mới.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-08-q2",
+                "en": "What is one alternative to packaging the fan?",
+                "vi": "Thay vì đóng gói?",
+                "options": [
+                  {
+                    "en": "Dispose of it.",
+                    "vi": "Vứt.",
+                    "why": "Không yêu cầu tự vứt bỏ chiếc quạt."
+                  },
+                  {
+                    "en": "Take it to an authorized service shop.",
+                    "vi": "Đến cửa hàng ủy quyền.",
+                    "why": "Đúng: mang đến cửa hàng dịch vụ được ủy quyền."
+                  },
+                  {
+                    "en": "Repair it oneself.",
+                    "vi": "Tự sửa.",
+                    "why": "Không bảo khách tự sửa quạt tại nhà."
+                  },
+                  {
+                    "en": "Send a video only.",
+                    "vi": "Chỉ video",
+                    "why": "Không nói chỉ cần gửi một video."
+                  }
+                ],
+                "correct": 1,
+                "why": "mang đến cửa hàng dịch vụ được ủy quyền.",
+                "evidence": "if you would prefer not to package it for collection, our authorized service partner on Market Road can examine it free of charge.",
+                "evidenceVi": "Nếu ông không muốn đóng gói để thu hồi, đối tác dịch vụ được ủy quyền ở đường Market có thể kiểm tra miễn phí.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-08-q3",
+                "en": "What stock-related condition must be met for an immediate replacement?",
+                "vi": "Điều kiện về hàng tồn kho nào phải được đáp ứng để được đổi ngay?",
+                "options": [
+                  {
+                    "en": "The reference number expires.",
+                    "vi": "Mã hết hạn.",
+                    "why": "Không nói số tham chiếu cần hết hiệu lực."
+                  },
+                  {
+                    "en": "The same model is available.",
+                    "vi": "Có cùng mẫu.",
+                    "why": "Đúng: còn đúng mẫu trong kho, nếu đối tác xác định cần đổi."
+                  },
+                  {
+                    "en": "The customer buys a second fan.",
+                    "vi": "Mua thêm.",
+                    "why": "Không bắt buộc khách mua thêm chiếc quạt."
+                  },
+                  {
+                    "en": "The fan is returned without confirmation.",
+                    "vi": "Trả không xác nhận",
+                    "why": "Khách cần mang xác nhận mua hàng khi tới đối tác."
+                  }
+                ],
+                "correct": 1,
+                "why": "còn đúng mẫu trong kho, nếu đối tác xác định cần đổi.",
+                "evidence": "Should the partner determine that the unit needs replacing, the shop can provide a new one immediately as long as the same model is in stock.",
+                "evidenceVi": "Nếu đối tác xác định cần đổi chiếc quạt, cửa hàng có thể cấp chiếc mới ngay miễn là đúng mẫu đó còn hàng.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR08",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr08-p7-08"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v90-lr08-p7-09",
+          "replacesId": "v90-lr08-p7-09",
+          "oldGroupSha256": "5337907cdb7eae53496448cdf14c37f212410b50662ca37b38b5591bfefc0bc0",
+          "newGroupSha256": "7963ea0035dffdfc2d8ea0747c4a93a4798fc778f91ee16e1c7881efde586bb9",
+          "group": {
+            "id": "v700-repair-r3-lr08-p7-09",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đoạn hướng dẫn chính sách đổi lịch",
+            "level": "B2",
+            "topic": "Đoạn hướng dẫn chính sách đổi lịch",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr08-p7-09-s1",
+                "en": "The Ashford Language Institute is updating its group-course transfer policy. [1] Students may now request a transfer to a parallel class up to one working day before the second lesson. Previously, requests had to be made before the course began. [2] Transfers depend on space in the other class, and the institute cannot promise a place in a particular time slot. If a transfer is approved, attendance records and assignments will be carried over. [3] Students who received a discounted introductory rate will retain that rate as long as the new class is at the same level. [4] To request a transfer, complete the form in the student portal rather than contacting the instructor directly.",
+                "vi": "Ashford cập nhật đổi lớp nhóm. [1] Xin đổi lớp song song tới trước buổi hai một ngày làm. Trước phải xin trước khóa. [2] Phụ thuộc chỗ, không bảo đảm giờ cụ thể. Nếu duyệt thì chuyển điểm danh và bài tập. [3] Ai giá ưu đãi nhập môn giữ nếu lớp mới cùng cấp. [4] Điền portal thay liên hệ giảng viên."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr08-p7-09-q1",
+                "en": "How has the transfer policy changed?",
+                "vi": "Chính sách đổi sao?",
+                "options": [
+                  {
+                    "en": "Requests may be made later.",
+                    "vi": "Xin muộn hơn.",
+                    "why": "Đúng: thời hạn yêu cầu chuyển lớp muộn hơn trước."
+                  },
+                  {
+                    "en": "Classes cost more.",
+                    "vi": "Giá tăng.",
+                    "why": "Không thông báo tăng học phí của lớp."
+                  },
+                  {
+                    "en": "All students must change classes.",
+                    "vi": "Mọi sinh viên đổi.",
+                    "why": "Chuyển lớp là lựa chọn, không bắt buộc mọi học viên."
+                  },
+                  {
+                    "en": "Transfers are now prohibited.",
+                    "vi": "Cấm đổi.",
+                    "why": "Chính sách cho phép chuyển lớp, không cấm."
+                  }
+                ],
+                "correct": 0,
+                "why": "thời hạn yêu cầu chuyển lớp muộn hơn trước.",
+                "evidence": "Students may now request a transfer to a parallel class up to one working day before the second lesson. Previously, requests had to be made before the course began.",
+                "evidenceVi": "Học viên hiện có thể yêu cầu chuyển lớp song song muộn nhất một ngày làm việc trước buổi thứ hai. Trước đây phải yêu cầu trước khi bắt đầu khóa.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-09-q2",
+                "en": "What is NOT guaranteed?",
+                "vi": "Gì không bảo đảm?",
+                "options": [
+                  {
+                    "en": "Carrying attendance records over after approval",
+                    "vi": "Chuyển điểm danh khi duyệt",
+                    "why": "Hồ sơ điểm danh được chuyển nếu chấp thuận."
+                  },
+                  {
+                    "en": "Assignments being carried over",
+                    "vi": "Chuyển bài",
+                    "why": "Các bài tập cũng được chuyển nếu chấp thuận."
+                  },
+                  {
+                    "en": "Transfer request forms",
+                    "vi": "Mẫu xin",
+                    "why": "Có biểu mẫu yêu cầu trên cổng học viên."
+                  },
+                  {
+                    "en": "A particular time slot",
+                    "vi": "Một giờ cụ thể",
+                    "why": "Đúng: không đảm bảo một khung giờ cụ thể."
+                  }
+                ],
+                "correct": 3,
+                "why": "không đảm bảo một khung giờ cụ thể.",
+                "evidence": "Transfers depend on space in the other class, and the institute cannot promise a place in a particular time slot. If a transfer is approved, attendance records and assignments will be carried over. … To request a transfer, complete the form in the student portal rather than contacting the instructor directly.",
+                "evidenceVi": "Chuyển lớp phụ thuộc vào chỗ trống ở lớp khác, viện không đảm bảo khung giờ cụ thể. Nếu được duyệt, hồ sơ điểm danh và bài tập được chuyển theo. … Để yêu cầu chuyển lớp, điền biểu mẫu trong cổng học viên thay vì liên hệ giảng viên.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-09-q3",
+                "en": "What will happen to an introductory rate in a same-level transfer?",
+                "vi": "Giá ưu đãi nếu cùng cấp?",
+                "options": [
+                  {
+                    "en": "It will be retained.",
+                    "vi": "Giữ.",
+                    "why": "Đúng: giữ nguyên mức ưu đãi khi lớp cùng cấp."
+                  },
+                  {
+                    "en": "It expires immediately.",
+                    "vi": "Hết ngay.",
+                    "why": "Ưu đãi không hết hiệu lực ngay trong điều kiện này."
+                  },
+                  {
+                    "en": "It must be refunded.",
+                    "vi": "Hoàn.",
+                    "why": "Không đề cập hoàn lại học phí ưu đãi."
+                  },
+                  {
+                    "en": "It will be doubled.",
+                    "vi": "Gấp đôi.",
+                    "why": "Không nói mức giá ưu đãi bị tăng gấp đôi."
+                  }
+                ],
+                "correct": 0,
+                "why": "giữ nguyên mức ưu đãi khi lớp cùng cấp.",
+                "evidence": "Students who received a discounted introductory rate will retain that rate as long as the new class is at the same level.",
+                "evidenceVi": "Học viên nhận mức giá ưu đãi ban đầu sẽ giữ mức đó nếu lớp mới cùng trình độ.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr08-p7-09-q4",
+                "en": "Where does this sentence best belong? \"Students do not need to resubmit assignments that they have already completed.\"",
+                "vi": "Câu sau đặt vào vị trí nào phù hợp nhất? “Học viên không cần nộp lại bài tập đã hoàn thành.”",
+                "options": [
+                  {
+                    "en": "[4]",
+                    "vi": "[4]",
+                    "why": "Vị trí [4] sau phần mức giá ưu đãi; chủ đề nộp lại bài tập không liên quan đến học phí."
+                  },
+                  {
+                    "en": "[2]",
+                    "vi": "[2]",
+                    "why": "Vị trí [2] sau phần thời hạn chuyển lớp; chưa đề cập việc mang bài tập sang lớp mới."
+                  },
+                  {
+                    "en": "[3]",
+                    "vi": "[3]",
+                    "why": "Đúng: [3] đứng ngay sau câu nói bài tập và hồ sơ được chuyển theo nếu chấp thuận."
+                  },
+                  {
+                    "en": "[1]",
+                    "vi": "[1]",
+                    "why": "Vị trí [1] ngay sau giới thiệu chính sách, chưa có thông tin về bài tập."
+                  }
+                ],
+                "correct": 2,
+                "why": "Vị trí [3] theo ngay sau câu giải thích bài tập và hồ sơ điểm danh sẽ được chuyển sang lớp mới khi yêu cầu được duyệt. Câu thêm làm rõ hệ quả: học viên không cần nộp lại bài đã hoàn thành.",
+                "evidence": "If a transfer is approved, attendance records and assignments will be carried over. [3]",
+                "evidenceVi": "Nếu chuyển lớp được duyệt, hồ sơ điểm danh và bài tập được chuyển theo. [3]",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR08",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr08-p7-09"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 1,
+            "multiple": false
+          }
+        }
+      ]
+    }
+  ],
+  "candidateSha256": "3e6f3683ffac78a5605062b7e64fad6825eb5a7bcf98c45a63f8f8afa7881fd9",
+  "qaSha256": "412e918bd966e44a9d5ec43649ee2583823e5274e824797d81dac34168277507"
+}

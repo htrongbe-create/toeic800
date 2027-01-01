@@ -120,6 +120,22 @@ def patch_grammar(s):
     anchor='const x=round[pos],q=x.q,selected='
     assert s.count(anchor)==1;s=s.replace(anchor,'const x=round[pos],q=window.EC700Quality?.view(x.q)||x.q,selected=')
     return s
+# Presentation-only normalization: do not rewrite stored option reasons or archived content.
+# Remove a repeated *matching* status label; keep distinct wording (e.g. "Đúng nhất").
+def replace_once_or_done(s,old,new):
+    if new in s:
+        assert s.count(new)==1 and old not in s
+        return s
+    assert s.count(old)==1,old
+    return s.replace(old,new)
+def patch_app_labels(s):
+    s=patch_app(s)
+    s=replace_once_or_done(s,"+E(r)+'</p>').join('')+'</div>';","+E(String(r).replace(q.correct===j?/^\\s*Đúng:\\s*/i:/^\\s*Sai:\\s*/i,''))+'</p>').join('')+'</div>';")
+    s=replace_once_or_done(s,"+E(o.why)+'</p>':'').join('');","+E(String(o.why).replace(j===q.correct?/^\\s*Đúng:\\s*/i:/^\\s*Sai:\\s*/i,''))+'</p>':'').join('');")
+    return s
+def patch_grammar_labels(s):
+    s=patch_grammar(s)
+    return replace_once_or_done(s,"+E(q.options[i].why)+'</p>':'').join('')","+E(String(q.options[i].why).replace(i===q.correct?/^\\s*Đúng:\\s*/i:/^\\s*Sai:\\s*/i,''))+'</p>':'').join('')")
 def patch_file(site,name,fn,html,scriptname):
     p=site/name;old=p.read_text(encoding='utf-8');new=fn(old);p.write_text(new,encoding='utf-8')
     h=site/html;raw=h.read_text(encoding='utf-8')
@@ -202,8 +218,11 @@ def install(site,root=ROOT):
     report['activeLR01Part7Revisions']=pub_registry.get('lr01Part7QualityRevisions',{}).get('questions',0)
     report['activeLR06Part7Revisions']=pub_registry.get('lr06Part7QualityRevisions',{}).get('questions',0)
     report['activeLR07Part7Revisions']=pub_registry.get('lr07Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR08Part7Revisions']=pub_registry.get('lr08Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR09Part7Revisions']=pub_registry.get('lr09Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR10Part7Revisions']=pub_registry.get('lr10Part7QualityRevisions',{}).get('questions',0)
     dump(site/REPORT,report)
-    for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
+    for name,fn,html,scriptname in [(SOURCE,patch_app_labels,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar_labels,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)
     assert p.read_bytes()==original,'Bank bytes must stay unchanged'
     print('Quality audit:',compact(report));return report

@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "review": "independent-reviewed-14-of-14",
+  "candidateSha256": "bb3ec406b7c28f6d1d1536d5e54280b7d836bbe3d3a6e7b54222971f8ef4d31e",
+  "answers": {
+    "v90-lr10-p7-09": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "v90-lr10-p7-13": [
+      1,
+      3,
+      3,
+      0,
+      1
+    ],
+    "v90-lr10-p7-14": [
+      1,
+      3,
+      1,
+      2,
+      2
+    ]
+  },
+  "notes": "Independent source-based review; original answers blind matched, final revision review was nonblind to original keys. All 54 exact quotes and option positions checked; three exact revisions improve procedure antecedent, independent tasks and remove cross-answer giveaway; final VI improvements checked."
+}

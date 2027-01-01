@@ -1,0 +1,603 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "27c64963822727c506eea30c4e09548b7c15b269e168112bbae0206933a4b1d6",
+  "revisions": [
+    {
+      "exam": "LR10",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v90-lr10-p7-09",
+          "replacesId": "v90-lr10-p7-09",
+          "oldGroupSha256": "3f18f23c929ed149223843e969148971a4dd716bdf62c3d8ec808b978fc801ef",
+          "newGroupSha256": "b49230838b351de92576e6764eac38cb550d9897439b51cfd797eac5544553c2",
+          "group": {
+            "id": "v700-repair-r3-lr10-p7-09",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thông báo thẻ mượn thiết bị",
+            "level": "B2",
+            "topic": "Thông báo thẻ mượn thiết bị",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr10-p7-09-s1",
+                "en": "The Fernleigh University Media Center is revising its equipment loan procedure. [1] Students borrowing cameras or audio recorders should normally complete an online booking at least one day in advance. Walk-in loans will be offered only when equipment remains available after reserved requests have been prepared. [2] At collection, staff will check the equipment with the borrower and create a record of its condition. [3] The borrower will then sign the record electronically. Students must return all accessories listed on that record, including cables and protective cases. [4] Bookings will be canceled if equipment is not collected within two hours of the reserved time, unless the borrower informs the center of a delay.",
+                "vi": "Fernleigh đổi thủ tục mượn. [1] Sinh viên mượn máy ảnh hoặc máy ghi âm thông thường cần đặt trực tuyến trước ít nhất một ngày. Không đặt chỉ khi còn sau chuẩn bị đơn. [2] Khi nhận thiết bị, nhân viên sẽ cùng người mượn kiểm tra và lập hồ sơ ghi lại tình trạng thiết bị. [3] Ký hồ sơ điện tử. Trả đủ phụ kiện ghi, cáp/vỏ. [4] Hủy nếu không lấy trong hai giờ trừ báo trễ."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr10-p7-09-q1",
+                "en": "What is the main procedural change?",
+                "vi": "Đổi chính?",
+                "options": [
+                  {
+                    "en": "Advance online booking at least one day ahead is now the usual procedure.",
+                    "vi": "Đặt trước trực tuyến ít nhất một ngày nay là quy trình thông thường.",
+                    "why": "Đúng nhất: đặt trực tuyến là quy trình chính; mượn trực tiếp nếu còn thiết bị."
+                  },
+                  {
+                    "en": "Equipment must be collected off campus.",
+                    "vi": "Ngoài trường",
+                    "why": "Không yêu cầu nhận thiết bị ở ngoài khuôn viên."
+                  },
+                  {
+                    "en": "All loans must be paid for.",
+                    "vi": "Mọi mượn trả phí.",
+                    "why": "Không nói tất cả lượt mượn phải trả phí."
+                  },
+                  {
+                    "en": "Students can no longer borrow cameras.",
+                    "vi": "Không mượn máy.",
+                    "why": "Vẫn được mượn máy ảnh theo quy trình mới."
+                  }
+                ],
+                "correct": 0,
+                "why": "Đúng nhất: đặt trực tuyến là quy trình chính; mượn trực tiếp nếu còn thiết bị.",
+                "evidence": "Students borrowing cameras or audio recorders should normally complete an online booking at least one day in advance. Walk-in loans will be offered only when equipment remains available after reserved requests have been prepared.",
+                "evidenceVi": "Sinh viên mượn máy ảnh hoặc máy ghi âm thông thường cần đặt trực tuyến trước ít nhất một ngày. Mượn trực tiếp chỉ được khi còn thiết bị sau khi chuẩn bị các đơn đặt trước.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-09-q2",
+                "en": "When are walk-in loans possible?",
+                "vi": "Không đặt khi nào được?",
+                "options": [
+                  {
+                    "en": "Only after two hours.",
+                    "vi": "Chỉ sau hai giờ.",
+                    "why": "Hai giờ là thời gian chờ trước khi hủy, không điều kiện mượn trực tiếp."
+                  },
+                  {
+                    "en": "When reserved requests have left equipment available.",
+                    "vi": "Còn đồ sau chuẩn bị đơn.",
+                    "why": "Đúng: vẫn còn thiết bị sau khi chuẩn bị đơn đặt."
+                  },
+                  {
+                    "en": "Only when staff are absent.",
+                    "vi": "Khi vắng.",
+                    "why": "Không phụ thuộc việc nhân viên vắng mặt."
+                  },
+                  {
+                    "en": "Whenever a student wants.",
+                    "vi": "Bất cứ lúc nào",
+                    "why": "Chỉ mượn trực tiếp khi còn dư thiết bị."
+                  }
+                ],
+                "correct": 1,
+                "why": "vẫn còn thiết bị sau khi chuẩn bị đơn đặt.",
+                "evidence": "Walk-in loans will be offered only when equipment remains available after reserved requests have been prepared.",
+                "evidenceVi": "Mượn trực tiếp chỉ được nếu còn thiết bị sau khi chuẩn bị các yêu cầu đặt trước.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-09-q3",
+                "en": "How can a borrower prevent cancellation due to late collection?",
+                "vi": "Tránh hủy vì trễ?",
+                "options": [
+                  {
+                    "en": "Leave accessories at home.",
+                    "vi": "Để phụ kiện nhà",
+                    "why": "Phải trả mọi phụ kiện, không để phụ kiện ở nhà."
+                  },
+                  {
+                    "en": "Pay for a camera.",
+                    "vi": "Mua máy.",
+                    "why": "Không yêu cầu trả tiền mua máy ảnh để giữ lịch."
+                  },
+                  {
+                    "en": "Notify the center of the delay.",
+                    "vi": "Báo trung tâm.",
+                    "why": "Đúng: báo trung tâm nếu việc nhận bị trễ."
+                  },
+                  {
+                    "en": "Sign another student's record.",
+                    "vi": "Ký hồ sơ người khác.",
+                    "why": "Không ký thay hồ sơ của sinh viên khác."
+                  }
+                ],
+                "correct": 2,
+                "why": "báo trung tâm nếu việc nhận bị trễ.",
+                "evidence": "Bookings will be canceled if equipment is not collected within two hours of the reserved time, unless the borrower informs the center of a delay.",
+                "evidenceVi": "Lịch đặt sẽ bị hủy nếu không nhận trong vòng hai giờ kể từ giờ đã đặt, trừ khi người mượn thông báo trung tâm về việc đến muộn.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-09-q4",
+                "en": "Where does this sentence best belong? \"Any existing scratches or other defects will be entered on the same record.\"",
+                "vi": "Câu đặt đâu? “Vết xước hay lỗi có sẵn ghi vào hồ sơ đó.”",
+                "options": [
+                  {
+                    "en": "[2]",
+                    "vi": "[2]",
+                    "why": "[2] nằm trước bước kiểm tra tình trạng thiết bị."
+                  },
+                  {
+                    "en": "[4]",
+                    "vi": "[4]",
+                    "why": "[4] sau khi ký và yêu cầu trả phụ kiện; muộn hơn bước ghi lỗi."
+                  },
+                  {
+                    "en": "[1]",
+                    "vi": "[1]",
+                    "why": "[1] sau giới thiệu chính sách, chưa có kiểm tra thiết bị."
+                  },
+                  {
+                    "en": "[3]",
+                    "vi": "[3]",
+                    "why": "Đúng: [3] ngay sau khi lập hồ sơ tình trạng, trước khi ký."
+                  }
+                ],
+                "correct": 3,
+                "why": "Vị trí [3] theo ngay sau câu lập hồ sơ tình trạng thiết bị. Câu thêm giải thích vết xước hoặc lỗi được ghi vào cùng hồ sơ đó, trước khi người mượn ký.",
+                "evidence": "At collection, staff will check the equipment with the borrower and create a record of its condition. [3] The borrower will then sign the record electronically.",
+                "evidenceVi": "Khi nhận, nhân viên cùng người mượn kiểm tra thiết bị và lập hồ sơ ghi tình trạng thiết bị. [3] Sau đó người mượn ký hồ sơ điện tử.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR10",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr10-p7-09"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v90-lr10-p7-13",
+          "replacesId": "v90-lr10-p7-13",
+          "oldGroupSha256": "6c61979e2e5e9723d7790e6bd640e693c23d260fc2615204b2918a0cf235d86a",
+          "newGroupSha256": "1b4b0bd0e1dc189eaef7c879316fdfe2f7fb0ea75d6f99403a3c9fe1d22c0047",
+          "group": {
+            "id": "v700-repair-r3-lr10-p7-13",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Giá vé đào tạo, email và xác nhận",
+            "level": "B2",
+            "topic": "Giá vé đào tạo, email và xác nhận",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr10-p7-13-s1",
+                "en": "WEXFORD TRAINING — Courses per person: Presentation skills $95; Business negotiation $120; Professional correspondence $75; Data visualization $110. Groups of five or more attending the same course receive a 15% discount. Course materials are included; meals are not. All courses are held at the training center.",
+                "vi": "WEXFORD — Thuyết trình 95; đàm phán 120; thư từ 75; trực quan dữ liệu 110. Nhóm từ năm cùng khóa giảm 15%. Gồm tài liệu không ăn. Tại trung tâm."
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-13-s2",
+                "en": "To: Wexford Training. Six of our sales employees need to improve their ability to handle discussions over contract terms with international clients. Please enroll all six in the relevant course next month if places are available. Our office will cover transport and provide lunch vouchers separately. — K. Lin",
+                "vi": "Wexford, sáu bán hàng cần cải thiện thảo luận điều khoản hợp đồng khách quốc tế. Đăng ký cả sáu nhân viên vào khóa phù hợp tháng tới nếu còn chỗ. Văn phòng trả xe và phiếu trưa riêng. Lin"
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-13-s3",
+                "en": "BOOKING CONFIRMATION — Six places reserved in Business Negotiation, 17 next month, Room 4. Discount applied. Total due $612. Please arrive at 8:45 AM for registration. Printed materials will be distributed at the start of the course. Participants should bring a notebook if they prefer to make handwritten notes.",
+                "vi": "XÁC NHẬN — Sáu chỗ đàm phán, ngày 17 tháng tới phòng 4. Đã giảm. Tổng 612. Đến 8:45 đăng ký. Tài liệu in phát đầu. Mang sổ nếu ghi tay."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr10-p7-13-q1",
+                "en": "What ability is the company trying to improve?",
+                "vi": "Cải thiện kỹ năng?",
+                "options": [
+                  {
+                    "en": "Operating ticket machines",
+                    "vi": "Dùng máy vé",
+                    "why": "Không yêu cầu học cách vận hành máy bán vé."
+                  },
+                  {
+                    "en": "Negotiating contract terms",
+                    "vi": "Đàm phán điều khoản",
+                    "why": "Đúng: cải thiện kỹ năng đàm phán điều khoản hợp đồng."
+                  },
+                  {
+                    "en": "Writing personal letters",
+                    "vi": "Viết thư cá nhân",
+                    "why": "Không nhắm tới kỹ năng viết thư cá nhân."
+                  },
+                  {
+                    "en": "Drawing graphs",
+                    "vi": "Vẽ đồ thị",
+                    "why": "Không đề nghị học cách vẽ biểu đồ."
+                  }
+                ],
+                "correct": 1,
+                "why": "cải thiện kỹ năng đàm phán điều khoản hợp đồng.",
+                "evidence": "Six of our sales employees need to improve their ability to handle discussions over contract terms with international clients.",
+                "evidenceVi": "Sáu nhân viên kinh doanh cần nâng cao kỹ năng đàm phán điều khoản hợp đồng với khách quốc tế.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-13-q2",
+                "en": "What is the regular price per person of the selected course?",
+                "vi": "Giá thường/người khóa?",
+                "options": [
+                  {
+                    "en": "$110",
+                    "vi": "110",
+                    "why": "110 đô là giá trực quan hóa dữ liệu."
+                  },
+                  {
+                    "en": "$75",
+                    "vi": "75",
+                    "why": "75 đô là giá thư tín nghề nghiệp."
+                  },
+                  {
+                    "en": "$95",
+                    "vi": "95",
+                    "why": "95 đô là giá kỹ năng thuyết trình."
+                  },
+                  {
+                    "en": "$120",
+                    "vi": "120",
+                    "why": "Đúng: giá thường khóa Đàm phán kinh doanh là 120 đô mỗi người."
+                  }
+                ],
+                "correct": 3,
+                "why": "giá thường khóa Đàm phán kinh doanh là 120 đô mỗi người.",
+                "evidence": "Business negotiation $120… Six places reserved in Business Negotiation",
+                "evidenceVi": "Đàm phán kinh doanh 120 đô… Đã đặt sáu suất khóa đàm phán kinh doanh.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-13-q3",
+                "en": "Why was the group eligible for a discount?",
+                "vi": "Tại sao nhóm được hưởng ưu đãi giảm giá?",
+                "options": [
+                  {
+                    "en": "The company purchased lunch vouchers.",
+                    "vi": "Công ty mua phiếu ăn trưa.",
+                    "why": "Phiếu ăn trưa do công ty cấp riêng, không phải tiêu chí giảm phí."
+                  },
+                  {
+                    "en": "All employees work in sales.",
+                    "vi": "Mọi nhân viên đều làm kinh doanh.",
+                    "why": "Bộ phận kinh doanh là bối cảnh, không phải điều kiện ưu đãi."
+                  },
+                  {
+                    "en": "The training will take place next month.",
+                    "vi": "Khóa đào tạo diễn ra tháng sau.",
+                    "why": "Thời điểm tháng tới không quyết định mức giảm."
+                  },
+                  {
+                    "en": "At least five employees are attending the same course.",
+                    "vi": "Ít nhất năm nhân viên dự cùng một khóa.",
+                    "why": "Đúng: sáu nhân viên học cùng khóa, đáp ứng ngưỡng năm trở lên."
+                  }
+                ],
+                "correct": 3,
+                "why": "Wexford giảm 15% cho nhóm từ năm người học cùng khóa. Xác nhận dành sáu chỗ cùng khóa Đàm phán kinh doanh, vì vậy nhóm đủ điều kiện.",
+                "evidence": "Groups of five or more attending the same course receive a 15% discount. … Six places reserved in Business Negotiation, 17 next month, Room 4. Discount applied.",
+                "evidenceVi": "Nhóm từ năm người trở lên cùng dự một khóa được giảm 15%. … Đã đặt sáu suất Đàm phán kinh doanh, ngày 17 tháng tới, phòng 4. Đã áp dụng giảm giá.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-13-q4",
+                "en": "What will the office provide separately?",
+                "vi": "Văn phòng cấp riêng gì?",
+                "options": [
+                  {
+                    "en": "Lunch vouchers",
+                    "vi": "Phiếu trưa",
+                    "why": "Đúng: văn phòng cấp phiếu ăn trưa riêng."
+                  },
+                  {
+                    "en": "Course handouts",
+                    "vi": "Tài liệu",
+                    "why": "Tài liệu khóa học đã được trung tâm cung cấp."
+                  },
+                  {
+                    "en": "All training staff",
+                    "vi": "Nhân viên",
+                    "why": "Không nói văn phòng cử toàn bộ nhân viên đào tạo."
+                  },
+                  {
+                    "en": "Registration forms",
+                    "vi": "Mẫu",
+                    "why": "Không đề cập văn phòng cung cấp mẫu đăng ký."
+                  }
+                ],
+                "correct": 0,
+                "why": "Văn phòng sẽ chi trả đi lại và cấp riêng phiếu ăn trưa. Đúng: văn phòng cấp phiếu ăn trưa riêng.",
+                "evidence": "Our office will cover transport and provide lunch vouchers separately.",
+                "evidenceVi": "Văn phòng sẽ chi trả đi lại và cấp riêng phiếu ăn trưa.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-13-q5",
+                "en": "Where will the group meet for the course?",
+                "vi": "Nhóm học ở đâu?",
+                "options": [
+                  {
+                    "en": "A transport station",
+                    "vi": "Ga",
+                    "why": "Không học tại trạm phương tiện giao thông."
+                  },
+                  {
+                    "en": "Room 4 at the training center",
+                    "vi": "Phòng 4 trung tâm",
+                    "why": "Đúng: phòng 4 tại trung tâm đào tạo."
+                  },
+                  {
+                    "en": "Their own sales office",
+                    "vi": "Văn phòng bán",
+                    "why": "Không học tại văn phòng kinh doanh của họ."
+                  },
+                  {
+                    "en": "An online meeting",
+                    "vi": "Online",
+                    "why": "Không có khóa học trực tuyến được đặt."
+                  }
+                ],
+                "correct": 1,
+                "why": "Tất cả khóa tổ chức tại trung tâm đào tạo… Sáu chỗ Đàm phán kinh doanh ngày 17 tháng tới, phòng 4. Đúng: phòng 4 tại trung tâm đào tạo.",
+                "evidence": "All courses are held at the training center.… Six places reserved in Business Negotiation, 17 next month, Room 4.",
+                "evidenceVi": "Tất cả khóa tổ chức tại trung tâm đào tạo… Sáu chỗ Đàm phán kinh doanh ngày 17 tháng tới, phòng 4.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR10",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr10-p7-13"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 3,
+            "multiple": true
+          }
+        },
+        {
+          "baseGroupId": "v90-lr10-p7-14",
+          "replacesId": "v90-lr10-p7-14",
+          "oldGroupSha256": "c18a2603380edac8aca93304244e652e32153f74104a763ad366e7cfa63559ee",
+          "newGroupSha256": "c8232717553468536b38fab940d335c9423c3b1917cfab53ab42c679ea7a79a7",
+          "group": {
+            "id": "v700-repair-r3-lr10-p7-14",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Báo giá vận chuyển, yêu cầu và xác nhận",
+            "level": "B2",
+            "topic": "Báo giá vận chuyển, yêu cầu và xác nhận",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr10-p7-14-s1",
+                "en": "ARROW REMOVALS — Local van hire with driver: compact van $45/hour (maximum 20 boxes); medium van $65/hour (maximum 35 boxes); large van $85/hour (maximum 55 boxes). Minimum booking: two hours. Additional assistant $18/hour. Packing materials are not included. All hourly fees exclude parking permits.",
+                "vi": "ARROW — Van có lái: nhỏ 45/giờ tối đa 20 thùng; vừa 65 tối đa 35; lớn 85 tối đa 55. Tối thiểu hai giờ. Thêm một nhân viên hỗ trợ: 18 đô/giờ. Không vật liệu đóng. Chưa phí giấy đỗ."
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-14-s2",
+                "en": "REQUEST — We are moving thirty cartons of archived files from our branch office to a storage unit nearby. Staff will have all boxes packed by Friday afternoon, but no employee will be available to help the driver load them. The transfer should take no more than two hours. Please book the smallest suitable van with one additional assistant. — Kaye Mills",
+                "vi": "YÊU CẦU — Chuyển 30 thùng hồ sơ chi nhánh sang kho gần. Đóng xong chiều Sáu nhưng không ai phụ lái bốc. Dự không quá hai giờ. Đặt xe nhỏ nhất hợp và một phụ. Mills"
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-14-s3",
+                "en": "CONFIRMATION — Friday, 3 PM. Medium van and driver, plus one loading assistant, booked for two hours. The customer is responsible for arranging a parking permit outside the branch office, since our hourly quotation does not include it. Please label every carton with the destination room number.",
+                "vi": "XÁC NHẬN Sáu 3 chiều, xe vừa lái + một phụ, hai giờ. Khách lo giấy đỗ ngoài chi nhánh vì chưa gồm. Dán từng thùng số phòng đích."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr10-p7-14-q1",
+                "en": "What is being transported?",
+                "vi": "Chuyển gì?",
+                "options": [
+                  {
+                    "en": "Office plants",
+                    "vi": "Cây",
+                    "why": "Không chuyển các chậu cây văn phòng."
+                  },
+                  {
+                    "en": "Archived files",
+                    "vi": "Hồ sơ lưu",
+                    "why": "Đúng: hồ sơ đã lưu trữ đóng trong 30 thùng."
+                  },
+                  {
+                    "en": "Kitchen supplies",
+                    "vi": "Đồ bếp",
+                    "why": "Không nói chuyển dụng cụ cho nhà bếp."
+                  },
+                  {
+                    "en": "New furniture",
+                    "vi": "Đồ mới",
+                    "why": "Không phải vận chuyển đồ nội thất mới."
+                  }
+                ],
+                "correct": 1,
+                "why": "hồ sơ đã lưu trữ đóng trong 30 thùng.",
+                "evidence": "We are moving thirty cartons of archived files from our branch office to a storage unit nearby.",
+                "evidenceVi": "Chúng tôi chuyển 30 thùng hồ sơ lưu trữ từ chi nhánh đến kho gần đó.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-14-q2",
+                "en": "Why is an additional worker needed?",
+                "vi": "Sao thêm người?",
+                "options": [
+                  {
+                    "en": "The van has no driver.",
+                    "vi": "Không lái.",
+                    "why": "Xe có tài xế, không phải xe tự lái."
+                  },
+                  {
+                    "en": "The cartons need to be manufactured.",
+                    "vi": "Cần sản xuất thùng",
+                    "why": "Các thùng sẽ được đóng sẵn, không cần sản xuất."
+                  },
+                  {
+                    "en": "The storage room is locked.",
+                    "vi": "Kho khóa.",
+                    "why": "Không nói phòng kho bị khóa."
+                  },
+                  {
+                    "en": "No staff member can assist with loading.",
+                    "vi": "Không nhân viên phụ bốc.",
+                    "why": "Đúng: không có nhân viên hỗ trợ chất hàng."
+                  }
+                ],
+                "correct": 3,
+                "why": "không có nhân viên hỗ trợ chất hàng.",
+                "evidence": "no employee will be available to help the driver load them.",
+                "evidenceVi": "Không có nhân viên nào có thể giúp tài xế chất các thùng.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-14-q3",
+                "en": "What is the confirmed hourly charge for the van and assistant together?",
+                "vi": "Giá giờ cả xe/phụ?",
+                "options": [
+                  {
+                    "en": "$65",
+                    "vi": "65",
+                    "why": "65 đô chỉ là giá xe, chưa có người hỗ trợ."
+                  },
+                  {
+                    "en": "$83",
+                    "vi": "83",
+                    "why": "Đúng: 65 +18 =83 đô mỗi giờ."
+                  },
+                  {
+                    "en": "$85",
+                    "vi": "85",
+                    "why": "85 đô là giá loại xe lớn, không đúng đơn."
+                  },
+                  {
+                    "en": "$103",
+                    "vi": "103",
+                    "why": "103 đô là xe lớn cộng trợ lý, không đúng xe."
+                  }
+                ],
+                "correct": 1,
+                "why": "Xe cỡ vừa 65 đô mỗi giờ, tối đa 35 thùng… Trợ lý thêm 18 đô mỗi giờ… Đặt xe cỡ vừa và tài xế cùng một trợ lý trong hai giờ. Đúng: 65 +18 =83 đô mỗi giờ.",
+                "evidence": "medium van $65/hour (maximum 35 boxes);… Additional assistant $18/hour.… Medium van and driver, plus one loading assistant, booked for two hours.",
+                "evidenceVi": "Xe cỡ vừa 65 đô mỗi giờ, tối đa 35 thùng… Trợ lý thêm 18 đô mỗi giờ… Đặt xe cỡ vừa và tài xế cùng một trợ lý trong hai giờ.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-14-q4",
+                "en": "What are customers asked to do with the cartons before the move?",
+                "vi": "Khách hàng được yêu cầu làm gì với các thùng trước khi chuyển?",
+                "options": [
+                  {
+                    "en": "Pack them in materials supplied by Arrow Removals.",
+                    "vi": "Đóng gói bằng vật tư do Arrow Removals cung cấp.",
+                    "why": "Dịch vụ không bao gồm vật tư đóng gói."
+                  },
+                  {
+                    "en": "Leave each carton unsealed for inspection.",
+                    "vi": "Để từng thùng mở để kiểm tra.",
+                    "why": "Không nói các thùng phải để mở để kiểm tra."
+                  },
+                  {
+                    "en": "Mark each carton with its destination room number.",
+                    "vi": "Ghi số phòng đích lên từng thùng.",
+                    "why": "Đúng: phải dán số phòng đích lên từng thùng."
+                  },
+                  {
+                    "en": "Separate the cartons according to their weight.",
+                    "vi": "Phân loại các thùng theo trọng lượng.",
+                    "why": "Không yêu cầu phân loại các thùng theo cân nặng."
+                  }
+                ],
+                "correct": 2,
+                "why": "Xác nhận yêu cầu dán nhãn mỗi thùng bằng số phòng nơi đến để giao vào đúng nơi.",
+                "evidence": "Please label every carton with the destination room number.",
+                "evidenceVi": "Hãy dán nhãn từng thùng bằng số phòng đích.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr10-p7-14-q5",
+                "en": "What must the customer organize independently?",
+                "vi": "Khách tự lo gì?",
+                "options": [
+                  {
+                    "en": "A larger van",
+                    "vi": "Xe lớn",
+                    "why": "Đã đặt xe cỡ vừa phù hợp, không cần tự thuê xe lớn."
+                  },
+                  {
+                    "en": "A replacement driver",
+                    "vi": "Lái thay",
+                    "why": "Tài xế đã bao gồm trong đơn, không tự tìm thay."
+                  },
+                  {
+                    "en": "A parking permit",
+                    "vi": "Giấy đỗ",
+                    "why": "Đúng: khách tự bố trí giấy phép đỗ xe."
+                  },
+                  {
+                    "en": "Extra storage boxes",
+                    "vi": "Thùng thêm",
+                    "why": "Không yêu cầu thuê thêm thùng chứa đồ."
+                  }
+                ],
+                "correct": 2,
+                "why": "khách tự bố trí giấy phép đỗ xe.",
+                "evidence": "The customer is responsible for arranging a parking permit outside the branch office, since our hourly quotation does not include it.",
+                "evidenceVi": "Khách hàng chịu trách nhiệm xin giấy phép đỗ xe ngoài chi nhánh vì báo giá theo giờ không bao gồm.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR10",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr10-p7-14"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 3,
+            "multiple": true
+          }
+        }
+      ]
+    }
+  ],
+  "candidateSha256": "bb3ec406b7c28f6d1d1536d5e54280b7d836bbe3d3a6e7b54222971f8ef4d31e",
+  "qaSha256": "25d8b7a0a586762f2403f0c542b86e5cf514f059fc293b01cb341c13a9d87366"
+}

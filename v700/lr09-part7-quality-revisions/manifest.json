@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "b716484c67ea3781c622b3592de062dbe0516be361f8830f802d1eb7f4d79a5b",
+  "revisions": [
+    {
+      "exam": "LR09",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v90-lr09-p7-08",
+          "replacesId": "v90-lr09-p7-08",
+          "oldGroupSha256": "893581fdc48cc15c8be8a85141a5ebe07bc0b349b8cd844e34f2f11f7e46c727",
+          "newGroupSha256": "8950295d1cb5d301f0beaef3800d68798039ea79c9f557524f90ab67436ba392",
+          "group": {
+            "id": "v700-repair-r3-lr09-p7-08",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Quy định thuê hội trường",
+            "level": "B2",
+            "topic": "Quy định thuê hội trường",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr09-p7-08-s1",
+                "en": "BOOKING CONDITIONS — The Redfern Community Hall accommodates up to 90 people for seated events and 120 for standing receptions. The hire charge includes the use of chairs and standard tables. Hirers who require the hall's sound system must request it at least three days before the event, because a technician is needed to set it up. A refundable deposit of $150 is due when the booking is confirmed. It will be returned after an inspection, provided the hall has been left clean and no equipment is missing. The hall is unavailable after 10 PM on Sundays.",
+                "vi": "ĐIỀU KIỆN — Redfern 90 người ngồi, 120 đứng. Phí gồm ghế/bàn. Cần âm thanh xin trước ba ngày vì kỹ thuật lắp. Cọc hoàn lại 150 khi xác nhận. Hoàn sau kiểm nếu sạch và không thiếu đồ. Chủ nhật không dùng sau 10 tối."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr09-p7-08-q1",
+                "en": "What is the maximum capacity for seated events?",
+                "vi": "Tối đa ngồi?",
+                "options": [
+                  {
+                    "en": "90",
+                    "vi": "90",
+                    "why": "Đúng: sức chứa sự kiện ngồi là 90 người."
+                  },
+                  {
+                    "en": "30",
+                    "vi": "30",
+                    "why": "30 người không phải giới hạn nêu trong bài."
+                  },
+                  {
+                    "en": "150",
+                    "vi": "150",
+                    "why": "150 là số tiền đặt cọc tính bằng đô."
+                  },
+                  {
+                    "en": "120",
+                    "vi": "120",
+                    "why": "120 người là sức chứa tiệc đứng, không ngồi."
+                  }
+                ],
+                "correct": 0,
+                "why": "sức chứa sự kiện ngồi là 90 người.",
+                "evidence": "The Redfern Community Hall accommodates up to 90 people for seated events and 120 for standing receptions.",
+                "evidenceVi": "Hội trường chứa tối đa 90 người khi có chỗ ngồi, 120 người với tiệc đứng.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-08-q2",
+                "en": "Why must sound equipment be requested in advance?",
+                "vi": "Sao xin âm thanh trước?",
+                "options": [
+                  {
+                    "en": "A technician has to prepare it.",
+                    "vi": "Kỹ thuật phải lắp.",
+                    "why": "Đúng: kỹ thuật viên cần chuẩn bị hệ thống âm thanh."
+                  },
+                  {
+                    "en": "Guests must build it.",
+                    "vi": "Khách tự lắp",
+                    "why": "Không yêu cầu khách tự chế tạo hệ thống."
+                  },
+                  {
+                    "en": "It is available only on Sundays.",
+                    "vi": "Chỉ Chủ nhật.",
+                    "why": "Không nói hệ thống chỉ có vào Chủ nhật."
+                  },
+                  {
+                    "en": "It is located overseas.",
+                    "vi": "Ở nước ngoài.",
+                    "why": "Không nói thiết bị nằm ở nước ngoài."
+                  }
+                ],
+                "correct": 0,
+                "why": "kỹ thuật viên cần chuẩn bị hệ thống âm thanh.",
+                "evidence": "Hirers who require the hall's sound system must request it at least three days before the event, because a technician is needed to set it up.",
+                "evidenceVi": "Người cần hệ thống âm thanh phải yêu cầu ít nhất ba ngày trước sự kiện vì cần kỹ thuật viên lắp đặt.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-08-q3",
+                "en": "What condition affects the deposit refund?",
+                "vi": "Điều kiện hoàn cọc?",
+                "options": [
+                  {
+                    "en": "Booking a standing event",
+                    "vi": "Đặt đứng",
+                    "why": "Không phụ thuộc việc đặt một buổi tiệc đứng."
+                  },
+                  {
+                    "en": "Leaving after midnight",
+                    "vi": "Rời sau đêm",
+                    "why": "Chủ nhật không dùng sau 10 giờ tối, không yêu cầu rời sau nửa đêm."
+                  },
+                  {
+                    "en": "Paying a second deposit",
+                    "vi": "Cọc hai",
+                    "why": "Không yêu cầu trả thêm một khoản cọc thứ hai."
+                  },
+                  {
+                    "en": "Leaving the hall clean with all equipment accounted for.",
+                    "vi": "Để hội trường sạch sẽ và không thiếu thiết bị.",
+                    "why": "Đúng: hội trường sạch và toàn bộ thiết bị được kiểm kê đủ."
+                  }
+                ],
+                "correct": 3,
+                "why": "hội trường sạch và toàn bộ thiết bị được kiểm kê đủ.",
+                "evidence": "A refundable deposit of $150 is due when the booking is confirmed. It will be returned after an inspection, provided the hall has been left clean and no equipment is missing.",
+                "evidenceVi": "Khoản đặt cọc hoàn lại 150 đô phải nộp khi xác nhận đặt chỗ. Tiền đặt cọc được trả sau kiểm tra nếu hội trường sạch sẽ và không thiếu thiết bị.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR09",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr09-p7-08"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v90-lr09-p7-12",
+          "replacesId": "v90-lr09-p7-12",
+          "oldGroupSha256": "b30f2c484e9b68fa31188181bccaddf79e0eb764eb37781a6298f8539f68f129",
+          "newGroupSha256": "2873da0c5a5be9db8c81e884d38ac21d34f7eaa658d21df7abbc84da5311cafa",
+          "group": {
+            "id": "v700-repair-r3-lr09-p7-12",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đơn hàng in và email",
+            "level": "B2",
+            "topic": "Đơn hàng in và email",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr09-p7-12-s1",
+                "en": "PRINT ORDER 430 — Frost & Finch Bakery. Items: 200 A5 price lists, single-sided, $48; 50 A4 event posters, color, $70; 100 loyalty cards, double-sided, $36. Proofs emailed on July 6. Customer approval required by July 8 for collection on July 12. Changes to quantities after approval incur a setup charge.",
+                "vi": "ĐƠN IN 430 Frost & Finch: 200 bảng giá A5 một mặt $48; 50 poster A4 màu $70; 100 thẻ thưởng hai mặt $36. Mẫu email 6/7. Duyệt muộn nhất 8/7 để lấy 12/7. Đổi số sau duyệt thêm phí setup."
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-12-s2",
+                "en": "Dear Lark Printing, I have approved the design of the price lists and loyalty cards. The event date on the A4 item, however, needs to be changed from July 21 to July 28. Please send another proof of that item tomorrow. I also want fifty additional cards, if the quantity can still be changed without a setup charge before all printing is approved. I'll be away on the 12th; my colleague Ben will collect the order. — Maya Finch, July 7",
+                "vi": "Lark, đã duyệt thiết kế bảng giá và thẻ. Ngày sự kiện món A4 đổi 21/7 thành 28/7. Gửi mẫu lại mai. Muốn thêm 50 thẻ nếu còn đổi không phí trước duyệt toàn bộ. Tôi đi ngày 12; Ben lấy. Maya 7/7"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr09-p7-12-q1",
+                "en": "Which item requires a revised proof?",
+                "vi": "Món nào cần mẫu sửa?",
+                "options": [
+                  {
+                    "en": "The event posters",
+                    "vi": "Poster",
+                    "why": "Đúng: áp phích A4 cần bản duyệt mới."
+                  },
+                  {
+                    "en": "The loyalty cards",
+                    "vi": "Thẻ",
+                    "why": "Thẻ tích điểm đã được duyệt thiết kế."
+                  },
+                  {
+                    "en": "The price lists",
+                    "vi": "Bảng giá",
+                    "why": "Danh sách giá đã được duyệt thiết kế."
+                  },
+                  {
+                    "en": "Envelopes",
+                    "vi": "Phong bì",
+                    "why": "Phong bì không phải hạng mục trong đơn."
+                  }
+                ],
+                "correct": 0,
+                "why": "50 áp phích sự kiện A4 in màu giá 70 đô… Ngày sự kiện trên món A4 cần đổi từ 21/7 sang 28/7. Gửi bản in thử khác vào ngày mai. Đúng: áp phích A4 cần bản duyệt mới.",
+                "evidence": "50 A4 event posters, color, $70… The event date on the A4 item, however, needs to be changed from July 21 to July 28. Please send another proof of that item tomorrow.",
+                "evidenceVi": "50 áp phích sự kiện A4 in màu giá 70 đô… Ngày sự kiện trên món A4 cần đổi từ 21/7 sang 28/7. Gửi bản in thử khác vào ngày mai.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-12-q2",
+                "en": "How many loyalty cards would Maya like if the quantity can be changed without a setup charge?",
+                "vi": "Nếu có thể đổi số lượng mà không mất phí thiết lập, Maya muốn tổng cộng bao nhiêu thẻ tích điểm?",
+                "options": [
+                  {
+                    "en": "50",
+                    "vi": "50",
+                    "why": "50 là số thẻ muốn thêm, không phải tổng."
+                  },
+                  {
+                    "en": "150",
+                    "vi": "150",
+                    "why": "Đúng: 100 + 50 = 150, nếu được đổi mà không mất phí."
+                  },
+                  {
+                    "en": "200",
+                    "vi": "200",
+                    "why": "200 là số bảng giá A5, không phải số thẻ."
+                  },
+                  {
+                    "en": "100",
+                    "vi": "100",
+                    "why": "100 là số lượng ban đầu, chưa cộng 50 thẻ."
+                  }
+                ],
+                "correct": 1,
+                "why": "100 + 50 = 150, nếu được đổi mà không mất phí.",
+                "evidence": "100 loyalty cards, double-sided, $36.… I also want fifty additional cards, if the quantity can still be changed without a setup charge before all printing is approved.",
+                "evidenceVi": "100 thẻ tích điểm hai mặt giá 36 đô… Tôi muốn thêm 50 thẻ nếu còn được đổi số lượng không mất phí thiết lập trước khi toàn bộ bản in được duyệt.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-12-q3",
+                "en": "What date should appear on the revised poster?",
+                "vi": "Ngày trên poster sửa?",
+                "options": [
+                  {
+                    "en": "July 21",
+                    "vi": "21/7",
+                    "why": "21/7 là ngày cũ cần thay đổi."
+                  },
+                  {
+                    "en": "July 8",
+                    "vi": "8/7",
+                    "why": "8/7 là hạn duyệt đơn in, không ngày sự kiện."
+                  },
+                  {
+                    "en": "July 28",
+                    "vi": "28/7",
+                    "why": "Đúng: trên áp phích phải ghi ngày 28/7."
+                  },
+                  {
+                    "en": "July 12",
+                    "vi": "12/7",
+                    "why": "12/7 là ngày nhận đơn in, không ngày sự kiện."
+                  }
+                ],
+                "correct": 2,
+                "why": "Ngày sự kiện trên món A4 cần đổi từ 21 tháng Bảy thành 28 tháng Bảy. Đúng: trên áp phích phải ghi ngày 28/7.",
+                "evidence": "The event date on the A4 item, however, needs to be changed from July 21 to July 28.",
+                "evidenceVi": "Ngày sự kiện trên món A4 cần đổi từ 21 tháng Bảy thành 28 tháng Bảy.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-12-q4",
+                "en": "Why does Maya ask about a setup charge?",
+                "vi": "Sao hỏi phí setup?",
+                "options": [
+                  {
+                    "en": "She wants to change a quantity.",
+                    "vi": "Muốn đổi số lượng.",
+                    "why": "Đúng: cô muốn thay đổi số lượng thẻ."
+                  },
+                  {
+                    "en": "She canceled every design.",
+                    "vi": "Hủy mọi mẫu.",
+                    "why": "Cô đã duyệt hai thiết kế, không hủy mọi thiết kế."
+                  },
+                  {
+                    "en": "She ordered color printing for the first time.",
+                    "vi": "Đặt in màu lần đầu",
+                    "why": "Áp phích in màu đã có trong đơn."
+                  },
+                  {
+                    "en": "She requested delivery.",
+                    "vi": "Yêu cầu giao.",
+                    "why": "Cô bố trí thu nhận đơn, không yêu cầu giao hàng."
+                  }
+                ],
+                "correct": 0,
+                "why": "Đổi số lượng sau khi duyệt sẽ mất phí thiết lập… Tôi muốn thêm 50 thẻ nếu còn đổi số lượng không phí trước lúc duyệt toàn bộ bản in. Đúng: cô muốn thay đổi số lượng thẻ.",
+                "evidence": "Changes to quantities after approval incur a setup charge.… I also want fifty additional cards, if the quantity can still be changed without a setup charge before all printing is approved.",
+                "evidenceVi": "Đổi số lượng sau khi duyệt sẽ mất phí thiết lập… Tôi muốn thêm 50 thẻ nếu còn đổi số lượng không phí trước lúc duyệt toàn bộ bản in.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr09-p7-12-q5",
+                "en": "Who will pick up the order?",
+                "vi": "Ai lấy đơn?",
+                "options": [
+                  {
+                    "en": "Ben",
+                    "vi": "Ben",
+                    "why": "Đúng: Ben sẽ đến nhận đơn in."
+                  },
+                  {
+                    "en": "Maya",
+                    "vi": "Maya",
+                    "why": "Maya đi vắng vào ngày nhận hàng."
+                  },
+                  {
+                    "en": "The bakery's customers",
+                    "vi": "Khách",
+                    "why": "Không nhờ khách của tiệm bánh tới nhận."
+                  },
+                  {
+                    "en": "The designer",
+                    "vi": "Thiết kế",
+                    "why": "Không nói người thiết kế đến lấy."
+                  }
+                ],
+                "correct": 0,
+                "why": "Tôi sẽ đi vắng ngày 12; đồng nghiệp Ben sẽ nhận đơn. Đúng: Ben sẽ đến nhận đơn in.",
+                "evidence": "I'll be away on the 12th; my colleague Ben will collect the order.",
+                "evidenceVi": "Tôi sẽ đi vắng ngày 12; đồng nghiệp Ben sẽ nhận đơn.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR09",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v90-lr09-p7-12"
+            },
+            "contentReview": "passed",
+            "releaseApproved": true,
+            "documentCount": 2,
+            "multiple": true
+          }
+        }
+      ]
+    }
+  ],
+  "candidateSha256": "0266a77f25299a66d01eee1f3d2fee81b3238c222e5e0110409c85d837dbbcd7",
+  "qaSha256": "d702bbab7460874cd348364d108a7be0cb600e3a9383da3760516298143fb208"
+}
