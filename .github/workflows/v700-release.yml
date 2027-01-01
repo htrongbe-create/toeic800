@@ -223,6 +223,9 @@ jobs:
     if: github.ref == 'refs/heads/v700-study-hub'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
+    permissions:
+      contents: read
+      actions: read
     steps:
       - uses: actions/checkout@v4
         with:
@@ -240,6 +243,26 @@ jobs:
             sudo apt-get install -y --no-install-recommends ffmpeg
           fi
           ffprobe -version
+      - name: Verify and retrieve original published legacy audio for source-only replay
+        if: github.ref == 'refs/heads/v700-study-hub'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          repo=os.environ['GITHUB_REPOSITORY']
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53092563893'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']=='b0c16679ef67ad7c0f8d36e10ce918b7dac7f107'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18382482972'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==run['head_sha'] and art['workflow_run']['id']==53092563893
+          assert art['digest']=='sha256:b0957b4a185cd3f7245e2bbb1afb31d6c666468bed0c82352710ae6c50fdf346'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53092563893
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/legacy-source-audio
       - name: Install all original source packs and V700
         run: |
           set -euo pipefail
@@ -333,6 +356,39 @@ jobs:
           test -f compass-v600-addon.zip
           python -m zipfile -e compass-v600-addon.zip .compass-v600
           python .compass-v600/install-v600.py
+          # Original source packs intentionally omit generated legacy MP3. Replay only the
+          # unchanged affected exam recordings from the verified previous production artifact.
+          python - <<'PY'
+          import os,json,posixpath,tarfile
+          from pathlib import Path
+          from collections import Counter
+          site=Path('plan/site').resolve()
+          bank=json.loads((site/'v86/v86-toeic.json').read_bytes())['lessons']
+          prefixes={'LR10':'v90/v90-audio/v90-lr10-', 'LR12':'v150/v150-audio/v150-lr12-', 'LR14':'v200/v200-audio/v200-lr14-'}
+          wanted={}; counts=Counter()
+          for g in bank:
+              e=g.get('exam')
+              if e not in prefixes or g.get('part',99)>4: continue
+              for c in g['source']+(g['questions'] if g['part']>=3 else []):
+                  ref=posixpath.normpath('v86/'+(c.get('plannedAudio') or c.get('audio')))
+                  assert ref.startswith(prefixes[e]) and ref.endswith('.mp3') and ref not in wanted, ref
+                  wanted[ref]=e;counts[e]+=1
+          assert counts=={'LR10':242,'LR12':255,'LR14':242},counts
+          archive=Path(os.environ['RUNNER_TEMP'])/'legacy-source-audio/artifact.tar'
+          seen=set()
+          with tarfile.open(archive) as t:
+              for m in t.getmembers():
+                  name=m.name.removeprefix('./')
+                  if name not in wanted:continue
+                  assert m.isfile() and name not in seen,name
+                  target=(site/name).resolve();assert target.is_relative_to(site)
+                  raw=t.extractfile(m).read();assert len(raw)>100
+                  if target.exists():assert target.read_bytes()==raw,name
+                  else:target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
+                  seen.add(name)
+          assert seen==set(wanted),(len(seen),len(wanted))
+          print('Restored the original 739 MP3 from the pinned verified release for full timing checks.')
+          PY
           # Install the unified English Compass site once the legacy tree has been assembled.
           python v700/install.py plan/site
       - uses: actions/setup-node@v4
