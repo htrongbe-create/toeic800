@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "review": "independent-reviewed-8-of-8",
+  "candidateSha256": "99d3c363bb040b7660fe5ab7b5b38cb35f33f24ece0a76257ffc3d6595e3b1ee",
+  "answers": {
+    "v120-lr11-p7-07": [
+      2,
+      3,
+      0
+    ],
+    "v120-lr11-p7-12": [
+      3,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "notes": "Independent source-based original review; final candidate review nonblind to original keys. Exact source fragments and 54 keys, seven final evidence and wording refinements checked. New deposit question independent of room price and no answer giveaway."
+}

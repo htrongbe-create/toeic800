@@ -1,0 +1,476 @@
+{
+  "schema": 1,
+  "exam": "LR14",
+  "part": 7,
+  "reviewed": 39,
+  "rows": {
+    "v200-lr14-p7-01-q1": {
+      "sha": "3cadb0be71f5eb8bd544cdb68d815e2461129043ef34c519e04d1006adf553ea",
+      "why": "thay thiết bị liên lạc ở lối vào.",
+      "reasons": [
+        "Thẻ vào cửa hiện tại vẫn dùng bình thường.",
+        "Nhà thầu không vào từng căn để sửa khóa.",
+        "Hộp thư là vị trí chuông tạm, không được thay.",
+        "Đúng: thay thiết bị liên lạc ở lối vào."
+      ],
+      "evidence": "From 6 to 8 May, technicians will replace the intercom units at the main entrance of each building.",
+      "evidenceVi": "Từ 6 tới 8/5 kỹ thuật viên thay thiết bị liên lạc nội bộ tại lối vào chính của mỗi tòa."
+    },
+    "v200-lr14-p7-01-q2": {
+      "sha": "d24266e3739f2175eebbfb6632c063c1f7ccde6392f5241be9a470c10be31aa4",
+      "why": "báo vấn đề cho văn phòng quản lý.",
+      "reasons": [
+        "Thông báo yêu cầu không liên hệ trực tiếp nhà thầu.",
+        "Đúng: báo vấn đề cho văn phòng quản lý.",
+        "Không yêu cầu cư dân tự mua thiết bị thay thế.",
+        "Không khuyến nghị để cửa căn hộ mở."
+      ],
+      "evidence": "Please report any problems with the temporary doorbell to the property office rather than contacting the contractor directly.",
+      "evidenceVi": "Vui lòng báo trục trặc chuông tạm thời cho văn phòng quản lý tòa nhà thay vì gọi trực tiếp nhà thầu."
+    },
+    "v200-lr14-p7-02-q1": {
+      "sha": "c9f868e082737bdbcf7065d9f1f8a4b97363f3a11f5b145f7973b71b13c89b89",
+      "why": "nhãn hai pallet ghi điểm đến bị đảo.",
+      "reasons": [
+        "Xe lạnh tới kho, không nói cần sửa hệ thống lạnh.",
+        "Không nói lô hàng ngày mai bị hủy.",
+        "Đúng: nhãn hai pallet ghi điểm đến bị đảo.",
+        "Rosa biết mã tham chiếu, không nói tài xế đánh mất."
+      ],
+      "evidence": "I noticed that the destination labels for the two pallets were printed in reverse order.",
+      "evidenceVi": "Tôi nhận thấy nhãn địa điểm đến của hai pallet được in theo thứ tự ngược."
+    },
+    "v200-lr14-p7-02-q2": {
+      "sha": "79cc5438172bba4f5faf68ed3aed6fca855d3e3c6c82c390c914038413a65175",
+      "why": "dùng mã để phân biệt chuyến hàng này với chuyến khác.",
+      "reasons": [
+        "Không yêu cầu mã để thu tiền khách.",
+        "Đúng: dùng mã để phân biệt chuyến hàng này với chuyến khác.",
+        "Không hỏi để xác định lối vào của kho.",
+        "Không dùng mã để tính thời gian lái xe."
+      ],
+      "evidence": "Send me the delivery reference so I don't accidentally change the labels for tomorrow's shipment.",
+      "evidenceVi": "Gửi mã tham chiếu giao hàng để tôi không vô tình đổi nhãn của chuyến ngày mai."
+    },
+    "v200-lr14-p7-03-q1": {
+      "sha": "5efc3349e5a1c90c690f6ef8128c1b9e471f29c5e95fedeb5ede13f015b3a46a",
+      "why": "Tất cả dụng cụ và bảo hộ được cung cấp, nhưng người học phải mang món nội thất nhỏ có thể tự khiêng. Đúng: tự mang món đồ nội thất nhỏ.",
+      "reasons": [
+        "Vật liệu hoàn thiện được giảng viên đặt phù hợp.",
+        "Mọi dụng cụ làm gỗ được ban tổ chức cung cấp.",
+        "Đúng: tự mang món đồ nội thất nhỏ.",
+        "Thiết bị bảo hộ đã được cung cấp."
+      ],
+      "evidence": "All tools and protective equipment are provided, but participants must bring a small piece of furniture that they can carry independently.",
+      "evidenceVi": "Tất cả dụng cụ và bảo hộ được cung cấp, nhưng người học phải mang món nội thất nhỏ có thể tự khiêng."
+    },
+    "v200-lr14-p7-03-q2": {
+      "sha": "2ffd0ba8c1d783568c75d560370929ff99560beceb0954925d25ce607321c936",
+      "why": "giúp giảng viên chuẩn bị vật tư thích hợp.",
+      "reasons": [
+        "Không dùng ảnh để chọn người đi thi nâng cao.",
+        "Học phí cố định 96 đô, không tính từ ảnh.",
+        "Không nói ảnh sẽ đăng lên báo.",
+        "Đúng: giúp giảng viên chuẩn bị vật tư thích hợp."
+      ],
+      "evidence": "A photograph of the item must be submitted to the instructor before the first session so that suitable finishing materials can be ordered.",
+      "evidenceVi": "Cần gửi ảnh món đồ cho giảng viên trước buổi đầu để đặt mua vật liệu hoàn thiện phù hợp."
+    },
+    "v200-lr14-p7-04-q1": {
+      "sha": "72ad7a3149eb34c0c02997bc6245a066385235d8787d5a1fb8909db8e8a8feac",
+      "why": "Quý này, nhân viên hoàn thành tự đánh giá ngắn trước khi gặp quản lý. Đúng: hoàn thành biểu mẫu trước cuộc họp.",
+      "reasons": [
+        "Nhân viên vẫn gặp quản lý, không chỉ HR.",
+        "Không nói chuyển mọi buổi họp lên mạng.",
+        "Vẫn có các buổi trao đổi với quản lý.",
+        "Đúng: hoàn thành biểu mẫu trước cuộc họp."
+      ],
+      "evidence": "This quarter, employees will complete a short self-assessment before meeting with their supervisors.",
+      "evidenceVi": "Quý này, nhân viên hoàn thành tự đánh giá ngắn trước khi gặp quản lý."
+    },
+    "v200-lr14-p7-04-q2": {
+      "sha": "a2e74bdc2e9fa9d4fdec0a2cb07730eb7c2ca82e18caabcb9105a99ea7fdb821",
+      "why": "thêm thời gian trao đổi về phát triển nghề nghiệp.",
+      "reasons": [
+        "Đúng: thêm thời gian trao đổi về phát triển nghề nghiệp.",
+        "Không nói giảm số nhân viên cần nhận phản hồi.",
+        "Không nhằm tính lương chính xác hơn.",
+        "Không nói giảm chi phí của cổng nhân viên."
+      ],
+      "evidence": "The purpose is to allow more time for discussing obstacles and setting realistic development goals.",
+      "evidenceVi": "Mục đích là có thêm thời gian thảo luận khó khăn và đặt mục tiêu phát triển khả thi."
+    },
+    "v200-lr14-p7-04-q3": {
+      "sha": "4fade8c9a45bc6564e9992870a7471bc785e60a0bd2f4a478b3a428444616a65",
+      "why": "HR tổ chức buổi hướng dẫn dành cho quản lý mới vào chiều thứ Tư. Đúng: quản lý mới được bổ nhiệm.",
+      "reasons": [
+        "Không mời riêng nhân viên đã nghỉ việc.",
+        "Không dành cho người muốn chứng nhận kỹ thuật.",
+        "Không dành cho ứng viên vị trí còn trống.",
+        "Đúng: quản lý mới được bổ nhiệm."
+      ],
+      "evidence": "HR will offer a briefing for new supervisors on Wednesday afternoon.",
+      "evidenceVi": "HR tổ chức buổi hướng dẫn dành cho quản lý mới vào chiều thứ Tư."
+    },
+    "v200-lr14-p7-05-q1": {
+      "sha": "f52c95f70da140b899e02f8e890e7c246f2dc989da058e93fb2809aa89000da6",
+      "why": "trước đây là một cơ sở xe buýt.",
+      "reasons": [
+        "Đúng: trước đây là một cơ sở xe buýt.",
+        "Không phải trước đây là văn phòng hợp tác xã.",
+        "Chợ có mái là công dụng mới, không công dụng cũ.",
+        "Không nói tòa nhà từng chứa vật liệu xây dựng."
+      ],
+      "evidence": "The town's former bus depot will reopen next month as a covered market for local producers.",
+      "evidenceVi": "Bến/xưởng xe buýt cũ của thị trấn sẽ mở lại tháng sau thành chợ có mái cho nhà sản xuất địa phương."
+    },
+    "v200-lr14-p7-05-q2": {
+      "sha": "6b2f69dc117b711e66c1badf202f500b5393b8e7339f39cf2b1ec2c133df0e47",
+      "why": "Khác chợ tuần hiện tại của thị trấn, gian có thể thuê từng ngày thay vì cả mùa. Đúng: thời hạn cam kết thuê ngắn hơn.",
+      "reasons": [
+        "Đúng: thời hạn cam kết thuê ngắn hơn.",
+        "Ban đầu chỉ mở thứ Sáu và thứ Bảy.",
+        "Có hợp tác xã và thị trấn, không chỉ hội đồng.",
+        "Chợ dành cho nhà sản xuất địa phương, không phải nhập khẩu."
+      ],
+      "evidence": "Unlike the town's existing weekly market, stalls can be rented for individual days rather than for an entire season.",
+      "evidenceVi": "Khác chợ tuần hiện tại của thị trấn, gian có thể thuê từng ngày thay vì cả mùa."
+    },
+    "v200-lr14-p7-05-q3": {
+      "sha": "a3a0c980cc61b6ca2f3b54333886854891d0e1ba1bbee09d783ba97aa8d762e0",
+      "why": "khuyến khích tiểu thương thử nghiệm sản phẩm mới.",
+      "reasons": [
+        "Đúng: khuyến khích tiểu thương thử nghiệm sản phẩm mới.",
+        "Chính sách giảm cam kết dài hạn, không khuyến khích đầu tư bất động sản.",
+        "Không liên quan thay đổi tuyến giao thông công cộng.",
+        "Không nói giảm số lượng gian hàng của chợ."
+      ],
+      "evidence": "this arrangement should make it easier for small businesses to test new products without committing to a long lease.",
+      "evidenceVi": "Cách này giúp doanh nghiệp nhỏ dễ thử sản phẩm mới mà không cam kết thuê dài hạn."
+    },
+    "v200-lr14-p7-06-q1": {
+      "sha": "1b00081e5829a5c97c95e0a3c32e1d74bfad7cefbaa3fe0a97bbfc2155a39a9a",
+      "why": "bảo vệ tài liệu có thông tin nhạy cảm.",
+      "reasons": [
+        "Không giữ lệnh nhằm tính chi phí cho bộ phận.",
+        "Đúng: bảo vệ tài liệu có thông tin nhạy cảm.",
+        "Không yêu cầu kỹ thuật viên đọc mọi tài liệu.",
+        "Không giữ lệnh để giảm lượng mực màu."
+      ],
+      "evidence": "To prevent confidential material from being left unattended, print jobs are held until the sender enters a personal code at the printer.",
+      "evidenceVi": "Để tài liệu mật không bị bỏ không người trông coi, lệnh in được giữ tới khi người gửi nhập mã cá nhân tại máy."
+    },
+    "v200-lr14-p7-06-q2": {
+      "sha": "0ed723643b35e63849f7ccc0d6dd1a8c2ac3871bee11a8fb8ef9c09c0aa6b699",
+      "why": "Lệnh chưa lấy trong hai giờ sẽ tự động bị xóa khỏi hàng chờ. Đúng: lệnh bị loại khỏi danh sách chờ.",
+      "reasons": [
+        "Không nói máy in tự động tắt nguồn.",
+        "Không chuyển tệp sang bộ phận hỗ trợ IT.",
+        "Đúng: lệnh bị loại khỏi danh sách chờ.",
+        "Không nói người gửi bị tính tiền giấy."
+      ],
+      "evidence": "Any job not collected within two hours will be removed from the queue automatically.",
+      "evidenceVi": "Lệnh chưa lấy trong hai giờ sẽ tự động bị xóa khỏi hàng chờ."
+    },
+    "v200-lr14-p7-06-q3": {
+      "sha": "925e26329abd0ad65eac5ecfa49d3f292e4d2ed488703ab290c71e8ad1cfe3c9",
+      "why": "chọn in màu trên máy tính trước khi gửi.",
+      "reasons": [
+        "Không cần yêu cầu IT thay hộp mực.",
+        "Đúng: chọn in màu trên máy tính trước khi gửi.",
+        "Không cần nhập một mã thứ hai ở máy in.",
+        "Không tải tài liệu lên trang bên ngoài."
+      ],
+      "evidence": "If you wish to print a document in color, select that option before sending the job; the printer's control panel cannot change a job from black and white to color.",
+      "evidenceVi": "Muốn in màu, chọn tùy chọn trước khi gửi lệnh; bảng điều khiển không thể đổi lệnh đen trắng thành in màu."
+    },
+    "v200-lr14-p7-07-q1": {
+      "sha": "e016ffbeff839bf6039a61d11b1981035a4d8a5a22302a49263cddda72274173",
+      "why": "Tôi mua đèn vì bàn làm việc tại nhà có diện tích hạn chế. Đúng: thiếu diện tích trống trên mặt bàn.",
+      "reasons": [
+        "Đúng: thiếu diện tích trống trên mặt bàn.",
+        "Đèn có bộ đổi nguồn, không nói thích thiết bị không dây.",
+        "Không nhắc đến chương trình giảm giá sản phẩm.",
+        "Không nói được đồng nghiệp giới thiệu."
+      ],
+      "evidence": "I bought this lamp because my home office has limited desk space.",
+      "evidenceVi": "Tôi mua đèn vì bàn làm việc tại nhà có diện tích hạn chế."
+    },
+    "v200-lr14-p7-07-q2": {
+      "sha": "ad8a17bf6be4b121d40843bac3d219459cf67e0bf7679935df84409fb4eab7bb",
+      "why": "mức sáng tối thiểu có thể vẫn quá cao.",
+      "reasons": [
+        "Đúng: mức sáng tối thiểu có thể vẫn quá cao.",
+        "Tay đèn di chuyển mượt, không khó điều chỉnh.",
+        "Đèn chiếu được cả bàn phím lẫn sổ.",
+        "Kẹp được gắn chắc vào mép bàn."
+      ],
+      "evidence": "The brightness settings are useful, although the lowest setting is still rather bright for evening reading.",
+      "evidenceVi": "Các mức sáng hữu ích, nhưng mức thấp nhất vẫn khá sáng khi đọc buổi tối."
+    },
+    "v200-lr14-p7-07-q3": {
+      "sha": "7dea5fa4a8decb4bf973f23237922720ca04898561c3a6e6d0be4db7e360de94",
+      "why": "đóng gói riêng theo quốc gia nhận hàng.",
+      "reasons": [
+        "Không nói mua bộ đổi nguồn từ nhà bán lẻ khác.",
+        "Không nói đây là phụ kiện mới ra mắt.",
+        "Đúng: đóng gói riêng theo quốc gia nhận hàng.",
+        "Không phải bị bỏ quên do đóng gói sai."
+      ],
+      "evidence": "the seller explained that adapters are packaged according to the country of delivery.",
+      "evidenceVi": "Người bán giải thích bộ đổi nguồn được đóng gói theo quốc gia giao hàng."
+    },
+    "v200-lr14-p7-08-q1": {
+      "sha": "3bc8cea3a7398ee69703fd52b431f3bbdd815875fd921ea491a9a39e7440fd59",
+      "why": "tìm nguyên nhân lặp lại khiến yêu cầu chưa giải quyết.",
+      "reasons": [
+        "Đúng: tìm nguyên nhân lặp lại khiến yêu cầu chưa giải quyết.",
+        "Không theo dõi riêng khách gửi nhiều yêu cầu.",
+        "Không xếp hạng cá nhân theo thành tích bán hàng.",
+        "Không nhằm giảm giờ hoạt động đội hỗ trợ."
+      ],
+      "evidence": "Rather than evaluating individual staff members, the review will look for repeating problems involving procedures, information gaps, or technical systems.",
+      "evidenceVi": "Thay vì đánh giá cá nhân nhân viên, đợt rà soát tìm những vấn đề lặp lại về thủ tục, thiếu thông tin hoặc hệ thống kỹ thuật."
+    },
+    "v200-lr14-p7-08-q2": {
+      "sha": "05ba23d3ef3456caf9f5b6db463e0e871db599506c08a3370e7bb64ad5376219",
+      "why": "chọn mã lý do cho yêu cầu chưa giải quyết.",
+      "reasons": [
+        "Không yêu cầu chọn ngày đào tạo mong muốn.",
+        "Đúng: chọn mã lý do cho yêu cầu chưa giải quyết.",
+        "Không phải chọn một phương án dịch vụ mới.",
+        "Không yêu cầu chọn số định danh khách hàng."
+      ],
+      "evidence": "Representatives should select an appropriate reason code when closing an unresolved request.",
+      "evidenceVi": "Nhân viên nên chọn mã lý do phù hợp khi đóng yêu cầu chưa giải quyết."
+    },
+    "v200-lr14-p7-08-q3": {
+      "sha": "2f211d7345b8ca7754b19f8d4b222fa2e5f57d72c26c2ffa1da90818e2d71c39",
+      "why": "không nhập dữ liệu nhận dạng khách hàng.",
+      "reasons": [
+        "Không cấm đặt câu hỏi về thủ tục.",
+        "Đúng: không nhập dữ liệu nhận dạng khách hàng.",
+        "Mô tả lỗi kỹ thuật không bị cấm nếu không nêu dữ liệu cá nhân.",
+        "Không cấm đề xuất nội dung đào tạo."
+      ],
+      "evidence": "Please do not enter customers' full names or other personal information in the optional comments field.",
+      "evidenceVi": "Không nhập họ tên đầy đủ hoặc thông tin cá nhân khác của khách vào trường nhận xét tùy chọn."
+    },
+    "v200-lr14-p7-09-q1": {
+      "sha": "f17201d65a0ffc51eeed4d27eb2953411586759b69249934068637c0c4dd4a61",
+      "why": "Một công ty sản xuất túi mua sắm cách nhiệt vừa mở chương trình thu gom túi hỏng không thể sửa thông thường. Đúng: công ty sản xuất túi giữ nhiệt.",
+      "reasons": [
+        "Không nói sản xuất vật liệu đóng hàng bưu điện.",
+        "Không nói sản xuất chai thủy tinh tái sử dụng.",
+        "Đúng: công ty sản xuất túi giữ nhiệt.",
+        "Chương trình tái chế không phải sản xuất máy tái chế."
+      ],
+      "evidence": "A company that manufactures insulated shopping bags has introduced a collection scheme for bags that are damaged beyond ordinary repair.",
+      "evidenceVi": "Một công ty sản xuất túi mua sắm cách nhiệt vừa mở chương trình thu gom túi hỏng không thể sửa thông thường."
+    },
+    "v200-lr14-p7-09-q2": {
+      "sha": "353b016e2ec38f18a9d9b4dfd4d190c12cf0c2662e0b01f4f95c910175447369",
+      "why": "Trước đây công ty chỉ nhận trả hàng qua cửa hàng trực tuyến và khách phải tự trả phí gửi. Đúng: khách phải trả chi phí gửi túi.",
+      "reasons": [
+        "Không nói khách phải đợi nhiều tháng.",
+        "Không giới hạn chỉ túi mua tại địa phương.",
+        "Đúng: khách phải trả chi phí gửi túi.",
+        "Công ty vẫn cấp tay cầm thay thế, không nói trước đây không có."
+      ],
+      "evidence": "The company previously accepted returns only through its own online store, a method that required customers to pay postage.",
+      "evidenceVi": "Trước đây công ty chỉ nhận trả hàng qua cửa hàng trực tuyến và khách phải tự trả phí gửi."
+    },
+    "v200-lr14-p7-09-q3": {
+      "sha": "c7ef62bd717ac86f43cffefebc33840c737e5cd0ff2abf81f409450d74afdd1f",
+      "why": "tiếp tục cung cấp phụ tùng sửa túi.",
+      "reasons": [
+        "Chương trình nhận túi tại cửa hàng, không tới tận nhà.",
+        "Cửa hàng bán lẻ tham gia, không chỉ bán trực tuyến.",
+        "Đúng: tiếp tục cung cấp phụ tùng sửa túi.",
+        "Không cam kết giao miễn phí mọi đơn hàng."
+      ],
+      "evidence": "the company will continue to offer replacement handles, buckles, and zippers so that bags with minor defects can remain in use.",
+      "evidenceVi": "Công ty tiếp tục cung cấp tay cầm, khóa gài và dây kéo thay thế để túi lỗi nhỏ vẫn dùng được."
+    },
+    "v200-lr14-p7-09-q4": {
+      "sha": "cf54ea0753c20fa06664a81450ee954be9e248ed064ea65e8afa169debee2ad9",
+      "why": "công bố khi hoạt động được nửa năm.",
+      "reasons": [
+        "Đúng: công bố khi hoạt động được nửa năm.",
+        "Cửa hàng bán lẻ đã tham gia thu gom trước khi công bố.",
+        "Không đợi đến hết năm tiếp theo.",
+        "Không công bố số liệu ngay khi ra mắt."
+      ],
+      "evidence": "The company will publish figures on the amount of material recovered after the first six months of the program.",
+      "evidenceVi": "Công ty sẽ công bố số liệu vật liệu thu hồi sau sáu tháng đầu chương trình."
+    },
+    "v200-lr14-p7-10-q1": {
+      "sha": "90e7857daf655fc6a42b199133f736d552f78c31ce5645a53ae9cbcae1231318",
+      "why": "giải thích cách gia hạn tư cách hội viên.",
+      "reasons": [
+        "Điểm tích lũy được chuyển, không báo bị mất.",
+        "Không xác nhận giao dịch mua vé đã thực hiện.",
+        "Đúng: giải thích cách gia hạn tư cách hội viên.",
+        "Không thông báo giảm giá phí hội viên."
+      ],
+      "evidence": "Your membership in the Glenmere Arts Association is due to expire on 30 June. We recently changed our membership system, and members who previously renewed by standing order will need to confirm their preferred payment method through the new portal.",
+      "evidenceVi": "Hội viên Glenmere hết hạn 30/6. Hệ thống đã đổi, người từng gia hạn bằng lệnh thanh toán tự động cần xác nhận phương thức qua cổng mới."
+    },
+    "v200-lr14-p7-10-q2": {
+      "sha": "bca4e39fa66593ff73ac1f1ba2aa205d5808c9aa1a642bda90ea1f4cd80c43d3",
+      "why": "Số hội viên hiện tại và điểm tích lũy sẽ được chuyển tự động. Đúng: điểm được chuyển sang hệ thống mới.",
+      "reasons": [
+        "Không đổi điểm thành tiền mặt.",
+        "Đúng: điểm được chuyển sang hệ thống mới.",
+        "15/6 là hạn ưu đãi vé, không hạn dùng điểm.",
+        "Không nói trừ điểm vào phí gia hạn."
+      ],
+      "evidence": "Your existing membership number and accumulated points will be transferred automatically.",
+      "evidenceVi": "Số hội viên hiện tại và điểm tích lũy sẽ được chuyển tự động."
+    },
+    "v200-lr14-p7-10-q3": {
+      "sha": "a3143989c354e29bb021f52b1fc2de2767a35628171a60207ced9e9bc1cb6ba9",
+      "why": "gia hạn trước ngày 15/6 để nhận vé miễn phí.",
+      "reasons": [
+        "Không phải mua thêm một vé triển lãm.",
+        "Không yêu cầu hoàn thành khảo sát khách hàng.",
+        "Không cần mời thêm hai hội viên mới.",
+        "Đúng: gia hạn trước ngày 15/6 để nhận vé miễn phí."
+      ],
+      "evidence": "If you renew before 15 June, you will also receive two complimentary tickets for the summer exhibition.",
+      "evidenceVi": "Nếu gia hạn trước ngày 15/6, bà sẽ được thêm hai vé triển lãm mùa hè miễn phí."
+    },
+    "v200-lr14-p7-10-q4": {
+      "sha": "0f846dfd9f78e9e8fa93cc548251e253eb1339f464c71a6bac0c3b0c336de2d9",
+      "why": "Nếu gia hạn trước ngày 15/6, bà còn được nhận hai vé miễn phí cho triển lãm mùa hè. Có thể tặng các vé này cho bạn bè nhưng không đổi thành tiền mặt. Đúng: vé có thể tặng người khác.",
+      "reasons": [
+        "Chỉ nói triển lãm mùa hè, không mọi sự kiện năm tới.",
+        "Bài nói rõ không đổi được thành tiền mặt.",
+        "Không nói vé bắt buộc nhận qua bưu điện.",
+        "Đúng: vé có thể tặng người khác."
+      ],
+      "evidence": "If you renew before 15 June, you will also receive two complimentary tickets for the summer exhibition. These tickets may be given to friends, but they cannot be exchanged for cash.",
+      "evidenceVi": "Nếu gia hạn trước ngày 15/6, bà còn được nhận hai vé miễn phí cho triển lãm mùa hè. Có thể tặng các vé này cho bạn bè nhưng không đổi thành tiền mặt."
+    },
+    "v200-lr14-p7-13-q1": {
+      "sha": "ae093b1d926e7300b74f4b8b4ab619cab98caa06523fcb6d85f7976b3526df20",
+      "why": "Ứng viên phải sử dụng bảng tính tự tin ở mức cần thiết. Đúng: biết sử dụng phần mềm bảng tính.",
+      "reasons": [
+        "Đúng: biết sử dụng phần mềm bảng tính.",
+        "Không yêu cầu dẫn tour bảo tàng.",
+        "Không yêu cầu phục chế tác phẩm nghệ thuật.",
+        "Không yêu cầu nói được ba ngoại ngữ."
+      ],
+      "evidence": "applicants must be comfortable using spreadsheets.",
+      "evidenceVi": "Ứng viên phải sử dụng bảng tính tự tin ở mức cần thiết."
+    },
+    "v200-lr14-p7-13-q2": {
+      "sha": "00848494cd8b672824362b397356fcfbfca13cade9ed72c0bba2171bc118c675",
+      "why": "có kinh nghiệm ở trung tâm giải trí.",
+      "reasons": [
+        "Cô nói chưa từng làm tại bảo tàng.",
+        "Đúng: có kinh nghiệm ở trung tâm giải trí.",
+        "Không nói làm tại công ty kế toán.",
+        "Tình nguyện ở sự kiện văn hóa, không làm ở phòng tranh thương mại."
+      ],
+      "evidence": "I have been coordinating bookings at a community recreation center for the past two years",
+      "evidenceVi": "Tôi điều phối đặt chỗ tại trung tâm giải trí cộng đồng trong hai năm qua."
+    },
+    "v200-lr14-p7-13-q3": {
+      "sha": "ca092dae6ab57f77e3e3bed291045f2b560817683dbb1ce19c5acd1601a09a89",
+      "why": "kinh nghiệm bảo tàng được ưu tiên nhưng không bắt buộc.",
+      "reasons": [
+        "Không yêu cầu ứng viên không có kinh nghiệm.",
+        "Việc làm liên quan tới khách, hồ sơ và tình nguyện viên.",
+        "Cô ứng tuyển công việc bán thời gian, không phải tình nguyện viên thay thế.",
+        "Đúng: kinh nghiệm bảo tàng được ưu tiên nhưng không bắt buộc."
+      ],
+      "evidence": "Prior experience in a museum is helpful but not essential… I have not worked in a museum… Museum employment: none; not a disqualifying factor.",
+      "evidenceVi": "Kinh nghiệm bảo tàng có lợi nhưng không bắt buộc… Tôi chưa làm tại bảo tàng… Ghi chú: không có kinh nghiệm bảo tàng, không phải lý do loại."
+    },
+    "v200-lr14-p7-13-q4": {
+      "sha": "dc992465556089e1b89b64745056a1c1d658b541e77945b8cd60e2dcf3b54c19",
+      "why": "dự kiến yêu cầu mang laptop làm bài thực hành.",
+      "reasons": [
+        "Đúng: dự kiến yêu cầu mang laptop làm bài thực hành.",
+        "Không yêu cầu mang tác phẩm trưng bày.",
+        "Không yêu cầu thư giới thiệu của giám đốc bảo tàng.",
+        "Không yêu cầu mang bảng điểm danh đã in."
+      ],
+      "evidence": "Ask candidate to bring a laptop for the practical exercise.",
+      "evidenceVi": "Yêu cầu ứng viên mang máy tính xách tay cho phần thực hành."
+    },
+    "v200-lr14-p7-13-q5": {
+      "sha": "33a93272a3d4717452fe198efbe4886c6d5018d3d03c912fbdc272dba2546ca9",
+      "why": "Phòng phỏng vấn thường dùng đã được đặt cho sự kiện khác; các buổi phỏng vấn chuyển vào studio 4. Đúng: chuyển phỏng vấn sang một phòng khác.",
+      "reasons": [
+        "Đúng: chuyển phỏng vấn sang một phòng khác.",
+        "Hạn ứng tuyển vẫn 12/3, không nói đổi.",
+        "Bài tập bảng tính vẫn dự kiến thực hiện.",
+        "Không nói giảm số giờ làm việc mỗi tuần."
+      ],
+      "evidence": "The standard interview room is booked for another event; interviews will take place in Studio 4 instead.",
+      "evidenceVi": "Phòng phỏng vấn thường dùng đã được đặt cho sự kiện khác; các buổi phỏng vấn chuyển vào studio 4."
+    },
+    "v200-lr14-p7-15-q1": {
+      "sha": "e5e7a42af41fe14d8ddac496c242126f318c4c1f096d013af816a4f95c8d3658",
+      "why": "cải thiện cách chuẩn bị báo cáo công việc.",
+      "reasons": [
+        "Không nói muốn trở thành người đào tạo chuyên nghiệp.",
+        "Không học đàm phán hợp đồng thuê.",
+        "Không dự định thi chứng chỉ luật doanh nghiệp.",
+        "Đúng: cải thiện cách chuẩn bị báo cáo công việc."
+      ],
+      "evidence": "I prepare monthly reports for my employer and would like to learn ways to automate repetitive work as well as improve the charts.",
+      "evidenceVi": "Tôi làm báo cáo hàng tháng cho công ty, muốn học tự động hóa việc lặp lại và cải thiện biểu đồ."
+    },
+    "v200-lr14-p7-15-q2": {
+      "sha": "7bfdb18517ebb1a0cabb1065bd3436d49790d690a310d9adee60ccdb83cfc902",
+      "why": "A trực quan dữ liệu 9–11 giá 55 đô; D tự động hóa bảng tính 14–16:30 giá 90 đô… Đặt hai buổi không trùng giờ được giảm 15 đô… Đã đặt A và D, giảm giá đã áp dụng. Đúng: hai buổi không trùng, 55+90−15=130 đô.",
+      "reasons": [
+        "150 đô không phải tổng hai giá sau giảm.",
+        "145 đô là 55+90 trước khi giảm.",
+        "115 đô giảm hơn mức 15 đô được nêu.",
+        "Đúng: hai buổi không trùng, 55+90−15=130 đô."
+      ],
+      "evidence": "Session A: Data visualization fundamentals, 9:00–11:00, $55.… Session D: Practical spreadsheet automation, 14:00–16:30, $90.… Register for two sessions and receive a $15 discount on the combined fee, provided they do not overlap.… Sessions reserved: A and D. Your requested combined-session discount has been applied.",
+      "evidenceVi": "A trực quan dữ liệu 9–11 giá 55 đô; D tự động hóa bảng tính 14–16:30 giá 90 đô… Đặt hai buổi không trùng giờ được giảm 15 đô… Đã đặt A và D, giảm giá đã áp dụng."
+    },
+    "v200-lr14-p7-15-q3": {
+      "sha": "7418e7a950412fda701a1235f9bd91bc61cca0f301e1882af06fd756010d0a9a",
+      "why": "Cần có kiến thức trước về công thức bảng tính… Tôi đã làm việc với công thức cơ bản và trung cấp. Đúng: quen sử dụng công thức bảng tính.",
+      "reasons": [
+        "Đúng: quen sử dụng công thức bảng tính.",
+        "Không yêu cầu năng lực phát biểu trước đám đông.",
+        "Không yêu cầu từng có chứng chỉ Clearwater.",
+        "Không phải kinh nghiệm đàm phán với nhà cung cấp."
+      ],
+      "evidence": "Prior knowledge of spreadsheet formulas required.… I already work with basic and intermediate formulas",
+      "evidenceVi": "Cần có kiến thức trước về công thức bảng tính… Tôi đã làm việc với công thức cơ bản và trung cấp."
+    },
+    "v200-lr14-p7-15-q4": {
+      "sha": "dbba32c88fbdd2b3c625b0739f9dc813cc907e650e7fd4824df41369a917776f",
+      "why": "thông tin xuất hóa đơn cho công ty.",
+      "reasons": [
+        "Không yêu cầu thông tin mẫu laptop.",
+        "Không yêu cầu gửi ví dụ bảng tính đã làm.",
+        "Không yêu cầu gửi slide khóa học.",
+        "Đúng: thông tin xuất hóa đơn cho công ty."
+      ],
+      "evidence": "Please provide the company name and billing address by 15 August so that we can issue the invoice correctly.",
+      "evidenceVi": "Xin cung cấp tên công ty và địa chỉ thanh toán muộn nhất 15/8 để xuất hóa đơn đúng."
+    },
+    "v200-lr14-p7-15-q5": {
+      "sha": "de9d770de31e2b9226ed9153ba42739074abaf60d1d308448b1003f85a20d3c9",
+      "why": "phòng ban đầu đang nâng cấp kết nối mạng.",
+      "reasons": [
+        "Không nói buổi sáng đã kéo dài thêm.",
+        "Đúng: phòng ban đầu đang nâng cấp kết nối mạng.",
+        "Không có yêu cầu của giảng viên về màn hình lớn hơn.",
+        "Không nói số lượng người đăng ký vượt dự kiến."
+      ],
+      "evidence": "the afternoon course will be in Suite 5 because the original room's network connection is being upgraded.",
+      "evidenceVi": "Khóa chiều học tại Suite 5 vì mạng của phòng ban đầu đang được nâng cấp."
+    }
+  }
+}

@@ -349,6 +349,18 @@ def install(site,root=SRC):
     if (root/'install_lr10_part7_quality_revisions.py').is_file():
         from install_lr10_part7_quality_revisions import install as install_lr10_part7_quality
         install_lr10_part7_quality(site,root)
+    if (root/'install_lr11_part7_quality_revisions.py').is_file():
+        from install_lr11_part7_quality_revisions import install as install_lr11_part7_quality
+        install_lr11_part7_quality(site,root)
+    if (root/'install_lr12_part7_quality_revisions.py').is_file():
+        from install_lr12_part7_quality_revisions import install as install_lr12_part7_quality
+        install_lr12_part7_quality(site,root)
+    if (root/'install_lr13_part7_quality_revisions.py').is_file():
+        from install_lr13_part7_quality_revisions import install as install_lr13_part7_quality
+        install_lr13_part7_quality(site,root)
+    if (root/'install_lr14_part7_quality_revisions.py').is_file():
+        from install_lr14_part7_quality_revisions import install as install_lr14_part7_quality
+        install_lr14_part7_quality(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -428,6 +440,18 @@ def publication_paths(root=SRC):
     if (root/'install_lr10_part7_quality_revisions.py').is_file():
         from install_lr10_part7_quality_revisions import REPORT as lr10_part7_report
         result.add(lr10_part7_report)
+    if (root/'install_lr11_part7_quality_revisions.py').is_file():
+        from install_lr11_part7_quality_revisions import REPORT as lr11_part7_report
+        result.add(lr11_part7_report)
+    if (root/'install_lr12_part7_quality_revisions.py').is_file():
+        from install_lr12_part7_quality_revisions import REPORT as lr12_part7_report
+        result.add(lr12_part7_report)
+    if (root/'install_lr13_part7_quality_revisions.py').is_file():
+        from install_lr13_part7_quality_revisions import REPORT as lr13_part7_report
+        result.add(lr13_part7_report)
+    if (root/'install_lr14_part7_quality_revisions.py').is_file():
+        from install_lr14_part7_quality_revisions import REPORT as lr14_part7_report
+        result.add(lr14_part7_report)
     return result
 
 if __name__=='__main__':

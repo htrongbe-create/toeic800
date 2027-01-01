@@ -1,0 +1,738 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "411ec47abde5585cf711e457972bd081542e59a49230a784e539c9343d1b3753",
+  "revisions": [
+    {
+      "exam": "LR13",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v180-lr13-p7-10",
+          "replacesId": "v180-lr13-p7-10",
+          "oldGroupSha256": "fef0a1be858c48328696e90562b01870e67982c204c769a06109536a6fd15136",
+          "newGroupSha256": "8ab74263d8c9ae86a0278a5a6cbbd05e7033d4c7ac5f78d8411d1bd0170cf592",
+          "group": {
+            "id": "v700-repair-r3-lr13-p7-10",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thẻ thông tin phòng đọc",
+            "topic": "Thẻ thông tin phòng đọc",
+            "level": "B2",
+            "source": [
+              {
+                "en": "PLEASE NOTE: A limited number of height-adjustable desks are available in the reference room. To reserve one for a session longer than ninety minutes, use the tablet by the entrance. Reservations will be released if the user has not checked in within fifteen minutes of the booked start time. Other desks in the room do not require reservations. Staff may ask people taking telephone calls to use the lobby instead.",
+                "vi": "Lưu ý: phòng tham khảo có ít bàn điều độ cao. Đặt phiên hơn chín mươi phút qua tablet lối vào. Chỗ đặt được nhả nếu chưa check-in trong mười lăm phút từ giờ đặt. Bàn khác không cần đặt. Nhân viên có thể yêu cầu người gọi điện ra sảnh.",
+                "id": "v700-repair-r3-lr13-p7-10-s1"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr13-p7-10-q1",
+                "en": "When may a desk reservation be given to someone else?",
+                "vi": "Khi nào chỗ đặt có thể nhường người khác?",
+                "options": [
+                  {
+                    "en": "Whenever someone receives a telephone call",
+                    "vi": "Khi ai đó nhận cuộc gọi",
+                    "why": "Gọi điện có thể được yêu cầu ra sảnh, không tự mất lịch."
+                  },
+                  {
+                    "en": "When the user has not checked in within fifteen minutes of the booked start time.",
+                    "vi": "Khi người dùng chưa xác nhận có mặt trong vòng mười lăm phút từ giờ bắt đầu đã đặt.",
+                    "why": "Đúng: chưa check-in trong 15 phút từ giờ đặt."
+                  },
+                  {
+                    "en": "Only at the end of the day",
+                    "vi": "Chỉ cuối ngày",
+                    "why": "Không phải chờ đến cuối ngày mới nhả lịch."
+                  },
+                  {
+                    "en": "After any session reaches thirty minutes",
+                    "vi": "Sau phiên 30 phút",
+                    "why": "30 phút không phải giới hạn mất chỗ được nêu."
+                  }
+                ],
+                "correct": 1,
+                "why": "chưa check-in trong 15 phút từ giờ đặt.",
+                "evidence": "Reservations will be released if the user has not checked in within fifteen minutes of the booked start time.",
+                "evidenceVi": "Lịch đặt sẽ được giải phóng nếu người dùng chưa xác nhận có mặt trong vòng mười lăm phút kể từ giờ đã đặt.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-10-q2",
+                "en": "Where are telephone conversations to take place if staff request it?",
+                "vi": "Gọi điện ở đâu nếu nhân viên yêu cầu?",
+                "options": [
+                  {
+                    "en": "Beside the entrance tablet",
+                    "vi": "Cạnh tablet",
+                    "why": "Máy đặt lịch ở lối vào, không nơi gọi điện được nêu."
+                  },
+                  {
+                    "en": "At the reserved desk",
+                    "vi": "Bàn đặt",
+                    "why": "Không khuyến nghị gọi tại bàn đã đặt."
+                  },
+                  {
+                    "en": "In the lobby",
+                    "vi": "Sảnh",
+                    "why": "Đúng: chuyển ra khu sảnh nếu được yêu cầu."
+                  },
+                  {
+                    "en": "In the reference room's center",
+                    "vi": "Giữa phòng tham khảo",
+                    "why": "Không hướng người gọi vào giữa phòng tài liệu tham khảo."
+                  }
+                ],
+                "correct": 2,
+                "why": "chuyển ra khu sảnh nếu được yêu cầu.",
+                "evidence": "Staff may ask people taking telephone calls to use the lobby instead.",
+                "evidenceVi": "Nhân viên có thể yêu cầu người nghe điện thoại ra sảnh thay thế.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR13",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v180-lr13-p7-10"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 1
+          }
+        },
+        {
+          "baseGroupId": "v180-lr13-p7-11",
+          "replacesId": "v180-lr13-p7-11",
+          "oldGroupSha256": "556ebabefc6f44db445070ab9e4302aee507673732a3b022a01e3fb8715e2774",
+          "newGroupSha256": "6dc13e916b26fe78bb36dc7f63e7bf677092a2c34b375797e8c61509c366343a",
+          "group": {
+            "id": "v700-repair-r3-lr13-p7-11",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hai văn bản: thuê phòng học",
+            "topic": "Hai văn bản: thuê phòng học",
+            "level": "B2",
+            "source": [
+              {
+                "en": "CEDAR LEARNING HUB — ROOM RENTAL\nRoom Fern: seats 12, whiteboard, $40/hour. Room Acorn: seats 20, projector, $65/hour. Room Rowan: seats 30, projector and video conferencing, $85/hour. Rentals include fifteen minutes of setup time before the booking at no charge. After-hours access requires an additional $25 per booking. Standard operating hours: 8 a.m.–7 p.m. Please request any special equipment at least three working days in advance.",
+                "vi": "TRUNG TÂM CEDAR: Fern 12 chỗ, bảng, $40/giờ. Acorn 20 chỗ, máy chiếu, $65/giờ. Rowan 30 chỗ, chiếu và gọi video, $85/giờ. Thuê gồm 15 phút chuẩn bị miễn phí. Ngoài giờ thêm $25/lượt. Giờ chuẩn 8–19. Thiết bị đặc biệt yêu cầu trước 3 ngày làm việc.",
+                "id": "v700-repair-r3-lr13-p7-11-s1"
+              },
+              {
+                "en": "From: Sandra Kim\nTo: Cedar Learning Hub\nWe would like to reserve the least expensive suitable room for a presentation on 10 June from 4 p.m. to 6 p.m. Our group numbers seventeen, and we need to display slides. We have no remote participants. If small speakers can be supplied, please include them in the booking; I am writing ten working days in advance. May we arrive at 3:45 to test our slides?",
+                "vi": "Sandra gửi Cedar: muốn phòng phù hợp rẻ nhất cho thuyết trình 10/6 từ 16–18. Nhóm 17, cần hiện slide, không ai từ xa. Nếu có loa nhỏ, thêm đặt; gửi trước 10 ngày làm việc. Có thể đến 15:45 thử slide?",
+                "id": "v700-repair-r3-lr13-p7-11-s2"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr13-p7-11-q1",
+                "en": "What information is presented in the first document?",
+                "vi": "Văn bản đầu trình bày gì?",
+                "options": [
+                  {
+                    "en": "A list of instructors and qualifications",
+                    "vi": "Giảng viên và bằng cấp",
+                    "why": "Không liệt kê các giảng viên hay bằng cấp."
+                  },
+                  {
+                    "en": "Room capacities and rental conditions",
+                    "vi": "Sức chứa và điều kiện thuê",
+                    "why": "Đúng: nêu sức chứa, trang thiết bị, giá và điều kiện thuê phòng."
+                  },
+                  {
+                    "en": "A timetable of public courses",
+                    "vi": "Lịch lớp công cộng",
+                    "why": "Không có thời khóa biểu các khóa công khai."
+                  },
+                  {
+                    "en": "A menu for participants",
+                    "vi": "Thực đơn học viên",
+                    "why": "Không giới thiệu thực đơn cho người dự."
+                  }
+                ],
+                "correct": 1,
+                "why": "nêu sức chứa, trang thiết bị, giá và điều kiện thuê phòng.",
+                "evidence": "Room Fern: seats 12, whiteboard, $40/hour. Room Acorn: seats 20, projector, $65/hour. Room Rowan: seats 30, projector and video conferencing, $85/hour. Rentals include fifteen minutes of setup time before the booking at no charge.",
+                "evidenceVi": "Fern 12 chỗ, bảng trắng, 40 đô/giờ. Acorn 20 chỗ có máy chiếu, 65 đô/giờ. Rowan 30 chỗ máy chiếu và họp video, 85 đô/giờ. Thuê phòng gồm 15 phút chuẩn bị miễn phí.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-11-q2",
+                "en": "Which room is most appropriate for Sandra's event?",
+                "vi": "Phòng phù hợp nhất?",
+                "options": [
+                  {
+                    "en": "Acorn",
+                    "vi": "Acorn",
+                    "why": "Đúng: Acorn đủ 20 chỗ và máy chiếu, giá phù hợp thấp nhất."
+                  },
+                  {
+                    "en": "Rowan",
+                    "vi": "Rowan",
+                    "why": "Rowan phù hợp nhưng đắt hơn và họp video không cần."
+                  },
+                  {
+                    "en": "None of the rooms",
+                    "vi": "Không phòng nào",
+                    "why": "Có hai phòng đủ chỗ và máy chiếu."
+                  },
+                  {
+                    "en": "Fern",
+                    "vi": "Fern",
+                    "why": "Fern chỉ 12 chỗ và không nêu máy chiếu."
+                  }
+                ],
+                "correct": 0,
+                "why": "Acorn đủ 20 chỗ và máy chiếu, giá phù hợp thấp nhất.",
+                "evidence": "Room Fern: seats 12, whiteboard, $40/hour. Room Acorn: seats 20, projector, $65/hour. Room Rowan: seats 30, projector and video conferencing, $85/hour.… We would like to reserve the least expensive suitable room for a presentation on 10 June from 4 p.m. to 6 p.m. Our group numbers seventeen, and we need to display slides. We have no remote participants.",
+                "evidenceVi": "Fern 12 chỗ, bảng trắng, 40 đô/giờ. Acorn 20 chỗ, máy chiếu, 65 đô/giờ. Rowan 30 chỗ, máy chiếu họp video, 85 đô/giờ… Chúng tôi muốn phòng phù hợp rẻ nhất để thuyết trình ngày 10/6 từ 4 tới 6 giờ chiều. Nhóm 17 người cần chiếu slide và không có người dự từ xa.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-11-q3",
+                "en": "Why would no after-hours charge apply to Sandra's scheduled presentation?",
+                "vi": "Vì sao buổi thuyết trình theo lịch của Sandra không bị thu phụ phí ngoài giờ?",
+                "options": [
+                  {
+                    "en": "She has fewer than twenty participants.",
+                    "vi": "Cô có ít hơn 20 người tham gia.",
+                    "why": "Số người ảnh hưởng lựa chọn sức chứa, không phụ phí ngoài giờ."
+                  },
+                  {
+                    "en": "She has not requested video conferencing.",
+                    "vi": "Cô không yêu cầu họp video.",
+                    "why": "Họp video ảnh hưởng yêu cầu phòng, không thời điểm thu phụ phí."
+                  },
+                  {
+                    "en": "The presentation takes place within standard operating hours.",
+                    "vi": "Buổi thuyết trình diễn ra trong giờ hoạt động tiêu chuẩn.",
+                    "why": "Đúng: 4–6 giờ chiều nằm trong giờ tiêu chuẩn 8–19 giờ."
+                  },
+                  {
+                    "en": "The room has a projector.",
+                    "vi": "Phòng có máy chiếu.",
+                    "why": "Máy chiếu là thiết bị phòng, không tiêu chí phí ngoài giờ."
+                  }
+                ],
+                "correct": 2,
+                "why": "Giờ hoạt động tiêu chuẩn từ 8 giờ sáng đến 7 giờ tối. Buổi thuyết trình dự kiến 4–6 giờ chiều, nằm trọn trong khung này, nên không mất phụ phí ngoài giờ 25 đô.",
+                "evidence": "After-hours access requires an additional $25 per booking. Standard operating hours: 8 a.m.–7 p.m. … We would like to reserve the least expensive suitable room for a presentation on 10 June from 4 p.m. to 6 p.m.",
+                "evidenceVi": "Sử dụng ngoài giờ cần thêm 25 đô mỗi lượt đặt. Giờ hoạt động tiêu chuẩn 8 giờ sáng đến 7 giờ tối. … Chúng tôi muốn đặt phòng phù hợp rẻ nhất để thuyết trình ngày 10/6 từ 4 đến 6 giờ chiều.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-11-q4",
+                "en": "Why does Sandra mention writing ten working days in advance?",
+                "vi": "Sao Sandra nhắc trước 10 ngày?",
+                "options": [
+                  {
+                    "en": "To extend the room's opening hours",
+                    "vi": "Kéo dài giờ mở phòng",
+                    "why": "Không yêu cầu kéo dài giờ hoạt động của phòng."
+                  },
+                  {
+                    "en": "To qualify for an annual discount",
+                    "vi": "Đủ giảm giá năm",
+                    "why": "Không có điều kiện giảm giá hàng năm liên quan."
+                  },
+                  {
+                    "en": "To show her equipment request meets the notice period",
+                    "vi": "Chứng minh yêu cầu thiết bị đủ thời hạn",
+                    "why": "Đúng: báo sớm đủ hạn yêu cầu thiết bị đặc biệt, không đảm bảo có loa."
+                  },
+                  {
+                    "en": "To change the presentation date",
+                    "vi": "Đổi ngày thuyết trình",
+                    "why": "Không đề nghị thay đổi ngày tổ chức."
+                  }
+                ],
+                "correct": 2,
+                "why": "báo sớm đủ hạn yêu cầu thiết bị đặc biệt, không đảm bảo có loa.",
+                "evidence": "Please request any special equipment at least three working days in advance.… If small speakers can be supplied, please include them in the booking; I am writing ten working days in advance.",
+                "evidenceVi": "Hãy yêu cầu thiết bị đặc biệt trước ít nhất ba ngày làm việc… Nếu có loa nhỏ, xin thêm vào đặt chỗ; tôi gửi thư trước mười ngày làm việc.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-11-q5",
+                "en": "What can be inferred about Sandra's preferred arrival time?",
+                "vi": "Suy ra gì về giờ muốn đến?",
+                "options": [
+                  {
+                    "en": "It falls within the free setup period.",
+                    "vi": "Nằm trong thời gian chuẩn bị miễn phí.",
+                    "why": "Đúng: 3:45 trước 4:00 đúng 15 phút miễn phí."
+                  },
+                  {
+                    "en": "It requires another full hour of rental.",
+                    "vi": "Cần thuê thêm một giờ.",
+                    "why": "Không cần thuê thêm một giờ để thử slide."
+                  },
+                  {
+                    "en": "It incurs an after-hours charge.",
+                    "vi": "Bị phụ phí ngoài giờ.",
+                    "why": "3:45 nằm trong giờ mở cửa tiêu chuẩn."
+                  },
+                  {
+                    "en": "It is after the event starts.",
+                    "vi": "Sau khi sự kiện bắt đầu.",
+                    "why": "3:45 trước, không phải sau giờ bắt đầu."
+                  }
+                ],
+                "correct": 0,
+                "why": "3:45 trước 4:00 đúng 15 phút miễn phí.",
+                "evidence": "Rentals include fifteen minutes of setup time before the booking at no charge.… a presentation on 10 June from 4 p.m. to 6 p.m.… May we arrive at 3:45 to test our slides?",
+                "evidenceVi": "Thuê gồm 15 phút chuẩn bị trước giờ đặt miễn phí… Thuyết trình 4–6 giờ chiều 10/6… Đến 3:45 để thử slide được không?",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR13",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v180-lr13-p7-11"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2
+          }
+        },
+        {
+          "baseGroupId": "v180-lr13-p7-13",
+          "replacesId": "v180-lr13-p7-13",
+          "oldGroupSha256": "2e2f926eb890153487220c26d0b12a0976fe91434799d3b0e8f176893921b869",
+          "newGroupSha256": "0d9606f61b138d05053fb66f4edb99262c4e50532ed7830597ed73fbe5e38a12",
+          "group": {
+            "id": "v700-repair-r3-lr13-p7-13",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Ba văn bản: đặt bữa trưa đào tạo",
+            "topic": "Ba văn bản: đặt bữa trưa đào tạo",
+            "level": "B2",
+            "source": [
+              {
+                "en": "LARKSPUR CATERING — CORPORATE LUNCH\nOption A: sandwich trays, salad, fruit, $16 per person (minimum 10). Option B: warm rice bowls, fruit, $20 per person (minimum 12). Option C: soup, bread, dessert, $18 per person (minimum 15). Delivery is free for orders of $250 or more. Otherwise add $15. All orders require a final head count two business days before delivery. Vegetarian substitutions are free if specified in advance.",
+                "vi": "Larkspur Catering: A bánh mì kẹp, salad, trái cây $16/người tối thiểu 10. B cơm nóng, trái cây $20 tối thiểu 12. C súp, bánh, tráng miệng $18 tối thiểu 15. Đơn từ $250 giao miễn phí, dưới thêm $15. Chốt số người trước 2 ngày làm việc; thay món chay miễn phí nếu báo trước.",
+                "id": "v700-repair-r3-lr13-p7-13-s1"
+              },
+              {
+                "en": "From: Irene Cho\nTo: Larkspur Catering\nOur regional training course is on Thursday 17 October. Please quote option B for fourteen attendees, including three vegetarian meals. Lunch should reach our office at 12:15. Let us know whether drinks are included, since the ingredients list does not mention them.",
+                "vi": "Irene gửi Larkspur: đào tạo vùng thứ Năm 17/10. Báo giá B cho 14, gồm 3 chay. Đến văn phòng 12:15. Xác nhận đồ uống có không vì danh sách không ghi.",
+                "id": "v700-repair-r3-lr13-p7-13-s2"
+              },
+              {
+                "en": "From: Larkspur Catering\nTo: Irene Cho\nYour order is booked as requested. Drinks are not part of option B, but a water station can be added for a flat $22. We will confirm the remaining details on Monday, and please send the final head count no later than Tuesday. Any change after that may be declined if ingredients have already been purchased.",
+                "vi": "Larkspur gửi Irene: đặt như yêu cầu. Đồ uống không trong B, thêm trạm nước $22 cố định. Xác nhận chi tiết thứ Hai, gửi số cuối muộn nhất thứ Ba. Đổi sau có thể bị từ chối nếu đã mua nguyên liệu.",
+                "id": "v700-repair-r3-lr13-p7-13-s3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr13-p7-13-q1",
+                "en": "What is the minimum order for option B?",
+                "vi": "Đơn tối thiểu B?",
+                "options": [
+                  {
+                    "en": "Fifteen portions",
+                    "vi": "15 suất",
+                    "why": "15 suất là tối thiểu phương án C."
+                  },
+                  {
+                    "en": "Ten portions",
+                    "vi": "10 suất",
+                    "why": "10 suất là tối thiểu phương án A."
+                  },
+                  {
+                    "en": "Twenty portions",
+                    "vi": "20 suất",
+                    "why": "20 là giá đô mỗi người, không số suất tối thiểu."
+                  },
+                  {
+                    "en": "Twelve portions",
+                    "vi": "12 suất",
+                    "why": "Đúng: B yêu cầu ít nhất 12 suất."
+                  }
+                ],
+                "correct": 3,
+                "why": "Phương án B: cơm nóng, trái cây, 20 đô mỗi người (tối thiểu 12). Đúng: B yêu cầu ít nhất 12 suất.",
+                "evidence": "Option B: warm rice bowls, fruit, $20 per person (minimum 12).",
+                "evidenceVi": "Phương án B: cơm nóng, trái cây, 20 đô mỗi người (tối thiểu 12).",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-13-q2",
+                "en": "How much will Irene pay for food and delivery if the number remains unchanged?",
+                "vi": "Tiền món và giao nếu giữ số?",
+                "options": [
+                  {
+                    "en": "$280",
+                    "vi": "280 đô",
+                    "why": "Đúng: 14×20=280 đô đủ miễn giao, không phụ phí suất chay."
+                  },
+                  {
+                    "en": "$252",
+                    "vi": "252 đô",
+                    "why": "252 đô là 14×18 đô, phương án C không đúng loại."
+                  },
+                  {
+                    "en": "$295",
+                    "vi": "295 đô",
+                    "why": "295 đô tính thêm 15 đô giao dù đơn đủ mức miễn."
+                  },
+                  {
+                    "en": "$224",
+                    "vi": "224 đô",
+                    "why": "224 đô là 14×16 đô, phương án A không được chọn."
+                  }
+                ],
+                "correct": 0,
+                "why": "14×20=280 đô đủ miễn giao, không phụ phí suất chay.",
+                "evidence": "Option B: warm rice bowls, fruit, $20 per person (minimum 12).… Delivery is free for orders of $250 or more.… Vegetarian substitutions are free if specified in advance.… Please quote option B for fourteen attendees, including three vegetarian meals.",
+                "evidenceVi": "B cơm nóng, trái cây, 20 đô/người, tối thiểu 12… Đơn từ 250 đô miễn giao… Đổi suất chay miễn phí nếu báo trước… Báo giá B cho 14 người, gồm ba suất chay.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-13-q3",
+                "en": "What special request did Irene make?",
+                "vi": "Irene yêu cầu đặc biệt gì?",
+                "options": [
+                  {
+                    "en": "Three vegetarian meals",
+                    "vi": "Ba suất ăn chay",
+                    "why": "Đúng: yêu cầu ba suất ăn chay trong đơn."
+                  },
+                  {
+                    "en": "A reduced minimum number of orders",
+                    "vi": "Giảm số tối thiểu",
+                    "why": "14 suất vượt tối thiểu, không xin giảm ngưỡng."
+                  },
+                  {
+                    "en": "Delivery after 2 p.m.",
+                    "vi": "Giao sau 14h",
+                    "why": "Muốn đồ ăn tới lúc 12:15, không sau 2 giờ."
+                  },
+                  {
+                    "en": "Desserts for every attendee",
+                    "vi": "Tráng miệng mọi người",
+                    "why": "Không yêu cầu món tráng miệng cho mỗi người."
+                  }
+                ],
+                "correct": 0,
+                "why": "yêu cầu ba suất ăn chay trong đơn.",
+                "evidence": "Please quote option B for fourteen attendees, including three vegetarian meals.",
+                "evidenceVi": "Xin báo giá phương án B cho 14 người, gồm ba suất ăn chay.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-13-q4",
+                "en": "What does the caterer say about changes made after the final head-count deadline?",
+                "vi": "Đơn vị phục vụ nói gì về các thay đổi sau hạn chốt số người?",
+                "options": [
+                  {
+                    "en": "All changes will be accepted without restriction.",
+                    "vi": "Mọi thay đổi được chấp nhận không giới hạn.",
+                    "why": "Bài nói có thể từ chối, không đảm bảo chấp nhận mọi thay đổi."
+                  },
+                  {
+                    "en": "A new lunch option must be selected.",
+                    "vi": "Phải chọn suất ăn mới.",
+                    "why": "Không yêu cầu đổi phương án suất ăn sau hạn."
+                  },
+                  {
+                    "en": "A second delivery charge automatically applies.",
+                    "vi": "Tự động tính phí giao lần hai.",
+                    "why": "Không nói sẽ tự động tính phí giao lần hai."
+                  },
+                  {
+                    "en": "Changes may be declined if ingredients have already been purchased.",
+                    "vi": "Có thể từ chối thay đổi nếu nguyên liệu đã được mua.",
+                    "why": "Đúng: nếu đã mua nguyên liệu, thay đổi muộn có thể bị từ chối."
+                  }
+                ],
+                "correct": 3,
+                "why": "Nhà cung cấp lưu ý rằng thay đổi muộn có thể bị từ chối nếu nguyên liệu đã được mua, không đảm bảo mọi yêu cầu sẽ được chấp nhận.",
+                "evidence": "We will confirm the remaining details on Monday, and please send the final head count no later than Tuesday. Any change after that may be declined if ingredients have already been purchased.",
+                "evidenceVi": "Chúng tôi sẽ xác nhận các chi tiết còn lại vào thứ Hai; xin gửi số người cuối cùng muộn nhất thứ Ba. Mọi thay đổi sau hạn đó có thể bị từ chối nếu nguyên liệu đã được mua.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-13-q5",
+                "en": "When is the last day for the final head count?",
+                "vi": "Hạn cuối chốt số người?",
+                "options": [
+                  {
+                    "en": "The following Friday",
+                    "vi": "Thứ Sáu sau",
+                    "why": "Thứ Sáu sau sự kiện, quá hạn yêu cầu."
+                  },
+                  {
+                    "en": "Thursday at noon",
+                    "vi": "Trưa thứ Năm",
+                    "why": "Thứ Năm là ngày sự kiện, không hạn chốt số."
+                  },
+                  {
+                    "en": "Tuesday before the event",
+                    "vi": "Thứ Ba trước sự kiện",
+                    "why": "Đúng: chốt số người muộn nhất thứ Ba trước sự kiện."
+                  },
+                  {
+                    "en": "Monday morning",
+                    "vi": "Sáng thứ Hai",
+                    "why": "Thứ Hai xác nhận chi tiết khác, không hạn chốt."
+                  }
+                ],
+                "correct": 2,
+                "why": "chốt số người muộn nhất thứ Ba trước sự kiện.",
+                "evidence": "please send the final head count no later than Tuesday.",
+                "evidenceVi": "Vui lòng gửi số người cuối cùng muộn nhất thứ Ba.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR13",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v180-lr13-p7-13"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 3
+          }
+        },
+        {
+          "baseGroupId": "v180-lr13-p7-15",
+          "replacesId": "v180-lr13-p7-15",
+          "oldGroupSha256": "8127b3079d92b6bd94d895970d91cedeb7f6313d6b05688d2e0bc9ed6921d0c7",
+          "newGroupSha256": "41ac9c09e502d44debb39c232fcfeaaef39bc5932a3806919fd3d1bb1dff8457",
+          "group": {
+            "id": "v700-repair-r3-lr13-p7-15",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Ba văn bản: mượn thiết bị quay",
+            "topic": "Ba văn bản: mượn thiết bị quay",
+            "level": "B2",
+            "source": [
+              {
+                "en": "MEDIA LAB RENTAL LIST\nKit P: compact video camera, battery, case — $35/day. Kit Q: compact camera, battery, tripod, microphone — $55/day. Kit R: two cameras, two batteries, tripods and two microphones — $90/day. Rentals of three or more consecutive days receive a 10 percent discount on equipment fees. Accessories cannot be rented separately. Reservations can be collected after 9 a.m. and must be returned before 5 p.m. on the last day.",
+                "vi": "Danh sách Media Lab: P máy quay nhỏ, pin, hộp $35/ngày. Q máy nhỏ, pin, chân, mic $55. R hai máy, hai pin, chân, hai mic $90. Thuê ba ngày liên tiếp trở lên giảm 10% phí. Phụ kiện không thuê rời. Lấy sau 9h, trả trước 17h ngày cuối.",
+                "id": "v700-repair-r3-lr13-p7-15-s1"
+              },
+              {
+                "en": "From: Elise Boyd\nTo: Media Lab\nWe need a single camera, a tripod and a microphone for recording interviews during the community history project. We will collect equipment on 3 July and return it on 5 July. Please reserve the most economical kit that includes all three items. Can we collect it at 9:15 on the first day?",
+                "vi": "Elise: cần một máy, chân, mic quay phỏng vấn dự án lịch sử cộng đồng. Lấy 3/7 trả 5/7. Đặt bộ rẻ nhất có đủ ba. Lấy 9:15 ngày đầu được không?",
+                "id": "v700-repair-r3-lr13-p7-15-s2"
+              },
+              {
+                "en": "From: Media Lab\nTo: Elise Boyd\nWe have reserved your requested kit for the stated period and applied the multiday discount. Collection at 9:15 is fine. Please remember that the memory card is not included, so you will need to bring your own. Our assistant can show you how to fit it when you arrive.",
+                "vi": "Media Lab: giữ bộ yêu cầu đúng thời gian và giảm nhiều ngày. Lấy 9:15 được. Thẻ nhớ không gồm, tự mang. Trợ lý chỉ cách lắp.",
+                "id": "v700-repair-r3-lr13-p7-15-s3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr13-p7-15-q1",
+                "en": "What restriction applies to extra equipment?",
+                "vi": "Hạn chế với phụ kiện?",
+                "options": [
+                  {
+                    "en": "Every kit must contain two microphones.",
+                    "vi": "Mọi bộ phải hai mic.",
+                    "why": "Không bắt buộc mọi bộ có hai micro."
+                  },
+                  {
+                    "en": "Accessories must be returned before noon.",
+                    "vi": "Phải trả phụ kiện trước trưa.",
+                    "why": "Hạn trả trước 17 giờ ngày cuối, không trước trưa."
+                  },
+                  {
+                    "en": "Individual accessories are not rented on their own.",
+                    "vi": "Không thuê riêng phụ kiện.",
+                    "why": "Đúng: phụ kiện không được thuê riêng lẻ."
+                  },
+                  {
+                    "en": "All equipment is restricted to filming indoors.",
+                    "vi": "Chỉ quay trong nhà.",
+                    "why": "Không nói chỉ được quay phim trong nhà."
+                  }
+                ],
+                "correct": 2,
+                "why": "Không cho thuê riêng các phụ kiện. Đúng: phụ kiện không được thuê riêng lẻ.",
+                "evidence": "Accessories cannot be rented separately.",
+                "evidenceVi": "Không cho thuê riêng các phụ kiện.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-15-q2",
+                "en": "Which kit is most economical for Elise's needs?",
+                "vi": "Bộ rẻ nhất phù hợp Elise?",
+                "options": [
+                  {
+                    "en": "Kit R",
+                    "vi": "R",
+                    "why": "R có đủ nhưng đắt hơn 90 đô/ngày."
+                  },
+                  {
+                    "en": "Kit Q",
+                    "vi": "Q",
+                    "why": "Đúng: Q đủ thiết bị cần, giá 55 đô/ngày thấp nhất."
+                  },
+                  {
+                    "en": "No kit is suitable",
+                    "vi": "Không bộ phù hợp",
+                    "why": "Có hai bộ Q và R đáp ứng thiết bị."
+                  },
+                  {
+                    "en": "Kit P",
+                    "vi": "P",
+                    "why": "P thiếu chân máy và micro, phụ kiện không thuê riêng."
+                  }
+                ],
+                "correct": 1,
+                "why": "Q đủ thiết bị cần, giá 55 đô/ngày thấp nhất.",
+                "evidence": "Kit P: compact video camera, battery, case — $35/day. Kit Q: compact camera, battery, tripod, microphone — $55/day. Kit R: two cameras, two batteries, tripods and two microphones — $90/day.… Accessories cannot be rented separately.… We need a single camera, a tripod and a microphone for recording interviews during the community history project.… Please reserve the most economical kit that includes all three items.",
+                "evidenceVi": "P gồm máy quay, pin, túi 35 đô/ngày; Q máy quay, pin, chân máy, micro 55 đô/ngày; R hai máy quay, hai pin, chân máy và hai micro 90 đô/ngày… Phụ kiện không cho thuê riêng… Cần một máy quay, chân máy và micro để ghi hình phỏng vấn trong dự án lịch sử cộng đồng… Xin đặt bộ tiết kiệm nhất bao gồm cả ba món.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-15-q3",
+                "en": "Why did the Media Lab apply a rental discount?",
+                "vi": "Vì sao Media Lab áp dụng giảm giá thuê?",
+                "options": [
+                  {
+                    "en": "Elise booked two cameras.",
+                    "vi": "Elise đặt hai máy quay.",
+                    "why": "Elise cần một máy, không đặt hai máy."
+                  },
+                  {
+                    "en": "The equipment was rented for three consecutive days.",
+                    "vi": "Thiết bị được thuê ba ngày liên tiếp.",
+                    "why": "Đúng: thời gian thuê ba ngày liên tiếp đủ ngưỡng giảm 10%."
+                  },
+                  {
+                    "en": "Elise agreed to collect it before 9 a.m.",
+                    "vi": "Elise đồng ý nhận trước 9 giờ sáng.",
+                    "why": "9:15 là giờ nhận được chấp thuận, không phải điều kiện giảm."
+                  },
+                  {
+                    "en": "The accessories were rented separately.",
+                    "vi": "Các phụ kiện được thuê riêng.",
+                    "why": "Phụ kiện không cho thuê riêng, không phải tiêu chí giảm."
+                  }
+                ],
+                "correct": 1,
+                "why": "Giá thiết bị được giảm 10% cho thời gian thuê ít nhất ba ngày liên tiếp. Elise đặt từ 3/7 đến 5/7, tức ba ngày liên tiếp, nên phòng lab xác nhận áp dụng ưu đãi.",
+                "evidence": "Rentals of three or more consecutive days receive a 10 percent discount on equipment fees. … We will collect equipment on 3 July and return it on 5 July. … We have reserved your requested kit for the stated period and applied the multiday discount.",
+                "evidenceVi": "Thuê ba ngày liên tiếp trở lên được giảm 10% phí thiết bị. … Chúng tôi sẽ nhận thiết bị 3/7 và trả 5/7. … Đã đặt bộ yêu cầu cho thời gian nêu và áp dụng giảm giá thuê nhiều ngày.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-15-q4",
+                "en": "What item must Elise supply?",
+                "vi": "Elise phải tự mang gì?",
+                "options": [
+                  {
+                    "en": "A printed consent form for the rental",
+                    "vi": "Đơn đồng ý thuê in",
+                    "why": "Không yêu cầu mẫu đồng ý in giấy để thuê."
+                  },
+                  {
+                    "en": "A second camera",
+                    "vi": "Máy thứ hai",
+                    "why": "Chỉ cần một máy ảnh, không tự mang máy thứ hai."
+                  },
+                  {
+                    "en": "A carrying case for the tripod",
+                    "vi": "Túi chân máy",
+                    "why": "Không nói cần tự mang túi cho chân máy."
+                  },
+                  {
+                    "en": "A memory card",
+                    "vi": "Thẻ nhớ",
+                    "why": "Đúng: người thuê tự mang thẻ nhớ."
+                  }
+                ],
+                "correct": 3,
+                "why": "Xin lưu ý thẻ nhớ không được kèm theo, nên cần tự mang. Đúng: người thuê tự mang thẻ nhớ.",
+                "evidence": "Please remember that the memory card is not included, so you will need to bring your own.",
+                "evidenceVi": "Xin lưu ý thẻ nhớ không được kèm theo, nên cần tự mang.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr13-p7-15-q5",
+                "en": "When must the equipment be returned?",
+                "vi": "Phải trả khi nào?",
+                "options": [
+                  {
+                    "en": "On July 3 before closing",
+                    "vi": "3/7 trước đóng cửa",
+                    "why": "3/7 là ngày nhận thiết bị, không ngày trả."
+                  },
+                  {
+                    "en": "Before 9:15 a.m. on July 5",
+                    "vi": "Trước 9:15 5/7",
+                    "why": "9:15 là giờ nhận ngày đầu, không hạn trả ngày cuối."
+                  },
+                  {
+                    "en": "Before 5 p.m. on July 5",
+                    "vi": "Trước 17h 5/7",
+                    "why": "Đúng: phải trả trước 17 giờ ngày 5/7."
+                  },
+                  {
+                    "en": "After 5 p.m. on July 6",
+                    "vi": "Sau 17h 6/7",
+                    "why": "6/7 đã quá ngày cuối và giờ trả."
+                  }
+                ],
+                "correct": 2,
+                "why": "Đồ đặt được nhận sau 9 giờ sáng và phải trả trước 5 giờ chiều ngày cuối… Nhận 3/7, trả 5/7. Đúng: phải trả trước 17 giờ ngày 5/7.",
+                "evidence": "Reservations can be collected after 9 a.m. and must be returned before 5 p.m. on the last day.… We will collect equipment on 3 July and return it on 5 July.",
+                "evidenceVi": "Đồ đặt được nhận sau 9 giờ sáng và phải trả trước 5 giờ chiều ngày cuối… Nhận 3/7, trả 5/7.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR13",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v180-lr13-p7-15"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 3
+          }
+        }
+      ]
+    }
+  ]
+}

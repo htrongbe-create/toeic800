@@ -1,0 +1,633 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "788d2715a0e77098e252880ef3a7fae4b5d4a8aa1cfd594c920db4efffbcfe5e",
+  "revisions": [
+    {
+      "exam": "LR12",
+      "id": "r5",
+      "parent": "r4",
+      "replacements": [
+        {
+          "baseGroupId": "v150-lr12-p7-11",
+          "replacesId": "v150-lr12-p7-11",
+          "oldGroupSha256": "3b3003a32d7fabbbf6cca8a9b72d6f4bf6d4426578c84d175df6d14b46ca82a8",
+          "newGroupSha256": "227c09550056a1ead8db59e6e483e973a718f3041713f37af9c2d710137cb37b",
+          "group": {
+            "id": "v700-repair-r5-lr12-p7-11",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hội thảo thương mại và thư đăng ký",
+            "level": "B2",
+            "topic": "Hội thảo thương mại và thư đăng ký",
+            "source": [
+              {
+                "id": "v700-repair-r5-lr12-p7-11-s1",
+                "en": "Brighton Business Forum — Workshop program, 22 July\n9:00–10:00: Negotiating supplier terms (Lena Price)\n10:15–11:15: Managing inventory costs (Omar Bell)\n11:30–12:30: Improving online product listings (Jo Park)\nAll sessions take place at Carlton Hall. The basic registration fee includes any two sessions. A third session costs an additional $25. Capacity is limited to thirty participants per session. Registration closes on 18 July.",
+                "vi": "Diễn đàn Brighton — Chương trình 22/7. 9–10 Đàm phán điều khoản nhà cung cấp (Lena Price); 10:15–11:15 Quản lý chi phí tồn kho (Omar Bell); 11:30–12:30 Cải thiện danh sách sản phẩm trực tuyến (Jo Park). Tại Carlton Hall. Phí cơ bản gồm hai buổi bất kỳ; buổi ba thêm $25. Tối đa 30 người mỗi buổi. Đóng đăng ký 18/7."
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-11-s2",
+                "en": "To: Registration office\nFrom: Arun Voss\nSubject: My workshop reservation\nI have registered for the inventory costs and online listings sessions. Unfortunately, my employer now requires me to attend a meeting at 11:30. Could you transfer my registration from the last session to the first one if a place remains? I'd like to keep the inventory workshop. Since I will still attend only two sessions, I assume there will be no extra charge. Please confirm before 18 July so I can make other arrangements if necessary.",
+                "vi": "Gửi phòng đăng ký, từ Arun Voss. Tôi đã đăng ký buổi chi phí tồn kho và danh sách trực tuyến. Không may cơ quan yêu cầu họp 11:30. Có thể chuyển từ buổi cuối sang đầu nếu còn chỗ? Tôi giữ buổi tồn kho. Vì vẫn chỉ dự hai buổi, tôi cho rằng không phụ phí. Xác nhận trước 18/7 để tôi sắp xếp khác nếu cần."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r5-lr12-p7-11-q1",
+                "en": "Where are the workshops held?",
+                "vi": "Hội thảo ở đâu?",
+                "options": [
+                  {
+                    "en": "An online-only platform",
+                    "vi": "Nền tảng chỉ trực tuyến",
+                    "why": "Không phải hội thảo chỉ diễn ra trực tuyến."
+                  },
+                  {
+                    "en": "Brighton Airport",
+                    "vi": "Sân bay Brighton",
+                    "why": "Không tổ chức tại sân bay Brighton."
+                  },
+                  {
+                    "en": "Carlton Hall",
+                    "vi": "Hội trường Carlton",
+                    "why": "Đúng: diễn ra ở Hội trường Carlton."
+                  },
+                  {
+                    "en": "A supplier's showroom",
+                    "vi": "Phòng trưng bày nhà cung cấp",
+                    "why": "Không nói hội thảo tổ chức tại showroom nhà cung cấp."
+                  }
+                ],
+                "correct": 2,
+                "why": "Tất cả các buổi tổ chức tại Hội trường Carlton. Đúng: diễn ra ở Hội trường Carlton.",
+                "evidence": "All sessions take place at Carlton Hall.",
+                "evidenceVi": "Tất cả các buổi tổ chức tại Hội trường Carlton.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-11-q2",
+                "en": "What prompts Arun's request?",
+                "vi": "Điều gì khiến Arun yêu cầu đổi?",
+                "options": [
+                  {
+                    "en": "He lost his registration receipt.",
+                    "vi": "Mất hóa đơn.",
+                    "why": "Không nói Arun đánh mất biên nhận đăng ký."
+                  },
+                  {
+                    "en": "The venue was changed.",
+                    "vi": "Địa điểm đổi.",
+                    "why": "Không có thay đổi địa điểm được nêu."
+                  },
+                  {
+                    "en": "A work commitment conflicts with a session.",
+                    "vi": "Việc cơ quan trùng buổi.",
+                    "why": "Đúng: lịch họp công việc trùng một buổi hội thảo."
+                  },
+                  {
+                    "en": "He wants to attend every session.",
+                    "vi": "Muốn dự mọi buổi.",
+                    "why": "Anh vẫn chỉ muốn hai buổi, không tất cả."
+                  }
+                ],
+                "correct": 2,
+                "why": "lịch họp công việc trùng một buổi hội thảo.",
+                "evidence": "Unfortunately, my employer now requires me to attend a meeting at 11:30. Could you transfer my registration from the last session to the first one if a place remains?",
+                "evidenceVi": "Tiếc là công ty yêu cầu tôi họp lúc 11:30. Xin chuyển đăng ký từ buổi cuối sang buổi đầu nếu còn chỗ.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-11-q3",
+                "en": "Which instructor's session does Arun want to add?",
+                "vi": "Arun muốn thêm buổi của ai?",
+                "options": [
+                  {
+                    "en": "No instructor",
+                    "vi": "Không ai",
+                    "why": "Buổi đầu có giảng viên Lena Price, không phải không giảng viên."
+                  },
+                  {
+                    "en": "Jo Park",
+                    "vi": "Jo Park",
+                    "why": "Jo Park dạy buổi cuối anh muốn bỏ."
+                  },
+                  {
+                    "en": "Lena Price",
+                    "vi": "Lena Price",
+                    "why": "Đúng: muốn thêm buổi đầu của Lena Price."
+                  },
+                  {
+                    "en": "Omar Bell",
+                    "vi": "Omar Bell",
+                    "why": "Omar Bell dạy buổi kiểm soát tồn kho anh giữ lại."
+                  }
+                ],
+                "correct": 2,
+                "why": "9:00–10:00 đàm phán điều khoản nhà cung cấp do Lena Price… Xin chuyển từ buổi cuối sang buổi đầu nếu còn chỗ. Đúng: muốn thêm buổi đầu của Lena Price.",
+                "evidence": "9:00–10:00: Negotiating supplier terms (Lena Price)… Could you transfer my registration from the last session to the first one if a place remains?",
+                "evidenceVi": "9:00–10:00 đàm phán điều khoản nhà cung cấp do Lena Price… Xin chuyển từ buổi cuối sang buổi đầu nếu còn chỗ.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-11-q4",
+                "en": "Why does Arun expect no extra charge?",
+                "vi": "Vì sao không mong phụ phí?",
+                "options": [
+                  {
+                    "en": "He would attend two sessions in total.",
+                    "vi": "Tổng vẫn hai buổi.",
+                    "why": "Đúng: anh dự kiến vẫn dự hai buổi tổng cộng."
+                  },
+                  {
+                    "en": "His registration was canceled before the deadline.",
+                    "vi": "Đăng ký đã hủy trước hạn.",
+                    "why": "Không hủy toàn bộ đăng ký trước hạn."
+                  },
+                  {
+                    "en": "The employer has paid $25.",
+                    "vi": "Cơ quan trả $25.",
+                    "why": "Không nói đơn vị sử dụng lao động đã trả 25 đô."
+                  },
+                  {
+                    "en": "The third session is always free.",
+                    "vi": "Buổi ba luôn miễn phí.",
+                    "why": "Buổi thứ ba có phụ phí, không miễn phí."
+                  }
+                ],
+                "correct": 0,
+                "why": "anh dự kiến vẫn dự hai buổi tổng cộng.",
+                "evidence": "The basic registration fee includes any two sessions. A third session costs an additional $25.… Since I will still attend only two sessions, I assume there will be no extra charge.",
+                "evidenceVi": "Phí cơ bản gồm hai buổi bất kỳ. Buổi thứ ba thêm 25 đô… Vì vẫn chỉ dự hai buổi, tôi cho rằng không mất thêm phí.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-11-q5",
+                "en": "When does Arun ask to receive confirmation?",
+                "vi": "Arun đề nghị nhận xác nhận khi nào?",
+                "options": [
+                  {
+                    "en": "The end of August",
+                    "vi": "Cuối tháng Tám",
+                    "why": "Không yêu cầu xác nhận cuối tháng Tám."
+                  },
+                  {
+                    "en": "22 July",
+                    "vi": "22/7",
+                    "why": "22/7 là ngày tổ chức hội thảo."
+                  },
+                  {
+                    "en": "Before 18 July",
+                    "vi": "Trước ngày 18 tháng Bảy.",
+                    "why": "Đúng: Arun yêu cầu xác nhận trước ngày 18 tháng Bảy, không phải đúng ngày đó."
+                  },
+                  {
+                    "en": "9:00 on the event day",
+                    "vi": "9h ngày diễn ra",
+                    "why": "Không đợi tới lúc sự kiện bắt đầu 9 giờ."
+                  }
+                ],
+                "correct": 2,
+                "why": "Đúng nhất: phải nhận xác nhận trước ngày 18/7.",
+                "evidence": "Please confirm before 18 July so I can make other arrangements if necessary.",
+                "evidenceVi": "Xin xác nhận trước ngày 18/7 để tôi sắp xếp khác nếu cần.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR12",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r5",
+              "replaces": "v150-lr12-p7-11"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2,
+            "multiple": true
+          }
+        },
+        {
+          "baseGroupId": "v150-lr12-p7-12",
+          "replacesId": "v150-lr12-p7-12",
+          "oldGroupSha256": "cc9ab07369b145684a1d1806b958d7a16a347b275c6901a0efd54a1fc4cfa4c8",
+          "newGroupSha256": "6e9076e16ab5f69fbfec270e3042c6bd9e31e514fc4cb70247c110c33a2eae9d",
+          "group": {
+            "id": "v700-repair-r5-lr12-p7-12",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Bảng dịch vụ in và email đặt hàng",
+            "level": "B2",
+            "topic": "Bảng dịch vụ in và email đặt hàng",
+            "source": [
+              {
+                "id": "v700-repair-r5-lr12-p7-12-s1",
+                "en": "Marlow Print Service — Rates\nStandard flyers (100 copies): $28, ready in two business days\nPremium flyers (100 copies): $42, ready in three business days\nPosters (10 copies): $35, ready in one business day\nLaminated posters (10 copies): $60, ready in two business days\nOrders must be received by noon for the stated turnaround times. Design assistance is available for an additional $15. Collection is free; delivery within the city costs $8.",
+                "vi": "Marlow Print Service — Giá. Tờ rơi thường 100 bản $28, hai ngày làm việc; cao cấp 100 bản $42, ba ngày; áp phích 10 bản $35, một ngày; áp phích cán màng 10 bản $60, hai ngày. Nhận đơn trước trưa để đảm bảo hạn. Hỗ trợ thiết kế thêm $15. Lấy miễn phí; giao nội thành $8."
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-12-s2",
+                "en": "From: Ruth Jensen\nTo: Marlow Print Service\nI'd like to order 200 standard flyers and ten laminated posters for our community open day. Our artwork is already complete, so design assistance won't be necessary. I will submit the files at 10 A.M. on Monday. Could both items be delivered to our office together when they are ready? Please send an invoice that covers the printing and the single city delivery fee.",
+                "vi": "Từ Ruth Jensen gửi Marlow. Tôi muốn đặt 200 tờ rơi thường và 10 áp phích cán màng cho ngày mở cửa cộng đồng. Thiết kế đã xong nên không hỗ trợ thêm. Gửi file 10 giờ sáng thứ Hai. Giao cả hai đến văn phòng cùng lúc khi xong được không? Gửi hóa đơn gồm in và một phí giao nội thành."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r5-lr12-p7-12-q1",
+                "en": "Which service does Ruth not require?",
+                "vi": "Ruth không cần dịch vụ gì?",
+                "options": [
+                  {
+                    "en": "Design assistance",
+                    "vi": "Hỗ trợ thiết kế",
+                    "why": "Đúng: không yêu cầu dịch vụ hỗ trợ thiết kế."
+                  },
+                  {
+                    "en": "Laminating posters",
+                    "vi": "Cán áp phích",
+                    "why": "Có yêu cầu in mười áp phích ép nhựa."
+                  },
+                  {
+                    "en": "Printing flyers",
+                    "vi": "In tờ rơi",
+                    "why": "Có yêu cầu in 200 tờ rơi tiêu chuẩn."
+                  },
+                  {
+                    "en": "Delivery",
+                    "vi": "Giao hàng",
+                    "why": "Muốn giao cả hai sản phẩm tới văn phòng."
+                  }
+                ],
+                "correct": 0,
+                "why": "không yêu cầu dịch vụ hỗ trợ thiết kế.",
+                "evidence": "Our artwork is already complete, so design assistance won't be necessary.",
+                "evidenceVi": "Bản thiết kế đã hoàn chỉnh nên không cần hỗ trợ thiết kế.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-12-q2",
+                "en": "What is the printing charge for the flyers?",
+                "vi": "Phí in tờ rơi là bao nhiêu?",
+                "options": [
+                  {
+                    "en": "$56",
+                    "vi": "56 đô",
+                    "why": "Đúng: 200 tờ = hai lô 100, 2×28=56 đô."
+                  },
+                  {
+                    "en": "$84",
+                    "vi": "84 đô",
+                    "why": "84 đô là giá 200 tờ rơi Premium, không đúng loại."
+                  },
+                  {
+                    "en": "$28",
+                    "vi": "28 đô",
+                    "why": "28 đô là giá 100 tờ, chưa đủ."
+                  },
+                  {
+                    "en": "$42",
+                    "vi": "42 đô",
+                    "why": "42 đô là giá 100 tờ Premium."
+                  }
+                ],
+                "correct": 0,
+                "why": "200 tờ = hai lô 100, 2×28=56 đô.",
+                "evidence": "Standard flyers (100 copies): $28, ready in two business days… I'd like to order 200 standard flyers and ten laminated posters",
+                "evidenceVi": "Tờ rơi tiêu chuẩn 100 bản giá 28 đô, hai ngày làm việc… Tôi muốn 200 tờ rơi tiêu chuẩn và mười áp phích ép nhựa.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-12-q3",
+                "en": "If Ruth submits her files as planned, what is the stated preparation time for both products?",
+                "vi": "Nếu Ruth gửi tệp đúng kế hoạch, thời gian chuẩn bị được công bố cho cả hai sản phẩm là bao lâu?",
+                "options": [
+                  {
+                    "en": "One business day.",
+                    "vi": "Một ngày làm việc.",
+                    "why": "Một ngày là thời gian của áp phích thường, không ép nhựa."
+                  },
+                  {
+                    "en": "Three business days.",
+                    "vi": "Ba ngày làm việc.",
+                    "why": "Ba ngày là thời gian của tờ rơi Premium, không tiêu chuẩn."
+                  },
+                  {
+                    "en": "Five business days.",
+                    "vi": "Năm ngày làm việc.",
+                    "why": "Năm ngày không phải thời gian chuẩn bị theo bảng."
+                  },
+                  {
+                    "en": "Two business days.",
+                    "vi": "Hai ngày làm việc.",
+                    "why": "Đúng: cả hai loại được công bố hai ngày làm việc khi đặt trước hoặc vào trưa."
+                  }
+                ],
+                "correct": 3,
+                "why": "Cả tờ rơi tiêu chuẩn lẫn áp phích ép nhựa đều được công bố sẵn sàng trong hai ngày làm việc. Ruth gửi tệp lúc 10 giờ sáng, trước hạn trưa, nên đáp ứng điều kiện thời gian đã nêu.",
+                "evidence": "Standard flyers (100 copies): $28, ready in two business days … Laminated posters (10 copies): $60, ready in two business days … Orders must be received by noon for the stated turnaround times. … I'd like to order 200 standard flyers and ten laminated posters for our community open day. … I will submit the files at 10 A.M. on Monday.",
+                "evidenceVi": "Tờ rơi tiêu chuẩn (100 bản) giá 28 đô, sẵn sàng sau hai ngày làm việc… Áp phích ép nhựa (10 bản) giá 60 đô, sẵn sàng sau hai ngày làm việc… Đơn phải nhận muộn nhất trưa để đảm bảo thời gian đã nêu… Tôi muốn đặt 200 tờ rơi tiêu chuẩn và 10 áp phích ép nhựa cho ngày hội cộng đồng… Tôi sẽ gửi tệp 10 giờ sáng thứ Hai.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-12-q4",
+                "en": "Why does Ruth mention Monday at 10 A.M.?",
+                "vi": "Vì sao nhắc thứ Hai 10h?",
+                "options": [
+                  {
+                    "en": "She wants only one business day of printing.",
+                    "vi": "Cô chỉ muốn in một ngày.",
+                    "why": "Hai loại được công bố sẵn sàng trong hai ngày làm việc."
+                  },
+                  {
+                    "en": "She plans to collect the posters then.",
+                    "vi": "Cô lấy áp phích lúc đó.",
+                    "why": "10 giờ thứ Hai là lúc gửi tệp, không nhận áp phích."
+                  },
+                  {
+                    "en": "Her order will arrive before the daily cutoff.",
+                    "vi": "Đơn đến trước giờ hạn trong ngày.",
+                    "why": "Đúng: gửi trước hạn chót trong ngày là trưa."
+                  },
+                  {
+                    "en": "The city delivery service closes at ten.",
+                    "vi": "Giao nội thành đóng lúc 10h.",
+                    "why": "Không nói dịch vụ giao hàng đóng lúc 10 giờ."
+                  }
+                ],
+                "correct": 2,
+                "why": "gửi trước hạn chót trong ngày là trưa.",
+                "evidence": "Orders must be received by noon for the stated turnaround times.… I will submit the files at 10 A.M. on Monday.",
+                "evidenceVi": "Đơn phải tới muộn nhất trưa để có thời gian chuẩn bị như nêu… Tôi sẽ gửi tệp lúc 10 giờ sáng thứ Hai.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-12-q5",
+                "en": "What does Ruth request concerning delivery?",
+                "vi": "Ruth yêu cầu gì khi giao?",
+                "options": [
+                  {
+                    "en": "Send both products to one address at the same time.",
+                    "vi": "Giao cả hai cùng lúc tới một địa chỉ.",
+                    "why": "Đúng: muốn giao cùng lúc tới một văn phòng."
+                  },
+                  {
+                    "en": "Arrange two separate delivery fees.",
+                    "vi": "Bố trí hai phí giao.",
+                    "why": "Xin tính một phí giao, không hai phí riêng."
+                  },
+                  {
+                    "en": "Deliver the flyers to a different office.",
+                    "vi": "Giao tờ rơi văn phòng khác.",
+                    "why": "Không yêu cầu gửi tờ rơi đến văn phòng khác."
+                  },
+                  {
+                    "en": "Leave the posters at the print shop.",
+                    "vi": "Để áp phích ở tiệm.",
+                    "why": "Muốn giao áp phích cùng tờ rơi, không để tại tiệm."
+                  }
+                ],
+                "correct": 0,
+                "why": "muốn giao cùng lúc tới một văn phòng.",
+                "evidence": "Could both items be delivered to our office together when they are ready? Please send an invoice that covers the printing and the single city delivery fee.",
+                "evidenceVi": "Hai mặt hàng có thể giao tới văn phòng cùng nhau khi sẵn sàng không? Hãy gửi hóa đơn gồm phí in và một phí giao trong thành phố.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR12",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r5",
+              "replaces": "v150-lr12-p7-12"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2,
+            "multiple": true
+          }
+        },
+        {
+          "baseGroupId": "v150-lr12-p7-14",
+          "replacesId": "v150-lr12-p7-14",
+          "oldGroupSha256": "e7b572982f53b17f25979619253ea6528ec70aa0b45c85d8831248497933786f",
+          "newGroupSha256": "1adbb08981e9d9f0159363f4d0422ee19da30bd8ccfec73baf1c1d16215462b3",
+          "group": {
+            "id": "v700-repair-r5-lr12-p7-14",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hợp đồng mua máy pha cà phê",
+            "level": "B2",
+            "topic": "Hợp đồng mua máy pha cà phê",
+            "source": [
+              {
+                "id": "v700-repair-r5-lr12-p7-14-s1",
+                "en": "Baxter Café Equipment — Service plans\nBasic: $95 per year; telephone support and one annual inspection.\nStandard: $165 per year; telephone support, one annual inspection, and two on-site repair visits. Replacement parts billed separately.\nExtended: $260 per year; telephone support, one annual inspection, up to four on-site repair visits, and standard replacement parts included. Damage caused by improper cleaning is excluded from all plans.",
+                "vi": "Baxter — Gói dịch vụ. Basic $95/năm, hỗ trợ điện thoại và một kiểm tra năm. Standard $165, hỗ trợ, một kiểm tra, hai lần sửa tại chỗ, linh kiện tính riêng. Extended $260, hỗ trợ, kiểm tra, tối đa bốn lần sửa, linh kiện tiêu chuẩn gồm phí. Mọi gói loại hư do vệ sinh sai."
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-14-s2",
+                "en": "To: Baxter sales\nFrom: Helen Sato\nWe purchased two espresso machines last month. I am comparing your plans for the busier machine in our central branch. We anticipate three repair visits a year and would prefer a plan that covers standard parts. Please recommend a plan. For the other machine, we only need the annual inspection and phone advice. Could you include both plans on one annual invoice?",
+                "vi": "Gửi Baxter, Helen Sato. Mua hai máy espresso tháng trước. So gói cho máy dùng nhiều chi nhánh trung tâm. Dự kiến ba lần sửa/năm và muốn gồm linh kiện chuẩn. Đề xuất gói. Máy kia chỉ cần kiểm tra năm và tư vấn điện thoại. Gộp cả hai vào một hóa đơn năm được không?"
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-14-s3",
+                "en": "Reply from Baxter sales\nThank you for your inquiry. We can issue one invoice for the two separate plans, with no combination discount. Coverage starts on the date payment is received. The annual inspection for each machine must be booked at least two weeks in advance. Our technicians can demonstrate the recommended cleaning procedure during the first inspection.",
+                "vi": "Cảm ơn yêu cầu. Có thể xuất một hóa đơn hai gói riêng, không giảm giá gộp. Hiệu lực từ ngày nhận thanh toán. Kiểm tra năm mỗi máy đặt trước ít nhất hai tuần. Kỹ thuật viên hướng dẫn vệ sinh đúng trong kiểm tra đầu."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r5-lr12-p7-14-q1",
+                "en": "What is included in all three plans?",
+                "vi": "Cả ba gói đều gồm gì?",
+                "options": [
+                  {
+                    "en": "Unlimited repair visits",
+                    "vi": "Sửa không giới hạn",
+                    "why": "Không có gói nào nói số lượt sửa không giới hạn."
+                  },
+                  {
+                    "en": "Free replacement of all parts",
+                    "vi": "Thay mọi linh kiện miễn phí",
+                    "why": "Basic và Standard không bao toàn bộ linh kiện thay thế."
+                  },
+                  {
+                    "en": "An annual inspection",
+                    "vi": "Một kiểm tra năm",
+                    "why": "Đúng: cả ba gói có một cuộc kiểm tra hàng năm."
+                  },
+                  {
+                    "en": "Cleaning-related damage coverage",
+                    "vi": "Bảo hành hư do vệ sinh",
+                    "why": "Hư hại do vệ sinh sai bị loại ở mọi gói."
+                  }
+                ],
+                "correct": 2,
+                "why": "cả ba gói có một cuộc kiểm tra hàng năm.",
+                "evidence": "Basic: $95 per year; telephone support and one annual inspection.… Standard: $165 per year; telephone support, one annual inspection,… Extended: $260 per year; telephone support, one annual inspection,… Damage caused by improper cleaning is excluded from all plans.",
+                "evidenceVi": "Basic 95 đô gồm tư vấn điện thoại, kiểm tra năm; Standard 165 đô cũng gồm tư vấn và kiểm tra; Extended 260 đô cũng có… Cả ba loại trừ hư hại do vệ sinh sai.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-14-q2",
+                "en": "Which plan meets the central branch's requirements?",
+                "vi": "Gói nào đáp ứng chi nhánh trung tâm?",
+                "options": [
+                  {
+                    "en": "Basic",
+                    "vi": "Basic",
+                    "why": "Basic chỉ kiểm tra và tư vấn, không lượt sửa."
+                  },
+                  {
+                    "en": "None of the plans",
+                    "vi": "Không gói nào",
+                    "why": "Có gói Extended đáp ứng, không phải không có."
+                  },
+                  {
+                    "en": "Standard",
+                    "vi": "Standard",
+                    "why": "Standard chỉ hai lượt và linh kiện tính riêng."
+                  },
+                  {
+                    "en": "Extended",
+                    "vi": "Extended",
+                    "why": "Đúng: Extended tối đa bốn lượt, có linh kiện tiêu chuẩn."
+                  }
+                ],
+                "correct": 3,
+                "why": "Extended tối đa bốn lượt, có linh kiện tiêu chuẩn.",
+                "evidence": "Standard: $165 per year; telephone support, one annual inspection, and two on-site repair visits. Replacement parts billed separately.… Extended: $260 per year; telephone support, one annual inspection, up to four on-site repair visits, and standard replacement parts included.… We anticipate three repair visits a year and would prefer a plan that covers standard parts.",
+                "evidenceVi": "Standard có hai lượt sửa, linh kiện tính riêng… Extended có tối đa bốn lượt sửa và gồm linh kiện tiêu chuẩn… Dự kiến ba lượt sửa và muốn gói bao linh kiện tiêu chuẩn.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-14-q3",
+                "en": "What does Baxter confirm about billing for the two machines?",
+                "vi": "Baxter xác nhận gì về việc lập hóa đơn cho hai máy?",
+                "options": [
+                  {
+                    "en": "Both plans can be included on one invoice, without a combination discount.",
+                    "vi": "Có thể ghi cả hai gói trên một hóa đơn nhưng không giảm giá gộp.",
+                    "why": "Đúng: được gộp một hóa đơn nhưng không giảm giá gộp."
+                  },
+                  {
+                    "en": "Each plan must be billed separately.",
+                    "vi": "Mỗi gói phải được lập hóa đơn riêng.",
+                    "why": "Baxter xác nhận có thể xuất một hóa đơn, không bắt buộc riêng."
+                  },
+                  {
+                    "en": "The customer will receive a discount for combining plans.",
+                    "vi": "Khách sẽ được giảm giá khi gộp gói.",
+                    "why": "Bài nói rõ không có giảm giá khi gộp."
+                  },
+                  {
+                    "en": "A separate inspection fee must be paid with each invoice.",
+                    "vi": "Mỗi hóa đơn phải trả thêm phí kiểm tra riêng.",
+                    "why": "Kiểm tra hàng năm có trong mọi gói; không nêu thêm phí hóa đơn kiểm tra."
+                  }
+                ],
+                "correct": 0,
+                "why": "Helen muốn gộp hai gói bảo dưỡng vào hóa đơn năm. Baxter xác nhận có thể xuất chung một hóa đơn cho hai gói riêng nhưng không giảm giá khi gộp.",
+                "evidence": "Could you include both plans on one annual invoice? … We can issue one invoice for the two separate plans, with no combination discount.",
+                "evidenceVi": "Có thể đưa cả hai gói vào một hóa đơn hàng năm được không? … Chúng tôi có thể xuất một hóa đơn cho hai gói riêng, không có giảm giá khi gộp.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-14-q4",
+                "en": "When does coverage begin?",
+                "vi": "Khi nào hiệu lực?",
+                "options": [
+                  {
+                    "en": "On receipt of payment",
+                    "vi": "Khi nhận thanh toán",
+                    "why": "Đúng: gói có hiệu lực từ ngày nhận tiền."
+                  },
+                  {
+                    "en": "On the original purchase date",
+                    "vi": "Ngày mua gốc",
+                    "why": "Thời điểm mua máy không phải ngày bắt đầu gói."
+                  },
+                  {
+                    "en": "When a repair visit occurs",
+                    "vi": "Khi sửa",
+                    "why": "Không đợi tới lần sửa đầu mới có hiệu lực."
+                  },
+                  {
+                    "en": "Two weeks after inspection",
+                    "vi": "Hai tuần sau kiểm tra",
+                    "why": "Hai tuần là hạn đặt lịch kiểm tra, không hiệu lực."
+                  }
+                ],
+                "correct": 0,
+                "why": "gói có hiệu lực từ ngày nhận tiền.",
+                "evidence": "Coverage starts on the date payment is received.",
+                "evidenceVi": "Dịch vụ bảo dưỡng theo gói bắt đầu ngày nhận thanh toán.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r5-lr12-p7-14-q5",
+                "en": "What can technicians demonstrate at first inspection?",
+                "vi": "Kỹ thuật viên minh họa gì?",
+                "options": [
+                  {
+                    "en": "Invoice processing",
+                    "vi": "Xử lý hóa đơn",
+                    "why": "Không đề nghị hướng dẫn quy trình xử lý hóa đơn."
+                  },
+                  {
+                    "en": "Correct cleaning procedures",
+                    "vi": "Quy trình vệ sinh đúng",
+                    "why": "Đúng: có thể minh họa cách vệ sinh máy đúng."
+                  },
+                  {
+                    "en": "Coffee tasting methods",
+                    "vi": "Thử cà phê",
+                    "why": "Không hướng dẫn phương pháp thử vị cà phê."
+                  },
+                  {
+                    "en": "New shop layouts",
+                    "vi": "Bố trí tiệm mới",
+                    "why": "Không minh họa bố cục cửa hàng mới."
+                  }
+                ],
+                "correct": 1,
+                "why": "có thể minh họa cách vệ sinh máy đúng.",
+                "evidence": "Our technicians can demonstrate the recommended cleaning procedure during the first inspection.",
+                "evidenceVi": "Kỹ thuật viên có thể minh họa quy trình vệ sinh khuyến nghị trong lần kiểm tra đầu.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR12",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r5",
+              "replaces": "v150-lr12-p7-14"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 3,
+            "multiple": true
+          }
+        }
+      ]
+    }
+  ]
+}

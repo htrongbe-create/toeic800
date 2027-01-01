@@ -1,0 +1,560 @@
+{
+  "schema": 1,
+  "exam": "LR11",
+  "part": 7,
+  "reviewed": 46,
+  "rows": {
+    "v120-lr11-p7-01-q1": {
+      "sha": "9baeffcbfa202633ffbb31baa94a05995fab1896a787b727e19f2380d81f50af",
+      "why": "Cả hai loại vé gồm dự thuyết trình buổi sáng, bữa trưa và hai buổi hội thảo chiều chọn lúc đăng ký. Đúng: hai hội thảo chiều được bao gồm.",
+      "reasons": [
+        "Bãi đỗ xe hạn chế, vé không đảm bảo một chỗ.",
+        "Xe đưa đón từ ga, không tới nhà riêng.",
+        "Không có dịch vụ lưu trú qua đêm trong vé.",
+        "Đúng: hai hội thảo chiều được bao gồm."
+      ],
+      "evidence": "Both tickets include admission to the morning presentations, lunch, and two afternoon workshops selected at registration.",
+      "evidenceVi": "Cả hai loại vé gồm dự thuyết trình buổi sáng, bữa trưa và hai buổi hội thảo chiều chọn lúc đăng ký."
+    },
+    "v120-lr11-p7-01-q2": {
+      "sha": "e18cfad8ad6700589dad113e4e82d86bc1b5602851dc9e13d101a762f7adb993",
+      "why": "cần liên hệ để bố trí phiên dịch.",
+      "reasons": [
+        "Bữa trưa đã gồm vé, không cần yêu cầu riêng.",
+        "Đăng ký giá sớm kết thúc 20/8, không phải 1/9.",
+        "Đúng: cần liên hệ để bố trí phiên dịch.",
+        "Không nói người dự được yêu cầu đổi địa điểm."
+      ],
+      "evidence": "Participants who require language interpretation must email the organizers by September 1 so that interpreters can be booked.",
+      "evidenceVi": "Người cần phiên dịch phải email cho ban tổ chức muộn nhất 1/9 để đặt phiên dịch viên."
+    },
+    "v120-lr11-p7-01-q3": {
+      "sha": "c9250eab4a1d0aa2a23bca66b53aa906414e4e63ebdfddbbf3728ef97dc464d5",
+      "why": "khách đi tàu có xe trung chuyển miễn phí.",
+      "reasons": [
+        "Không bắt buộc mọi khách đến bằng ô tô.",
+        "Chỗ đỗ xe hạn chế, không được đảm bảo.",
+        "Xe chạy tới 9:30 sáng, không tới trưa.",
+        "Đúng: khách đi tàu có xe trung chuyển miễn phí."
+      ],
+      "evidence": "Parking at the hall is limited, but a free shuttle will run from the central railway station every twenty minutes between 7:30 and 9:30 a.m.",
+      "evidenceVi": "Bãi xe hạn chế nhưng có xe trung chuyển miễn phí từ ga trung tâm mỗi 20 phút từ 7:30 đến 9:30 sáng."
+    },
+    "v120-lr11-p7-02-q1": {
+      "sha": "441d43350127917d89a457c8d75e5b8cff9cd99159764dbf1baa823acdb3b6e5",
+      "why": "Ứng viên trúng tuyển làm từ xa khoảng mười giờ mỗi tuần và họp video thứ Hai đầu tiên mỗi tháng. Đúng: dự cuộc họp trực tuyến hàng tháng.",
+      "reasons": [
+        "Làm việc từ xa, không phải tới văn phòng mỗi ngày.",
+        "Không nói phải đi phỏng vấn người đọc tạp chí.",
+        "Không yêu cầu giảng dạy khóa đại học.",
+        "Đúng: dự cuộc họp trực tuyến hàng tháng."
+      ],
+      "evidence": "The successful applicant will work remotely, approximately ten hours a week, and attend a video meeting on the first Monday of each month.",
+      "evidenceVi": "Ứng viên trúng tuyển làm từ xa khoảng mười giờ mỗi tuần và họp video thứ Hai đầu tiên mỗi tháng."
+    },
+    "v120-lr11-p7-02-q2": {
+      "sha": "b28a8ca50f947c70bcf7365ccd5c07e4c861d11f6676d2b8b3bdeb5b415c03fa",
+      "why": "Không cần bằng đại học nhưng phải chứng minh viết tiếng Anh xuất sắc. Ứng viên nộp CV ngắn và hoàn thành bài sửa lỗi trên trang tuyển dụng. Đúng: không bắt buộc có bằng đại học.",
+      "reasons": [
+        "Ứng viên được yêu cầu nộp CV ngắn.",
+        "Bài tập chỉnh sửa là một phần hồ sơ bắt buộc.",
+        "Đúng: không bắt buộc có bằng đại học.",
+        "Trình độ Anh ngữ viết cao vẫn là yêu cầu."
+      ],
+      "evidence": "A university degree is not required, but applicants must demonstrate excellent command of written English. Candidates should submit a short résumé and complete the editing exercise available on our careers page.",
+      "evidenceVi": "Không cần bằng đại học nhưng phải chứng minh viết tiếng Anh xuất sắc. Ứng viên nộp CV ngắn và hoàn thành bài sửa lỗi trên trang tuyển dụng."
+    },
+    "v120-lr11-p7-02-q3": {
+      "sha": "f8bf7bcbc72ba3666d1ed282d4e661c8d88dac3f08f984c920a4d16362baf9fa",
+      "why": "đơn chỉ nộp CV sẽ không được xem xét.",
+      "reasons": [
+        "Bài tập có trên trang tuyển dụng, không loại hồ sơ online.",
+        "Đúng: đơn chỉ nộp CV sẽ không được xem xét.",
+        "Không có bằng đại học vẫn có thể ứng tuyển.",
+        "8/10 là hạn cuối, đơn trước ngày đó không bị loại."
+      ],
+      "evidence": "We will not consider applications consisting solely of a résumé.",
+      "evidenceVi": "Chúng tôi không xem xét đơn chỉ gồm CV."
+    },
+    "v120-lr11-p7-03-q1": {
+      "sha": "c16c9a3579d49cafb929ceca4b103e7e298db542b91c36c931e1c6a6a1afcd22",
+      "why": "cung cấp mẫu tương đương nếu cần và còn.",
+      "reasons": [
+        "Không yêu cầu người thuê phải trả thêm phí.",
+        "Không thay tùy ý chỉ vì khách thích mẫu khác.",
+        "Đúng: cung cấp mẫu tương đương nếu cần và còn.",
+        "Không phải chờ hết thời hạn thuê ban đầu."
+      ],
+      "evidence": "If a replacement is necessary, we will provide an equivalent model without additional rental charges, subject to availability.",
+      "evidenceVi": "Nếu cần thay thế, chúng tôi cung cấp mẫu tương đương không phí thuê thêm, tùy còn hàng."
+    },
+    "v120-lr11-p7-03-q2": {
+      "sha": "56530e1f8ba79eb2c46e49f34b146d3528ad75ec9e86bda63b54e5817a306f88",
+      "why": "tự sửa có thể làm mất hiệu lực miễn trừ.",
+      "reasons": [
+        "Báo lỗi ngay là việc được yêu cầu.",
+        "Không nói trả sớm làm mất miễn trừ.",
+        "Yêu cầu thay thiết bị là lựa chọn theo chính sách.",
+        "Đúng: tự sửa có thể làm mất hiệu lực miễn trừ."
+      ],
+      "evidence": "Do not attempt to repair equipment yourself; doing so may invalidate the damage waiver included in your contract.",
+      "evidenceVi": "Không tự sửa thiết bị; làm vậy có thể làm mất hiệu lực miễn trừ trách nhiệm hư hại trong hợp đồng."
+    },
+    "v120-lr11-p7-03-q3": {
+      "sha": "7f1a725125949689ade6702c289de6d1a6f61f4030cb222ffb48ff7e9755816b",
+      "why": "Nếu không còn mẫu thay phù hợp, sẽ ghi có khoản tiền thuê chưa sử dụng. Khoản này tính từ lúc báo lỗi, không phải lúc trả. Chính sách không áp dụng hư hại do người thuê gây ra. Đúng: tính từ thời điểm khách báo lỗi.",
+      "reasons": [
+        "Không tính từ ngày ký hợp đồng thuê.",
+        "Không tính từ lúc tìm được mẫu thay thế.",
+        "Đúng: tính từ thời điểm khách báo lỗi.",
+        "Bài nêu rõ không tính từ khi trả lại đồ."
+      ],
+      "evidence": "If no suitable replacement is available, a credit will be applied for the unused rental period. The credit is calculated from the time the fault is reported, not the time the equipment is returned. This policy does not cover damage caused by the renter.",
+      "evidenceVi": "Nếu không còn mẫu thay phù hợp, sẽ ghi có khoản tiền thuê chưa sử dụng. Khoản này tính từ lúc báo lỗi, không phải lúc trả. Chính sách không áp dụng hư hại do người thuê gây ra."
+    },
+    "v120-lr11-p7-04-q1": {
+      "sha": "71ae36bec9e67ded1283b0ec3d1a6d504c482da1b63cf9af0bce155320964100",
+      "why": "có công việc lắp rèm ở phòng ban đầu.",
+      "reasons": [
+        "Không nói việc đi lại của nhân viên bị chậm.",
+        "Không nói quy mô nhóm tăng lên.",
+        "Đúng: có công việc lắp rèm ở phòng ban đầu.",
+        "Lịch dự án được sửa nhưng không phải lý do đổi phòng."
+      ],
+      "evidence": "The facilities crew needs Room 204 to install new blinds",
+      "evidenceVi": "Đội cơ sở vật chất cần phòng 204 để lắp rèm mới."
+    },
+    "v120-lr11-p7-04-q2": {
+      "sha": "1efd0338554139eb8b293599d073452ad59e853a79e6f257e686a525abe33ec5",
+      "why": "Máy in gần phòng mới đang hỏng. Nếu cần bản giấy, dùng máy in chung ở lễ tân trước khi lên lầu. Đúng: in tài liệu tại quầy lễ tân.",
+      "reasons": [
+        "Phòng 204 dùng lắp rèm, không bảo lấy tài liệu ở đó.",
+        "Đúng: in tài liệu tại quầy lễ tân.",
+        "Không nhờ đồng nghiệp ở xa phụ trách in.",
+        "Phải mang tài liệu trước, không đợi họp xong."
+      ],
+      "evidence": "The printer near the new room is currently out of service. If you need a paper copy, use the shared printer in reception before coming upstairs.",
+      "evidenceVi": "Máy in gần phòng mới đang hỏng. Nếu cần bản giấy, dùng máy in chung ở lễ tân trước khi lên lầu."
+    },
+    "v120-lr11-p7-04-q3": {
+      "sha": "4b0f174b16572fa32ebd9721fc5bd722856e665b032334d3c298e2f7055615b9",
+      "why": "Cuộc họp thứ Năm vẫn bắt đầu 10 giờ… Tôi sẽ mở cuộc gọi video trước họp mười phút. Đúng: 10 giờ trừ mười phút là 9:50.",
+      "reasons": [
+        "10 giờ là giờ bắt đầu cuộc họp, không mở video.",
+        "10:10 là sau giờ họp mười phút.",
+        "Đúng: 10 giờ trừ mười phút là 9:50.",
+        "9:40 là trước họp 20 phút, không mười."
+      ],
+      "evidence": "Our meeting on Thursday will still begin at 10:00… I will open the video call ten minutes before the meeting begins.",
+      "evidenceVi": "Cuộc họp thứ Năm vẫn bắt đầu 10 giờ… Tôi sẽ mở cuộc gọi video trước họp mười phút."
+    },
+    "v120-lr11-p7-05-q1": {
+      "sha": "c712b0fe7d475886376371c07016e8c590388c699a2413eb5b64c05462bf8eaf",
+      "why": "Công việc được tài trợ bằng các khoản đóng góp từ doanh nghiệp địa phương. Đúng: kinh phí từ doanh nghiệp quyên góp.",
+      "reasons": [
+        "Đúng: kinh phí từ doanh nghiệp quyên góp.",
+        "Không nói lấy phí vào cổng làm kinh phí.",
+        "Không bán vé để tài trợ việc phục hồi.",
+        "Không đề cập tài trợ từ một trường đại học."
+      ],
+      "evidence": "The work was financed through donations from local businesses.",
+      "evidenceVi": "Công việc được tài trợ bằng các khoản đóng góp từ doanh nghiệp địa phương."
+    },
+    "v120-lr11-p7-05-q2": {
+      "sha": "430f3acb7e1440e71232b494a022a6d2ef7b38a5d95a98980bc89d7add8824db",
+      "why": "khách khó đi lại có thể chọn tuyến phía tây.",
+      "reasons": [
+        "Không dành riêng tuyến này cho người chụp ảnh.",
+        "Tuyến có nền lát không nhằm riêng người chạy lên dốc.",
+        "Không chỉ dành cho tình nguyện viên lắp biển.",
+        "Đúng: khách khó đi lại có thể chọn tuyến phía tây."
+      ],
+      "evidence": "Visitors with mobility limitations are encouraged to use the new paved loop on the western side instead.",
+      "evidenceVi": "Khách hạn chế khả năng di chuyển được khuyến khích dùng lối vòng lát nền mới phía tây."
+    },
+    "v120-lr11-p7-05-q3": {
+      "sha": "5639344dc01dbeea0f9aac91a05b22a6cf2e7eca6559e657d5aabe8e4a4c40cd",
+      "why": "số lượng người tham gia được giới hạn.",
+      "reasons": [
+        "Buổi đi không thu phí, không trả tiền trước.",
+        "Đường phía đông đã mở trở lại, không còn đóng.",
+        "Không nói phải thuê thiết bị cho buổi đi.",
+        "Đúng: số lượng người tham gia được giới hạn."
+      ],
+      "evidence": "There is no charge, but advance registration is required because group size is restricted.",
+      "evidenceVi": "Không thu phí nhưng cần đăng ký trước vì số lượng người trong nhóm bị giới hạn."
+    },
+    "v120-lr11-p7-06-q1": {
+      "sha": "aa91cdb340175a46a252eb86730dd8af401f60141452e5503920dc9f6859e558",
+      "why": "một số ảnh có độ phân giải chưa đủ.",
+      "reasons": [
+        "Không nói khách chưa hoàn tất thanh toán.",
+        "Đúng: một số ảnh có độ phân giải chưa đủ.",
+        "Không nhận xét số lượng 400 tờ quá lớn.",
+        "Không nói sai địa chỉ đến nhận hàng."
+      ],
+      "evidence": "the photographs in two of the files appear blurred at the requested size. We recommend supplying higher-resolution versions before printing the full quantity.",
+      "evidenceVi": "Ảnh trong hai tệp bị nhòe ở kích thước yêu cầu. Chúng tôi đề nghị gửi ảnh độ phân giải cao hơn trước khi in toàn bộ."
+    },
+    "v120-lr11-p7-06-q2": {
+      "sha": "6dd301d76ada8fca2ebba96b3550dbcc6f7472f63184a580dadf279095be63a4",
+      "why": "gửi tệp mới chậm nhất trưa thứ Ba.",
+      "reasons": [
+        "Đúng: gửi tệp mới chậm nhất trưa thứ Ba.",
+        "Không yêu cầu hủy toàn bộ đơn in.",
+        "50 là lô mẫu thay thế nếu không gửi kịp, không hẹn nhận thứ Ba.",
+        "Phải gửi ảnh độ phân giải cao hơn, không ảnh cũ."
+      ],
+      "evidence": "If we receive the replacement files by Tuesday noon, we can meet the original Friday collection deadline without a rush charge.",
+      "evidenceVi": "Nếu nhận tệp mới muộn nhất trưa thứ Ba, chúng tôi có thể giữ lịch nhận thứ Sáu mà không thu phụ phí gấp."
+    },
+    "v120-lr11-p7-06-q3": {
+      "sha": "97706581b304a67621ff7e00785bc3b9bfb2719c4e174ffaa743b37a51bf6610",
+      "why": "không tạo thêm đơn trùng cho cùng việc.",
+      "reasons": [
+        "Trả lời email là việc nhà in yêu cầu.",
+        "Ảnh đã sửa là một lựa chọn được khuyến nghị.",
+        "Kiểm tra bản in mẫu cũng là lựa chọn.",
+        "Đúng: không tạo thêm đơn trùng cho cùng việc."
+      ],
+      "evidence": "Please reply with your preferred option, rather than submitting a duplicate order through the online portal.",
+      "evidenceVi": "Hãy trả lời chọn phương án mong muốn thay vì gửi đơn trùng lặp qua cổng trực tuyến."
+    },
+    "v120-lr11-p7-08-q1": {
+      "sha": "91fc36b72d9a2a6b256b1d813d9d02c030611c340f342df9007433a767f7c499",
+      "why": "Nhiều thập kỷ qua tiểu thương chợ Brookside gặp khó khăn vì kho chứa không đủ. Đúng: thiếu diện tích lưu kho phù hợp.",
+      "reasons": [
+        "Không nói chợ thiếu người bán đồ tươi.",
+        "Không nêu chiếu sáng bãi xe yếu.",
+        "Đúng: thiếu diện tích lưu kho phù hợp.",
+        "Không đề cập chi phí đi lại công cộng cao."
+      ],
+      "evidence": "For decades, vendors at the Brookside Market Hall have struggled with inadequate storage.",
+      "evidenceVi": "Nhiều thập kỷ qua tiểu thương chợ Brookside gặp khó khăn vì kho chứa không đủ."
+    },
+    "v120-lr11-p7-08-q2": {
+      "sha": "b0011c3a469f0a4c948cf8f6ad7d4416bf12bc40d9a57a310e853256ae434491",
+      "why": "dựa trên diện tích lưu kho đã đặt.",
+      "reasons": [
+        "Phí không tính theo thu nhập của tiểu thương.",
+        "Đúng: dựa trên diện tích lưu kho đã đặt.",
+        "Không lấy loại thực phẩm bán làm căn cứ.",
+        "Không căn cứ vào số lượng nhân viên."
+      ],
+      "evidence": "Vendors will pay a modest monthly charge based on the space they reserve.",
+      "evidenceVi": "Tiểu thương đóng khoản phí hàng tháng vừa phải dựa vào diện tích họ đặt."
+    },
+    "v120-lr11-p7-08-q3": {
+      "sha": "aaef7c23b52fba57c6cefd6642990d03b825f2777682aba3f93f9e1c0b27f01d",
+      "why": "[3] tiếp nối giới thiệu khu lạnh và giải thích tính tùy chọn.",
+      "reasons": [
+        "[4] sau lịch xây dựng, đổi sang chủ đề hoạt động chợ.",
+        "[1] ngay sau giới thiệu dự án, chưa nói khu lạnh.",
+        "Đúng: [3] tiếp nối giới thiệu khu lạnh và giải thích tính tùy chọn.",
+        "[2] trước câu giới thiệu khu lạnh, chưa có đối tượng tham chiếu."
+      ],
+      "evidence": "The new facility will include a refrigerated section that can be booked in half-day blocks, which should particularly benefit fresh-food sellers. [3]",
+      "evidenceVi": "Cơ sở mới có khu giữ lạnh đặt theo nửa ngày, đặc biệt có lợi cho người bán đồ tươi. [3]"
+    },
+    "v120-lr11-p7-08-q4": {
+      "sha": "bb722e0ea3971188c06e7d8b28eaa9992c2adc8121c68f7efd2e9ffd3d1053a5",
+      "why": "Để giảm gián đoạn, chợ chính vẫn mở cửa trong thời gian thi công. Đúng: chợ vẫn hoạt động khi thi công.",
+      "reasons": [
+        "Không hạn chế buổi hỏi đáp chỉ cho người bán đồ tươi.",
+        "Không yêu cầu đóng chợ trong ba tháng.",
+        "Đúng: chợ vẫn hoạt động khi thi công.",
+        "Chuyển đổi tòa bên cạnh, không dời chợ vĩnh viễn."
+      ],
+      "evidence": "To minimize disruption, the main market will remain open during the works.",
+      "evidenceVi": "Để giảm gián đoạn, chợ chính vẫn mở cửa trong thời gian thi công."
+    },
+    "v120-lr11-p7-09-q1": {
+      "sha": "dfb7fb8fca7fa7ca87acd607c23b387afc53fac0932577f7e6ccc3bc70213945",
+      "why": "đối tượng dự thi là các doanh nghiệp nhỏ.",
+      "reasons": [
+        "Không giới hạn cuộc thi cho quan chức thành phố.",
+        "Không nhắm đến học sinh cá nhân.",
+        "Không dành riêng cho công ty xử lý rác.",
+        "Đúng: đối tượng dự thi là các doanh nghiệp nhỏ."
+      ],
+      "evidence": "Small businesses are invited to submit a proposal for reducing waste in their workplaces.",
+      "evidenceVi": "Doanh nghiệp nhỏ được mời nộp đề xuất giảm rác thải tại nơi làm việc."
+    },
+    "v120-lr11-p7-09-q2": {
+      "sha": "2cc1ebd471e92bdc5f0855ce7c8153825dccfef370624d7b060a42d5520361bb",
+      "why": "tính thực tế và lợi ích môi trường kỳ vọng.",
+      "reasons": [
+        "Đúng: tính thực tế và lợi ích môi trường kỳ vọng.",
+        "Không lấy quy mô nhân viên làm tiêu chí.",
+        "Ban giám khảo chọn, không bình chọn công khai trên mạng.",
+        "Bài trình bày diễn ra sau khi chọn chung kết, không tiêu chí chọn."
+      ],
+      "evidence": "A panel of judges will select five finalists based on feasibility and expected environmental impact.",
+      "evidenceVi": "Ban giám khảo chọn năm đơn vị vào chung kết dựa trên tính khả thi và tác động môi trường dự kiến."
+    },
+    "v120-lr11-p7-10-q1": {
+      "sha": "6ca403bfb0ef654b898a450636c9410113b7fbc1a84a2b889e79f8009e0b497c",
+      "why": "75 đô hỗ trợ +300 đô thưởng =375 đô.",
+      "reasons": [
+        "75 đô chỉ là tiền hỗ trợ đóng khung.",
+        "300 đô là khoản thưởng thêm, chưa gồm hỗ trợ.",
+        "450 đô không đúng tổng hai khoản nêu.",
+        "Đúng: 75 đô hỗ trợ +300 đô thưởng =375 đô."
+      ],
+      "evidence": "All twelve finalists will receive a $75 framing allowance to prepare their selected photograph for the exhibition. The audience-choice winner will receive a further $300 at the closing event.",
+      "evidenceVi": "Cả 12 người chung kết nhận 75 đô hỗ trợ đóng khung ảnh triển lãm. Người thắng bình chọn khán giả nhận thêm 300 đô ở lễ bế mạc."
+    },
+    "v120-lr11-p7-10-q2": {
+      "sha": "d4ded0adcd3b76a12353a7377424ed02fec75b6709ed5e3c701015b3f08f21d9",
+      "why": "Mỗi người nộp chú thích không quá 80 từ mô tả địa điểm và hoàn cảnh chụp. Chú thích phải tới trung tâm muộn nhất 18/8. Đúng: nộp chú thích ngắn cho bức ảnh.",
+      "reasons": [
+        "Không yêu cầu nộp máy ảnh mới.",
+        "Không nói gửi phiếu bình chọn trước hạn.",
+        "Đúng: nộp chú thích ngắn cho bức ảnh.",
+        "Không yêu cầu nộp chứng chỉ đóng khung."
+      ],
+      "evidence": "Each finalist is asked to submit a caption of no more than eighty words describing the location and circumstances in which the photograph was taken. Captions must reach the center by August 18.",
+      "evidenceVi": "Mỗi người nộp chú thích không quá 80 từ mô tả địa điểm và hoàn cảnh chụp. Chú thích phải tới trung tâm muộn nhất 18/8."
+    },
+    "v120-lr11-p7-11-q1": {
+      "sha": "6efb4ae1ef05728d1f2fc95253a954b1fa28155c84dfa2db78a22b3dfdc96ba5",
+      "why": "máy photocopy khu 4 bảo dưỡng sáng thứ Tư.",
+      "reasons": [
+        "Thứ Năm bảo dưỡng máy quét, không máy sao chụp khu 4.",
+        "Thứ Hai bảo dưỡng máy sao chụp khu 1 và 2 buổi sáng.",
+        "Đúng: máy photocopy khu 4 bảo dưỡng sáng thứ Tư.",
+        "Thứ Ba bảo dưỡng máy quét khu 2 và 3."
+      ],
+      "evidence": "Wednesday: Copiers in Zones 3 and 4, 08:00–12:00.",
+      "evidenceVi": "Thứ Tư: máy photocopy ở khu 3 và 4, 8:00–12:00."
+    },
+    "v120-lr11-p7-11-q2": {
+      "sha": "174e4061450530f3452f3679a572884816a244f63a6a447b55246b47906fd5a8",
+      "why": "Nhân viên phải lấy giấy tờ mật gốc khỏi khay nạp trước đó. Đúng: lấy tài liệu mật khỏi khay nạp.",
+      "reasons": [
+        "Đúng: lấy tài liệu mật khỏi khay nạp.",
+        "Không yêu cầu nộp danh sách tài sản.",
+        "Thiết bị phải giữ bật, không tắt.",
+        "Không yêu cầu ngắt kết nối mạng văn phòng."
+      ],
+      "evidence": "Staff should remove confidential originals from document feeders beforehand.",
+      "evidenceVi": "Nhân viên phải lấy giấy tờ mật gốc khỏi khay nạp trước đó."
+    },
+    "v120-lr11-p7-11-q3": {
+      "sha": "958e34f946a56d52ef856d74c7ee6a248dec9f543088186dd7a5679dabdb13b9",
+      "why": "máy photocopy khu 4 bảo dưỡng đúng sáng thuyết trình, khu 2 rảnh chiều thứ Hai.",
+      "reasons": [
+        "Máy quét khu 2 bảo dưỡng thứ Ba, không phải lý do.",
+        "Không nói khu 4 đóng cửa cả tuần.",
+        "Không chuyển địa điểm bài thuyết trình sang khu 2.",
+        "Đúng: máy photocopy khu 4 bảo dưỡng đúng sáng thuyết trình, khu 2 rảnh chiều thứ Hai."
+      ],
+      "evidence": "Monday: Copiers in Zones 1 and 2, 08:00–12:00.… Wednesday: Copiers in Zones 3 and 4, 08:00–12:00.… our team has a client presentation on Wednesday morning, so we will print and copy the handouts using the copier in Zone 2 on Monday afternoon.",
+      "evidenceVi": "Thứ Hai bảo dưỡng máy sao chụp khu 1/2 từ 8–12 giờ… Thứ Tư khu 3/4 từ 8–12 giờ… Nhóm có thuyết trình với khách sáng thứ Tư nên in sao tài liệu tại khu 2 chiều thứ Hai."
+    },
+    "v120-lr11-p7-11-q4": {
+      "sha": "a211a68071c045a88ad1c3eb7c4c28e11064fe89f519887b0221d8a87fa58a74",
+      "why": "quét các hợp đồng đã ký trước thứ Năm.",
+      "reasons": [
+        "Không yêu cầu lắp thêm máy photocopy mới.",
+        "Đúng: quét các hợp đồng đã ký trước thứ Năm.",
+        "Không yêu cầu đổi mật khẩu mạng.",
+        "Không yêu cầu gửi lời mời thuyết trình."
+      ],
+      "evidence": "We also need to scan several signed contracts before Thursday's scheduled visit. Please finish that work by Wednesday evening",
+      "evidenceVi": "Chúng ta còn phải quét các hợp đồng đã ký trước lượt bảo dưỡng thứ Năm. Hãy hoàn tất muộn nhất tối thứ Tư."
+    },
+    "v120-lr11-p7-11-q5": {
+      "sha": "7d32eb261ab6ae8cd7f6e70eab5a025297adf29a93cced757f9852b437b4739d",
+      "why": "Eastway nhắc rằng việc bảo dưỡng dự kiến không ảnh hưởng tới mạng văn phòng. Đúng: mạng được kỳ vọng vẫn hoạt động.",
+      "reasons": [
+        "Không nói cần thay thế mạng văn phòng.",
+        "Không nói mạng chỉ kết nối khu 1.",
+        "Không thông báo đóng mạng vào thứ Ba.",
+        "Đúng: mạng được kỳ vọng vẫn hoạt động."
+      ],
+      "evidence": "Eastway has reminded us that servicing should not affect the office network.",
+      "evidenceVi": "Eastway nhắc rằng việc bảo dưỡng dự kiến không ảnh hưởng tới mạng văn phòng."
+    },
+    "v120-lr11-p7-13-q1": {
+      "sha": "4a450a712192dd1d8d05f64f5b60a7db3795cbec00245e08e6ca2a7a93074ef1",
+      "why": "định giao cả ba gói ngày thứ Hai.",
+      "reasons": [
+        "Đơn ban đầu gồm ba gói, không một gói.",
+        "Không dự định giữ hàng tới thứ Tư.",
+        "Dùng dịch vụ nội thành, không liên vùng.",
+        "Đúng: định giao cả ba gói ngày thứ Hai."
+      ],
+      "evidence": "ORDER CONFIRMATION — Monday, 9:15 a.m.… Three packages, each weighing 6 kg, for delivery to a local retail outlet this afternoon. Service: same-day local.",
+      "evidenceVi": "Xác nhận đơn thứ Hai, 9:15 sáng… Ba gói, mỗi gói 6 kg, giao tới điểm bán địa phương chiều nay. Dịch vụ nội thành trong ngày."
+    },
+    "v120-lr11-p7-13-q2": {
+      "sha": "95b21e95cccf41be966c5cfce8e4dc8c141dc175d9aa93a785716340a7c14428",
+      "why": "chứng từ giao hàng qua email miễn phí.",
+      "reasons": [
+        "Người gửi phải tự cung cấp vật liệu bảo vệ.",
+        "Đúng: chứng từ giao hàng qua email miễn phí.",
+        "Không đề cập gửi thay thế miễn phí.",
+        "Dịch vụ cùng ngày có giá 22 đô mỗi gói."
+      ],
+      "evidence": "All customers may request proof of delivery by email at no charge.",
+      "evidenceVi": "Mọi khách có thể yêu cầu chứng từ giao hàng qua email miễn phí."
+    },
+    "v120-lr11-p7-13-q3": {
+      "sha": "46f44ddfb6f727d826ee71de7733a74efd0d1375aecb50ddaa23fc68f3e0bd0f",
+      "why": "hai gói 22 đô + một gói 16 đô =60 đô.",
+      "reasons": [
+        "Đúng: hai gói 22 đô + một gói 16 đô =60 đô.",
+        "54 đô không đúng tổng hai mức phí này.",
+        "48 đô là ba gói ngày kế, không đúng yêu cầu.",
+        "66 đô là cả ba gói cùng ngày ban đầu."
+      ],
+      "evidence": "Same-day local: parcels up to 8 kg, $22; order by 10 a.m.… Next-day local: parcels up to 15 kg, $16; order by 4 p.m.… Three packages, each weighing 6 kg… Please deliver the other two today as originally arranged and change the third to next-day local service.",
+      "evidenceVi": "Giao nội thành cùng ngày gói tối đa 8kg giá 22 đô, đặt muộn nhất 10 giờ; ngày kế tối đa 15kg giá 16 đô, đặt muộn nhất 16 giờ… Ba gói 6kg… Giao hai gói hôm nay và đổi gói thứ ba sang ngày kế."
+    },
+    "v120-lr11-p7-13-q4": {
+      "sha": "cda061011a6e3cdc848498fa09ed4e1cef007013aaecb58f7289ec181ae767cd",
+      "why": "tài xế có thể lấy cả ba gói cùng nhau.",
+      "reasons": [
+        "Gói thứ ba cũng đã sẵn sàng để nhận.",
+        "Không yêu cầu tài xế quay lại ngày mai.",
+        "Có thể nhận cùng một lúc, không nhất thiết riêng lẻ.",
+        "Đúng: tài xế có thể lấy cả ba gói cùng nhau."
+      ],
+      "evidence": "All packages are ready for collection now, so the driver can collect them together.",
+      "evidenceVi": "Tất cả gói đã sẵn sàng để lấy, tài xế có thể lấy cùng lúc."
+    },
+    "v120-lr11-p7-13-q5": {
+      "sha": "be84b3dd55a8d7e9e8986becd0bb8d3dab417e0978c8aa39728710ec8789abca",
+      "why": "Hãy gửi hóa đơn cập nhật phản ánh thay đổi. Đúng: cập nhật hóa đơn phí giao hàng.",
+      "reasons": [
+        "Không yêu cầu chỉnh lịch giao liên vùng.",
+        "Không yêu cầu đổi mức cân nặng tối đa.",
+        "Bao bì đã được xác nhận, không đổi chính sách.",
+        "Đúng: cập nhật hóa đơn phí giao hàng."
+      ],
+      "evidence": "Send an updated invoice reflecting the change.",
+      "evidenceVi": "Hãy gửi hóa đơn cập nhật phản ánh thay đổi."
+    },
+    "v120-lr11-p7-14-q1": {
+      "sha": "c435c767eb17d3c6c215676fce895fc79be7ac1c8a0dd25cffe6f3c7e107578e",
+      "why": "Học viên Mia Collins. Khóa: kế toán nhập môn. Đúng: Mia đăng ký kế toán nhập môn.",
+      "reasons": [
+        "Phân tích bảng tính không phải khóa ban đầu.",
+        "Đúng: Mia đăng ký kế toán nhập môn.",
+        "Viết chuyên nghiệp là khóa cô muốn chuyển sang.",
+        "Không đăng ký khóa chăm sóc khách hàng."
+      ],
+      "evidence": "Participant: Mia Collins. Course: Introductory accounting.",
+      "evidenceVi": "Học viên Mia Collins. Khóa: kế toán nhập môn."
+    },
+    "v120-lr11-p7-14-q2": {
+      "sha": "22ba24918d66458ab8e04c7d74c4074828f9c3d21f164677134ee6ce44c6398c",
+      "why": "đổi giờ làm việc gây trùng lịch học.",
+      "reasons": [
+        "Không thiếu tài liệu cần chuẩn bị cho lớp.",
+        "Đúng: đổi giờ làm việc gây trùng lịch học.",
+        "Không nói học phí ban đầu vừa tăng.",
+        "Không thông báo phòng học bị chuyển."
+      ],
+      "evidence": "My work schedule has changed, and I will now be responsible for the reception desk on Mondays until seven.",
+      "evidenceVi": "Lịch làm việc của tôi thay đổi, tôi phải trực quầy lễ tân thứ Hai tới 7 giờ."
+    },
+    "v120-lr11-p7-14-q3": {
+      "sha": "f32a52ebd30baeb901f3265665d06143695723ec0832ee812febadfec224b69d",
+      "why": "Kế toán nhập môn giá 120 đô, viết chuyên nghiệp 110 đô… Chuyển trước buổi đầu miễn phí nếu còn chỗ; chênh lệch học phí được thu hoặc hoàn… Buổi đầu 16/3, đã trả 120 đô… Email ngày 8/3… Cô có thể chuyển tôi sang khóa viết chuyên nghiệp được không? Đúng: nếu còn chỗ, 120−110=10 đô hoàn lại.",
+      "reasons": [
+        "Không mất phí chuyển, nhưng chênh lệch cần hoàn.",
+        "15 đô không phải chênh giữa 120 và 110.",
+        "25 đô là chênh với khóa bảng tính 95 đô, không khóa được yêu cầu.",
+        "Đúng: nếu còn chỗ, 120−110=10 đô hoàn lại."
+      ],
+      "evidence": "Introductory accounting: Mondays, 18:30, six weeks, $120.… Professional writing: Wednesdays, 19:00, five weeks, $110.… Transfers before the first class are free, provided places remain. Any difference in course fees will be charged or refunded.… First class: March 16. Fee paid: $120.… EMAIL — March 8… Could you transfer me to the professional writing course instead?",
+      "evidenceVi": "Kế toán nhập môn giá 120 đô, viết chuyên nghiệp 110 đô… Chuyển trước buổi đầu miễn phí nếu còn chỗ; chênh lệch học phí được thu hoặc hoàn… Buổi đầu 16/3, đã trả 120 đô… Email ngày 8/3… Cô có thể chuyển tôi sang khóa viết chuyên nghiệp được không?"
+    },
+    "v120-lr11-p7-14-q4": {
+      "sha": "b046799445fa9bd912601f877d0d9996c6b41475a92593a2ee415011813e661f",
+      "why": "khóa muốn chuyển học thứ Tư lúc 7 giờ tối.",
+      "reasons": [
+        "Đúng: khóa muốn chuyển học thứ Tư lúc 7 giờ tối.",
+        "Thứ Hai 18:30 là khóa kế toán ban đầu.",
+        "Thứ Ba 18:30 là khóa phân tích bảng tính.",
+        "Thứ Năm 18:00 là khóa chăm sóc khách hàng."
+      ],
+      "evidence": "Professional writing: Wednesdays, 19:00, five weeks, $110.… Could you transfer me to the professional writing course instead?",
+      "evidenceVi": "Viết chuyên nghiệp: thứ Tư, 19:00, năm tuần, 110 đô… Cô có thể chuyển tôi sang khóa viết chuyên nghiệp được không?"
+    },
+    "v120-lr11-p7-14-q5": {
+      "sha": "6b95e65b9e9dcc0d6a820fc6bcb70c945f9fb13e32aad4cbaa9f157faf33c879",
+      "why": "Xin cho tôi biết còn chỗ không và chênh lệch học phí được xử lý thế nào. Đúng: hỏi khóa mới còn chỗ hay không.",
+      "reasons": [
+        "Không hỏi khóa ban đầu có chuyển địa điểm.",
+        "Đúng: hỏi khóa mới còn chỗ hay không.",
+        "Không hỏi trường có giảng dạy trực tuyến.",
+        "Không hỏi trường có nhận sổ tay không."
+      ],
+      "evidence": "Please let me know if there is space and how any fee difference will be handled.",
+      "evidenceVi": "Xin cho tôi biết còn chỗ không và chênh lệch học phí được xử lý thế nào."
+    },
+    "v120-lr11-p7-15-q1": {
+      "sha": "015b0263d2db585ab73451c0d0339ccdd3145cd259cd67a86189cf41e7ee1f8d",
+      "why": "trang trí văn phòng giám đốc riêng không đủ điều kiện.",
+      "reasons": [
+        "Bãi đỗ xe đạp dùng chung có thể phù hợp tiêu chí chung.",
+        "Đúng: trang trí văn phòng giám đốc riêng không đủ điều kiện.",
+        "Thêm chỗ ngồi khu chờ chung có thể hợp lệ.",
+        "Cải thiện sân trong dùng chung có thể hợp lệ."
+      ],
+      "evidence": "Applications should include a breakdown of costs and evidence of tenant support; private office improvements are not eligible.",
+      "evidenceVi": "Đơn cần chi tiết chi phí và chứng cứ người thuê ủng hộ; cải thiện văn phòng riêng không hợp lệ."
+    },
+    "v120-lr11-p7-15-q2": {
+      "sha": "337e0170a65be41a39cb47c17d8e23a89b3c6344034dc4b7c5203b52ccd80390",
+      "why": "Bốn mươi ba nhân viên ký kiến nghị ủng hộ dự án. Đúng: kiến nghị nhân viên ký ủng hộ.",
+      "reasons": [
+        "Không nói gửi sao kê ngân hàng làm chứng.",
+        "Không có thư từ thị trưởng được nộp.",
+        "Đúng: kiến nghị nhân viên ký ủng hộ.",
+        "Không gửi quảng cáo của nhà cung cấp."
+      ],
+      "evidence": "Forty-three employees signed a petition supporting the project.",
+      "evidenceVi": "Bốn mươi ba nhân viên ký kiến nghị ủng hộ dự án."
+    },
+    "v120-lr11-p7-15-q3": {
+      "sha": "35d6080e515e0e0e0a422e11884e7c30085363c7311f32ed3d41147b23809528",
+      "why": "75% × 2.400 = 1.800 đô được duyệt có điều kiện.",
+      "reasons": [
+        "4.000 đô là ngân sách chung của quỹ, không khoản này.",
+        "Đúng: 75% × 2.400 = 1.800 đô được duyệt có điều kiện.",
+        "600 đô là 25% nhóm tự góp, không tiền quỹ.",
+        "2.400 đô là tổng chi phí, không khoản quỹ góp."
+      ],
+      "evidence": "The fund will contribute up to 75 percent of approved costs.… Proposed costs: weatherproof tables $1,200, seating $800, shade umbrellas $400.… We request the maximum contribution permitted under the fund.… approve the proposal at the requested funding percentage, subject to confirmation that the applicant group can finance its share.",
+      "evidenceVi": "Quỹ góp tối đa 75% chi phí được duyệt… Bàn 1.200 đô, ghế 800, ô 400… Yêu cầu tỷ lệ góp tối đa… Duyệt theo tỷ lệ đề nghị nếu nhóm xác nhận đủ khả năng trả phần mình."
+    },
+    "v120-lr11-p7-15-q4": {
+      "sha": "4fecbc7e398a4c532ddc8ea75a791e9393b40ef4f651081155aa49a1f3d14613",
+      "why": "xác nhận bằng văn bản khả năng trả phần chi phí.",
+      "reasons": [
+        "Kiểm tra diễn ra sau khi lắp, không trước đặt.",
+        "Đúng: xác nhận bằng văn bản khả năng trả phần chi phí.",
+        "Biên lai cần nộp lúc hoàn tiền, chưa mua trước bước này.",
+        "Khu vực dự kiến mở cho mọi nhân viên, không yêu cầu đóng sân."
+      ],
+      "evidence": "subject to confirmation that the applicant group can finance its share. Please supply written confirmation before ordering the furniture.",
+      "evidenceVi": "Với điều kiện xác nhận nhóm dự án có khả năng tự chi trả phần mình. Xin gửi xác nhận bằng văn bản trước khi đặt mua nội thất."
+    },
+    "v120-lr11-p7-15-q5": {
+      "sha": "8afefefcfc71702063a2a8f6f73ae61fce558dba4433d63b525907a26cad472b",
+      "why": "hoàn tiền sau kiểm tra và nộp biên lai.",
+      "reasons": [
+        "Đúng: hoàn tiền sau kiểm tra và nộp biên lai.",
+        "Hạn nộp là 10/7, không thời điểm hoàn tiền.",
+        "Không trả tiền trước khi đặt mua nội thất.",
+        "Không hoàn tiền ngay khi nhận đơn."
+      ],
+      "evidence": "After installation, contact the building supervisor so that the space can be inspected. Reimbursement will be issued following that inspection and submission of receipts.",
+      "evidenceVi": "Sau khi lắp đặt, liên hệ người giám sát tòa nhà để kiểm tra không gian. Khoản hoàn tiền được cấp sau kiểm tra và nộp các biên lai."
+    }
+  }
+}

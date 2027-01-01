@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "review": "independent-reviewed-15-of-15",
+  "candidateSha256": "d91d1684c37eb37db7f00c7ca9379a599f92f21a77c92589ffaaa091ba4af3ba",
+  "answers": {
+    "v150-lr12-p7-11": [
+      2,
+      2,
+      2,
+      0,
+      2
+    ],
+    "v150-lr12-p7-12": [
+      0,
+      0,
+      3,
+      2,
+      0
+    ],
+    "v150-lr12-p7-14": [
+      2,
+      3,
+      0,
+      0,
+      1
+    ]
+  },
+  "notes": "Independent source-based original review, final revision review nonblind to original keys. 54 exact source fragments, keys and final 5 refinements confirmed. Strict deadline clarification and two independent reading tasks replacing chained or under-specified arithmetic."
+}

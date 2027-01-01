@@ -4,8 +4,8 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
 (async()=>{
  const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons,ctx=vm.createContext({window:{}});
  for(const f of ['v700/revision-data.js','v700/revision-core.js','v700/quality-reviewed.js','v700/quality-engine.js'])vm.runInContext(await fs.readFile(path.join(root,f),'utf8'),ctx);
- const view=ctx.ECRevisionBank.build(bank,ctx.window.EC700Revisions),groups=view.allCurrent().filter(g=>g.exam_type==='LR'&&((g.part===1)||([3,4].includes(g.part)&&['LR01','LR06','LR07','LR08','LR09','LR10'].includes(g.exam))));
- assert.equal(groups.flatMap(g=>g.questions).length,714);
+ const view=ctx.ECRevisionBank.build(bank,ctx.window.EC700Revisions),groups=view.allCurrent().filter(g=>g.exam_type==='LR'&&((g.part===1)||([3,4].includes(g.part)&&['LR01','LR06','LR07','LR08','LR09','LR10','LR11','LR12','LR13','LR14'].includes(g.exam))));
+ assert.equal(groups.flatMap(g=>g.questions).length,990);
  const qRows=ctx.window.EC700QualityRows;let evidenceCount=0,images=0;
  for(const g of groups){
   for(const q of g.questions){assert.ok(qRows[q.id]);const n=ctx.window.EC700Quality.view(q);assert.ok(n.options.every(o=>o.why?.length>15));assert.equal(n.correct,q.correct);
@@ -13,7 +13,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   }
   if(g.part===1){const img=path.resolve(root,'v86',g.image);assert.ok(img.startsWith(root+path.sep));assert.ok((await fs.stat(img)).size>1000);images++}
  }
- assert.equal(evidenceCount,414);assert.equal(images,300);
+ assert.equal(evidenceCount,690);assert.equal(images,300);
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser;
  try{
   browser=await chromium.launch({headless:true,executablePath:process.env.EC_CHROMIUM_PATH||undefined});const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
@@ -32,6 +32,6 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    if(g.part>=3){assert.equal(await page.getByText('Dịch dẫn chứng:',{exact:false}).count(),g.questions.length);assert.ok(await page.locator('.source mark.evidence').count()>0,'Missing exact highlighted quote '+g.id)}
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   }
-  assert.equal(reviewed,714);assert.deepEqual(errors,[]);console.log('PASS 714 actual Listening questions, 300 photos, 414 bilingual quotations with no answer leak on mobile');
+  assert.equal(reviewed,990);assert.deepEqual(errors,[]);console.log('PASS 990 actual Listening questions, 300 photos, 690 bilingual quotations with no answer leak on mobile');
  }finally{await browser?.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1;server.close()});

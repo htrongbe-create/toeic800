@@ -1,0 +1,354 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "f596439dceae0235894c95fb70a5e2094db53d096aaa4d749530992cd33bcf61",
+  "revisions": [
+    {
+      "exam": "LR11",
+      "id": "r3",
+      "parent": "r2",
+      "replacements": [
+        {
+          "baseGroupId": "v120-lr11-p7-07",
+          "replacesId": "v120-lr11-p7-07",
+          "oldGroupSha256": "48932a7c111e41a1e323ad9717ced32939e1137b509775c04e60095253410572",
+          "newGroupSha256": "87fffe06c02af21e2933b06febcc16ca96cd113ab352dd438acfda1b2d7745b5",
+          "group": {
+            "id": "v700-repair-r3-lr11-p7-07",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Thông báo đấu thầu dịch vụ vệ sinh",
+            "level": "B2",
+            "topic": "Thông báo đấu thầu dịch vụ vệ sinh",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr11-p7-07-s1",
+                "en": "REQUEST FOR QUOTATIONS — Bering Office Centre\nWe invite cleaning companies to quote for weekly maintenance of the shared spaces in our office complex. The contract will cover corridors, lifts, restrooms, and the reception lobby, but not individual tenants' suites. Quotes must separately list the cost of labor and cleaning supplies. Companies may inspect the premises on June 4 or June 6 by appointment. Quotations will be evaluated primarily on reliability and environmental practices, not solely on price. Please provide contact details for two previous commercial clients. The successful bidder will be notified by June 28 and begin work on August 1.",
+                "vi": "YÊU CẦU BÁO GIÁ — Bering Office Centre\nMời công ty vệ sinh báo giá bảo trì hằng tuần khu chung. Hợp đồng gồm hành lang, thang máy, vệ sinh và sảnh lễ tân, không phòng riêng người thuê. Báo giá tách chi phí nhân công và vật tư vệ sinh. Khảo sát 4/6 hoặc 6/6 theo hẹn. Đánh giá chủ yếu độ tin cậy và thực hành môi trường, không chỉ giá. Cung cấp liên hệ hai khách hàng thương mại trước. Nhà thầu trúng báo trước hoặc ngày 28/6 và bắt đầu 1/8."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr11-p7-07-q1",
+                "en": "Which area is excluded from the contract?",
+                "vi": "Khu vực nào ngoài hợp đồng?",
+                "options": [
+                  {
+                    "en": "Elevators",
+                    "vi": "Thang máy",
+                    "why": "Thang máy được bao gồm trong hợp đồng."
+                  },
+                  {
+                    "en": "The lobby",
+                    "vi": "Sảnh",
+                    "why": "Sảnh lễ tân là khu vực chung được bao gồm."
+                  },
+                  {
+                    "en": "Private tenant offices",
+                    "vi": "Văn phòng riêng người thuê",
+                    "why": "Đúng: văn phòng riêng của bên thuê bị loại."
+                  },
+                  {
+                    "en": "Public restrooms",
+                    "vi": "Nhà vệ sinh chung",
+                    "why": "Nhà vệ sinh chung nằm trong phạm vi."
+                  }
+                ],
+                "correct": 2,
+                "why": "văn phòng riêng của bên thuê bị loại.",
+                "evidence": "The contract will cover corridors, lifts, restrooms, and the reception lobby, but not individual tenants' suites.",
+                "evidenceVi": "Hợp đồng gồm hành lang, thang máy, nhà vệ sinh và sảnh lễ tân, không gồm phòng riêng của bên thuê.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-07-q2",
+                "en": "What is requested in addition to the quotation?",
+                "vi": "Yêu cầu gì thêm ngoài báo giá?",
+                "options": [
+                  {
+                    "en": "A marketing brochure",
+                    "vi": "Tờ quảng cáo",
+                    "why": "Không yêu cầu nộp một tờ quảng cáo."
+                  },
+                  {
+                    "en": "Photos of each employee",
+                    "vi": "Ảnh mỗi nhân viên",
+                    "why": "Không yêu cầu cung cấp ảnh từng nhân viên."
+                  },
+                  {
+                    "en": "A copy of a lease",
+                    "vi": "Bản hợp đồng thuê",
+                    "why": "Không yêu cầu gửi bản sao hợp đồng thuê."
+                  },
+                  {
+                    "en": "Contact details for previous commercial clients.",
+                    "vi": "Thông tin liên hệ của khách hàng doanh nghiệp trước đây.",
+                    "why": "Đúng: thông tin khách hàng cũ để tham khảo."
+                  }
+                ],
+                "correct": 3,
+                "why": "thông tin khách hàng cũ để tham khảo.",
+                "evidence": "Please provide contact details for two previous commercial clients.",
+                "evidenceVi": "Hãy cung cấp thông tin liên hệ của hai khách hàng doanh nghiệp trước đây.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-07-q3",
+                "en": "What can be inferred about bid evaluation?",
+                "vi": "Suy ra gì về đánh giá thầu?",
+                "options": [
+                  {
+                    "en": "The cheapest proposal may not win.",
+                    "vi": "Đề rẻ nhất có thể không thắng.",
+                    "why": "Đúng: phương án giá thấp nhất chưa chắc thắng."
+                  },
+                  {
+                    "en": "All suppliers must provide free samples.",
+                    "vi": "Mọi nhà cung cấp cho mẫu miễn phí.",
+                    "why": "Không yêu cầu mọi đơn vị cung cấp mẫu miễn phí."
+                  },
+                  {
+                    "en": "The bidder will be notified in August.",
+                    "vi": "Báo trúng tháng Tám.",
+                    "why": "Thông báo đơn vị thắng muộn nhất 28/6, không tháng Tám."
+                  },
+                  {
+                    "en": "Only companies that inspect the premises on June 4 qualify.",
+                    "vi": "Chỉ các công ty khảo sát cơ sở vào ngày 4/6 mới đủ điều kiện.",
+                    "why": "Có thể khảo sát 4/6 hoặc 6/6, không chỉ 4/6."
+                  }
+                ],
+                "correct": 0,
+                "why": "phương án giá thấp nhất chưa chắc thắng.",
+                "evidence": "Quotations will be evaluated primarily on reliability and environmental practices, not solely on price.",
+                "evidenceVi": "Báo giá đánh giá chủ yếu theo độ tin cậy và biện pháp môi trường, không chỉ theo giá.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR11",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v120-lr11-p7-07"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 1,
+            "multiple": false
+          }
+        },
+        {
+          "baseGroupId": "v120-lr11-p7-12",
+          "replacesId": "v120-lr11-p7-12",
+          "oldGroupSha256": "5db5b5ff83e6a7dcfb35878e976bc2910e2d8d9e12da5cc3375fb622ad9e8c19",
+          "newGroupSha256": "7895ab722571d7645adb58f1c0448356e145a1488a57994f608b62b1205b8af8",
+          "group": {
+            "id": "v700-repair-r3-lr11-p7-12",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Bảng giá thuê địa điểm và thư đặt",
+            "level": "B2",
+            "topic": "Bảng giá thuê địa điểm và thư đặt",
+            "source": [
+              {
+                "id": "v700-repair-r3-lr11-p7-12-s1",
+                "en": "HILLSIDE COMMUNITY HALL — Daily venue rates\nSmall studio: $90, capacity 20, projector included.\nGarden room: $140, capacity 35, no projector.\nMeeting lounge: $170, capacity 45, projector included.\nMain auditorium: $260, capacity 100, projector and stage included.\nProjectors can be rented for $35 per day if not included. A refundable security deposit of $50 is required for each booking.",
+                "vi": "HILLSIDE — giá địa điểm/ngày\nStudio nhỏ 90 đô, 20 người, có máy chiếu.\nPhòng vườn 140 đô, 35 người, không máy chiếu.\nPhòng họp lounge 170 đô, 45 người, có máy chiếu.\nHội trường 260 đô, 100 người, có máy chiếu và sân khấu.\nThuê máy chiếu 35 đô/ngày nếu chưa gồm. Cọc hoàn lại 50 đô mỗi đặt."
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-12-s2",
+                "en": "Dear venue coordinator,\nOur volunteer association needs a room for a one-day training course on April 16. We anticipate 32 participants, including the instructor, and will require a projector for a series of demonstrations. Our total rental budget excluding the refundable deposit is $180. We do not need a stage or catering. Please reserve the least expensive suitable option and send the booking form. We will bring our own laptop.\nTanya Reed",
+                "vi": "Kính gửi điều phối,\nHiệp hội cần phòng khóa một ngày 16/4. Dự kiến 32 gồm giảng viên, cần máy chiếu minh họa. Ngân sách thuê chưa cọc 180 đô. Không cần sân khấu hay ăn uống. Đặt phương án phù hợp rẻ nhất và gửi mẫu đặt. Tự mang laptop. Tanya Reed."
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r3-lr11-p7-12-q1",
+                "en": "What is the room needed for?",
+                "vi": "Cần phòng cho việc gì?",
+                "options": [
+                  {
+                    "en": "A performance",
+                    "vi": "Biểu diễn",
+                    "why": "Không thuê phòng để tổ chức biểu diễn."
+                  },
+                  {
+                    "en": "A film screening",
+                    "vi": "Chiếu phim",
+                    "why": "Không tổ chức chiếu một bộ phim."
+                  },
+                  {
+                    "en": "A wedding reception",
+                    "vi": "Tiệc cưới",
+                    "why": "Không có thông tin tổ chức tiệc cưới."
+                  },
+                  {
+                    "en": "A training course",
+                    "vi": "Khóa đào tạo",
+                    "why": "Đúng: thuê phòng tổ chức một khóa đào tạo."
+                  }
+                ],
+                "correct": 3,
+                "why": "thuê phòng tổ chức một khóa đào tạo.",
+                "evidence": "Our volunteer association needs a room for a one-day training course on April 16.",
+                "evidenceVi": "Hội tình nguyện cần phòng cho khóa đào tạo một ngày 16/4.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-12-q2",
+                "en": "Which room should the coordinator reserve?",
+                "vi": "Nên đặt phòng nào?",
+                "options": [
+                  {
+                    "en": "Meeting lounge",
+                    "vi": "Phòng họp lounge",
+                    "why": "Đúng: Lounge đủ 45 chỗ, có máy chiếu, 170 đô rẻ nhất đáp ứng đủ."
+                  },
+                  {
+                    "en": "Small studio",
+                    "vi": "Studio nhỏ",
+                    "why": "Studio 90 đô nhưng chỉ chứa 20 người."
+                  },
+                  {
+                    "en": "Main auditorium",
+                    "vi": "Hội trường",
+                    "why": "Auditorium 260 đô vượt ngân sách thuê 180."
+                  },
+                  {
+                    "en": "Garden room",
+                    "vi": "Phòng vườn",
+                    "why": "Garden đủ chỗ nhưng thêm máy chiếu: 140+35=175 đô, đắt hơn Lounge."
+                  }
+                ],
+                "correct": 0,
+                "why": "Lounge đủ 45 chỗ, có máy chiếu, 170 đô rẻ nhất đáp ứng đủ.",
+                "evidence": "Small studio: $90, capacity 20, projector included.… Garden room: $140, capacity 35, no projector.… Meeting lounge: $170, capacity 45, projector included.… Main auditorium: $260, capacity 100, projector and stage included.… Projectors can be rented for $35 per day if not included.… We anticipate 32 participants, including the instructor, and will require a projector for a series of demonstrations. Our total rental budget excluding the refundable deposit is $180.",
+                "evidenceVi": "Studio 90 đô, 20 chỗ có máy chiếu; Garden 140 đô, 35 chỗ, không có máy chiếu; Lounge 170 đô, 45 chỗ có máy; Auditorium 260 đô, 100 chỗ có máy và sân khấu… Thuê máy chiếu thêm 35 đô/ngày… 32 người gồm giảng viên, cần máy chiếu và ngân sách thuê không gồm cọc là 180 đô.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-12-q3",
+                "en": "Which charge does Tanya explicitly exclude from her $180 rental budget?",
+                "vi": "Tanya nêu rõ khoản nào không nằm trong ngân sách thuê 180 đô?",
+                "options": [
+                  {
+                    "en": "The refundable security deposit",
+                    "vi": "Khoản đặt cọc bảo đảm có thể hoàn lại",
+                    "why": "Đúng: Tanya nói rõ ngân sách không gồm tiền cọc hoàn lại."
+                  },
+                  {
+                    "en": "The room rental fee",
+                    "vi": "Phí thuê phòng",
+                    "why": "Thuê phòng là khoản chi chính của ngân sách thuê."
+                  },
+                  {
+                    "en": "Any necessary projector rental",
+                    "vi": "Phí thuê máy chiếu nếu cần",
+                    "why": "Nếu máy chiếu không có sẵn, phải thuê trong ngân sách."
+                  },
+                  {
+                    "en": "A charge for bringing her laptop",
+                    "vi": "Phí mang máy tính xách tay của mình",
+                    "why": "Không có điều khoản tính phí mang máy tính riêng."
+                  }
+                ],
+                "correct": 0,
+                "why": "Ngân sách thuê 180 đô không bao gồm khoản đặt cọc bảo đảm hoàn lại 50 đô, theo yêu cầu của Tanya. Điều này không nói thời điểm trả khoản cọc hoặc tiền thuê.",
+                "evidence": "A refundable security deposit of $50 is required for each booking. … Our total rental budget excluding the refundable deposit is $180.",
+                "evidenceVi": "Mỗi lượt đặt yêu cầu đặt cọc bảo đảm có thể hoàn lại 50 đô. … Tổng ngân sách thuê của chúng tôi, không gồm tiền cọc hoàn lại, là 180 đô.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-12-q4",
+                "en": "What equipment will the association provide?",
+                "vi": "Hiệp hội tự cấp thiết bị gì?",
+                "options": [
+                  {
+                    "en": "A stage",
+                    "vi": "Sân khấu",
+                    "why": "Không cần sân khấu và không tự mang sân khấu."
+                  },
+                  {
+                    "en": "A laptop",
+                    "vi": "Laptop",
+                    "why": "Đúng: hội sẽ tự mang máy tính xách tay."
+                  },
+                  {
+                    "en": "A microphone",
+                    "vi": "Micro",
+                    "why": "Không nói tự mang micro cho khóa học."
+                  },
+                  {
+                    "en": "A projector",
+                    "vi": "Máy chiếu",
+                    "why": "Máy chiếu là yêu cầu dành cho địa điểm."
+                  }
+                ],
+                "correct": 1,
+                "why": "hội sẽ tự mang máy tính xách tay.",
+                "evidence": "We will bring our own laptop.",
+                "evidenceVi": "Chúng tôi sẽ mang máy tính xách tay của mình.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r3-lr11-p7-12-q5",
+                "en": "What does Tanya NOT request?",
+                "vi": "Tanya KHÔNG yêu cầu?",
+                "options": [
+                  {
+                    "en": "Food service",
+                    "vi": "Dịch vụ ăn uống",
+                    "why": "Đúng: Tanya không yêu cầu dịch vụ ăn uống."
+                  },
+                  {
+                    "en": "Space for 32 people",
+                    "vi": "Chỗ 32 người",
+                    "why": "Cần phòng cho 32 người gồm giảng viên."
+                  },
+                  {
+                    "en": "A projector",
+                    "vi": "Máy chiếu",
+                    "why": "Máy chiếu là yêu cầu đã nêu rõ."
+                  },
+                  {
+                    "en": "A booking form",
+                    "vi": "Mẫu đặt",
+                    "why": "Tanya yêu cầu gửi biểu mẫu đặt phòng."
+                  }
+                ],
+                "correct": 0,
+                "why": "Tanya không yêu cầu dịch vụ ăn uống.",
+                "evidence": "We do not need a stage or catering. Please reserve the least expensive suitable option and send the booking form.",
+                "evidenceVi": "Chúng tôi không cần sân khấu hoặc phục vụ ăn uống. Hãy đặt lựa chọn phù hợp rẻ nhất và gửi mẫu đặt phòng.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR11",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r3",
+              "replaces": "v120-lr11-p7-12"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2,
+            "multiple": true
+          }
+        }
+      ]
+    }
+  ]
+}

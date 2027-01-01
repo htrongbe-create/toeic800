@@ -1,0 +1,452 @@
+{
+  "schema": 1,
+  "exam": "LR13",
+  "part": 7,
+  "reviewed": 37,
+  "rows": {
+    "v180-lr13-p7-01-q1": {
+      "sha": "876ab58a33c220d210438ae25fa78f9b6bfde5ca12ee160c52631486671ab7ca",
+      "why": "vải mới ảnh hưởng độ vừa của áo.",
+      "reasons": [
+        "Không nói nhà cung cấp giao sai thiết kế.",
+        "Không nói tình nguyện viên yêu cầu đổi màu.",
+        "Không có việc bảng kích cỡ bị phá hỏng.",
+        "Đúng: vải mới ảnh hưởng độ vừa của áo."
+      ],
+      "evidence": "We originally intended to distribute a printed sizing chart, but the manufacturer advised us that the new fabric fits more closely than previous styles.",
+      "evidenceVi": "Ban đầu chúng ta định phát bảng kích cỡ in, nhưng nhà sản xuất lưu ý chất vải mới ôm sát hơn các kiểu cũ."
+    },
+    "v180-lr13-p7-01-q2": {
+      "sha": "08e8c137acca3c1888ca7295198aeb51c4e383fc981f5c7324b42b1f80b1d894",
+      "why": "nhóm trưởng đặt lịch thử cho thành viên.",
+      "reasons": [
+        "Không yêu cầu mua áo từ cửa hàng khác.",
+        "Đơn cuối dự kiến ngày 21/3, chưa phân phát.",
+        "Đúng: nhóm trưởng đặt lịch thử cho thành viên.",
+        "Áo mẫu đã được giao đến văn phòng, không gửi trả hãng."
+      ],
+      "evidence": "Please reserve a fitting slot for each member of your team using the shared calendar.",
+      "evidenceVi": "Hãy đặt khung giờ thử cho từng thành viên nhóm qua lịch chung."
+    },
+    "v180-lr13-p7-01-q3": {
+      "sha": "636bf338898231454dd7e46451211fd557dddabb20a03aec57e25e2ea1c54dc2",
+      "why": "lấy số đo từ chiếc áo hiện có.",
+      "reasons": [
+        "Không yêu cầu gửi áo cũ tới nhà cung cấp.",
+        "Không đợi đến sau ngày đặt đơn cuối.",
+        "Không đề nghị chọn cỡ lớn nhất có sẵn.",
+        "Đúng: lấy số đo từ chiếc áo hiện có."
+      ],
+      "evidence": "Anyone who cannot attend before 18 March should measure a jacket they already own according to the instructions attached to this message.",
+      "evidenceVi": "Ai không thể tới trước 18/3 nên đo chiếc áo khoác đang sở hữu theo hướng dẫn đính kèm."
+    },
+    "v180-lr13-p7-02-q1": {
+      "sha": "85a57ab74fe25e9b0cddee9f19dfc5a1cac1d21dbb542d58641c20a1640ab36c",
+      "why": "khu lát trước đài phun bị hạn chế.",
+      "reasons": [
+        "Khu chợ cuối tuần vẫn hoạt động bình thường.",
+        "Hai đường hai bên đài vẫn mở.",
+        "Không nói sân thư viện đóng cho người đi bộ.",
+        "Đúng: khu lát trước đài phun bị hạn chế."
+      ],
+      "evidence": "the paths on either side of the fountain will remain accessible, but visitors will not be able to cross the paved area directly in front of it.",
+      "evidenceVi": "Các lối đi hai bên đài phun nước vẫn sử dụng được, nhưng khách không thể băng qua vùng lát ngay phía trước đài."
+    },
+    "v180-lr13-p7-02-q2": {
+      "sha": "6b2e1f7aa24ce0806a18db5f94b1bc098876a2d5ded76ccc5c6e7a12c8497765",
+      "why": "Chợ thủ công cuối tuần tiếp tục hoạt động tại địa điểm thường lệ. Đúng: chợ vẫn tại vị trí bình thường.",
+      "reasons": [
+        "Không đóng chợ trong toàn bộ tháng Năm.",
+        "Đúng: chợ vẫn tại vị trí bình thường.",
+        "Không nói kéo dài thời gian mở cửa.",
+        "Không có thông báo chuyển chợ đến thư viện."
+      ],
+      "evidence": "The weekend craft market will operate at its usual location.",
+      "evidenceVi": "Chợ thủ công cuối tuần tiếp tục hoạt động tại địa điểm thường lệ."
+    },
+    "v180-lr13-p7-02-q3": {
+      "sha": "31a0365f226ac4799f14b6872901f9302c35f2f1ddf34c4782b8bbcb3e2fd91a",
+      "why": "công nhân phục chế được dùng cổng dịch vụ.",
+      "reasons": [
+        "Xe buýt tham quan không thuộc xe được phép.",
+        "Đúng: công nhân phục chế được dùng cổng dịch vụ.",
+        "Xe cá nhân khách thư viện không được dùng lúc thi công.",
+        "Không cho toàn bộ tiểu thương đi qua bằng xe."
+      ],
+      "evidence": "Restoration workers will use the service gate near the library, which will be closed to other vehicles during working hours.",
+      "evidenceVi": "Công nhân phục chế dùng cổng dịch vụ gần thư viện; cổng đóng với các xe khác trong giờ làm việc."
+    },
+    "v180-lr13-p7-03-q1": {
+      "sha": "ae2b600eb987e51c7429fcc65a5c72d76df4ca09c2154a260eac52c71c6c1769",
+      "why": "Lớp nhóm dành cho đội từ tám đến mười sáu người. Đúng: tối đa mười sáu người trong nhóm.",
+      "reasons": [
+        "Đúng: tối đa mười sáu người trong nhóm.",
+        "Nhóm tối thiểu tám người, không tối đa bảy.",
+        "Hai mươi vượt quá giới hạn nhóm.",
+        "Ba mươi vượt gấp gần hai lần giới hạn."
+      ],
+      "evidence": "Our group classes are available for teams of eight to sixteen people.",
+      "evidenceVi": "Lớp nhóm dành cho đội từ tám đến mười sáu người."
+    },
+    "v180-lr13-p7-03-q2": {
+      "sha": "dd18a1276ae2a17042568ec3141b1f1162753b3991815d803ce72ee318dea887",
+      "why": "gửi yêu cầu ít nhất bảy ngày trước lớp.",
+      "reasons": [
+        "Đúng: gửi yêu cầu ít nhất bảy ngày trước lớp.",
+        "Sau khi ăn là quá muộn để đổi thực đơn.",
+        "Hai tháng là khung chuyển lịch hủy muộn, không hạn ăn chay.",
+        "Yêu cầu sáng ngày học không đáp ứng hạn một tuần."
+      ],
+      "evidence": "our chefs can adapt it to vegetarian diets if requested at least one week beforehand.",
+      "evidenceVi": "Đầu bếp có thể điều chỉnh chế độ ăn chay nếu yêu cầu trước ít nhất một tuần."
+    },
+    "v180-lr13-p7-03-q3": {
+      "sha": "12cf1165aec575f356f0fe5fecc9b590101719d11d5a1225138519cd165148ef",
+      "why": "được đổi lịch một lần sang ngày đủ điều kiện.",
+      "reasons": [
+        "Không nói được giảm nhóm xuống dưới tám người.",
+        "Bài nói rõ không hoàn tiền mặt.",
+        "Đúng: được đổi lịch một lần sang ngày đủ điều kiện.",
+        "Không phải tham gia thêm một lớp miễn phí."
+      ],
+      "evidence": "The entire course fee is due five days before the scheduled session. Groups canceling after that date may transfer the booking once to another available day within the next two months; cash refunds are not offered.",
+      "evidenceVi": "Toàn bộ học phí đến hạn năm ngày trước buổi học. Nhóm hủy sau ngày phải trả phí được chuyển lịch một lần sang ngày còn chỗ trong hai tháng tới; không hoàn tiền mặt."
+    },
+    "v180-lr13-p7-04-q1": {
+      "sha": "3f5443fc2168aeaad5be62cf0be69a85ab4ba75edf1851e5f59c07f7692ef5b0",
+      "why": "cần bộ phận thay cho chân đế nứt.",
+      "reasons": [
+        "Đội tiếp cận đã yêu cầu mượn đồ.",
+        "Đúng: cần bộ phận thay cho chân đế nứt.",
+        "Túi vận chuyển sẽ được để cạnh vách, không bị mất.",
+        "Vách ở kho, không dùng tại sự kiện khác."
+      ],
+      "evidence": "one of the feet is cracked. I reported it to Facilities yesterday. They said they'd bring a replacement by Monday morning.",
+      "evidenceVi": "Một chân đế bị nứt. Tôi báo Facilities hôm qua. Họ nói sẽ mang linh kiện thay muộn nhất sáng thứ Hai."
+    },
+    "v180-lr13-p7-04-q2": {
+      "sha": "7cd915d4137145c7fd90dabf158743b2aa4add89d3911fed438fa6f21ad65ecd",
+      "why": "nhận vách khi sửa chữa được xác nhận.",
+      "reasons": [
+        "Không yêu cầu họ bố trí kho mới.",
+        "Đúng: nhận vách khi sửa chữa được xác nhận.",
+        "Không thông báo hội chợ nghề nghiệp bị hủy.",
+        "Không yêu cầu đội tự mua một vách mới."
+      ],
+      "evidence": "I'll tell outreach that they can collect it after we confirm the repair.",
+      "evidenceVi": "Tôi sẽ báo đội tiếp cận rằng có thể nhận sau khi xác nhận đã sửa."
+    },
+    "v180-lr13-p7-04-q3": {
+      "sha": "ddafda08962c21a3c6b91ffe01116a8328a391038251bd737be3bd8550951c41",
+      "why": "xếp phụ kiện vận chuyển cần thiết cùng vách.",
+      "reasons": [
+        "Không đề cập việc mọi thành viên phải dự hội chợ.",
+        "Mượn vách tạm thời không có nghĩa chuyển vĩnh viễn.",
+        "Đúng: xếp phụ kiện vận chuyển cần thiết cùng vách.",
+        "Không nói dọn sạch đồ không dùng trong tủ."
+      ],
+      "evidence": "I'll also put the transport bag beside the wall so nothing gets left behind.",
+      "evidenceVi": "Tôi cũng sẽ đặt túi vận chuyển cạnh vách để không bỏ sót đồ."
+    },
+    "v180-lr13-p7-05-q1": {
+      "sha": "14dafe825ecb8b286bfffc8f034db10fb7f31c64fa6dfce7ea04016d8279fbfa",
+      "why": "kèm phần giải thích ngắn về lựa chọn.",
+      "reasons": [
+        "Chỉ một tác phẩm, không thêm tiểu thuyết thứ hai.",
+        "Đúng: kèm phần giải thích ngắn về lựa chọn.",
+        "Không có báo cáo thu nhập tác giả.",
+        "Không có phiếu ăn được đính kèm."
+      ],
+      "evidence": "Each parcel contains one work of fiction and a short guide explaining why our staff selected it.",
+      "evidenceVi": "Mỗi bưu kiện có một tác phẩm hư cấu và một hướng dẫn ngắn giải thích lý do nhân viên chọn."
+    },
+    "v180-lr13-p7-05-q2": {
+      "sha": "8af432bc709a09553ea76e0fb788c461622b6b6e4fbcf0de9f4c4a4f6d5c8048",
+      "why": "đổi cài đặt trước ngày mười hàng tháng.",
+      "reasons": [
+        "Sau khi đóng gói, không thể đổi lựa chọn.",
+        "Không lấy ngày làm việc cuối làm hạn.",
+        "Đúng: đổi cài đặt trước ngày mười hàng tháng.",
+        "Mười bốn ngày là hạn đổi sách đã có, không bỏ tháng."
+      ],
+      "evidence": "You may skip a month without charge by changing your settings before the tenth.",
+      "evidenceVi": "Có thể bỏ qua một tháng không mất phí bằng cách đổi cài đặt trước ngày mười."
+    },
+    "v180-lr13-p7-05-q3": {
+      "sha": "7e57196dd7e1c44525cd8a755adc9105ea06273865dfcc59f1af210f21f6b8a6",
+      "why": "nhận sách đã sở hữu và còn nguyên vẹn.",
+      "reasons": [
+        "Không cho đổi chỉ vì muốn biết sách tháng sau.",
+        "Đúng: nhận sách đã sở hữu và còn nguyên vẹn.",
+        "Một tháng vượt hạn đổi mười bốn ngày.",
+        "Không nói được đổi vì không thích thể loại nói chung."
+      ],
+      "evidence": "If the parcel contains a book you already own, you can exchange it at our city branch within fourteen days, provided it is undamaged.",
+      "evidenceVi": "Nếu bưu kiện có sách bạn đã sở hữu, bạn được đổi tại chi nhánh thành phố trong 14 ngày, nếu sách nguyên vẹn."
+    },
+    "v180-lr13-p7-06-q1": {
+      "sha": "d24e9e73d9b0679b7af423e980fb3c93be6903e08ebe67da88bf4bfc1fdd4e0d",
+      "why": "giảm tiếng ồn cho nhân viên lân cận.",
+      "reasons": [
+        "Đúng: giảm tiếng ồn cho nhân viên lân cận.",
+        "Không nói làm khu lễ tân ấm lên.",
+        "Không nhằm thêm diện tích lưu kho.",
+        "Không nói tăng ánh sáng từ ngoài vào."
+      ],
+      "evidence": "A new acoustic partition will be installed on the second floor to reduce sound from the customer support area.",
+      "evidenceVi": "Một vách ngăn âm học mới lắp tầng hai nhằm giảm tiếng ồn từ khu hỗ trợ khách hàng."
+    },
+    "v180-lr13-p7-06-q2": {
+      "sha": "084349e5fef6e91fa1f2d49aaee789e50262a4c388c16e0b3d121ffaacfe8800",
+      "why": "các máy trạm phù hợp đã có sẵn.",
+      "reasons": [
+        "Đúng: các máy trạm phù hợp đã có sẵn.",
+        "Không nói máy tính đã được gửi đi sửa.",
+        "Không nói bàn làm việc bị tháo vĩnh viễn.",
+        "Phòng có sáu máy trạm, không phải thiếu điện."
+      ],
+      "evidence": "Please do not move your computer equipment there; the temporary room already contains six workstations configured for remote access.",
+      "evidenceVi": "Đừng chuyển thiết bị máy tính tới đó; phòng tạm có sẵn sáu máy trạm cấu hình truy cập từ xa."
+    },
+    "v180-lr13-p7-06-q3": {
+      "sha": "a0e3a0042842baf373a2b1eee156d2349a9432fbefa9d6cb1fadb56ae952c5a2",
+      "why": "bố trí nghỉ giải lao vào thời điểm khác nhau.",
+      "reasons": [
+        "Không yêu cầu nhân viên tự lắp thêm vách.",
+        "Không cho phép nghỉ việc cả ngày.",
+        "Đúng: bố trí nghỉ giải lao vào thời điểm khác nhau.",
+        "Không yêu cầu đóng hoàn toàn khu hỗ trợ."
+      ],
+      "evidence": "If more than six people need to work there simultaneously, coordinate with your supervisor to arrange staggered breaks.",
+      "evidenceVi": "Nếu hơn sáu người cùng cần làm việc, phối hợp quản lý để xếp giờ nghỉ lệch nhau."
+    },
+    "v180-lr13-p7-07-q1": {
+      "sha": "045b0524b67946efda247872efc99d36b408d82c109822f565a82e8658797cd4",
+      "why": "thực đơn theo sản phẩm sữa có sẵn mỗi tuần.",
+      "reasons": [
+        "Đúng: thực đơn theo sản phẩm sữa có sẵn mỗi tuần.",
+        "Không dựa hoàn toàn chỉ vào yêu cầu của khách.",
+        "Không mua lượng giống nhau của mỗi loại phô mai.",
+        "Không yêu cầu dùng thực đơn của nhà hàng cạnh tranh."
+      ],
+      "evidence": "its chef will receive a list of products available on Monday mornings and adjust dishes accordingly.",
+      "evidenceVi": "Đầu bếp nhận danh sách sản phẩm có sẵn sáng thứ Hai và điều chỉnh món tương ứng."
+    },
+    "v180-lr13-p7-07-q2": {
+      "sha": "6cf6ffbed89a908a27deaa48d0622b29bab9ff715b527bcd50930b38f8f8dd92",
+      "why": "bên cung cấp có thể bán lô sản xuất nhỏ.",
+      "reasons": [
+        "Đúng: bên cung cấp có thể bán lô sản xuất nhỏ.",
+        "Nhà hàng còn ghi tên nông trại, không bỏ nhãn nguồn.",
+        "Không nói đảm bảo thu nhập cố định hàng năm.",
+        "Không cho phép nông trại đóng cửa tám tuần."
+      ],
+      "evidence": "This flexible system lets the cooperative supply small batches that might otherwise be difficult to sell.",
+      "evidenceVi": "Hệ thống linh hoạt cho phép hợp tác xã cung cấp các lô nhỏ vốn khó bán."
+    },
+    "v180-lr13-p7-07-q3": {
+      "sha": "8e2756c580abdd5cb1ef2e52405978f2ed55ac60f6088158ad27dc07d1d6aec7",
+      "why": "đánh giá doanh số và lượng đồ ăn thải bỏ.",
+      "reasons": [
+        "Không đánh giá thiết kế đồng phục nhân viên.",
+        "Không nói sẽ duyệt công thức khách gửi.",
+        "Đúng: đánh giá doanh số và lượng đồ ăn thải bỏ.",
+        "Không xem xét chi phí đi lại của nông dân."
+      ],
+      "evidence": "The trial will run for eight weeks, after which both partners will assess sales and food waste figures.",
+      "evidenceVi": "Thử nghiệm kéo dài tám tuần, sau đó hai bên đánh giá dữ liệu bán hàng và lãng phí thực phẩm."
+    },
+    "v180-lr13-p7-08-q1": {
+      "sha": "ce5278a6de20e8b1986cb2cea81ce036c6f3184565f16fff3a282e422c302f60",
+      "why": "Ban tổ chức sẽ cung cấp khung ở ba kích cỡ tiêu chuẩn. Đúng: ban tổ chức cấp khung ảnh.",
+      "reasons": [
+        "Không cung cấp dịch vụ giao hàng chuyển phát.",
+        "Ảnh phải in giấy mờ nhưng không nói giấy được cấp.",
+        "Đúng: ban tổ chức cấp khung ảnh.",
+        "Không cung cấp máy ảnh cá nhân cho nghệ sĩ."
+      ],
+      "evidence": "The organizers will supply frames in three standard sizes.",
+      "evidenceVi": "Ban tổ chức sẽ cung cấp khung ở ba kích cỡ tiêu chuẩn."
+    },
+    "v180-lr13-p7-08-q2": {
+      "sha": "d95cec35243e1098edf6a456e96165950965ce2cfa7d143f4d2a607fe2c4ac5e",
+      "why": "Kiện gửi chuyển phát phải ghi số đăng ký người dự bên ngoài. Đúng: bên ngoài ghi mã số đăng ký.",
+      "reasons": [
+        "Không yêu cầu ghi số điện thoại nhà riêng.",
+        "Không yêu cầu dán ảnh phòng triển lãm.",
+        "Đúng: bên ngoài ghi mã số đăng ký.",
+        "Không yêu cầu ghi giá trị đồ trong kiện."
+      ],
+      "evidence": "parcels arriving by courier must show the entrant's registration number on the outside.",
+      "evidenceVi": "Kiện gửi chuyển phát phải ghi số đăng ký người dự bên ngoài."
+    },
+    "v180-lr13-p7-08-q3": {
+      "sha": "e70055610feff84c8a8005bc3987c3be64dbe7c66dc41248da678b8f4059b46c",
+      "why": "ghi nguyện vọng trên mẫu nhận trả ảnh.",
+      "reasons": [
+        "Không cần tháo vỏ bảo vệ để tặng.",
+        "Đúng: ghi nguyện vọng trên mẫu nhận trả ảnh.",
+        "Không yêu cầu giao ảnh sau tuần trả ảnh.",
+        "Không chọn khung lớn để ghi nhận việc tặng."
+      ],
+      "evidence": "Artists who wish to donate their photographs to the permanent municipal collection should indicate this on the return form.",
+      "evidenceVi": "Nghệ sĩ muốn tặng ảnh cho bộ sưu tập lâu dài của thành phố nên ghi rõ trên mẫu nhận trả."
+    },
+    "v180-lr13-p7-09-q1": {
+      "sha": "57152a884804239cc263a7c6bff0b21bd53b2a490f7e5ddbc69577558687b820",
+      "why": "tới để sửa đôi giày bị bong đế.",
+      "reasons": [
+        "Không tới cửa hàng hỏi giá chuyến tham quan.",
+        "Không trả lại hóa đơn sai hoặc bị lỗi.",
+        "Không đến mua hai đôi giày mới.",
+        "Đúng: tới để sửa đôi giày bị bong đế."
+      ],
+      "evidence": "Last month I took a pair of walking shoes to Calder Footwear because the soles were coming away at the heels.",
+      "evidenceVi": "Tháng trước tôi mang đôi giày đi bộ tới Calder Footwear vì đế đang bong ở phần gót."
+    },
+    "v180-lr13-p7-09-q2": {
+      "sha": "6097b95041dbca5d359c79a2947b41894ac973e6160f60d5fcb64f7c247a1397",
+      "why": "giá cuối trùng khớp mức dự tính ban đầu.",
+      "reasons": [
+        "Không bao gồm việc tặng một đôi giày thay thế.",
+        "Khách trả theo hóa đơn, không được miễn phí.",
+        "Không so sánh giá với mọi cửa hàng khác.",
+        "Đúng: giá cuối trùng khớp mức dự tính ban đầu."
+      ],
+      "evidence": "A week later the shoes were ready, and the final bill matched the estimate exactly.",
+      "evidenceVi": "Một tuần sau giày đã sẵn sàng và hóa đơn cuối đúng y báo giá."
+    },
+    "v180-lr13-p7-09-q3": {
+      "sha": "09edf1ad23ebb2e0c21bb841f5bb3ab46d44c911fac995e3ad2e27fd00812b03",
+      "why": "nên thông báo khách khi sửa hoàn tất.",
+      "reasons": [
+        "Đúng: nên thông báo khách khi sửa hoàn tất.",
+        "Không nói cần tiền cọc trước báo giá.",
+        "Không đề nghị thêm các chuyến đi bộ.",
+        "Khách đã chọn vật liệu linh hoạt, không yêu cầu ngừng dùng."
+      ],
+      "evidence": "My only criticism is that the shop sent no message when the work was finished; I had to call to find out.",
+      "evidenceVi": "Điểm phàn nàn duy nhất là tiệm không báo khi sửa xong; tôi phải gọi hỏi."
+    },
+    "v180-lr13-p7-12-q1": {
+      "sha": "c8aaee5419fd1059771ef6aea7ae23dcc0599660d918f5359c03e7f49ebb1e7b",
+      "why": "Lắp đèn mới ở sảnh 2 sẽ không xong muộn nhất 5/9 như dự kiến. Triển lãm chuyển tới sảnh 4. Đúng: dự án lắp đèn không kịp hạn.",
+      "reasons": [
+        "Đúng: dự án lắp đèn không kịp hạn.",
+        "Không nói nhà trưng bày yêu cầu một nơi rộng hơn.",
+        "Không nói kéo dài thời gian triển lãm.",
+        "Sảnh 4 mới có ít ổ điện hơn, không nói sảnh 2 không có."
+      ],
+      "evidence": "installation of new lighting in Hall 2 will not be finished by 5 September as planned. The trade exhibition will instead take place in Hall 4",
+      "evidenceVi": "Lắp đèn mới ở sảnh 2 sẽ không xong muộn nhất 5/9 như dự kiến. Triển lãm chuyển tới sảnh 4."
+    },
+    "v180-lr13-p7-12-q2": {
+      "sha": "16280b69885f6c46187e00ed2c94d2eb913fe042b2f25d2f21509bb32a167a06",
+      "why": "Sảnh 4 có diện tích sàn bằng nhau nhưng ít ổ cắm điện hơn. Đúng: số lượng ổ cắm điện ít hơn.",
+      "reasons": [
+        "Không nói trần sảnh mới thấp hơn.",
+        "Đúng: số lượng ổ cắm điện ít hơn.",
+        "Diện tích sàn bằng nhau, không nhỏ hơn.",
+        "Có lối nhập hàng qua North Avenue."
+      ],
+      "evidence": "Hall 4, which has identical floor space but fewer electrical outlets.",
+      "evidenceVi": "Sảnh 4 có diện tích sàn bằng nhau nhưng ít ổ cắm điện hơn."
+    },
+    "v180-lr13-p7-12-q3": {
+      "sha": "5316c122bda8ee5acb7a8b807133890a50897d49f1eaea440ce79ce7f27838a8",
+      "why": "yêu cầu ổ điện ban đầu vẫn hợp lệ.",
+      "reasons": [
+        "Bài nói các yêu cầu đã đặt vẫn được giữ.",
+        "Không nói Tariq yêu cầu sau hạn.",
+        "Không yêu cầu đặt lại ổ điện hay trả thêm.",
+        "Đúng: yêu cầu ổ điện ban đầu vẫn hợp lệ."
+      ],
+      "evidence": "Exhibitors who ordered an outlet will retain their allocation.… Our display requires electricity, which we requested on our original booking.",
+      "evidenceVi": "Nhà triển lãm đã đặt ổ điện sẽ được giữ phân bổ… Gian trưng bày của chúng tôi cần điện, đã yêu cầu khi đặt ban đầu."
+    },
+    "v180-lr13-p7-12-q4": {
+      "sha": "094678fb0cc1636ac9c3903506dfeb1b2290031e41d467cbea186484974a6dd5",
+      "why": "hỏi xe có thể dừng ngắn tại cửa nhập hàng.",
+      "reasons": [
+        "Không hỏi tài xế dùng nhà ăn nhân viên.",
+        "Không hỏi xe buýt chở khách tham quan.",
+        "Đúng: hỏi xe có thể dừng ngắn tại cửa nhập hàng.",
+        "Không hỏi đỗ qua đêm tại sảnh cũ."
+      ],
+      "evidence": "could you confirm whether vehicles can park temporarily beside the Hall 4 loading entrance?",
+      "evidenceVi": "Xin xác nhận xe có thể đỗ tạm cạnh lối nhập hàng của sảnh 4 không?"
+    },
+    "v180-lr13-p7-12-q5": {
+      "sha": "8902c11062d749ba7d3c50bf7d17b11e2b7d278e54750e894f4b856f5c8c9b5b",
+      "why": "có thể sửa số gian trên các tờ đã in nếu đổi.",
+      "reasons": [
+        "Không dùng nhãn để giảm chi phí điện.",
+        "Nhãn nhằm sửa thông tin gian, không làm vé vào.",
+        "Đúng: có thể sửa số gian trên các tờ đã in nếu đổi.",
+        "Không nói dùng nhãn để nhận diện tủ bị hỏng."
+      ],
+      "evidence": "We have already printed brochures listing booth 27. If the new number differs, please let us know whether you can supply a small sticker with the revised information so that we need not reprint the brochures.",
+      "evidenceVi": "Đã in tờ giới thiệu ghi gian 27. Nếu số mới khác, xin báo có thể cấp nhãn dán cập nhật để không phải in lại."
+    },
+    "v180-lr13-p7-14-q1": {
+      "sha": "8d9c55e277b77e1b3e35c9b71fdf390886af5c5cece72f42e78fe79e882a4db9",
+      "why": "nâng cấp chất lượng giấy với 70 đô.",
+      "reasons": [
+        "Không nói tăng số lượng quá 200 bản với 70 đô.",
+        "Giao một địa chỉ phí 25 đô, không 70.",
+        "Đúng: nâng cấp chất lượng giấy với 70 đô.",
+        "Không nói thay đổi định dạng sách giá 70 đô."
+      ],
+      "evidence": "Premium paper upgrade: $70.",
+      "evidenceVi": "Nâng cấp giấy cao cấp: 70 đô."
+    },
+    "v180-lr13-p7-14-q2": {
+      "sha": "1cf7b6a8a5dbc0cc75e8313e849dde02a92973678a782377c8f05160e20e1e40",
+      "why": "Chúng tôi quyết định đặt 200 cuốn cho lễ tốt nghiệp bằng giấy tiêu chuẩn. Đúng: dùng giấy tiêu chuẩn thường.",
+      "reasons": [
+        "Ada đã chọn rõ loại giấy, không để nhà in tùy ý.",
+        "Cô không chọn nâng cấp giấy cao cấp.",
+        "Không tự cung cấp giấy cho nhà in.",
+        "Đúng: dùng giấy tiêu chuẩn thường."
+      ],
+      "evidence": "We have decided to order two hundred booklets for our graduation ceremony using standard paper.",
+      "evidenceVi": "Chúng tôi quyết định đặt 200 cuốn cho lễ tốt nghiệp bằng giấy tiêu chuẩn."
+    },
+    "v180-lr13-p7-14-q3": {
+      "sha": "7c0f95468b94aa25d5d11d5af5fa35986819d351934a5eb2feec7875ba6ee5ae",
+      "why": "xem ảnh mới trên bản in thử vật lý.",
+      "reasons": [
+        "Không yêu cầu xem hồ sơ bảo dưỡng máy in.",
+        "Không hỏi danh sách địa chỉ người tốt nghiệp.",
+        "Đúng: xem ảnh mới trên bản in thử vật lý.",
+        "Không yêu cầu xem sơ đồ chỗ ngồi."
+      ],
+      "evidence": "Before approving the artwork, I would like to examine a printed sample, particularly the new photographs.",
+      "evidenceVi": "Trước khi duyệt thiết kế, tôi muốn xem bản in mẫu, đặc biệt các ảnh mới."
+    },
+    "v180-lr13-p7-14-q4": {
+      "sha": "b74ff74a77f4622df228dd484d45abf1c03ad61b44350b1d05d6f9cab888dded",
+      "why": "Sổ chương trình 24 trang 200 bản giá 360 đô… giao một nơi 25 đô; mẫu in 18 đô được khấu trừ nếu đơn từ 150 bản… Chúng tôi đặt 200 cuốn sách cho lễ tốt nghiệp với giấy tiêu chuẩn… hóa đơn ghi mẫu đã trả rồi trừ lúc thu số dư, không phí giao mẫu riêng. Đúng: 360+25−18=367 đô còn phải trả.",
+      "reasons": [
+        "385 đô là tổng 360+25 trước khi trừ khoản mẫu đã trả.",
+        "Đúng: 360+25−18=367 đô còn phải trả.",
+        "437 đô không đúng khoản còn lại cho giấy thường.",
+        "342 đô là 360−18, thiếu phí giao 25 đô."
+      ],
+      "evidence": "Program booklet, 24 pages, 200 copies: $360.… Delivery to one local address: $25. A printed sample costs $18 and is credited against a confirmed order of at least 150 copies.… We have decided to order two hundred booklets for our graduation ceremony using standard paper.… The invoice will show the sample charge as paid and deduct it from the booklet total when we process the balance. There is no separate delivery fee for the sample.",
+      "evidenceVi": "Sổ chương trình 24 trang 200 bản giá 360 đô… giao một nơi 25 đô; mẫu in 18 đô được khấu trừ nếu đơn từ 150 bản… Chúng tôi đặt 200 cuốn sách cho lễ tốt nghiệp với giấy tiêu chuẩn… hóa đơn ghi mẫu đã trả rồi trừ lúc thu số dư, không phí giao mẫu riêng."
+    },
+    "v180-lr13-p7-14-q5": {
+      "sha": "511af3154835b2d09180c0b8888e437cb291947871ec848dc8c4f6e87ebcaf3f",
+      "why": "cần thời gian sản xuất trước giao 29/4.",
+      "reasons": [
+        "Đúng: cần thời gian sản xuất trước giao 29/4.",
+        "Không yêu cầu trả phí mẫu lần thứ hai.",
+        "Không nhằm ngăn Ada chọn giấy tiêu chuẩn.",
+        "Không thay đổi ngày tổ chức lễ tốt nghiệp."
+      ],
+      "evidence": "Production requires five business days from final artwork approval.… deliver the full batch to the auditorium on 29 April.… Please approve the artwork by the close of business on 18 April so we can meet your requested delivery date.",
+      "evidenceVi": "Sản xuất cần năm ngày làm việc từ duyệt thiết kế cuối… giao lô tới khán phòng 29/4… hãy duyệt muộn nhất hết giờ làm ngày 18/4 để kịp ngày giao."
+    }
+  }
+}

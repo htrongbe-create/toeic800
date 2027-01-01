@@ -1,0 +1,630 @@
+{
+  "schema": 1,
+  "priorRegistrySha256": "6b9e773bba843e67c7f290a88af6d53a05f85a628465e1aa47c55c2af972cc9f",
+  "revisions": [
+    {
+      "exam": "LR14",
+      "id": "r4",
+      "parent": "r3",
+      "replacements": [
+        {
+          "baseGroupId": "v200-lr14-p7-11",
+          "replacesId": "v200-lr14-p7-11",
+          "oldGroupSha256": "9de8ac7b6d62af00b78efca9482be29fd0b8df7cb3e9764da9b26fa1e0510425",
+          "newGroupSha256": "d9f2d79155315823e1d7f8de4d1cdf96ae4e706943d7d8553ab6538180fd2b29",
+          "group": {
+            "id": "v700-repair-r4-lr14-p7-11",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Đơn thuê phòng và email",
+            "topic": "Đơn thuê phòng và email",
+            "level": "B2",
+            "source": [
+              {
+                "en": "PARKSIDE MEETING VENUES — Rental information\nBirch Room: capacity 18, $45 per hour; includes whiteboard.\nCedar Room: capacity 25, $60 per hour; includes projector and whiteboard.\nMaple Room: capacity 40, $85 per hour; includes projector, microphone, and whiteboard.\nAll rooms must be booked for at least two hours. An internet connection is included with every booking. Refreshments are available at $8 per person and must be ordered at least two working days in advance. For groups larger than twenty, the venue can arrange refreshments in a separate room without an additional rental charge.",
+                "vi": "ĐỊA ĐIỂM HỌP PARKSIDE — Thông tin thuê\nBirch: 18 người, 45 đô/giờ, có bảng.\nCedar: 25 người, 60 đô/giờ, có máy chiếu và bảng.\nMaple: 40 người, 85 đô/giờ, có máy chiếu, micro, bảng.\nThuê tối thiểu hai giờ. Mạng gồm trong mọi đơn. Đồ ăn nhẹ 8 đô/người, đặt trước ít nhất hai ngày làm việc. Đoàn trên 20 có thể dùng phòng riêng ăn nhẹ không thêm tiền thuê.",
+                "id": "v700-repair-r4-lr14-p7-11-s1"
+              },
+              {
+                "en": "From: Evie Lang\nTo: Reservations, Parkside\nSubject: Training reservation\nI'm arranging a training session for 23 colleagues next Thursday from nine to noon. We need to display slides but won't require a microphone. Please reserve the least expensive room that meets these requirements. We would also like refreshments for all attendees and would prefer to serve them away from the training area. I can confirm individual dietary requests on Monday. Could you send a written quotation before I obtain approval from our finance department?",
+                "vi": "Từ: Evie Lang\nĐến: Đặt phòng Parkside\nChủ đề: Đặt phòng đào tạo\nTôi tổ chức khóa cho 23 đồng nghiệp thứ Năm tới từ 9 đến 12. Cần chiếu slide, không cần micro. Đặt phòng rẻ nhất đáp ứng. Muốn đồ ăn nhẹ cho tất cả và phục vụ ngoài phòng học. Tôi xác nhận yêu cầu ăn riêng thứ Hai. Gửi báo giá trước khi tôi xin duyệt tài chính nhé?",
+                "id": "v700-repair-r4-lr14-p7-11-s2"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r4-lr14-p7-11-q1",
+                "en": "Which room should be reserved?",
+                "vi": "Nên đặt phòng nào?",
+                "options": [
+                  {
+                    "en": "Any room without a projector",
+                    "vi": "Bất kỳ phòng nào không máy chiếu.",
+                    "why": "Phải chiếu slide, phòng không máy chiếu không phù hợp."
+                  },
+                  {
+                    "en": "Birch Room",
+                    "vi": "Phòng Birch.",
+                    "why": "Birch chỉ 18 chỗ và không nêu máy chiếu."
+                  },
+                  {
+                    "en": "Cedar Room",
+                    "vi": "Phòng Cedar.",
+                    "why": "Đúng: Cedar đủ 25 chỗ có máy chiếu, rẻ hơn Maple."
+                  },
+                  {
+                    "en": "Maple Room",
+                    "vi": "Phòng Maple.",
+                    "why": "Maple phù hợp nhưng 85 đô/giờ, cao hơn Cedar."
+                  }
+                ],
+                "correct": 2,
+                "why": "Cedar đủ 25 chỗ có máy chiếu, rẻ hơn Maple.",
+                "evidence": "Birch Room: capacity 18, $45 per hour; includes whiteboard.… Cedar Room: capacity 25, $60 per hour; includes projector and whiteboard.… Maple Room: capacity 40, $85 per hour; includes projector, microphone, and whiteboard.… I'm arranging a training session for 23 colleagues next Thursday from nine to noon. We need to display slides but won't require a microphone. Please reserve the least expensive room that meets these requirements.",
+                "evidenceVi": "Birch 18 chỗ, 45 đô/giờ, bảng trắng; Cedar 25 chỗ, 60 đô/giờ, máy chiếu và bảng; Maple 40 chỗ, 85 đô/giờ, máy chiếu/micro/bảng… Đào tạo 23 đồng nghiệp thứ Năm 9–12, cần chiếu slide, không micro; hãy đặt phòng rẻ nhất đáp ứng.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-11-q2",
+                "en": "What condition applies when ordering refreshments for a meeting?",
+                "vi": "Khi đặt đồ ăn nhẹ cho cuộc họp cần đáp ứng điều kiện nào?",
+                "options": [
+                  {
+                    "en": "They must be ordered only on the day of the meeting.",
+                    "vi": "Chỉ được đặt vào ngày họp.",
+                    "why": "Quy định yêu cầu đặt trước, không phải đúng ngày họp."
+                  },
+                  {
+                    "en": "They must be ordered after the room rental has been paid.",
+                    "vi": "Chỉ đặt sau khi đã thanh toán tiền thuê phòng.",
+                    "why": "Không nói phải thanh toán tiền phòng trước khi đặt đồ ăn."
+                  },
+                  {
+                    "en": "They must be ordered at least two working days in advance.",
+                    "vi": "Phải đặt trước ít nhất hai ngày làm việc.",
+                    "why": "Đúng: đặt đồ ăn nhẹ trước ít nhất hai ngày làm việc."
+                  },
+                  {
+                    "en": "They can be ordered only for the largest room.",
+                    "vi": "Chỉ được đặt cho phòng lớn nhất.",
+                    "why": "Không giới hạn vào loại phòng lớn nhất."
+                  }
+                ],
+                "correct": 2,
+                "why": "Địa điểm yêu cầu đặt đồ ăn nhẹ trước ít nhất hai ngày làm việc. Đây là điều kiện đặt đồ ăn, không phụ thuộc vào việc chọn phòng thuê hay tính giá thuê.",
+                "evidence": "Refreshments are available at $8 per person and must be ordered at least two working days in advance.",
+                "evidenceVi": "Đồ ăn nhẹ có giá 8 đô/người và phải đặt trước ít nhất hai ngày làm việc.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-11-q3",
+                "en": "What does the venue include in every reservation?",
+                "vi": "Địa điểm bao gồm gì trong mọi đơn?",
+                "options": [
+                  {
+                    "en": "A separate refreshment room",
+                    "vi": "Phòng ăn nhẹ riêng.",
+                    "why": "Phòng đồ ăn nhẹ riêng chỉ có với nhóm đủ điều kiện."
+                  },
+                  {
+                    "en": "Internet access",
+                    "vi": "Truy cập internet.",
+                    "why": "Đúng: mọi lượt đặt phòng có kết nối Internet."
+                  },
+                  {
+                    "en": "Refreshments",
+                    "vi": "Đồ ăn nhẹ.",
+                    "why": "Đồ ăn nhẹ tính thêm 8 đô/người."
+                  },
+                  {
+                    "en": "A microphone",
+                    "vi": "Micro.",
+                    "why": "Chỉ Maple có micro, không phải mọi phòng."
+                  }
+                ],
+                "correct": 1,
+                "why": "mọi lượt đặt phòng có kết nối Internet.",
+                "evidence": "An internet connection is included with every booking.",
+                "evidenceVi": "Kết nối Internet bao gồm trong mọi lượt đặt phòng.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-11-q4",
+                "en": "Why will Ms. Lang's group qualify for a separate refreshment area?",
+                "vi": "Vì sao nhóm Lang đủ điều kiện phòng ăn nhẹ riêng?",
+                "options": [
+                  {
+                    "en": "It will pay for a microphone.",
+                    "vi": "Trả phí micro.",
+                    "why": "Không cần micro, và đây không phải tiêu chí phòng riêng."
+                  },
+                  {
+                    "en": "It booked the most expensive room.",
+                    "vi": "Đặt phòng đắt nhất.",
+                    "why": "Không cần đặt phòng giá cao nhất."
+                  },
+                  {
+                    "en": "It is booking more than four hours.",
+                    "vi": "Đặt hơn bốn giờ.",
+                    "why": "Thời gian đào tạo ba giờ, không hơn bốn."
+                  },
+                  {
+                    "en": "It has more than twenty attendees.",
+                    "vi": "Có hơn hai mươi người.",
+                    "why": "Đúng: nhóm có trên 20 người; đồ ăn vẫn tính phí theo người."
+                  }
+                ],
+                "correct": 3,
+                "why": "nhóm có trên 20 người; đồ ăn vẫn tính phí theo người.",
+                "evidence": "For groups larger than twenty, the venue can arrange refreshments in a separate room without an additional rental charge.… I'm arranging a training session for 23 colleagues",
+                "evidenceVi": "Với nhóm hơn 20, địa điểm có thể phục vụ đồ ăn nhẹ tại phòng riêng không thêm phí thuê phòng… Tôi tổ chức đào tạo cho 23 đồng nghiệp.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-11-q5",
+                "en": "What does Ms. Lang need before seeking internal approval?",
+                "vi": "Lang cần gì trước khi xin duyệt nội bộ?",
+                "options": [
+                  {
+                    "en": "A quotation in writing",
+                    "vi": "Báo giá bằng văn bản.",
+                    "why": "Đúng: cần báo giá viết trước khi xin duyệt nội bộ."
+                  },
+                  {
+                    "en": "A final list of all instructors",
+                    "vi": "Danh sách cuối giáo viên.",
+                    "why": "Không yêu cầu danh sách giảng viên trước khi duyệt."
+                  },
+                  {
+                    "en": "A signed catering contract",
+                    "vi": "Hợp đồng tiệc đã ký.",
+                    "why": "Chưa yêu cầu hợp đồng phục vụ ăn uống đã ký."
+                  },
+                  {
+                    "en": "A copy of the venue's floor plan",
+                    "vi": "Bản mặt bằng địa điểm.",
+                    "why": "Không cần bản sơ đồ mặt bằng trước khi duyệt."
+                  }
+                ],
+                "correct": 0,
+                "why": "cần báo giá viết trước khi xin duyệt nội bộ.",
+                "evidence": "Could you send a written quotation before I obtain approval from our finance department?",
+                "evidenceVi": "Xin gửi báo giá bằng văn bản trước khi tôi xin phê duyệt từ bộ phận tài chính.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR14",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r4",
+              "replaces": "v200-lr14-p7-11"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2
+          }
+        },
+        {
+          "baseGroupId": "v200-lr14-p7-12",
+          "replacesId": "v200-lr14-p7-12",
+          "oldGroupSha256": "7c5943b70ee9f1e69b5904dc7c1c943b46b72776ebc068c2ba5669fa0b6361a6",
+          "newGroupSha256": "68ed2dd0231a157dcea52b981543c9228b40de05d7978fdb450794deef27c429",
+          "group": {
+            "id": "v700-repair-r4-lr14-p7-12",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Lịch triển lãm và thư hỏi",
+            "topic": "Lịch triển lãm và thư hỏi",
+            "level": "B2",
+            "source": [
+              {
+                "en": "GARDEN DESIGN WEEK — Program excerpts\nThursday, 10:00 — Urban balconies: Lecture Theater 1, 60 minutes, open to all ticket holders.\nThursday, 13:30 — Restoring heritage gardens: Lecture Theater 2, 90 minutes, advance reservation required.\nFriday, 9:30 — Indoor plants and lighting: Workshop Hall, 75 minutes, advance reservation required.\nFriday, 14:00 — Designing public parks: Lecture Theater 1, 60 minutes, open to all ticket holders.\nA general admission ticket covers lectures and the exhibition floor. Workshops require a separate reservation, even if there is no additional cost. Program changes will be announced over the venue's public address system.",
+                "vi": "TUẦN THIẾT KẾ VƯỜN — Trích lịch\nThứ Năm 10:00 — Ban công đô thị: giảng đường 1, 60 phút, mọi người có vé.\nThứ Năm 13:30 — Phục hồi vườn di sản: giảng đường 2, 90 phút, đặt trước.\nThứ Sáu 9:30 — Cây trong nhà và ánh sáng: sảnh workshop, 75 phút, đặt trước.\nThứ Sáu 14:00 — Thiết kế công viên: giảng đường 1, 60 phút, mọi người có vé.\nVé chung gồm bài giảng và triển lãm. Workshop cần đặt riêng dù không thêm tiền. Thay đổi lịch thông báo qua loa địa điểm.",
+                "id": "v700-repair-r4-lr14-p7-12-s1"
+              },
+              {
+                "en": "From: Malik Frost\nTo: Garden Design Week office\nI purchased a general admission ticket for Friday. My main interest is indoor plant design, since my company is redesigning the reception area for tenants in an office complex. I can attend a session before lunch, but I need to leave the exhibition by eleven to meet a client. I cannot find a reservation button in my ticket confirmation. Could you let me know whether there is still space and whether I need to pay anything extra?",
+                "vi": "Từ Malik Frost\nĐến văn phòng Garden Design Week\nTôi mua vé chung thứ Sáu. Quan tâm chính cây trong nhà vì công ty thiết kế lại lễ tân cho người thuê khu văn phòng. Tôi dự trước trưa nhưng phải rời triển lãm trước 11 gặp khách. Không thấy nút đặt trong xác nhận vé. Xin cho biết còn chỗ không và có phải trả thêm không?",
+                "id": "v700-repair-r4-lr14-p7-12-s2"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r4-lr14-p7-12-q1",
+                "en": "Which session is Mr. Frost interested in?",
+                "vi": "Ông Frost quan tâm buổi nào?",
+                "options": [
+                  {
+                    "en": "Urban balconies",
+                    "vi": "Ban công đô thị.",
+                    "why": "Ban công đô thị diễn ra thứ Năm, không phù hợp vé thứ Sáu."
+                  },
+                  {
+                    "en": "Restoring heritage gardens",
+                    "vi": "Phục hồi vườn di sản.",
+                    "why": "Vườn di sản tổ chức chiều thứ Năm."
+                  },
+                  {
+                    "en": "Indoor plants and lighting",
+                    "vi": "Cây trong nhà và ánh sáng.",
+                    "why": "Đúng: buổi Cây trong nhà và chiếu sáng."
+                  },
+                  {
+                    "en": "Designing public parks",
+                    "vi": "Thiết kế công viên.",
+                    "why": "Thiết kế công viên vào 14 giờ thứ Sáu, sau khi ông phải rời."
+                  }
+                ],
+                "correct": 2,
+                "why": "Thứ Sáu 9:30, Cây trong nhà và chiếu sáng, sảnh hội thảo, 75 phút, cần đặt trước… Mối quan tâm chính của tôi là thiết kế cây trong nhà. Đúng: buổi Cây trong nhà và chiếu sáng.",
+                "evidence": "Friday, 9:30 — Indoor plants and lighting: Workshop Hall, 75 minutes, advance reservation required.… My main interest is indoor plant design",
+                "evidenceVi": "Thứ Sáu 9:30, Cây trong nhà và chiếu sáng, sảnh hội thảo, 75 phút, cần đặt trước… Mối quan tâm chính của tôi là thiết kế cây trong nhà.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-12-q2",
+                "en": "What information is Mr. Frost still waiting to receive from the event office?",
+                "vi": "Ông Frost đang chờ văn phòng sự kiện cung cấp thông tin gì?",
+                "options": [
+                  {
+                    "en": "The name of the lecturer and the lecture theater.",
+                    "vi": "Tên giảng viên và phòng giảng.",
+                    "why": "Không hỏi tên giảng viên hay phòng giảng trong email."
+                  },
+                  {
+                    "en": "Whether a place remains and whether an extra fee is required.",
+                    "vi": "Có còn chỗ và cần trả thêm phí hay không.",
+                    "why": "Đúng: hỏi còn chỗ và phí bổ sung nếu có."
+                  },
+                  {
+                    "en": "Whether he can transfer his ticket to Thursday.",
+                    "vi": "Có thể chuyển vé sang thứ Năm hay không.",
+                    "why": "Ông có vé thứ Sáu và không yêu cầu chuyển ngày."
+                  },
+                  {
+                    "en": "The location of the company's reception area.",
+                    "vi": "Vị trí khu lễ tân của công ty.",
+                    "why": "Khu lễ tân là dự án công ty, không phải điều ông hỏi."
+                  }
+                ],
+                "correct": 1,
+                "why": "Ông muốn biết còn chỗ tham gia hay không và cần trả thêm phí không; thư này là yêu cầu thông tin, chưa phải xác nhận còn chỗ.",
+                "evidence": "Could you let me know whether there is still space and whether I need to pay anything extra?",
+                "evidenceVi": "Xin cho tôi biết liệu còn chỗ không và tôi có phải trả thêm khoản nào không?",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-12-q3",
+                "en": "What is indicated about workshop attendance?",
+                "vi": "Việc dự workshop có điều gì?",
+                "options": [
+                  {
+                    "en": "A separate reservation is necessary.",
+                    "vi": "Cần đặt chỗ riêng.",
+                    "why": "Đúng: hội thảo thực hành cần đăng ký riêng."
+                  },
+                  {
+                    "en": "General tickets are not accepted anywhere.",
+                    "vi": "Vé chung không được nhận ở đâu.",
+                    "why": "Vé chung vẫn có hiệu lực cho bài giảng và triển lãm."
+                  },
+                  {
+                    "en": "Every workshop costs exactly the same fee.",
+                    "vi": "Mọi workshop cùng giá chính xác.",
+                    "why": "Không nêu mọi hội thảo có mức phí giống nhau."
+                  },
+                  {
+                    "en": "Only visitors from design companies can join.",
+                    "vi": "Chỉ khách công ty thiết kế tham gia.",
+                    "why": "Không giới hạn người dự vào các công ty thiết kế."
+                  }
+                ],
+                "correct": 0,
+                "why": "hội thảo thực hành cần đăng ký riêng.",
+                "evidence": "A general admission ticket covers lectures and the exhibition floor. Workshops require a separate reservation, even if there is no additional cost.",
+                "evidenceVi": "Vé vào cửa chung gồm bài giảng và khu triển lãm. Hội thảo thực hành cần đặt riêng ngay cả khi không thu thêm phí.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-12-q4",
+                "en": "Why does Mr. Frost need to depart early?",
+                "vi": "Vì sao Frost cần rời sớm?",
+                "options": [
+                  {
+                    "en": "To arrange a transport refund",
+                    "vi": "Sắp hoàn phí vận tải.",
+                    "why": "Không nói cần xin hoàn phí vận chuyển."
+                  },
+                  {
+                    "en": "To give a lecture at another venue",
+                    "vi": "Giảng ở địa điểm khác.",
+                    "why": "Không phải đi giảng bài tại nơi khác."
+                  },
+                  {
+                    "en": "To collect plants for the office",
+                    "vi": "Nhận cây cho văn phòng.",
+                    "why": "Không rời đi để lấy cây cho văn phòng."
+                  },
+                  {
+                    "en": "To attend a business appointment",
+                    "vi": "Dự cuộc hẹn công việc.",
+                    "why": "Đúng: cần tới cuộc hẹn công việc với khách hàng."
+                  }
+                ],
+                "correct": 3,
+                "why": "cần tới cuộc hẹn công việc với khách hàng.",
+                "evidence": "I need to leave the exhibition by eleven to meet a client.",
+                "evidenceVi": "Tôi phải rời triển lãm muộn nhất 11 giờ để gặp khách hàng.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-12-q5",
+                "en": "How will organizers communicate schedule adjustments on site?",
+                "vi": "Ban tổ chức thông báo đổi lịch tại chỗ bằng cách nào?",
+                "options": [
+                  {
+                    "en": "Announcements through the sound system",
+                    "vi": "Thông báo qua hệ thống loa.",
+                    "why": "Đúng: thông báo qua hệ thống âm thanh tại chỗ."
+                  },
+                  {
+                    "en": "Direct calls from presenters",
+                    "vi": "Cuộc gọi từ người trình bày.",
+                    "why": "Không nói giảng viên gọi trực tiếp từng khách."
+                  },
+                  {
+                    "en": "Changes to each visitor's admission card",
+                    "vi": "Sửa vé mỗi khách.",
+                    "why": "Không thay đổi thẻ vào cửa của mỗi người."
+                  },
+                  {
+                    "en": "Individual printed letters",
+                    "vi": "Thư in riêng.",
+                    "why": "Không nói gửi thư in riêng cho từng người."
+                  }
+                ],
+                "correct": 0,
+                "why": "thông báo qua hệ thống âm thanh tại chỗ.",
+                "evidence": "Program changes will be announced over the venue's public address system.",
+                "evidenceVi": "Điều chỉnh chương trình được thông báo qua hệ thống phát thanh công cộng của địa điểm.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR14",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r4",
+              "replaces": "v200-lr14-p7-12"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 2
+          }
+        },
+        {
+          "baseGroupId": "v200-lr14-p7-14",
+          "replacesId": "v200-lr14-p7-14",
+          "oldGroupSha256": "5aa9ae6018e8a00c5328547228e29e0926f71459980341178c0c477a8eff639d",
+          "newGroupSha256": "231522a5f4c17ec79c6df7276246b26c86a2f88df41f5b9925d06208461bcd2a",
+          "group": {
+            "id": "v700-repair-r4-lr14-p7-14",
+            "track": "toeic",
+            "skill": "section",
+            "title": "Hóa đơn thiết bị và trao đổi",
+            "topic": "Hóa đơn thiết bị và trao đổi",
+            "level": "B2",
+            "source": [
+              {
+                "en": "EASTWIND OFFICE SUPPLIES — Order EW-4096\nItem A: adjustable monitor stand, 4 units at $35 = $140.\nItem B: cable organizer tray, 6 units at $12 = $72.\nItem C: desk pad, 4 units at $18 = $72.\nSubtotal $284. Delivery free for orders over $250. Total $284. Delivery to: Rowan Consulting, 18 Hart Road. Order was dispatched by two separate parcels; do not report missing items before both have been received.",
+                "vi": "VẬT TƯ VĂN PHÒNG EASTWIND — Đơn EW-4096\nA: giá màn hình điều chỉnh, 4 x 35 = 140 đô.\nB: khay dây, 6 x 12 = 72.\nC: tấm lót bàn, 4 x 18 = 72.\nTạm tính 284. Giao miễn phí đơn trên 250. Tổng 284. Giao Rowan Consulting, 18 Hart Road. Đơn gửi hai kiện riêng; không báo thiếu trước khi nhận cả hai.",
+                "id": "v700-repair-r4-lr14-p7-14-s1"
+              },
+              {
+                "en": "From: Raj Mehta, Rowan Consulting\nTo: Eastwind support\nBoth parcels for order EW-4096 arrived this afternoon. All monitor stands and organizer trays are present, but one desk pad has a deep crease that will not flatten. The other three are fine. I would prefer a replacement rather than a refund because we are standardizing our desk setup. I've attached a photo of the affected pad and its packaging.",
+                "vi": "Từ Raj Mehta, Rowan Consulting\nĐến hỗ trợ Eastwind\nCả hai kiện EW-4096 đến chiều nay. Đủ giá màn hình và khay, nhưng một tấm lót có nếp sâu không phẳng. Ba tấm còn lại tốt. Muốn thay thay vì hoàn tiền vì chuẩn hóa bàn. Đính kèm ảnh tấm lỗi và bao bì.",
+                "id": "v700-repair-r4-lr14-p7-14-s2"
+              },
+              {
+                "en": "Service reply — EW-4096\nDear Mr. Mehta, thank you for reporting the damaged item. We have approved a replacement at no cost, and it will be sent tomorrow. You need not return the damaged pad; please recycle it locally if possible. Our standard delivery confirmation will list the replacement item with a zero price. No other changes will be made to the original invoice.",
+                "vi": "Phản hồi dịch vụ EW-4096\nÔng Mehta, cảm ơn báo món hỏng. Duyệt thay miễn phí, gửi ngày mai. Không cần trả tấm hỏng; tái chế tại địa phương nếu có thể. Xác nhận giao thường liệt kê hàng thay giá 0. Không sửa gì khác hóa đơn gốc.",
+                "id": "v700-repair-r4-lr14-p7-14-s3"
+              }
+            ],
+            "questions": [
+              {
+                "id": "v700-repair-r4-lr14-p7-14-q1",
+                "en": "How many individual units were ordered in total?",
+                "vi": "Tổng cộng đã đặt bao nhiêu đơn vị hàng?",
+                "options": [
+                  {
+                    "en": "16",
+                    "vi": "16.",
+                    "why": "16 không phải tổng số đơn vị 4+6+4."
+                  },
+                  {
+                    "en": "12",
+                    "vi": "12.",
+                    "why": "12 không phải tổng ba số lượng được liệt kê."
+                  },
+                  {
+                    "en": "14",
+                    "vi": "14.",
+                    "why": "Đúng: tổng số đơn vị hàng là 4+6+4=14."
+                  },
+                  {
+                    "en": "10",
+                    "vi": "10.",
+                    "why": "10 là tổng hai nhóm 4+6, bỏ sót nhóm còn lại."
+                  }
+                ],
+                "correct": 2,
+                "why": "Mục A: giá đỡ màn hình điều chỉnh được, 4 chiếc × 35 đô = 140 đô; … Mục B: khay sắp xếp dây, 6 chiếc × 12 đô = 72 đô; … Mục C: tấm lót bàn, 4 chiếc × 18 đô = 72 đô. Đúng: tổng số đơn vị hàng là 4+6+4=14.",
+                "evidence": "Item A: adjustable monitor stand, 4 units at $35 = $140.… Item B: cable organizer tray, 6 units at $12 = $72.… Item C: desk pad, 4 units at $18 = $72.",
+                "evidenceVi": "Mục A: giá đỡ màn hình điều chỉnh được, 4 chiếc × 35 đô = 140 đô; … Mục B: khay sắp xếp dây, 6 chiếc × 12 đô = 72 đô; … Mục C: tấm lót bàn, 4 chiếc × 18 đô = 72 đô.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-14-q2",
+                "en": "Which item was damaged?",
+                "vi": "Vật nào hỏng?",
+                "options": [
+                  {
+                    "en": "A monitor stand",
+                    "vi": "Giá màn hình.",
+                    "why": "Giá màn hình đủ và không được nêu hỏng."
+                  },
+                  {
+                    "en": "A delivery carton only",
+                    "vi": "Chỉ thùng giao.",
+                    "why": "Bao bì được chụp, nhưng tấm lót là món bị hỏng."
+                  },
+                  {
+                    "en": "A desk pad",
+                    "vi": "Tấm lót bàn.",
+                    "why": "Đúng: một tấm lót bàn bị nếp gấp sâu."
+                  },
+                  {
+                    "en": "A cable tray",
+                    "vi": "Khay dây.",
+                    "why": "Các khay dây không được báo là bị lỗi."
+                  }
+                ],
+                "correct": 2,
+                "why": "một tấm lót bàn bị nếp gấp sâu.",
+                "evidence": "All monitor stands and organizer trays are present, but one desk pad has a deep crease that will not flatten.",
+                "evidenceVi": "Tất cả giá màn hình và khay dây đều đủ, nhưng một tấm lót bàn có nếp gấp sâu không duỗi phẳng được.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-14-q3",
+                "en": "Why does Mr. Mehta prefer a replacement?",
+                "vi": "Vì sao Mehta muốn thay?",
+                "options": [
+                  {
+                    "en": "He wants the desks to have consistent equipment.",
+                    "vi": "Muốn bàn có thiết bị đồng nhất.",
+                    "why": "Đúng: muốn bàn làm việc có trang bị đồng nhất."
+                  },
+                  {
+                    "en": "He needs to increase the order's value for free delivery.",
+                    "vi": "Cần tăng giá trị để giao miễn phí.",
+                    "why": "Đơn gốc đã đủ mức giao miễn phí, không cần tăng giá."
+                  },
+                  {
+                    "en": "He intends to sell the damaged item elsewhere.",
+                    "vi": "Định bán món hỏng nơi khác.",
+                    "why": "Không nói anh định bán lại món hỏng."
+                  },
+                  {
+                    "en": "The supplier does not offer refunds.",
+                    "vi": "Nhà bán không hoàn tiền.",
+                    "why": "Không nói nhà cung cấp không có chính sách hoàn tiền."
+                  }
+                ],
+                "correct": 0,
+                "why": "muốn bàn làm việc có trang bị đồng nhất.",
+                "evidence": "I would prefer a replacement rather than a refund because we are standardizing our desk setup.",
+                "evidenceVi": "Tôi thích đổi món mới hơn hoàn tiền vì chúng tôi đang chuẩn hóa cách bố trí bàn.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-14-q4",
+                "en": "What will the customer be asked to pay for the replacement?",
+                "vi": "Khách phải trả gì cho hàng thay?",
+                "options": [
+                  {
+                    "en": "$18",
+                    "vi": "18 đô.",
+                    "why": "18 đô là giá tấm lót trong đơn ban đầu, không phải phí thay."
+                  },
+                  {
+                    "en": "Nothing",
+                    "vi": "Không gì.",
+                    "why": "Đúng: thay thế miễn phí, giá bằng không."
+                  },
+                  {
+                    "en": "$12",
+                    "vi": "12 đô.",
+                    "why": "12 đô là đơn giá khay dây, không món thay."
+                  },
+                  {
+                    "en": "$35",
+                    "vi": "35 đô.",
+                    "why": "35 đô là đơn giá giá màn hình, không món thay."
+                  }
+                ],
+                "correct": 1,
+                "why": "Đã duyệt gửi món thay miễn phí ngày mai… xác nhận giao ghi món thay có giá 0. Không thay đổi khác trên hóa đơn gốc. Đúng: thay thế miễn phí, giá bằng không.",
+                "evidence": "We have approved a replacement at no cost, and it will be sent tomorrow.… Our standard delivery confirmation will list the replacement item with a zero price. No other changes will be made to the original invoice.",
+                "evidenceVi": "Đã duyệt gửi món thay miễn phí ngày mai… xác nhận giao ghi món thay có giá 0. Không thay đổi khác trên hóa đơn gốc.",
+                "part": 7
+              },
+              {
+                "id": "v700-repair-r4-lr14-p7-14-q5",
+                "en": "What should Mr. Mehta do with the damaged item?",
+                "vi": "Mehta nên làm gì với món hỏng?",
+                "options": [
+                  {
+                    "en": "Take it to a specific Eastwind branch.",
+                    "vi": "Mang chi nhánh Eastwind cụ thể.",
+                    "why": "Không yêu cầu đem tới chi nhánh Eastwind cụ thể."
+                  },
+                  {
+                    "en": "Recycle it if feasible.",
+                    "vi": "Tái chế nếu có thể.",
+                    "why": "Đúng: tái chế nếu điều kiện cho phép."
+                  },
+                  {
+                    "en": "Keep it unopened for inspection.",
+                    "vi": "Giữ nguyên chưa mở để kiểm tra.",
+                    "why": "Không cần giữ nguyên chưa mở để kiểm tra."
+                  },
+                  {
+                    "en": "Post it back before receiving a new one.",
+                    "vi": "Gửi trả trước nhận mới.",
+                    "why": "Không cần gửi trả trước khi nhận món mới."
+                  }
+                ],
+                "correct": 1,
+                "why": "Ông không cần trả lại tấm lót hỏng; hãy tái chế tại địa phương nếu có thể. Đúng: tái chế nếu điều kiện cho phép.",
+                "evidence": "You need not return the damaged pad; please recycle it locally if possible.",
+                "evidenceVi": "Ông không cần trả lại tấm lót hỏng; hãy tái chế tại địa phương nếu có thể.",
+                "part": 7
+              }
+            ],
+            "vocab": [],
+            "part": 7,
+            "exam": "LR14",
+            "exam_type": "LR",
+            "examDuration": {
+              "listening": 45,
+              "reading": 75
+            },
+            "provenance": {
+              "origin": "Original English Compass, direct evidence and independent reading questions",
+              "revision": "r4",
+              "replaces": "v200-lr14-p7-14"
+            },
+            "contentReview": "pending",
+            "releaseApproved": false,
+            "documentCount": 3
+          }
+        }
+      ]
+    }
+  ]
+}

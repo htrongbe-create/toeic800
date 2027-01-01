@@ -221,6 +221,10 @@ def install(site,root=ROOT):
     report['activeLR08Part7Revisions']=pub_registry.get('lr08Part7QualityRevisions',{}).get('questions',0)
     report['activeLR09Part7Revisions']=pub_registry.get('lr09Part7QualityRevisions',{}).get('questions',0)
     report['activeLR10Part7Revisions']=pub_registry.get('lr10Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR11Part7Revisions']=pub_registry.get('lr11Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR12Part7Revisions']=pub_registry.get('lr12Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR13Part7Revisions']=pub_registry.get('lr13Part7QualityRevisions',{}).get('questions',0)
+    report['activeLR14Part7Revisions']=pub_registry.get('lr14Part7QualityRevisions',{}).get('questions',0)
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app_labels,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar_labels,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)
