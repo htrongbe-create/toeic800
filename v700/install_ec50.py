@@ -319,6 +319,9 @@ def install(site,root=SRC):
     if (root/'install_quality_revisions.py').is_file():
         from install_quality_revisions import install as install_pilot_revisions
         install_pilot_revisions(site,root)
+    if (root/'install_reading_quality_revisions.py').is_file():
+        from install_reading_quality_revisions import install as install_reading_quality
+        install_reading_quality(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -368,6 +371,9 @@ def publication_paths(root=SRC):
     if (root/'install_quality_revisions.py').is_file():
         from install_quality_revisions import public_paths as pilot_paths
         result.update(pilot_paths(root/'quality-revisions'))
+    if (root/'install_reading_quality_revisions.py').is_file():
+        from install_reading_quality_revisions import REPORT as reading_report
+        result.add(reading_report)
     return result
 
 if __name__=='__main__':

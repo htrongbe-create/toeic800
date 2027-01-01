@@ -44,7 +44,7 @@ async function localRead(p){try{return await fs.readFile(p)}catch(e){const rel=p
   await goto('/v201/v700.html?skill='+skill+'&exam='+e+'&part='+part+'&mode=questions&group='+index+'&revision=base');await page.locator('[data-q]').first().waitFor();assert.equal(await page.locator('[data-q]').first().getAttribute('data-q'),old.questions[0].id);assert.ok((await page.locator('main').textContent()).includes('Bản lưu trữ'));
   if(part===2&&(!process.argv.includes('--sparse')||process.argv.includes('--full-revision-preflight'))){await goto('/v201/v700.html?skill=listening&exam='+e+'&part=2&mode=check&group='+index+'&line=1&revision=base');await page.locator('#focus-main-play').waitFor({timeout:45000});await page.locator('#focus-main-play').click();await page.waitForFunction(n=>{let a=document.querySelector('audio');return a?.src.endsWith(n)&&a.currentTime>.08&&!a.paused},path.basename(old.source[0].plannedAudio),{timeout:20000});await page.locator('#focus-main-play').click();console.log('PASS original archived P2 MP3 '+e)}
  }
- if(view.current('LR12')==='r2'){
+ if(view.versions('LR12').includes('r2')){
    const oldR1=view.resolve('LR12','r1').filter(g=>g.part===2)[16],activeR2=view.resolve('LR12','r2').filter(g=>g.part===2)[16];
    assert.notEqual(oldR1.id,activeR2.id);assert.ok(oldR1.id.includes('r1')&&activeR2.id.includes('r2'));
    await goto('/v201/v700.html?skill=listening&exam=LR12&part=2&mode=questions&group=17&revision=r1');await page.locator('[data-q]').first().waitFor({timeout:45000});assert.equal(await page.locator('[data-q]').first().getAttribute('data-q'),oldR1.questions[0].id);assert.match(await page.locator('main').textContent(),/Bản lưu trữ/);

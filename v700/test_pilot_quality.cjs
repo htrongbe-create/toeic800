@@ -6,9 +6,11 @@ const server=http.createServer(async(req,res)=>{try{if(req.url==='/pilot-test'){
  for(const file of ['v86/exam-v86-core.js','v700/revision-data.js','v700/revision-core.js'])vm.runInContext(await fs.readFile(path.join(root,file),'utf8'),context);
  const m=context.window.EC700Revisions,view=context.ECRevisionBank.build(bank,m);assert.ok(m.qualityAudioRevisions);assert.equal(m.qualityAudioRevisions.newAudioCount,108);
  const v12=view.resolve('LR12','r2').filter(g=>g.part===2);assert.equal(v12.length,25);assert.ok(v12.every(g=>g.id.startsWith('v700-repair-r2-lr12-')));
- assert.equal(view.current('LR10'),'r1');assert.equal(view.current('LR12'),'r2');assert.equal(view.current('LR14'),'r1');
+ for(const [exam,rev] of [['LR10','r1'],['LR12','r2'],['LR14','r1']]){
+ assert.ok(view.versions(exam).includes(rev));assert.deepEqual(view.resolve(exam).filter(g=>g.part===2),view.resolve(exam,rev).filter(g=>g.part===2));
+ }
  const old12=view.resolve('LR12','r1').filter(g=>g.part===2);const base12=view.resolve('LR12','base').filter(g=>g.part===2);assert.equal(old12.filter((g,i)=>g.id!==base12[i].id).length,1);assert.ok(v12.every((g,i)=>g.id!==old12[i].id&&g.questions[0].correct===base12[i].questions[0].correct));
- const clips=m.revisions.slice(-3).flatMap(v=>v.replacements.flatMap(p=>p.group.source.map(s=>s.plannedAudio)));assert.equal(clips.length,108);assert.equal(new Set(clips).size,108);
+ const clips=m.revisions.filter(v=>[['LR10','r1'],['LR12','r2'],['LR14','r1']].some(([exam,rev])=>v.exam===exam&&v.id===rev)).flatMap(v=>v.replacements.filter(p=>p.group.part===2).flatMap(p=>p.group.source.map(s=>s.plannedAudio)));assert.equal(clips.length,108);assert.equal(new Set(clips).size,108);
  const report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-listening-report.json'),'utf8'));assert.equal(report.groups,27);assert.equal(report.audioClips,108);assert.equal(report.fullTimingVerified,true);for(const x of Object.values(report.strictTiming))assert.ok(x.scheduledSeconds<2700&&x.actualFiles>200);
  assert.ok(view.allCurrent().filter(g=>g.exam_type==='LR').length===5150);
  console.log('PASS new LR12 r2 and LR10/LR14 active revisions, previous base/r1 untouched, full actual 45-minute timing proof');

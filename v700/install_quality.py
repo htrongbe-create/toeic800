@@ -147,12 +147,14 @@ def install(site,root=ROOT):
     site=Path(site);root=Path(root);p=site/BANK;original=p.read_bytes();data=json.loads(original);before=copy.deepcopy(data)
     active,archived=current_groups(data,site);validate_groups(active);rows=rows_from_sources(root)
     orig={q['id']:(g,q) for g in data['lessons'] if str(g.get('exam','')).startswith('LR') for q in g['questions']}
-    generated={}
+    generated={};historical=set();pub_registry=parse_js(site/'v700/revision-data.js')
+    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[]))
     for qid,(exam,part,row) in rows.items():
-        g,q=orig[qid];assert g['id'] not in archived,'Archived scoring groups immutable'
+        g,q=orig[qid];assert g['id'] not in archived or qid in archived_allowed,'Archived scoring groups immutable'
         assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
         match=[q.get('en'),q.get('vi'),q['correct'],[[o['en'],o.get('vi')] for o in q['options']]]
         generated[qid]={'match':match,'why':row['why'],'reasons':row['reasons']}
+        if g['id'] in archived: historical.add(qid);continue
         q['why']=row['why']
         for o,r in zip(q['options'],row['reasons']):o['why']=r
     # Reuse old P2 exact-match reasons, not duplicated in the generated asset.
@@ -166,7 +168,10 @@ def install(site,root=ROOT):
         assert all(isinstance(t,str) and t.strip() for t in row['reasons']);synced.add(qid)
     (site/DATA).write_text('window.EC700QualityRows='+compact(generated)+';\n',encoding='utf-8')
     (site/ENGINE).write_bytes((root/'quality-engine.js').read_bytes())
-    report=coverage(active,site,rows);report['part2ReasonsSharedAcrossReviewRoutes']=len(synced);dump(site/REPORT,report)
+    assert historical==archived_allowed
+    report=coverage(active,site,{qid:row for qid,row in rows.items() if qid not in historical});report['part2ReasonsSharedAcrossReviewRoutes']=len(synced)
+    report['historicalReviewedCount']=len(historical);report['activeReadingRevisions']=pub_registry.get('readingQualityRevisions',{}).get('newGroups',0)
+    dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)
     assert p.read_bytes()==original,'Bank bytes must stay unchanged'
