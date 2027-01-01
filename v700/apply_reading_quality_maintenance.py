@@ -18,6 +18,8 @@ def apply(site):
  install_reading(site,SRC);vocab_install(site);adaptive_install(site);q=quality_install(site,SRC)
  new=json.loads((site/'v700/vocab-search-index.json').read_bytes())
  newrev=json.loads((site/'v700/revision-data.js').read_text().split('=',1)[1].strip().rstrip(';'))
+ assert (old['stats']['headwords'],old['stats']['senses'])==(14586,17242)
+ assert (new['stats']['headwords'],new['stats']['senses'])==(14610,17273)
  oldmap={x['key']:x for x in old['entries']};newmap={x['key']:x for x in new['entries']}
  assert oldmap.keys()<=newmap.keys()
  for k,v in oldmap.items():

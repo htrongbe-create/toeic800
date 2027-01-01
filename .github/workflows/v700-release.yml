@@ -854,7 +854,7 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           base='a014ce5df86e0e8c8c42ab4c294d1868bf00cdea'
-          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_pilot_quality.cjs','v700/test_reading_quality.cjs','v700/revisions/revision-test.cjs','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_quality_revisions.py','v700/apply_reading_quality_maintenance.py'} | {'v700/reading-quality-revisions/'+f for f in ['manifest.json','candidates.json','qa.json']} | {'v700/quality/'+e+'-p6.json' for e in ['LR06','LR07','LR08','LR09']}
+          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_pilot_quality.cjs','v700/test_reading_quality.cjs','v700/test_single_words.cjs','v700/revisions/revision-test.cjs','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_quality_revisions.py','v700/apply_reading_quality_maintenance.py'} | {'v700/reading-quality-revisions/'+f for f in ['manifest.json','candidates.json','qa.json']} | {'v700/quality/'+e+'-p6.json' for e in ['LR06','LR07','LR08','LR09']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']

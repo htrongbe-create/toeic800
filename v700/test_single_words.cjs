@@ -13,7 +13,7 @@ for(const [letter,m] of Object.entries(manifest.shards)){
  for(const [k,v] of Object.entries(data)){assert.equal(k[0],letter);assert.ok(/^[a-z]+(?:[-'][a-z]+)*$/.test(k));assert.ok(!all.has(k));all.add(k);for(const g of v[1])senses+=g[1].length}
 }
 assert.equal(all.size,manifest.count);assert.ok(senses>=170000);
-const old=new Set(core.entries.map(e=>e.key));assert.equal(old.size,14586);
+const old=new Set(core.entries.map(e=>e.key));assert.equal(old.size,core.entries.length);assert.equal(old.size,core.stats.headwords);assert.ok(old.size>=14586);assert.equal(core.entries.reduce((n,e)=>n+e.senses.length,0),core.stats.senses);
 assert.ok([...all].filter(k=>!old.has(k)).length>100000);
 function context(native){
  const requests=[],ctx={URL,TextDecoder,Uint8Array,ArrayBuffer,Response,Blob,crypto:crypto.webcrypto,location:{origin:'https://example.test'},DecompressionStream:native?DecompressionStream:undefined,fetch:async u=>{const url=new URL(u);assert.equal(url.origin,'https://example.test');requests.push(url.pathname);return new Response(fs.readFileSync(path.join(site,url.pathname)))},document:{currentScript:{src:'https://example.test/v700/vocab-search.js'},createElement:()=>({}),head:{append:s=>{requests.push('/v700/single-words/pako-inflate.min.js');vm.runInContext(fs.readFileSync(path.join(dir,'pako-inflate.min.js'),'utf8'),ctx);s.onload()}}}};
