@@ -389,6 +389,31 @@ jobs:
           assert seen==set(wanted),(len(seen),len(wanted))
           print('Restored the original 739 MP3 from the pinned verified release for full timing checks.')
           PY
+          # Restore exact previously published photographs needed by image-bound review metadata.
+          python - <<'PY'
+          import os, json, hashlib, tarfile
+          from pathlib import Path
+          site=Path('plan/site').resolve()
+          wanted={}
+          for f in Path('v700/quality').glob('LR??-p1.json'):
+              for row in json.loads(f.read_bytes())['rows'].values():
+                  name=row['imagePath'];assert name not in wanted
+                  assert (site/name).resolve().is_relative_to(site)
+                  wanted[name]=row['imageSha256']
+          seen=set()
+          with tarfile.open(Path(os.environ['RUNNER_TEMP'])/'legacy-source-audio/artifact.tar') as t:
+              for m in t.getmembers():
+                  name=m.name.removeprefix('./')
+                  if name not in wanted:continue
+                  assert m.isfile() and name not in seen,name
+                  raw=t.extractfile(m).read();assert hashlib.sha256(raw).hexdigest()==wanted[name],name
+                  target=(site/name).resolve()
+                  if target.exists():assert target.read_bytes()==raw,name
+                  else:target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
+                  seen.add(name)
+          assert seen==set(wanted),(len(seen),len(wanted))
+          print('Verified exact original photo bytes for all reviewed Part 1 groups.')
+          PY
           # Install the unified English Compass site once the legacy tree has been assembled.
           python v700/install.py plan/site
       - uses: actions/setup-node@v4
@@ -827,7 +852,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 19 ambiguous Part 6 repairs across 17 versioned document groups
+    name: Test 198 photo-bound and transcript-bound Listening explanations
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -853,21 +878,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='6f577e207e6d64141c0b8cb0de150f0090582373'
-          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_reading_quality.cjs','v700/test_part6_quality.cjs','v700/adaptive-test.cjs','v700/install_ec50.py','v700/install_quality.py','v700/install_part6_quality_revisions.py','v700/apply_part6_quality_maintenance.py'} | {'v700/part6-quality-revisions/'+f for f in ['manifest.json','candidates.json','qa.json']}
+          base='ea28cdf580a90a87241e6ac9362eea6465632856'
+          allowed={'.github/workflows/v700-release.yml','v700/test_quality.cjs','v700/test_listening_metadata.cjs','v700/quality-engine.js','v700/install_quality.py','v700/apply_listening_metadata_combined.py'} | {'v700/quality/'+f+'.json' for f in ['LR01-p1','LR06-p1','LR07-p1','LR08-p1','LR01-p3','LR01-p4','LR09-p1','LR10-p1','LR11-p1','LR12-p1','LR13-p1','LR14-p1','LR06-p3','LR06-p4']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53105362612'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53108139119'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18389075011'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53105362612
-          assert art['digest']=='sha256:1761be2bd3bba26a73a5372aedf525aac34ea0c4f37b753f60630f8582f70a50'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18388633980'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53108139119
+          assert art['digest']=='sha256:bba0456e2c990a05515583ca1d746fe9b10892e32d3e158dfe29b7d89fe8de95'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53105362612
+          run-id: 53108139119
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading repairs
@@ -880,7 +905,7 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_part6_quality_maintenance.py "$RUNNER_TEMP/site"
+          python v700/apply_listening_metadata_combined.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
           node v700/test_single_words.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs --unit
@@ -895,6 +920,7 @@ jobs:
           node v700/test_reading_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"
           node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"

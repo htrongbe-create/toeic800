@@ -1,7 +1,7 @@
 """Bounded, fingerprinted pedagogical edits. Never change question wording, choices, scores or media."""
 from pathlib import Path
 from collections import Counter
-import json,hashlib,re,copy
+import json,hashlib,re,copy,posixpath
 ROOT=Path(__file__).resolve().parent
 BANK='v86/v86-toeic.json'
 REPORT='v700/quality-report.json'
@@ -49,6 +49,11 @@ def rows_from_sources(root):
             assert qid not in out and re.fullmatch(r'[a-f0-9]{64}',r['sha'])
             assert len(r['reasons'])==(3 if d['part']==2 else 4)
             assert len(r['why'].split())>=8 and all(len(t.split())>=6 for t in r['reasons'])
+            if d['part']==1:
+                assert re.fullmatch(r'[a-f0-9]{64}',r['imageSha256']) and r['imagePath'].lower().endswith(('.jpg','.jpeg','.png','.webp'))
+            if d['part'] in (3,4):
+                assert isinstance(r.get('evidence'),str) and r['evidence'].strip() and isinstance(r.get('evidenceVi'),str) and r['evidenceVi'].strip()
+                if 'graphicSha256' in r:assert re.fullmatch(r'[a-f0-9]{64}',r['graphicSha256'])
             out[qid]=(d['exam'],d['part'],r)
     assert out
     return out
@@ -64,7 +69,13 @@ def coverage(groups,site,enhanced):
         parts[str(p)]={'questions':len(qs),'withOptionReasons':sum(has(q) for q in qs),'newlyReviewed':sum(q['id'] in enhanced for q in qs),'evidenceEn':sum(bool(q.get('evidence')) for q in qs),'evidenceVi':sum(bool(q.get('evidenceVi')) for q in qs)}
     return {'schema':1,'examCount':50,'questionCount':10000,'etsFormat':PART_COUNTS,'optionReasonsCount':sum(x['withOptionReasons'] for x in parts.values()),'newlyReviewedCount':len(enhanced),'parts':parts,'note':'Có lời giải từng lựa chọn không đồng nghĩa mọi lời giải đều chuyên sâu; chỉ newlyReviewedCount là số câu trong đợt kiểm tra nội dung mới. Đề mô phỏng tự biên soạn, không phải đề ETS.'}
 def patch_app(s):
-    if '// ec700-quality-evidence' in s:return s
+    if '// ec700-quality-evidence' in s:
+        # Use enriched quotations for the source highlights only after answer submission.
+        anchor='x.questions.flatMap(q=>evidencePieces(q,x))'
+        target='x.questions.flatMap(q=>evidencePieces(window.EC700Quality?.view(q)||q,x))'
+        if target in s:return s
+        assert s.count(anchor)==1
+        return s.replace(anchor,target)
     start=s.index('function sourceUI(');end=s.index('// Part 2 individual reasons:',start)
     code=r"""// ec700-quality-evidence: only match text present in the actual passage; preserve hidden answers.
 function evidencePieces(q,x){
@@ -80,7 +91,7 @@ function evidenceRanges(text,pieces){
 }
 function markEvidence(text,ranges){let at=0,out='';for(const [a,b] of ranges){out+=E(text.slice(at,a))+'<mark class="evidence">'+E(text.slice(a,b))+'</mark>';at=b}return out+E(text.slice(at))}
 function sourceUI(x,withVi=false){
- const parts=withVi?x.questions.flatMap(q=>evidencePieces(q,x)):[];
+ const parts=withVi?x.questions.flatMap(q=>evidencePieces(window.EC700Quality?.view(q)||q,x)):[];
  return x.source.map(s=>{const text=plain(s),ranges=evidenceRanges(text,parts);return '<div class="source '+(ranges.length?'reading-evidence':'')+'"><p lang="en">'+(ranges.length?'<span class="evidence-tag">Dẫn chứng</span> ':'')+markEvidence(text,ranges)+'</p>'+(withVi&&s.vi?'<p class="vi v700-source-vi" hidden>'+E(s.vi)+'</p>':'')+'</div>'}).join('')
 }
 function evidence(q,x){
@@ -154,8 +165,21 @@ def install(site,root=ROOT):
         assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
         match=[q.get('en'),q.get('vi'),q['correct'],[[o['en'],o.get('vi')] for o in q['options']]]
         generated[qid]={'match':match,'why':row['why'],'reasons':row['reasons']}
+        if part==1:
+            expected=posixpath.normpath('v86/'+g['image'])
+            assert expected==row['imagePath'],(qid,expected)
+            image=(site/expected).resolve()
+            assert image.is_relative_to(site.resolve()) and digest_bytes(image.read_bytes())==row['imageSha256'],qid
+        if part in (3,4):
+            if g.get('graphic'):
+                assert row['graphicSha256']==digest_bytes(json.dumps(g['graphic'],ensure_ascii=False,separators=(',',':'),sort_keys=True).encode()),qid
+            else:assert 'graphicSha256' not in row,qid
+            fragments=[t.strip() for t in row['evidence'].split('…') if t.strip()]
+            assert fragments and all(any(t in x['en'] for x in g['source']) for t in fragments),qid
+            generated[qid]['evidence']=row['evidence'];generated[qid]['evidenceVi']=row['evidenceVi']
         if g['id'] in archived: historical.add(qid);continue
         q['why']=row['why']
+        if part in (3,4):q['evidence']=row['evidence'];q['evidenceVi']=row['evidenceVi']
         for o,r in zip(q['options'],row['reasons']):o['why']=r
     # Reuse old P2 exact-match reasons, not duplicated in the generated asset.
     side=parse_js(site/'v700/part2-option-reasons.js');synced=set()
