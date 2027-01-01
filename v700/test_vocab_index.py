@@ -34,13 +34,14 @@ for key,vi in [('produce','rau quả'),('produce','sản xuất'),('swing','xíc
  assert any(vi in s['vi'] for s in allrows[key]['senses']),(key,vi)
 # Rebuild the exact UI patches on final generated outputs: idempotent and
 # deterministic after the visual, revision and option-reason installers.
-from install_vocab_search import patch_dictionary,patch_assist,patch_html
+from install_vocab_search import patch_dictionary,patch_assist,patch_html,patch_hub
 js=hashlib.sha256(expected['v700/vocab-search.js']).hexdigest()[:12]
 dic=patch_dictionary((site/'v240/dictionary.js').read_text(),js).encode();assert dic==(site/'v240/dictionary.js').read_bytes()
 dh=hashlib.sha256(dic).hexdigest()[:12]
 assist=patch_assist((site/'v260/assist.js').read_text(),js,dh).encode();assert assist==(site/'v260/assist.js').read_bytes()
 ah=hashlib.sha256(assist).hexdigest()[:12]
-for rel in sorted(MODIFIED-{'v240/dictionary.js','v260/assist.js'}):
+assert patch_hub((site/'v700/app.js').read_text()).encode()==(site/'v700/app.js').read_bytes()
+for rel in sorted(MODIFIED-{'v240/dictionary.js','v260/assist.js','v700/app.js'}):
  assert patch_html(rel,(site/rel).read_text(),ah,dh).encode()==(site/rel).read_bytes(),rel
 print('PASS deterministic vocabulary UI/cache anchors after existing release installers')
 print('PASS generated search/shard byte reproducibility, no duplicate sense keys, exact references & translations across all existing direct LR glossary rows, distinct produce noun/verb, swing and carton, course 120 days, skill associations')

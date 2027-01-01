@@ -49,3 +49,10 @@ html[data-theme=dark] .ec700vs-sense{border-color:#4b6b60}
 .ec700q-related button{display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left}
 .ec700q-related span{font-size:13px;font-weight:400;text-align:right}
 @media(max-width:600px){#ec700-quick{left:8px!important;right:8px;top:auto!important;bottom:max(8px,env(safe-area-inset-bottom));width:auto;max-height:48vh;max-height:48dvh;padding:11px;z-index:2147483000}#ec700-quick button{min-height:44px}.ec700q-head h2{font-size:19px}.ec700q-meaning{grid-template-columns:minmax(60px,80px) minmax(0,1fr)}}
+html[data-theme=dark] #ec700-quick{color:#e1efe8;background:#1d2b31;border-color:#46615c;color-scheme:dark;box-shadow:0 10px 35px #0009}
+html[data-theme=dark] #ec700-quick :is(h2,b){color:#e8f5ef}
+html[data-theme=dark] #ec700-quick :is(.ec700q-ipa,.ec700q-base,.ec700vs-muted,.ec700q-head small,.ec700q-meaning span,#ec700q-status){color:#a6d5c6}
+html[data-theme=dark] #ec700-quick :is(.ec700q-meaning,.ec700q-head,.ec700q-foot){border-color:#3f5a55}
+html[data-theme=dark] #ec700-quick button{background:#29413f;color:#d0eee2;border-color:#4e756b}
+html[data-theme=dark] #ec700q-details summary{color:#a6d5c6}
+@media(max-width:600px){#ec700-quick{max-height:58vh;max-height:58dvh}}

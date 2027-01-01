@@ -18,7 +18,7 @@ def apply(site,previous=None):
     old_stats=json.loads(old)['stats'];assert old_stats['headwords']==14435 and old_stats['releasedExams']==50 and old_stats['courseDays']==120
     if previous:previous.write_bytes(old)
     # Do not copy the unassembled app.js: preserve existing revision overlays from the artifact.
-    patch_text(site/'v700/app.js','Mở phòng học từ →</a><a class="secondary" href="vocab-study.html?scope=due">','Mở phòng học từ →</a><button type="button" class="secondary" data-full-vocab>Tra toàn bộ từ vựng →</button><a class="secondary" href="vocab-study.html?scope=due">')
+    # App is patched only after the strict revision overlay by install_vocab_search.
     assert before['v700/vocab-study.js']=='2a0fdba9dd1e219dfa6a324520b04dfb022b5278cd1869d331599b5d46764bd8','Unexpected practice source'
     (site/'v700/vocab-study.js').write_bytes((SOURCE/'vocab-study.js').read_bytes())
     stats=install(site)

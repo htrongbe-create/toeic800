@@ -12,9 +12,9 @@ const posLabels={n:'Danh từ',v:'Động từ',adj:'Tính từ',adv:'Trạng t�
 function posKinds(raw){
  const p=norm(raw).replace(/\./g,'').trim(),out=new Set();if(!p)return ['unknown'];
  const words=p.replace(/[-/(),;]/g,' ').split(/\s+/);
- const aliases={n:'n',noun:'n',np:'n',v:'v',verb:'v',vp:'v',pv:'v',adj:'adj',adjective:'adj',adv:'adv',advp:'adv',adverb:'adv',prep:'prep',preposition:'prep',conj:'conj',conjunction:'conj',pron:'pron',pronoun:'pron',det:'det',determiner:'det',part:'part',participle:'part',pp:'part'};
+ const aliases={n:'n',noun:'n',np:'n',v:'v',verb:'v',vp:'v',pv:'v',adj:'adj',adjective:'adj',adv:'adv',advp:'adv',adverb:'adv',prep:'prep',preposition:'prep',conj:'conj',conjunction:'conj',pron:'pron',pronoun:'pron',det:'det',determiner:'det',part:'part',participle:'part',pp:'prep'};
  for(const w of words)if(aliases[w])out.add(aliases[w]);
- if(/(?:phrase|phr|phrasal|\bnp\b|\bvp\b|\bpv\b|\badvp\b)/.test(p))out.add('phrase');
+ if(/(?:phrase|phr|phrasal|\bnp\b|\bvp\b|\bpv\b|\badvp\b|\bpp\b)/.test(p))out.add('phrase');
  return out.size?[...out]:['other'];
 }
 const posName=raw=>posKinds(raw).map(k=>posLabels[k]).join(' / ');
@@ -92,7 +92,7 @@ function renderSense(e,s,i){
  const info=[posName(s.pos)+(s.pos?' ('+s.pos+')':''),...(s.level||[]),...(s.ipa||[]),...(s.ipaUS||[]).map(x=>'US '+x),...(s.ipaUK||[]).map(x=>'UK '+x)].filter(Boolean).join(' · ');
  return '<section class="ec700vs-sense"><h3>'+(e.senses.length>1?i+1+'. ':'')+E(s.vi)+'</h3>'+(info?'<p class="ec700vs-muted">'+E(info)+'</p>':'')+
  (s.viVariants?.length?'<p>'+E(s.viVariants.join(' · '))+'</p>':'')+
- '<div class="ec700vs-actions"><button type="button" data-vocab-say="en-US" data-sense="'+i+'">🔊 US'+(audio.audioUS?.length?' · MP3':'')+'</button><button type="button" data-vocab-say="en-GB" data-sense="'+i+'">🔊 UK'+(audio.audioUK?.length?' · MP3':'')+'</button><button type="button" data-vocab-save="'+i+'">+ Lưu SRS</button></div>'+
+ '<div class="ec700vs-actions"><button type="button" data-vocab-say="en-US" data-sense="'+i+'">🔊 US'+(audio.audioUS?.length?' · MP3':'')+'</button><button type="button" data-vocab-say="en-GB" data-sense="'+i+'">🔊 UK'+(audio.audioUK?.length?' · MP3':'')+'</button><button type="button" data-vocab-save="'+i+'">+ Lưu SRS</button><button type="button" data-vocab-basket="'+i+'">+ Giỏ từ</button></div>'+
  (s.examples?.length?'<section class="ec700vs-section"><h4>Ví dụ</h4>'+s.examples.map(([a,b,c])=>'<p><span lang="en">'+E(a)+'</span>'+(b?'<br><span>'+E(b)+'</span>':'')+(c?'<br><small>'+E(c)+'</small>':'')+'</p>').join('')+'</section>':'')+
  pair('Cụm từ',s.coll)+pair('Từ gần nghĩa',s.syn)+pair('Từ trái nghĩa',s.ant)+pair('Họ từ',s.family)+
  (course.length?'<p class="ec700vs-muted">Giáo trình · Buổi '+E(course.join(', '))+'</p>':'')+
@@ -101,6 +101,14 @@ function renderSense(e,s,i){
 function srsRow(e,s){
  const path=x=>Array.isArray(x)&&x[0]?'../'+x[0]:undefined;
  return {term:e.display,pos:s.pos,vi:s.vi,ipa:s.ipa?.[0],ipaUS:s.ipaUS?.[0],en:s.examples?.[0]?.[0],exampleVi:s.examples?.[0]?.[1],coll:s.coll,syn:s.syn,ant:s.ant,family:s.family,audioUS:path(s.audio?.audioUS)||path(s.audio?.audio),audioUK:path(s.audio?.audioUK)};
+}
+function saveBasket(e,s){
+ const key='ec-v700-dict-words-v1',v=srsRow(e,s);if(!v.vi)return false;
+ try{const raw=JSON.parse(localStorage.getItem(key)||'{}');if(!raw||typeof raw!=='object'||Array.isArray(raw))return false;
+ const k=norm(v.term);if(Object.hasOwn(raw,k))return false;
+ const q=new URLSearchParams(location.search),exam=/^LR\d{2}$/.test(q.get('exam')||'')?q.get('exam'):'Tra từ',part=Number(q.get('part'))||0;
+ raw[k]={...v,exam,part,lineId:'tra-nhanh'};localStorage.setItem(key,JSON.stringify(raw));return true
+ }catch{return false}
 }
 async function lib(){
  if(helper)return await helper();
@@ -167,8 +175,8 @@ function create(){
  $('ec700vs-original').onclick=()=>{const w=$('ec700vs-input').value;dialog.close();legacy?.(w)};
  $('ec700vs-list').addEventListener('toggle',e=>{const item=e.target;if(item.matches?.('.ec700vs-entry')&&item.open){const r=rows[+item.dataset.row];if(r)openDetail(item,r.e)}},true);
  $('ec700vs-list').addEventListener('click',async e=>{
-  const rel=e.target.closest('[data-related-term]');if(rel){$('ec700vs-input').value=rel.dataset.relatedTerm;$('ec700vs-scope').value='all';$('ec700vs-pos').value='all';page=0;render();return}const b=e.target.closest('[data-vocab-say],[data-vocab-save]');if(!b)return;const entry=b.closest('[data-row]'),r=entry._full;if(!r)return;const i=+(b.dataset.sense??b.dataset.vocabSave),s=r.senses[i],status=$('ec700vs-action-status');if(!s)return;
-  b.disabled=true;try{const d=await lib(),v=srsRow(r,s);if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else{status.textContent=d.save(v)?'Đã lưu từ để ôn SRS.':'Từ này đã có hoặc chưa lưu được. Không ghi đè lịch ôn.'}}catch(err){status.textContent=err.message}finally{b.disabled=false}
+  const rel=e.target.closest('[data-related-term]');if(rel){$('ec700vs-input').value=rel.dataset.relatedTerm;$('ec700vs-scope').value='all';$('ec700vs-pos').value='all';page=0;render();return}const b=e.target.closest('[data-vocab-say],[data-vocab-save],[data-vocab-basket]');if(!b)return;const entry=b.closest('[data-row]'),r=entry._full;if(!r)return;const i=+(b.dataset.sense??b.dataset.vocabSave??b.dataset.vocabBasket),s=r.senses[i],status=$('ec700vs-action-status');if(!s)return;
+  b.disabled=true;try{if(b.dataset.vocabBasket!==undefined){status.textContent=saveBasket(r,s)?'Đã thêm vào giỏ từ.':'Từ đã có hoặc chưa lưu được. Không ghi đè.';return}const d=await lib(),v=srsRow(r,s);if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else{status.textContent=d.save(v)?'Đã lưu từ để ôn SRS.':'Từ này đã có hoặc chưa lưu được. Không ghi đè lịch ôn.'}}catch(err){status.textContent=err.message}finally{b.disabled=false}
  });
  return dialog;
 }
@@ -209,9 +217,9 @@ function makeQuick(){
   if(related){quick({term:related,rect:quickAnchor});return}
   if(!quickEntry)return;
   if(b.dataset.quickDetails!==undefined){const det=$('ec700q-details');if(det)det.open=!det.open;return}
-  if(!b.matches('[data-vocab-save],[data-vocab-say]'))return;
-  const i=+(b.dataset.sense??b.dataset.vocabSave),s=quickEntry.senses[i];if(!s)return;
-  const status=$('ec700q-status');b.disabled=true;try{const d=await lib(),v=srsRow(quickEntry,s);
+  if(!b.matches('[data-vocab-save],[data-vocab-say],[data-vocab-basket]'))return;
+  const i=+(b.dataset.sense??b.dataset.vocabSave??b.dataset.vocabBasket),s=quickEntry.senses[i];if(!s)return;
+  const status=$('ec700q-status');b.disabled=true;try{if(b.dataset.vocabBasket!==undefined){status.textContent=saveBasket(quickEntry,s)?'Đã thêm vào giỏ từ.':'Từ đã có hoặc chưa lưu được. Không ghi đè.';return}const d=await lib(),v=srsRow(quickEntry,s);
    if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else status.textContent=d.save(v)?'Đã lưu từ để ôn SRS.':'Từ đã có hoặc chưa lưu được. Không ghi đè lịch ôn.';
   }catch(e){status.textContent=e.message}finally{b.disabled=false}
  });
@@ -240,7 +248,7 @@ async function quick({term='',rect,ensure,legacyLookup}={}){
   const full=await loadDetail(entry);if(gen!==quickGeneration||panel.hidden)return;quickEntry=full;
   const detail=$('ec700q-detail'),s=full.senses[0],ipa=[...(s.ipa||[]),...(s.ipaUS||[]).map(x=>'US '+x),...(s.ipaUK||[]).map(x=>'UK '+x)].join(' · ');
   const audio=s.audio||{};
-  detail.innerHTML=(ipa?'<p class="ec700q-ipa">'+E(ipa)+'</p>':'')+'<div class="ec700vs-actions"><button type="button" data-vocab-say="en-US" data-sense="0">🔊 US'+(audio.audioUS?.length?' · MP3':'')+'</button><button type="button" data-vocab-say="en-GB" data-sense="0">🔊 UK'+(audio.audioUK?.length?' · MP3':'')+'</button><button type="button" data-vocab-save="0">+ Lưu từ</button></div><details id="ec700q-details"><summary>Xem ví dụ, cụm từ, họ từ và chọn nghĩa để lưu</summary>'+full.senses.map((s,i)=>renderSense(full,s,i)).join('')+'</details>';
+  detail.innerHTML=(ipa?'<p class="ec700q-ipa">'+E(ipa)+'</p>':'')+'<div class="ec700vs-actions"><button type="button" data-vocab-say="en-US" data-sense="0">🔊 US'+(audio.audioUS?.length?' · MP3':'')+'</button><button type="button" data-vocab-say="en-GB" data-sense="0">🔊 UK'+(audio.audioUK?.length?' · MP3':'')+'</button><button type="button" data-vocab-save="0">+ Lưu SRS</button><button type="button" data-vocab-basket="0">+ Giỏ từ</button></div><details id="ec700q-details"><summary>Xem ví dụ, cụm từ, họ từ và chọn nghĩa để lưu</summary>'+full.senses.map((s,i)=>renderSense(full,s,i)).join('')+'</details>';
   positionQuick();
  }catch(e){if(gen===quickGeneration&&!panel.hidden){$('ec700q-status').textContent=e.message;positionQuick()}}
 }

@@ -8976,5 +8976,144 @@
     "vi": "chợ nông sản",
     "en": "Local growers sell fresh fruit at the produce market.",
     "exampleVi": "Những người trồng trọt địa phương bán trái cây tươi ở chợ nông sản."
+  },
+  {
+    "term": "removal",
+    "pos": "n",
+    "vi": "việc gỡ bỏ; việc loại bỏ",
+    "en": "The removal of the temporary sign will take place after the event.",
+    "exampleVi": "Việc tháo bảng hiệu tạm sẽ diễn ra sau sự kiện.",
+    "coll": [
+      [
+        "equipment removal",
+        "việc di dời thiết bị"
+      ],
+      [
+        "removal of old fixtures",
+        "việc tháo bỏ các thiết bị cố định cũ"
+      ],
+      [
+        "waste removal service",
+        "dịch vụ thu gom chất thải"
+      ]
+    ],
+    "syn": [
+      [
+        "elimination",
+        "sự loại bỏ"
+      ]
+    ],
+    "family": [
+      [
+        "remove",
+        "tháo bỏ; di dời"
+      ],
+      [
+        "removable",
+        "có thể tháo rời"
+      ],
+      [
+        "remover",
+        "chất hoặc dụng cụ dùng để loại bỏ"
+      ],
+      [
+        "removed",
+        "đã được tháo bỏ"
+      ]
+    ]
+  },
+  {
+    "term": "remove",
+    "pos": "v",
+    "vi": "tháo bỏ; di dời",
+    "en": "Please remove the packaging before installing the equipment.",
+    "exampleVi": "Vui lòng tháo bao bì trước khi lắp đặt thiết bị.",
+    "family": [
+      [
+        "removal",
+        "việc gỡ bỏ; việc loại bỏ"
+      ],
+      [
+        "removable",
+        "có thể tháo rời"
+      ],
+      [
+        "remover",
+        "chất hoặc dụng cụ dùng để loại bỏ"
+      ],
+      [
+        "removed",
+        "đã được tháo bỏ"
+      ]
+    ]
+  },
+  {
+    "term": "removable",
+    "pos": "adj",
+    "vi": "có thể tháo rời",
+    "family": [
+      [
+        "removal",
+        "việc gỡ bỏ; việc loại bỏ"
+      ],
+      [
+        "remove",
+        "tháo bỏ; di dời"
+      ],
+      [
+        "remover",
+        "chất hoặc dụng cụ dùng để loại bỏ"
+      ],
+      [
+        "removed",
+        "đã được tháo bỏ"
+      ]
+    ]
+  },
+  {
+    "term": "remover",
+    "pos": "n",
+    "vi": "chất hoặc dụng cụ dùng để loại bỏ",
+    "family": [
+      [
+        "removal",
+        "việc gỡ bỏ; việc loại bỏ"
+      ],
+      [
+        "remove",
+        "tháo bỏ; di dời"
+      ],
+      [
+        "removable",
+        "có thể tháo rời"
+      ],
+      [
+        "removed",
+        "đã được tháo bỏ"
+      ]
+    ]
+  },
+  {
+    "term": "removed",
+    "pos": "part",
+    "vi": "đã được tháo bỏ",
+    "family": [
+      [
+        "removal",
+        "việc gỡ bỏ; việc loại bỏ"
+      ],
+      [
+        "remove",
+        "tháo bỏ; di dời"
+      ],
+      [
+        "removable",
+        "có thể tháo rời"
+      ],
+      [
+        "remover",
+        "chất hoặc dụng cụ dùng để loại bỏ"
+      ]
+    ]
   }
 ]

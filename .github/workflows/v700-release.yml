@@ -395,7 +395,7 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           base='bd5c4d1428804f47d7c97257275436fc7e03f289'
-          allowed={'.github/workflows/v700-release.yml','v700/app.js','v700/vocab-study.js','v700/vocab-search.js','v700/vocab-search.css','v700/build_vocab_search.py','v700/install_vocab_search.py','v700/vocab-word-families.json','v700/test_vocab_search.cjs','v700/test_vocab_append.py','v700/apply_vocab_maintenance.py'}
+          allowed={'.github/workflows/v700-release.yml','v700/test_vocab_index.py','v700/vocab-study.js','v700/vocab-search.js','v700/vocab-search.css','v700/build_vocab_search.py','v700/install_vocab_search.py','v700/vocab-word-families.json','v700/test_vocab_search.cjs','v700/test_vocab_append.py','v700/apply_vocab_maintenance.py'}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
@@ -436,7 +436,7 @@ jobs:
           node v700/dictation-test.cjs "$RUNNER_TEMP/site"
           node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
           node v700/sentence-test.cjs "$RUNNER_TEMP/site"
-          EC50_TEST_EXAM=LR01 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR25 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"

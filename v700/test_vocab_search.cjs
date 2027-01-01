@@ -42,9 +42,12 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await search.click();await page.locator('#ec700vs-scope').selectOption('all');
   await query('produce','produce',['rau quả','sản xuất']);if(process.env.EC_VOCAB_SCREENSHOT)await page.screenshot({path:process.env.EC_VOCAB_SCREENSHOT});
   await page.locator('#ec700vs-pos').selectOption('n');await query('produce','produce',['rau quả']);
-  assert.ok(!(await list.locator('.ec700vs-entry').first().innerText()).includes('sản xuất'),'Noun filter includes verb meaning');
+  await query('removal','removal',['việc gỡ bỏ','việc loại bỏ']);assert.match(await list.locator('.ec700vs-entry').first().innerText(),/Danh từ/);
+  await query('produce','produce',['rau quả']);
+
+  assert.ok(!(await list.locator('.ec700vs-entry').first().locator('.ec700vs-sense h3').allTextContents()).some(t=>t.includes('sản xuất')),'Noun filter includes verb sense');
   await page.locator('#ec700vs-pos').selectOption('v');await query('produce','produce',['sản xuất']);
-  assert.ok(!(await list.locator('.ec700vs-entry').first().innerText()).includes('rau quả'),'Verb filter includes noun meaning');
+  assert.ok(!(await list.locator('.ec700vs-entry').first().locator('.ec700vs-sense h3').allTextContents()).some(t=>t.includes('rau quả')),'Verb filter includes noun sense');
   await page.locator('#ec700vs-pos').selectOption('adj');await query('productive','productive',['có năng suất']);
   await page.locator('#ec700vs-pos').selectOption('adv');await query('productively','productively',['có năng suất']);
   await page.locator('#ec700vs-pos').selectOption('prep');await query('in accordance with','in accordance with',['phù hợp với']);
@@ -71,6 +74,12 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.locator('#ec700q-body').getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
   await page.locator('#ec700q-body').getByText('sản xuất',{exact:false}).first().waitFor({timeout:45000});
   assert.ok(await page.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
+  await page.locator('#ec700q-detail [data-vocab-basket="0"]').waitFor({timeout:45000});
+  await page.locator('#ec700q-detail [data-vocab-basket="0"]').click();
+  await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('Đã thêm vào giỏ'));
+  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')).produce.term),'produce');
+  await page.locator('#ec700q-detail [data-vocab-basket="0"]').click();
+  await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('Không ghi đè'));
   await page.locator('#ec700q-more').click();
   await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});await page.locator('#ec700vs-list .ec700vs-entry').first().getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
   assert.equal(await inp.inputValue(),'produce');assert.ok(await noOverflow());assert.deepEqual(await stored(),seeds);console.log('PASS inline actual LR01 reading word opens full indexed senses');
@@ -109,6 +118,21 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.goto(base+'/v700/index.html#vocab');await page.locator('main [data-full-vocab]').click();await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});
   assert.equal(await browse.getAttribute('aria-selected'),'true');await page.locator('#ec700vs-close').click();
   console.log('PASS actual mobile selection in LR01, desktop drag phrase, latest real Listening script and direct whole glossary');
+  // The user's iPhone example selects a word in a grammar-practice prompt.
+  await page.goto(base+'/v700/grammar-practice.html');
+  await page.waitForFunction(()=>!document.querySelector('#start-round').disabled&&document.querySelector('#stat-total').textContent!=='—',{},{timeout:45000});
+  await page.locator('#start-round').click();
+  await page.locator('#practice .question').waitFor({timeout:45000});
+  const grammarWords=idx.entries.filter(e=>/^[A-Za-z]{3,}$/.test(e.key)&&e.senses.some(s=>s.pos)).map(e=>e.key);
+  const selected=await page.evaluate(words=>{const p=document.querySelector('#practice .question'),t=p.firstChild;
+   const match=[...t.textContent.matchAll(/[A-Za-z]{3,}/g)].find(m=>words.includes(m[0].toLowerCase()));if(!match)throw Error('No actual known grammar term');
+   const r=document.createRange();r.setStart(t,match.index);r.setEnd(t,match.index+match[0].length);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);return match[0];
+  },grammarWords);
+  await page.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+  assert.equal(await page.locator('#ec700q-title').innerText(),selected);
+  await page.locator('#ec700q-body .ec700q-meaning').first().waitFor({timeout:45000});
+  assert.equal(await page.locator('#practice .feedback').count(),0,'Quick lookup revealed grammar answer explanation');
+  await page.locator('#ec700q-close').click();console.log('PASS selectable actual Part 5 grammar question, answers stay hidden until submitted');
   // Dedicated study view links the whole searchable resource without changing its SRS pool.
   await page.goto(base+'/v700/vocab-study.html');await page.locator('[data-full-vocab]').waitFor({timeout:45000});await page.locator('[data-full-vocab]').click();
   await page.locator('#ec700-vocab-search[open]').waitFor();await page.waitForFunction(()=>document.querySelectorAll('.ec700vs-entry').length===16,{},{timeout:45000});assert.equal(await browse.getAttribute('aria-selected'),'true');assert.ok(await noOverflow());await page.locator('#ec700vs-close').click();console.log('PASS vocabulary study view links complete browsing');

@@ -5,7 +5,7 @@ from build_vocab_search import build,compact,hash_
 SRC=Path(__file__).resolve().parent
 DETAILS=tuple(f'v700/vocab-search-details-{i:02x}.json' for i in range(32))
 EXTRA={'v700/vocab-search-index.json','v700/vocab-search.js','v700/vocab-search.css','v700/vocab-word-families.json',*DETAILS}
-MODIFIED={'v260/assist.js','v240/dictionary.js','v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html'}
+MODIFIED={'v260/assist.js','v240/dictionary.js','v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html','v700/app.js','v700/grammar-practice.html'}
 def check(ok,msg):
     if not ok:raise ValueError(msg)
 def replace(s,a,b):
@@ -89,17 +89,26 @@ def pin_script(s,name,h,append=False):
     check(n==1,'Missing/duplicate entry '+name)
     return s
 def patch_html(rel,s,assist,dic):
-    s=pin_script(s,'v260/assist.js',assist,append=rel in ('v700/index.html','v700/vocab-study.html'))
+    s=pin_script(s,'v260/assist.js',assist,append=rel in ('v700/index.html','v700/vocab-study.html','v700/grammar-practice.html'))
     if rel in ('v201/v700.html','v700/vocab-study.html'):s=pin_script(s,'v240/dictionary.js',dic)
     if rel=='v700/vocab-study.html' and 'data-full-vocab' not in s:
         s=replace(s,'<span>Mục từ có nghĩa</span>','<span>Mục trong bộ thẻ hiện tại</span>')
         s=replace(s,'không cần tài khoản.</p></div>','không cần tài khoản.</p><button type="button" data-full-vocab>Mở Tra từ · toàn bộ kho từ vựng</button></div>')
+    if rel=='v700/grammar-practice.html':
+        if 'data-full-vocab' not in s:
+            s=replace(s,'<button id="start-round" class="primary">Bắt đầu lượt luyện</button>','<button id="start-round" class="primary">Bắt đầu lượt luyện</button><button type="button" data-full-vocab>Tra toàn bộ từ vựng</button>')
+        # The answer/explanation still appear only after answering, separate optional lookup.
     if rel=='v700/index.html':
         s,n=re.subn(r'(<script defer src="app\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing app script')
     if rel=='v700/vocab-study.html':
         s,n=re.subn(r'(<script defer src="vocab-study\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing practice script')
         s=s.replace('Tìm từ hoặc nghĩa<input','Tìm trong kho đang học<input')
     return s
+def patch_hub(s):
+    old='Mở phòng học từ →</a><a class="secondary" href="vocab-study.html?scope=due">'
+    new='Mở phòng học từ →</a><button type="button" class="secondary" data-full-vocab>Tra toàn bộ từ vựng →</button><a class="secondary" href="vocab-study.html?scope=due">'
+    if new in s:check(s.count(new)==1,'Duplicate glossary entry');return s
+    return replace(s,old,new)
 def atomic(p,raw):
     with tempfile.NamedTemporaryFile(dir=p.parent,delete=False) as f:f.write(raw);f.flush();tmp=f.name
     os.chmod(tmp,0o644);os.replace(tmp,p)
@@ -109,8 +118,9 @@ def install(site):
     dic=patch_dictionary((site/'v240/dictionary.js').read_text(),js).encode();dh=hash_(dic)[:12]
     assist=patch_assist((site/'v260/assist.js').read_text(),js,dh).encode();ah=hash_(assist)[:12]
     out.update({'v240/dictionary.js':dic,'v260/assist.js':assist})
-    for rel in ('v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html'):
+    for rel in ('v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html','v700/grammar-practice.html'):
         out[rel]=patch_html(rel,(site/rel).read_text(),ah,dh).encode()
+    out['v700/app.js']=patch_hub((site/'v700/app.js').read_text()).encode()
     check(set(out)==EXTRA|MODIFIED,'Unexpected vocabulary output paths')
     for k,data in out.items():atomic(site/k,data)
     stats=d['stats'];print('Vocabulary search:',stats['headwords'],'terms/phrases,',stats['senses'],'meaning/POS pairs;',stats['releasedExams'],'released exams;',stats['courseDays'],'course days; summary bytes',len(out['v700/vocab-search-index.json']),'total bytes',sum(len(out[k]) for k in EXTRA))
