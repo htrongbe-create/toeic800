@@ -1,0 +1,22 @@
+/* The existing V260 shell, with an accessible layout for local backup. */
+.ec700-backup{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.ec700-backup .backup-guide ol{padding-left:24px;line-height:1.65}
+.ec700-backup #backup-export-details{border:1px solid var(--line,#dce5dc);border-radius:10px;padding:10px 12px;margin:12px 0}
+.ec700-backup #backup-export-details summary{cursor:pointer;font-weight:650;min-height:32px}
+.ec700-backup #backup-export-list{max-height:420px;overflow-y:auto;margin:8px 0}
+.ec700-backup .backup-export-row,.ec700-backup .backup-confirm{display:flex;align-items:flex-start;gap:10px;padding:8px 0;margin:0!important}
+.ec700-backup input[type=checkbox]{flex:none;width:20px;height:20px;accent-color:var(--accent,#126b58)}
+.ec700-backup .backup-export-row+label{border-top:1px solid var(--line,#dce5dc)}
+.ec700-backup .backup-info{display:grid;gap:3px;min-width:0}
+.ec700-backup .backup-import-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line,#dce5dc)}
+.ec700-backup .backup-row-summary{margin:4px 0 0;font-size:13px}
+.ec700-backup .backup-mode-label{min-width:0;margin:0!important;font-size:13px}
+.ec700-backup .backup-mode-label select{display:block;width:100%;min-width:0;max-width:100%;margin-top:5px;font-size:14px}
+.ec700-backup .backup-preview-head{margin-top:16px}
+.ec700-backup .backup-summary{font-weight:650;margin:16px 0 10px}
+.ec700-backup .backup-warning{padding:10px 12px;border-left:4px solid #b96714;border-radius:7px;background:var(--accent-soft,#e4f2ea);margin:12px 0}
+.ec700-backup .backup-warning[hidden]{display:none!important}
+.ec700-backup #import{display:block;width:100%;max-width:100%;box-sizing:border-box}
+.ec700-backup button:focus-visible,.ec700-backup select:focus-visible,.ec700-backup input:focus-visible,.ec700-backup summary:focus-visible{outline:3px solid var(--accent,#126b58);outline-offset:2px}
+.ec700-backup #restore-status,.ec700-backup #backup-status{min-height:1.3em}
+@media(max-width:580px){.ec700-backup .backup-import-row{grid-template-columns:minmax(0,1fr);gap:6px}.ec700-backup .tool-controls>*{min-width:0;white-space:normal}.ec700-backup .backup-guide ol{padding-left:18px}}

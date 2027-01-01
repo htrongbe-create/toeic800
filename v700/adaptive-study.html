@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15564b"><title>Phân tích lỗi &amp; lộ trình · English Compass</title>
+<link rel="stylesheet" href="adaptive-study.css?v=20270101-1"><script defer src="adaptive-study.js?v=20270101-1"></script>
+</head><body>
+<header class="site-head"><div><a href="index.html" class="brand">✦ English Compass 990</a><nav aria-label="Điều hướng"><a href="index.html#home">Hôm nay</a><a href="index.html#listening">Nghe</a><a href="index.html#reading">Đọc</a><a href="index.html#exam">Thi thử</a><a href="course.html">Giáo trình</a></nav></div></header>
+<main>
+<div class="hero"><p class="eyebrow">LỘ TRÌNH THEO DỮ LIỆU HỌC CỦA ANH</p><h1>Phân tích lỗi &amp; lộ trình cá nhân</h1><p>Nhìn lại câu đã làm để luyện đúng Part, chuyên đề và từ vựng/ngữ pháp còn yếu. Mục tiêu 800–990 hay mức khác là tự chọn; không quy đổi thành điểm TOEIC chính thức.</p><div class="links"><a class="primary" href="#plan">Lộ trình 7 ngày ↓</a><a class="btn" href="index.html#home">Về trung tâm</a></div></div>
+<p id="loading" class="panel" role="status">Đang đối chiếu dữ liệu học với 50 đề đã phát hành…</p>
+<div id="content" hidden>
+<section class="panel" aria-labelledby="dataTitle"><h2 id="dataTitle">1. Chọn dữ liệu để phân tích</h2><div class="controls"><label>Nguồn kết quả<select id="source"><option value="practice">Luyện câu hỏi V700</option><option value="strict">Phòng thi đủ quy trình</option><option value="guided">Đề luyện có hướng dẫn</option></select></label><label>Chỉ tiêu TOEIC<select id="target"></select></label><label>Thời lượng mỗi ngày<select id="minutes"></select></label><button id="refresh" class="btn" type="button">↻ Đọc lại kết quả lưu</button></div>
+<p id="sourceNote" class="muted"></p><p id="availability" class="muted"></p><p id="saveStatus" class="status" role="status"></p><p id="status" class="status" role="status"></p>
+<div class="metrics" id="evidence"></div><p id="priority" class="priority" role="status"></p>
+<details><summary>Vì sao không có điểm ước tính?</summary><p>Điểm thô từ đề tự biên soạn không tương đương điểm ETS. Phòng thi chỉ tính lượt đã nộp, phát xong phần Listening và không có cờ gián đoạn. Đề luyện có hướng dẫn đã nộp là nguồn riêng, không xác nhận đủ 120 phút. Câu bỏ trống vẫn nằm trong tổng số câu của đề. Luyện từng nhóm chỉ tính lựa chọn hợp lệ đã lưu, không lấy câu đã đánh dấu để suy ra câu sai. Các mẫu ít được ghi rõ; không trộn các nguồn.</p></details></section>
+<div class="cols">
+<section class="panel"><h2>2. Độ chính xác theo Part</h2><p class="muted">Tỷ lệ đúng trên chính mẫu đang chọn (không phải điểm thi). Luyện thêm để đủ ít nhất 5 câu/Part trước khi ưu tiên.</p><div id="parts" class="stack"></div></section>
+<section class="panel"><h2>3. Ngữ pháp &amp; chủ đề</h2><p class="muted">Chuyên đề Part 5 lấy từ nhãn kho đề (từ loại, từ vựng, liên từ, thì…). Những câu không có nhãn riêng để ở “Hỗn hợp”. Các Part khác có chủ đề khi kho gốc ghi rõ.</p><label>Chọn chuyên đề theo Part<select id="topicPart"><option value="all">Mọi Part</option><option value="1">Part 1</option><option value="2">Part 2</option><option value="3">Part 3</option><option value="4">Part 4</option><option value="5">Part 5 · Ngữ pháp &amp; từ vựng</option><option value="6">Part 6</option><option value="7">Part 7</option></select></label><div class="stack" id="topics"></div><a class="btn" href="grammar-practice.html">Mở kho chuyên đề Part 5</a></section></div>
+<section class="panel"><h2>4. Câu sai / bỏ trống trong mẫu</h2><p id="errorCount" class="muted"></p><div id="errors" class="stack"></div><button type="button" class="btn" id="more" hidden>Xem thêm câu sai</button></section>
+<section class="panel"><h2>5. Danh sách cần ôn</h2><p id="reviewCount" class="muted"></p><div id="reviewList" class="stack"></div><div class="links"><a class="btn" href="../v201/v700.html?skill=listening&amp;review=1">Ôn lỗi Listening</a><a class="btn" href="../v201/v700.html?skill=reading&amp;review=1">Ôn lỗi Reading</a><a class="btn" href="vocab-study.html">Ôn từ vựng &amp; SRS</a></div></section>
+<section id="plan" class="panel" aria-labelledby="planLabel"><p class="eyebrow">LỘ TRÌNH ĐỀ XUẤT · TỰ ĐIỀU CHỈNH</p><h2 id="planLabel">6. Học gì trong 7 ngày tới?</h2><h3 id="planTitle"></h3><p id="planPriority" class="priority"></p><div id="planDays" class="days"></div><p class="muted">Nếu còn chưa đủ thời lượng, làm bài theo từng Part. Khi có trọn 120 phút, anh có thể làm một đề mô phỏng nghiêm túc, rồi quay lại phân tích. <a href="../v600/strict.html">Mở phòng thi</a>.</p></section>
+</div></main>
+<footer>English Compass · Đề tự biên soạn · Tiến độ học được đọc trên thiết bị, không gửi ra ngoài.</footer>
+</body></html>

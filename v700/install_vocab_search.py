@@ -107,7 +107,10 @@ def patch_html(rel,s,assist,dic):
             s=replace(s,'<button id="start-round" class="primary">Bắt đầu lượt luyện</button>','<button id="start-round" class="primary">Bắt đầu lượt luyện</button><button type="button" data-full-vocab>Tra toàn bộ từ vựng</button>')
         # The answer/explanation still appear only after answering, separate optional lookup.
     if rel=='v700/index.html':
-        s,n=re.subn(r'(<script defer src="app\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing app script')
+        # The adaptive overlay runs after vocabulary and pins the actual patched
+        # app digest; do not reset that verified cache key during idempotence tests.
+        if not re.search(r'<script defer src="app\.js\?v=adaptive-[0-9a-f]{12}"></script>',s):
+            s,n=re.subn(r'(<script defer src="app\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing app script')
     if rel=='v700/vocab-study.html':
         s,n=re.subn(r'(<script defer src="vocab-study\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing practice script')
         s=s.replace('Tìm từ hoặc nghĩa<input','Tìm trong kho đang học<input')

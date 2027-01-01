@@ -319,6 +319,12 @@ def install(site,root=SRC):
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
+    if (root/'install_adaptive.py').is_file():
+        from install_adaptive import install as install_adaptive_ui
+        install_adaptive_ui(site)
+    if (root/'install_backup.py').is_file():
+        from install_backup import install as install_backup_ui
+        install_backup_ui(site)
     size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<970_000_000,'Assembled site exceeds 970 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 970 MB limit:',970_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
@@ -334,6 +340,13 @@ def publication_paths(root=SRC):
     # are verified separately by install().
     result=set(PUBLIC_EXTRA)
     result.update(vocabulary_publication_paths(root)[0])
+    if (root/'install_adaptive.py').is_file():
+        from install_adaptive import PUBLIC_ADDED as adaptive_added
+        result.update(adaptive_added)
+    if (root/'install_backup.py').is_file():
+        from install_backup import ASSETS as backup_assets
+        result.update(f'v700/{x}' for x in backup_assets)
+
     for e in get_manifest(root)['exams']:
         meta=json.loads(load_hashed(root,e['media'],e['mediaSha256']))
         result.update('v86/'+asset_path(path,e['id'],'audio' if path.endswith('.mp3') else 'photo') for path in meta)
