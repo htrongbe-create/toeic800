@@ -437,6 +437,9 @@ jobs:
           if [ -f plan/site/v700/vocab-search-index.json ]; then python v700/test_vocab_index.py plan/site; fi
           node v700/test_release_preflight.cjs plan/site
           python v700/test_vocab_topics.py plan/site
+          node v700/test_reading_p7_next.cjs plan/site --static
+          node v700/test_completed_reading.cjs plan/site --static-only
+          node v700/test_topic_audio_reuse.cjs plan/site --static-only
           echo "Fresh full-source assembly passed without rebuilding original media."
   deploy:
     name: Publish verified English Compass
@@ -855,7 +858,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test 292 Reading questions, vocabulary round safety and all core routes
+    name: Test 324 Part 7 questions, 11 audited pronunciation links and all core routes
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -881,21 +884,21 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='e7f54fb822626142b0b088e6cef95547f4870ae4'
-          allowed={'.github/workflows/v700-release.yml','v700/apply_reading_bounded.py','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_bounded.py','v700/quality/LR02-p5.json','v700/quality/LR02-p6.json','v700/quality/LR03-p5.json','v700/quality/LR03-p6.json','v700/quality/LR04-p5.json','v700/quality/LR04-p6.json','v700/quality/LR05-p5.json','v700/quality/LR05-p6.json','v700/quality/LR22-p7.json','v700/quality/LR24-p7.json','v700/reading-bounded-recovery/candidate-drafts.json','v700/reading-bounded-recovery/manifest.json','v700/reading-bounded-recovery/qa.json','v700/test_quality.cjs','v700/test_reading_bounded.cjs','v700/test_reading_clarity.cjs','v700/test_reading_quality.cjs','v700/test_release_preflight.cjs','v700/vocab-topics-test.cjs','v700/vocab-topics.html','v700/vocab-topics.js'}
+          base='addedddb3d4ec60e839a5d558ce41b719b1d58dc'
+          allowed={'.github/workflows/v700-release.yml','v700/apply_p7_audio_reuse.py','v700/apply_topic_audio_reuse.py','v700/install_quality.py','v700/install_vocab_topics.py','v700/quality/LR15-p7.json','v700/quality/LR16-p7.json','v700/quality/LR17-p7.json','v700/quality/LR18-p7.json','v700/quality/LR19-p7.json','v700/quality/LR20-p7.json','v700/test_completed_reading.cjs','v700/test_quality.cjs','v700/test_reading_bounded.cjs','v700/test_reading_p7_next.cjs','v700/test_topic_audio_reuse.cjs','v700/test_vocab_topics.py','v700/vocab-topic-audio-reuse.json','v700/vocab-topics.js'}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53159406596'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53174441875'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18412200119'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53159406596
-          assert art['digest']=='sha256:084123e581b33f41a817c6f5b6ccd2405ccdbefaccc6b9dd1f33d8e8157bda69'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18416774409'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53174441875
+          assert art['digest']=='sha256:7c8b3fed64f9058950b1bfcc43fc056fcc112b9fcf06ddd9226f1165e541b072'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53159406596
+          run-id: 53174441875
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
       - name: Preserve all 50 exams, dictionaries, MP3 and score keys; install reading and listening reviews
@@ -908,7 +911,10 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_reading_bounded.py "$RUNNER_TEMP/site"
+          python v700/apply_p7_audio_reuse.py "$RUNNER_TEMP/site"
+          node v700/test_completed_reading.cjs "$RUNNER_TEMP/site" --static-only
+          node v700/test_reading_p7_next.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_topic_audio_reuse.cjs "$RUNNER_TEMP/site" --static-only
           node v700/test_release_preflight.cjs "$RUNNER_TEMP/site"
           python v700/test_vocab_topics.py "$RUNNER_TEMP/site"
           python v700/test_vocab_index.py "$RUNNER_TEMP/site"
@@ -920,6 +926,9 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg; fi
+          node v700/test_topic_audio_reuse.cjs "$RUNNER_TEMP/site"
+          node v700/test_completed_reading.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_bounded.cjs "$RUNNER_TEMP/site" --static
           node v700/vocab-topics-test.cjs "$RUNNER_TEMP/site"
           node v700/test_pilot_quality.cjs "$RUNNER_TEMP/site"
@@ -939,6 +948,7 @@ jobs:
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_clarity.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_bounded.cjs "$RUNNER_TEMP/site"
+          node v700/test_reading_p7_next.cjs "$RUNNER_TEMP/site"
           node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"

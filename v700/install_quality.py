@@ -128,11 +128,22 @@ def replace_once_or_done(s,old,new):
         return s
     assert s.count(old)==1,old
     return s.replace(old,new)
+def patch_completed_display(s):
+    # A revision is immutable, and its old `completed` field may describe the
+    # prior stem. Render the current stem with the exact scored answer instead,
+    # only for revised Part 5 questions. No bank or saved history is changed.
+    old=r"q.completed||q.en.replace(/_{3,}|-{4,}/,q.options[q.correct].en)"
+    new=r"((q.id||'').startsWith('v700-repair-')?q.en.replace(/_{3,}|-{4,}/,q.options[q.correct].en):(q.completed||q.en.replace(/_{3,}|-{4,}/,q.options[q.correct].en)))"
+    if new in s:
+        assert s.count(new)==1
+        return s
+    assert s.count(old)==1,'Unexpected Part 5 completed display anchor'
+    return s.replace(old,new,1)
 def patch_app_labels(s):
     s=patch_app(s)
     s=replace_once_or_done(s,"+E(r)+'</p>').join('')+'</div>';","+E(String(r).replace(q.correct===j?/^\\s*Đúng:\\s*/i:/^\\s*Sai:\\s*/i,''))+'</p>').join('')+'</div>';")
     s=replace_once_or_done(s,"+E(o.why)+'</p>':'').join('');","+E(String(o.why).replace(j===q.correct?/^\\s*Đúng:\\s*/i:/^\\s*Sai:\\s*/i,''))+'</p>':'').join('');")
-    return s
+    return patch_completed_display(s)
 def patch_grammar_labels(s):
     s=patch_grammar(s)
     return replace_once_or_done(s,"+E(q.options[i].why)+'</p>':'').join('')","+E(String(q.options[i].why).replace(i===q.correct?/^\\s*Đúng:\\s*/i:/^\\s*Sai:\\s*/i,''))+'</p>':'').join('')")

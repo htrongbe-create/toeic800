@@ -240,7 +240,7 @@ async function boot(){
  try{
   const theme=read('ec-v201-theme','light');root.document.documentElement.dataset.theme=theme==='dark'?'dark':'light';
   if(!C)throw Error('Không mở được kho SRS gốc');
-  const r=await fetch('vocab-topics-data.json',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
+  const r=await fetch('vocab-topics-data.json?v=__TOPIC_DATA_HASH__',{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);
   reg=registry(await r.json());
   $('family').innerHTML=option('all','Tất cả nhóm')+reg.data.families.map(f=>option(f.id,f.label+' ('+f.count+')')).join('');
   $('topicCards').innerHTML='<button type="button" data-family="all">Toàn bộ<small>'+COUNT.toLocaleString('vi-VN')+' mục</small></button>'+reg.data.families.map(f=>'<button type="button" data-family="'+E(f.id)+'">'+E(f.label)+'<small>'+f.count.toLocaleString('vi-VN')+' mục</small></button>').join('');

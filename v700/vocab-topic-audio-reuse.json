@@ -1,0 +1,355 @@
+{
+  "schema": 1,
+  "status": "proposed-reuse-only-not-deployed",
+  "topicSourceSHA256": "c276b79e2648336182e322ee009f17fbafd26c2030b3183312f6f272fd96c0a8",
+  "existingRecordingsOnly": true,
+  "noNewAudioBytesRequired": true,
+  "confirmedMappings": [
+    {
+      "key": "revised",
+      "expectedTerm": "revised",
+      "expectedPOS": "adj.",
+      "expectedMeaning": "đã sửa",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v600/audio/v600-gloss-024.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Adjectival past participle vs part; same exact revised word, meaning đã sửa/đã sửa đổi.",
+      "originalSourceFile": "v86/v86-toeic.json",
+      "originalSourceSHA256": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+      "sourceRecord": {
+        "group": "v600-lr24-p2-14",
+        "term": "revised",
+        "pos": "part",
+        "vi": "đã sửa đổi",
+        "audioUS": "../v600/audio/v600-gloss-024.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-1e.json",
+      "detailedSenseMetadataSHA256": "75a6a05cd71e80f3c84e108cd2cd700b7530c595f25464707cc576fa4a815daf",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v600/audio/v600-gloss-024.mp3",
+      "actualAudioSHA256": "77101c988b32484de108dfc74297d2f566471a34849f867f6572aa16e354a30b",
+      "audioBytes": 7148,
+      "durationSeconds": 1.152,
+      "decodedDuration": 1.088,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "revised.",
+        "exact": true
+      }
+    },
+    {
+      "key": "reception desk",
+      "expectedTerm": "reception desk",
+      "expectedPOS": "n. phrase",
+      "expectedMeaning": "quầy lễ tân",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v600/audio/v600-gloss-008.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Exact noun phrase meaning quầy lễ tân.",
+      "originalSourceFile": "v86/v86-toeic.json",
+      "originalSourceSHA256": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+      "sourceRecord": {
+        "group": "v600-lr24-p2-01",
+        "term": "reception desk",
+        "pos": "n phr",
+        "vi": "quầy lễ tân",
+        "audioUS": "../v600/audio/v600-gloss-008.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-12.json",
+      "detailedSenseMetadataSHA256": "46ada1f76d99a2521004e6e9b656be1cd43a49c092e7b4c003834c3caf8c81ed",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v600/audio/v600-gloss-008.mp3",
+      "actualAudioSHA256": "b5561dc94799521eb17bf72155f0c0449ea68d71d532a3b70bf3345a83b53645",
+      "audioBytes": 8732,
+      "durationSeconds": 1.416,
+      "decodedDuration": 1.365375,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "reception desk.",
+        "exact": true
+      }
+    },
+    {
+      "key": "complimentary",
+      "expectedTerm": "complimentary",
+      "expectedPOS": "adj",
+      "expectedMeaning": "miễn phí",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v600/audio/v600-gloss-077.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same adjective free of charge, same exact sense.",
+      "originalSourceFile": "v86/v86-toeic.json",
+      "originalSourceSHA256": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+      "sourceRecord": {
+        "group": "v600-lr24-p5-12",
+        "term": "complimentary",
+        "pos": "adj",
+        "vi": "miễn phí (dịch vụ)",
+        "audioUS": "../v600/audio/v600-gloss-077.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-1c.json",
+      "detailedSenseMetadataSHA256": "1e0317d682841dce5e6d8647c800dc25195fbf98869138c35b367bbc11943518",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v600/audio/v600-gloss-077.mp3",
+      "actualAudioSHA256": "df8531233a4c150acbbaedeab6d06b6076d2974d67b2bdcc35497093be458cd8",
+      "audioBytes": 8588,
+      "durationSeconds": 1.392,
+      "decodedDuration": 1.3226875,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "complimentary.",
+        "exact": true
+      }
+    },
+    {
+      "key": "applicant",
+      "expectedTerm": "applicant",
+      "expectedPOS": "n.",
+      "expectedMeaning": "ứng viên",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v600/audio/v600-gloss-019.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same noun ứng viên/người nộp đơn.",
+      "originalSourceFile": "v86/v86-toeic.json",
+      "originalSourceSHA256": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+      "sourceRecord": {
+        "group": "v600-lr24-p2-10",
+        "term": "applicant",
+        "pos": "n",
+        "vi": "người nộp đơn",
+        "audioUS": "../v600/audio/v600-gloss-019.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-02.json",
+      "detailedSenseMetadataSHA256": "903e64d9378ff1c62c3003fd14636993fedc633248b67f147faac58577e13acf",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v600/audio/v600-gloss-019.mp3",
+      "actualAudioSHA256": "510009b1deaccc8b1abf9153331c7b7e341988c52346f7473365ed2aeb5f6ad6",
+      "audioBytes": 7148,
+      "durationSeconds": 1.152,
+      "decodedDuration": 1.088,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "applicant.",
+        "exact": true
+      }
+    },
+    {
+      "key": "depot",
+      "expectedTerm": "depot",
+      "expectedPOS": "n.",
+      "expectedMeaning": "kho trung chuyển",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v240/audio/v240-word-19-us.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same noun transport/distribution depot, kho trung chuyển/kho, bến.",
+      "originalSourceFile": "v240/vocab-data.js",
+      "originalSourceSHA256": "a093fd0bb099bc2da5111e821136ce6010f7f636acef6df49db191b87dcb7b1b",
+      "sourceRecord": {
+        "term": "depot",
+        "pos": "n.",
+        "vi": "kho, bến",
+        "audioUS": "audio/v240-word-19-us.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-1a.json",
+      "detailedSenseMetadataSHA256": "09c0d3644d4b2540734118fd1b342d5f39ff9240035a275cff7f56d75dbe9e1d",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v240/audio/v240-word-19-us.mp3",
+      "actualAudioSHA256": "57258884d2149266c3a0c1c2c2eb6c0f1bffd0db0c4de14189b06962af60ec15",
+      "audioBytes": 5708,
+      "durationSeconds": 0.912,
+      "decodedDuration": 0.853375,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "Depot.",
+        "exact": true
+      }
+    },
+    {
+      "key": "directory",
+      "expectedTerm": "directory",
+      "expectedPOS": "n.",
+      "expectedMeaning": "danh bạ",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v600/audio/v600-gloss-076.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same noun, target danh bạ vs source danh bạ/danh mục.",
+      "originalSourceFile": "v86/v86-toeic.json",
+      "originalSourceSHA256": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+      "sourceRecord": {
+        "group": "v600-lr24-p5-09",
+        "term": "directory",
+        "pos": "n",
+        "vi": "danh bạ, danh mục",
+        "audioUS": "../v600/audio/v600-gloss-076.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-13.json",
+      "detailedSenseMetadataSHA256": "a687165d4294a3a8acf232e6bf94a5dd1c889f0098a8c345fcf265c7efe825f0",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v600/audio/v600-gloss-076.mp3",
+      "actualAudioSHA256": "ca62b8b1acdcb8513d4e4468b752900191ebc75ca0e766d56a4fc711d65ea991",
+      "audioBytes": 6860,
+      "durationSeconds": 1.104,
+      "decodedDuration": 1.045375,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "directory.",
+        "exact": true
+      }
+    },
+    {
+      "key": "induction",
+      "expectedTerm": "induction",
+      "expectedPOS": "n.",
+      "expectedMeaning": "hướng dẫn nhập môn",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v240/audio/v240-word-11-us.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same noun onboarding/orientation, Vietnamese hướng dẫn nhập môn/hội nhập.",
+      "originalSourceFile": "v240/vocab-data.js",
+      "originalSourceSHA256": "a093fd0bb099bc2da5111e821136ce6010f7f636acef6df49db191b87dcb7b1b",
+      "sourceRecord": {
+        "term": "induction",
+        "pos": "n.",
+        "vi": "hướng dẫn hội nhập",
+        "audioUS": "audio/v240-word-11-us.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-18.json",
+      "detailedSenseMetadataSHA256": "c954a169e209c4013fa516176235e0f41808b5efd296d151ea23c2dd6404758e",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v240/audio/v240-word-11-us.mp3",
+      "actualAudioSHA256": "e0a4a7abcf6b851ed17abe98f23f5e4562888ed4637f32445d06c04ef324a2c8",
+      "audioBytes": 5276,
+      "durationSeconds": 0.84,
+      "decodedDuration": 0.789375,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "induction.",
+        "exact": true
+      }
+    },
+    {
+      "key": "preview",
+      "expectedTerm": "preview",
+      "expectedPOS": "n.",
+      "expectedMeaning": "bản xem trước",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v240/audio/v240-word-20-us.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Source n./v. sense matches selected noun bản xem trước; source example private preview is noun.",
+      "originalSourceFile": "v240/vocab-data.js",
+      "originalSourceSHA256": "a093fd0bb099bc2da5111e821136ce6010f7f636acef6df49db191b87dcb7b1b",
+      "sourceRecord": {
+        "term": "preview",
+        "pos": "n./v.",
+        "vi": "buổi xem trước; xem trước",
+        "audioUS": "audio/v240-word-20-us.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-19.json",
+      "detailedSenseMetadataSHA256": "624b37bc1aa05159a78e2edc9de39a941ad3db80f00dca647f50c8a4e500d7a9",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v240/audio/v240-word-20-us.mp3",
+      "actualAudioSHA256": "0d7a04ecf2196f493757a6214fe7c5b3bcc96b03bc188ba982daf90b3e190465",
+      "audioBytes": 5996,
+      "durationSeconds": 0.96,
+      "decodedDuration": 0.896,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "preview",
+        "exact": true
+      }
+    },
+    {
+      "key": "lectern",
+      "expectedTerm": "lectern",
+      "expectedPOS": "n.",
+      "expectedMeaning": "bục phát biểu",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v400/audio/v400-word-02-us.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same noun: podium/reading stand, Vietnamese bục phát biểu versus bục đặt tài liệu.",
+      "originalSourceFile": "v400/vocab-data.js",
+      "originalSourceSHA256": "198e7fae70add06b9ba841477248e1845a9c5060e88b825352fc28a8c839645b",
+      "sourceRecord": {
+        "term": "lectern",
+        "pos": "n.",
+        "vi": "bục đặt tài liệu",
+        "audioUS": "../v400/audio/v400-word-02-us.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-08.json",
+      "detailedSenseMetadataSHA256": "18d47b213df476103dc1d246d4d3227312d341d02a90ba6eb177d1d0ef18afce",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v400/audio/v400-word-02-us.mp3",
+      "actualAudioSHA256": "0cf65ddf7b23ce1b0de5b7446b0630c36d9b668e4371e2237880dab3f9ddbfe6",
+      "audioBytes": 6428,
+      "durationSeconds": 1.032,
+      "decodedDuration": 0.981375,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "lectern",
+        "exact": true
+      }
+    },
+    {
+      "key": "informative",
+      "expectedTerm": "informative",
+      "expectedPOS": "adj.",
+      "expectedMeaning": "nhiều thông tin",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v600/audio/v600-gloss-027.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Same adjective, nhiều thông tin/cung cấp nhiều thông tin.",
+      "originalSourceFile": "v86/v86-toeic.json",
+      "originalSourceSHA256": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+      "sourceRecord": {
+        "group": "v600-lr24-p2-17",
+        "term": "informative",
+        "pos": "adj.",
+        "vi": "cung cấp nhiều thông tin",
+        "audioUS": "../v600/audio/v600-gloss-027.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-17.json",
+      "detailedSenseMetadataSHA256": "23bc0ddd6fc7009efaca4625074b7f951e4c2441d730dd758cc70eed062dca2a",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v600/audio/v600-gloss-027.mp3",
+      "actualAudioSHA256": "4a859801ac52ef4670a250914c14ec27d64f02bfb6e9cfc4b698a91e9ed00fea",
+      "audioBytes": 7580,
+      "durationSeconds": 1.224,
+      "decodedDuration": 1.173375,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "informative.",
+        "exact": true
+      }
+    },
+    {
+      "key": "raised bed",
+      "expectedTerm": "raised bed",
+      "expectedPOS": "n. phrase",
+      "expectedMeaning": "luống trồng được nâng cao",
+      "existingAudioUSBefore": "",
+      "proposedAudioUS": "v240/audio/v240-word-8-us.mp3",
+      "accentEvidence": "Explicit audioUS field in detailed sense and original source record; no acoustic accent inference.",
+      "senseReview": "Exact noun phrase raised planting bed, same meaning.",
+      "originalSourceFile": "v240/vocab-data.js",
+      "originalSourceSHA256": "a093fd0bb099bc2da5111e821136ce6010f7f636acef6df49db191b87dcb7b1b",
+      "sourceRecord": {
+        "term": "raised bed",
+        "pos": "n. phrase",
+        "vi": "luống trồng nâng",
+        "audioUS": "audio/v240-word-8-us.mp3"
+      },
+      "detailedSenseMetadata": "v700/vocab-search-details-1e.json",
+      "detailedSenseMetadataSHA256": "75a6a05cd71e80f3c84e108cd2cd700b7530c595f25464707cc576fa4a815daf",
+      "publicURL": "https://htrongbe-create.github.io/toeic800/v240/audio/v240-word-8-us.mp3",
+      "actualAudioSHA256": "2a95c01153182ac858ec425a0bf184cf0ec12cf34fa67c6352c52f092193a20b",
+      "audioBytes": 5564,
+      "durationSeconds": 0.888,
+      "decodedDuration": 0.832,
+      "localASR": {
+        "model": "Systran/faster-whisper-base.en@3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+        "recognized": "raised bed.",
+        "exact": true
+      }
+    }
+  ],
+  "held": [
+    {
+      "key": "caretaker",
+      "reason": "isolated local ASR did not exactly confirm word; no mapping proposed",
+      "rawASR": "caretico",
+      "audioUS": "v400/audio/v400-word-05-us.mp3"
+    }
+  ],
+  "totalVerifiedExistingBytes": 75028,
+  "evidenceSHA256": "e400437bd2aa805268a5181fd9a7fb7d5135ad7b6500ec6b0ceee26b53e2f18a"
+}

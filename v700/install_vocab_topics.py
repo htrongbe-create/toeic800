@@ -149,6 +149,54 @@ def safeaudio(s,accent):
     for p in paths:
         if isinstance(p,str) and re.fullmatch(r'[a-zA-Z0-9_-]+(?:/[a-zA-Z0-9_.-]+)+\.mp3',p) and '..' not in p.split('/') and not p.startswith('/'):return p
     return ''
+AUDIO_REUSE_SHA='129fa4273a81cf18ea9783690c297a44520bf904d7a959b441e91c657aa12232'
+def load_audio_reuse(site,entries):
+    """Exact original term and audioUS record, independently confirmed audio.
+    The original bank is immutable; current dictionary shards may gain refs.
+    load_dict already validates each regenerated shard against its index hash.
+    The private manifest is build-only and must match the audited source pin.
+    """
+    site=Path(site);p=SRC/'vocab-topic-audio-reuse.json'
+    assert hashes(p)==AUDIO_REUSE_SHA,'Pronunciation audit pin does not match'
+    audit=json.loads(p.read_bytes())
+    assert audit['schema']==1 and audit['existingRecordingsOnly'] is True and audit['noNewAudioBytesRequired'] is True
+    mappings=audit['confirmedMappings'];assert len(mappings)==11 and len({x['key'] for x in mappings})==11 and len({x['proposedAudioUS'] for x in mappings})==11
+    original={};out={}
+    for m in mappings:
+        key=m['key'];rel=m['originalSourceFile'];src=m['sourceRecord'];path=m['proposedAudioUS']
+        assert m['expectedTerm']==key==src['term'] and m['existingAudioUSBefore']==''
+        assert re.fullmatch(r'[a-f0-9]{64}',m['actualAudioSHA256']) and m['audioBytes']>0
+        assert re.fullmatch(r'v(?:240|400|600)/audio/[A-Za-z0-9_-]+\.mp3',path)
+        assert m['localASR']['exact'] is True and m['localASR']['recognized'].lower().strip().rstrip('.')==key
+        assert m['publicURL']=='https://htrongbe-create.github.io/toeic800/'+path
+        assert rel in ('v86/v86-toeic.json','v240/vocab-data.js','v400/vocab-data.js')
+        if rel not in original:
+            assert hashes(site/rel)==m['originalSourceSHA256'],rel
+            raw=(site/rel).read_text()
+            if rel.endswith('.json'):
+                original[rel]={g['id']:g.get('vocab',[])+[r for q in g.get('questions',[]) for r in q.get('vocab',[])] for g in json.loads(raw)['lessons']}
+            else:
+                anchor='window.EC240Vocabulary=' if rel.startswith('v240/') else '.concat('
+                original[rel]=json.JSONDecoder().raw_decode(raw.split(anchor,1)[1].lstrip())[0]
+        source_rows=original[rel][src['group']] if 'group' in src else original[rel]
+        found=[r for r in source_rows if (r.get('term') or r.get('en'))==src['term'] and all(r.get(k)==src[k] for k in ('vi','pos','audioUS'))]
+        assert len(found)==1,(key,'original audioUS record mismatch')
+        if src['audioUS'].startswith('../'):canonical=src['audioUS'][3:]
+        elif src['audioUS'].startswith('audio/'):canonical=rel.split('/')[0]+'/'+src['audioUS']
+        else:canonical=''
+        assert canonical==path,(key,'original relative path mismatch')
+        donor=[x for x in entries[key]['senses'] if x['vi']==src['vi'] and x['pos']==src['pos'] and path in x.get('audio',{}).get('audioUS',[])]
+        assert len(donor)==1,(key,'exact donor sense lacks audited US recording')
+        target=[x for x in entries[key]['senses'] if x['vi']==m['expectedMeaning'] and x['pos']==m['expectedPOS']]
+        assert len(target)==1 and not safeaudio(target[0],'audioUS'),(key,'exact target changed or already has audio')
+        out[key]=m
+    assert sum(m['audioBytes'] for m in mappings)==audit['totalVerifiedExistingBytes']==75028
+    return out
+def apply_audio_reuse(selected,audited):
+    for key,m in audited.items():
+        r=selected[key]
+        assert (r['term'],r['pos'],r['vi'],r['audioUS'])==(m['expectedTerm'],m['expectedPOS'],m['expectedMeaning'],m['existingAudioUSBefore'])
+        r['audioUS']=m['proposedAudioUS']
 def general_topic(e,s):
     if len(words(e['key']))>1:return 'general-phrases'
     p=text_norm(s['pos']).replace('.','').strip()
@@ -220,6 +268,7 @@ def build(site):
         selected[k]=record(e,s,t,basis,frequent);used.add(n)
         if len(selected)==LIMIT:break
     assert len(selected)==LIMIT,(len(selected),len(c))
+    apply_audio_reuse(selected,load_audio_reuse(site,entries))
     stats=collections.Counter(r['topic'] for r in selected.values())
     families=[{'id':id,'label':label,'topics':[topics[t] for t in ts],'count':sum(stats[t] for t in ts)} for id,label,ts in FAMILIES]
     data={'schema':1,'count':LIMIT,'sourceHeadwords':index['stats']['headwords'],'sourceSenses':index['stats']['senses'],
@@ -259,8 +308,21 @@ def install(site):
     app=patch_app((folder/'app.js').read_text())
     study=patch_study((folder/'vocab-study.html').read_text())
     html=pin((folder/'index.html').read_text(),app)
-    for a in ASSETS:shutil.copyfile(SRC/a,folder/a)
-    (folder/'vocab-topics-data.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n')
+    # Data and its loader cache pins are coupled. The public JSON keeps its
+    # original URL/path, but a new content hash always forces a versioned fetch.
+    raw=(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n').encode()
+    data_hash=hashlib.sha256(raw).hexdigest()
+    js=(SRC/'vocab-topics.js').read_text()
+    assert js.count('__TOPIC_DATA_HASH__')==1
+    js=js.replace('__TOPIC_DATA_HASH__',data_hash[:12])
+    js_hash=hashlib.sha256(js.encode()).hexdigest()
+    topic_html=(SRC/'vocab-topics.html').read_text()
+    topic_html,n=re.subn(r'(<script defer src="vocab-topics\.js)(?:\?v=[A-Za-z0-9_-]+)?("></script>)',lambda m:m[1]+'?v='+js_hash[:12]+m[2],topic_html)
+    assert n==1
+    shutil.copyfile(SRC/'vocab-topics.css',folder/'vocab-topics.css')
+    (folder/'vocab-topics.js').write_text(js)
+    (folder/'vocab-topics.html').write_text(topic_html)
+    (folder/'vocab-topics-data.json').write_bytes(raw)
     for name,s in [('app.js',app),('index.html',html),('vocab-study.html',study)]: (folder/name).write_text(s)
     return data
 if __name__=='__main__':
