@@ -96,16 +96,28 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.locator('#ec700q-close').click();await page.waitForTimeout(500);
   assert.equal(await page.locator('#ec700-quick:not([hidden])').count(),0,'dismissed selection reopened');
   await page.evaluate(()=>getSelection().removeAllRanges());
-  // Real desktop drag across two known words, not a direct lookup API invocation.
-  await page.setViewportSize({width:1100,height:800});
-  const start=page.locator('main [data-ec240-word="produce"]').first();await start.scrollIntoViewIfNeeded();
-  const end=start.locator('xpath=following-sibling::span[1]');assert.equal(await end.getAttribute('data-ec240-word'),'market');
-  const a=await start.boundingBox(),b=await end.boundingBox();
-  await page.mouse.move(a.x+0.5,a.y+a.height/2);await page.mouse.down();await page.mouse.move(b.x+b.width-0.3,b.y+b.height/2,{steps:12});await page.mouse.up();
-  await page.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
-  await page.locator('#ec700q-body').getByText('chợ nông sản',{exact:false}).first().waitFor({timeout:45000});
-  assert.match(await page.locator('#ec700q-title').innerText(),/produce market/i);
-  await page.locator('#ec700q-close').click();await page.evaluate(()=>getSelection().removeAllRanges());
+  // Real desktop selection in a fresh page; center the actual visible text
+  // to avoid a sticky toolbar or residual modal focus covering the pointer.
+  const desk=await browser.newPage({viewport:{width:1100,height:800}});
+  const selectionFailures=[];
+  try{
+   await desk.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=7&mode=questions&group=9');
+   const start=desk.locator('main [data-ec240-word="produce"]').first();
+   await start.waitFor({timeout:45000});
+   await start.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest'}));
+   const geometry=await start.evaluate(e=>{
+    const end=e.nextElementSibling;if(end?.dataset.ec240Word!=='market')throw Error('Expected adjacent market word');
+    const a=e.getBoundingClientRect(),b=end.getBoundingClientRect(),from={x:a.left+0.5,y:a.top+a.height/2},to={x:b.right-0.4,y:b.top+b.height/2};
+    const hit=p=>document.elementFromPoint(p.x,p.y);return {from,to,fromOK:e.contains(hit(from)),toOK:end.contains(hit(to)),fromHit:hit(from)?.outerHTML.slice(0,140),toHit:hit(to)?.outerHTML.slice(0,140),select:getComputedStyle(e).userSelect};
+   });
+   console.log('Desktop drag geometry:',JSON.stringify(geometry));assert.ok(geometry.fromOK&&geometry.toOK,'Target text is covered or outside the visible viewport');
+   await desk.mouse.move(geometry.from.x,geometry.from.y);await desk.mouse.down();await desk.mouse.move(geometry.to.x,geometry.to.y,{steps:12});await desk.mouse.up();
+   const selected=await desk.evaluate(()=>({text:getSelection()?.toString(),anchor:getSelection()?.anchorNode?.parentElement?.outerHTML.slice(0,140),focus:getSelection()?.focusNode?.parentElement?.outerHTML.slice(0,140)}));console.log('Desktop actual selection:',JSON.stringify(selected));assert.match(selected.text,/produce market/i,'Actual pointer selection not the expected phrase');
+   await desk.locator('#ec700-quick:not([hidden])').waitFor({timeout:12000});
+   await desk.locator('#ec700q-body').getByText('chợ nông sản',{exact:false}).first().waitFor({timeout:12000});
+   assert.match(await desk.locator('#ec700q-title').innerText(),/produce market/i);
+   await desk.locator('#ec700q-close').click();console.log('PASS actual desktop drag across produce market');
+  }catch(e){selectionFailures.push(String(e));console.error('DESKTOP SELECTION FAILED:',e)}finally{await desk.close()}
   await page.setViewportSize({width:320,height:700});
   await page.goto(base+'/v201/v700.html?skill=listening&exam=LR50&part=4&mode=full&group=1');
   const word=page.locator('main [data-ec240-word="contractors"]').first();
@@ -124,7 +136,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   const phone=await browser.newPage({viewport:{width:375,height:812},isMobile:true,hasTouch:true,deviceScaleFactor:2});
   try{
    await phone.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=5&mode=questions&group=1');
-   await phone.locator('main').getByText(/The reception desk remains staffed/).first().waitFor({timeout:45000});
+   await phone.waitForFunction(()=>document.querySelector('main')?.innerText.includes('The reception desk remains staffed'),{},{timeout:45000});
    await phone.evaluate(()=>{
     const main=document.querySelector('main'),walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT);
     let t;while(t=walker.nextNode()){const i=t.textContent.indexOf('workshop');if(i<0)continue;const e=t.parentElement;if(!e.getClientRects().length)continue;
@@ -137,6 +149,9 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    assert.equal(await phone.locator('#ec700q-title').innerText(),'workshop');
    assert.ok(await phone.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
    assert.equal(await phone.locator('#ec700-vocab-search[open]').count(),0);
+   await phone.locator('#ec700q-detail > .ec700vs-actions [data-vocab-say="en-US"]').click();
+   await phone.waitForFunction(()=>/Giọng thiết bị|Đang phát MP3/.test(document.querySelector('#ec700q-status')?.textContent||''),{},{timeout:45000});
+   await phone.locator('#ec700q-close').click();assert.equal(await phone.locator('#ec700-quick:not([hidden])').count(),0);
   }finally{await phone.close()}
   console.log('PASS actual LR01 Part 5 workshop selection in touch-capable browser with native-style selection and no pointerup');
   // The user's iPhone example selects a word in a grammar-practice prompt.
@@ -170,6 +185,6 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.goto(base+'/v700/index.html#home');await page.locator('.ec260-lookup-button').click();await page.locator('#ec700-vocab-search[open]').waitFor();await query('obstruct','obstruct',['cản trở']);
   const audioReq=page.waitForRequest(r=>r.url().includes('/v600/audio/v600-word-01-us.mp3'),{timeout:45000});await list.locator('details[open] [data-vocab-say="en-US"]').filter({hasText:'MP3'}).first().click();await audioReq;console.log('PASS existing actual vocabulary MP3 requested by US button');
   await query('swing','swing',['xích đu']);await list.locator('details[open] [data-vocab-save]').first().click();await page.waitForFunction(()=>document.querySelector('#ec700vs-action-status').textContent.includes('Đã lưu'),{},{timeout:45000});
-  const after=await stored();assert.deepEqual(after['ec-v27-state'].cards.testword,seeds['ec-v27-state'].cards.testword);assert.equal(after['ec-v27-state'].cards.swing.vi,'xích đu');for(const k of keys.filter(k=>k!=='ec-v27-state'))assert.deepEqual(after[k],seeds[k]);assert.ok(reqs.every(x=>x.startsWith(base+'/')));assert.deepEqual(errors,[]);console.log('PASS explicit SRS save adds selected meaning only, pre-existing card/history unchanged, same-origin requests only, zero page errors');
+  const after=await stored();assert.deepEqual(after['ec-v27-state'].cards.testword,seeds['ec-v27-state'].cards.testword);assert.equal(after['ec-v27-state'].cards.swing.vi,'xích đu');for(const k of keys.filter(k=>k!=='ec-v27-state'))assert.deepEqual(after[k],seeds[k]);assert.ok(reqs.every(x=>x.startsWith(base+'/')));assert.deepEqual(errors,[]);assert.deepEqual(selectionFailures,[],'Actual desktop drag must pass');console.log('PASS explicit SRS save adds selected meaning only, pre-existing card/history unchanged, same-origin requests only, zero page errors');
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}
 })().catch(e=>{console.error(e);process.exit(1)});
