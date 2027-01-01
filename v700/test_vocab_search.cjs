@@ -107,8 +107,15 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    await start.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest'}));
    const geometry=await start.evaluate(e=>{
     const end=e.nextElementSibling;if(end?.dataset.ec240Word!=='market')throw Error('Expected adjacent market word');
-    const a=e.getBoundingClientRect(),b=end.getBoundingClientRect(),from={x:a.left+0.5,y:a.top+a.height/2},to={x:b.right-0.4,y:b.top+b.height/2};
-    const hit=p=>document.elementFromPoint(p.x,p.y);return {from,to,fromOK:e.contains(hit(from)),toOK:end.contains(hit(to)),fromHit:hit(from)?.outerHTML.slice(0,140),toHit:hit(to)?.outerHTML.slice(0,140),select:getComputedStyle(e).userSelect};
+    const a=e.getBoundingClientRect(),b=end.getBoundingClientRect(),from={x:a.left+0.5,y:a.top+a.height/2};
+    // Inline span edges may hit the containing paragraph (the actual text remains
+    // selectable), so use caret geometry, not a subpixel hit-target assumption.
+    const caret=p=>{const r=document.caretRangeFromPoint?.(p.x,p.y);return r?{node:r.startContainer,offset:r.startOffset}:null};
+    const y=b.top+b.height/2,last=end.firstChild;
+    const candidates=[0.5,1,1.5,2,2.5,3,3.5,4].map(n=>({x:b.right-n,y}));
+    const to=candidates.find(p=>{const c=caret(p);return c?.node===last&&c.offset===last.textContent.length})||{x:b.right-1.5,y};
+    const hit=p=>document.elementFromPoint(p.x,p.y);const c=caret(to);
+    return {from,to,fromOK:e.contains(hit(from))||hit(from)===e.parentElement,toOK:end.contains(hit(to))||hit(to)===end.parentElement,fromHit:hit(from)?.outerHTML.slice(0,140),toHit:hit(to)?.outerHTML.slice(0,140),endCaret:c?.offset,endText:c?.node?.textContent?.slice(0,50),select:getComputedStyle(e).userSelect};
    });
    console.log('Desktop drag geometry:',JSON.stringify(geometry));assert.ok(geometry.fromOK&&geometry.toOK,'Target text is covered or outside the visible viewport');
    await desk.mouse.move(geometry.from.x,geometry.from.y);await desk.mouse.down();await desk.mouse.move(geometry.to.x,geometry.to.y,{steps:12});await desk.mouse.up();
@@ -129,7 +136,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.setViewportSize({width:390,height:844});
   await page.goto(base+'/v700/index.html#vocab');await page.locator('main [data-full-vocab]').click();await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});
   assert.equal(await browse.getAttribute('aria-selected'),'true');await page.locator('#ec700vs-close').click();
-  console.log('PASS actual mobile selection in LR01, desktop drag phrase, latest real Listening script and direct whole glossary');
+  console.log('PASS actual mobile selection in LR01, latest real Listening script and direct whole glossary');
   // Actual iPhone screenshot route: Part 5 LR01, first question, workshop.
   // Native touch menu may consume pointerup; emulate that selection event sequence
   // in a real Chromium touch-capable context.
