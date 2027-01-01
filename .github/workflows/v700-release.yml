@@ -429,6 +429,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"
           node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
           node v700/integration.cjs "$RUNNER_TEMP/site"
@@ -436,11 +437,10 @@ jobs:
           node v700/dictation-test.cjs "$RUNNER_TEMP/site"
           node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
           node v700/sentence-test.cjs "$RUNNER_TEMP/site"
-          EC50_TEST_EXAM=LR25 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR26 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
-          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
       - uses: actions/configure-pages@v5
         if: github.ref == 'refs/heads/main'
