@@ -879,7 +879,7 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           base='7636ad99ca31166c7038a424ab20bd30254c0265'
-          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_clarity.py','v700/apply_reading_clarity.py','v700/test_reading_clarity.cjs','v700/install_vocab_search.py','v700/test_part6_quality.cjs'} | {'v700/reading-final-ambiguities/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/'+f for f in ['install_vocab_topics.py','test_vocab_topics.py','vocab-topics-curation.txt','vocab-topics-test.cjs','vocab-topics.css','vocab-topics.html','vocab-topics.js']}
+          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality.py','v700/install_reading_clarity.py','v700/apply_reading_clarity.py','v700/test_reading_clarity.cjs','v700/install_vocab_search.py','v700/test_part6_quality.cjs','v700/revisions/revision-test.cjs'} | {'v700/reading-final-ambiguities/'+f for f in ['candidates.json','manifest.json','qa.json']} | {'v700/'+f for f in ['install_vocab_topics.py','test_vocab_topics.py','vocab-topics-curation.txt','vocab-topics-test.cjs','vocab-topics.css','vocab-topics.html','vocab-topics.js']}
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
@@ -932,8 +932,9 @@ jobs:
           node v700/test_lr13_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_lr14_part7_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_part6_quality.cjs "$RUNNER_TEMP/site"
-          node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_clarity.cjs "$RUNNER_TEMP/site"
+          node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
+          node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/smoke.cjs "$RUNNER_TEMP/site"
@@ -948,7 +949,6 @@ jobs:
           EC50_TEST_EXAM=LR06 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
           node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
-          node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
           node v700/test_backup.cjs "$RUNNER_TEMP/site"
           node v700/adaptive-test.cjs "$RUNNER_TEMP/site"
       - uses: actions/configure-pages@v5
