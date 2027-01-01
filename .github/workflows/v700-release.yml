@@ -46,7 +46,7 @@ jobs:
   assemble:
     name: Assemble and test unified English Compass
     needs: smoke
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]'))) && !contains(github.event.head_commit.message, '[vocab-maintenance]') && !contains(github.event.head_commit.message, '[study-maintenance]') && !contains(github.event.head_commit.message, '[single-words-maintenance]') && !contains(github.event.head_commit.message, '[autocomplete-maintenance]') && !contains(github.event.head_commit.message, '[quality-maintenance]')
+    if: github.event_name == 'push' && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]'))) && !contains(github.event.head_commit.message, '[vocab-maintenance]') && !contains(github.event.head_commit.message, '[study-maintenance]') && !contains(github.event.head_commit.message, '[single-words-maintenance]') && !contains(github.event.head_commit.message, '[autocomplete-maintenance]') && !contains(github.event.head_commit.message, '[quality-maintenance]') && !contains(github.event.head_commit.message, '[audio-quality-maintenance]')
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     permissions:
@@ -853,6 +853,108 @@ jobs:
   deploy_quality:
     name: Publish reviewed TOEIC explanations
     needs: assemble_quality
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+  assemble_audio_quality:
+    name: Test actual revised Part2 audio and archived attempts
+    needs: smoke
+    if: github.event_name == 'push' && contains(github.event.head_commit.message, '[audio-quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: v700
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check exact previous verified release and bounded source change set
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          base='b0c16679ef67ad7c0f8d36e10ce918b7dac7f107'
+          allowed={'.github/workflows/v700-release.yml','v700/install_ec50.py','v700/install_quality_revisions.py','v700/apply_audio_quality_maintenance.py','v700/apply_quality_maintenance.py','v700/test_pilot_quality.cjs','v700/revisions/revision-test.cjs'} | {'v700/quality-revisions/'+x for x in ['manifest.json','candidate-audio-groups.json','audio-manifest.json','asr-raw.json','asr-final.json','qa-final.json']+[f'pilot-audio-{i:02d}.zip' for i in range(1,12)]}
+          changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
+          assert changed==allowed,(changed-allowed,allowed-changed)
+          repo=os.environ['GITHUB_REPOSITORY']
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53092563893'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']==base
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18382482972'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53092563893
+          assert art['digest']=='sha256:b0957b4a185cd3f7245e2bbb1afb31d6c666468bed0c82352710ae6c50fdf346'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53092563893
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Preserve 50 exams and past results; install 27 independently checked revisions and 108 MP3
+        run: |
+          python - <<'PY'
+          import os,tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
+              t.extractall(site,filter='data')
+          PY
+          python v700/apply_audio_quality_maintenance.py "$RUNNER_TEMP/site"
+          python v700/test_vocab_index.py "$RUNNER_TEMP/site"
+          node v700/test_single_words.cjs "$RUNNER_TEMP/site"
+          node v700/test_backup.cjs --unit
+          node v700/adaptive-test.cjs "$RUNNER_TEMP/site" --unit-only
+      - name: Browser verify all core routes, backup and real adaptive behavior
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_pilot_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_quality.cjs "$RUNNER_TEMP/site"
+          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
+          node v700/smoke.cjs "$RUNNER_TEMP/site"
+          node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
+          node v700/integration.cjs "$RUNNER_TEMP/site"
+          node v700/shadowing-test.cjs "$RUNNER_TEMP/site"
+          node v700/dictation-test.cjs "$RUNNER_TEMP/site"
+          node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
+          node v700/sentence-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR26 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
+          node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
+          node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
+          node v700/test_backup.cjs "$RUNNER_TEMP/site"
+          node v700/adaptive-test.cjs "$RUNNER_TEMP/site"
+      - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: ${{ runner.temp }}/site
+          retention-days: 30
+  deploy_audio_quality:
+    name: Publish verified revised Part2 listening
+    needs: assemble_audio_quality
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     permissions:

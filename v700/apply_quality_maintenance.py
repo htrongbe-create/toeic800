@@ -6,9 +6,9 @@ def digest(p):
 def snapshot(site):return {str(p.relative_to(site)):digest(p) for p in site.rglob('*') if p.is_file()}
 def apply(site):
     before=snapshot(site)
-    assert before['v700/vocab-search-index.json']=='26922e17d2667dda8eca0e717e7c82a1cf93d3954ec181e6917045856fcae1ba'
-    assert before['v700/revision-data.js']=='044d32d90e093527f4ceee78a0309945ede57f9200f64fc35763e13957937c77'
-    assert before['v700/adaptive-index.json']=='1bcdac1c6aedcbbcdfa465bcd251991ed9cbf4c4fcf02963c4a005a3290d7d95'
+    assert before['v700/vocab-search-index.json']=='30b7cfcc5cf594fb0d7752c9407af1deb55ec4c6aba5ded97efe8bac66b5a12b'
+    assert before['v700/revision-data.js']=='40700f846778e18fa8f2f5b519d1abe0bec47e9fddcd49aeec53b91e75d93e06'
+    assert before['v700/adaptive-index.json']=='1f6555a30e071e8265c11877d20c72fa701a0d2974e3d78c97455b73fc40406f'
     result=install(site);after=snapshot(site)
     assert set(before)<=set(after)
     added=set(after)-set(before);assert added<=PUBLIC_ADDED,added

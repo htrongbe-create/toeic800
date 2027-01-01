@@ -316,6 +316,9 @@ def install(site,root=SRC):
     if (root/'option-reasons/manifest.json').is_file():
         from install_option_reasons import install as install_reasons
         install_reasons(site,root)
+    if (root/'install_quality_revisions.py').is_file():
+        from install_quality_revisions import install as install_pilot_revisions
+        install_pilot_revisions(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -362,6 +365,9 @@ def publication_paths(root=SRC):
     if (root/'install_quality.py').is_file():
         from install_quality import PUBLIC_ADDED as quality_added
         result.update(quality_added)
+    if (root/'install_quality_revisions.py').is_file():
+        from install_quality_revisions import public_paths as pilot_paths
+        result.update(pilot_paths(root/'quality-revisions'))
     return result
 
 if __name__=='__main__':

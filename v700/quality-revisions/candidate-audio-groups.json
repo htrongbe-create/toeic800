@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "v700-repair-r2-lr12-p2-01",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-01"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-01-q1",
+        "en": "Has anyone tested the new access badges at the side door?",
+        "vi": "Có ai thử thẻ ra vào mới ở cửa bên chưa?",
+        "options": [
+          {
+            "en": "The ID card printer needs a new ribbon.",
+            "vi": "Máy in thẻ định danh cần dải mực mới.",
+            "why": "Nói đến máy in thẻ, không xác nhận ai đã thử thẻ."
+          },
+          {
+            "en": "Rita used hers to get in this morning.",
+            "vi": "Rita đã dùng thẻ của mình để vào sáng nay.",
+            "why": "Việc Rita đã dùng thẻ để vào xác nhận đã có người thử thẻ."
+          },
+          {
+            "en": "The side door is next to the service entrance.",
+            "vi": "Cửa bên nằm cạnh lối vào dịch vụ.",
+            "why": "Chỉ vị trí cửa, không nói việc thử thẻ."
+          }
+        ],
+        "correct": 1,
+        "why": "Has anyone...? hỏi đã có người thử chưa; việc Rita dùng thẻ vào cửa xác nhận thẻ đã được thử.",
+        "evidence": "Has anyone tested the new access badges at the side door?\nRita used hers to get in this morning.",
+        "evidenceVi": "Có ai thử thẻ ra vào mới ở cửa bên chưa?\nRita đã dùng thẻ của mình để vào sáng nay.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-01-s1",
+        "en": "Has anyone tested the new access badges at the side door?",
+        "vi": "Có ai thử thẻ ra vào mới ở cửa bên chưa?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-01-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-01-s2",
+        "en": "The ID card printer needs a new ribbon.",
+        "vi": "Máy in thẻ định danh cần dải mực mới.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-01-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-01-s3",
+        "en": "Rita used hers to get in this morning.",
+        "vi": "Rita đã dùng thẻ của mình để vào sáng nay.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-01-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-01-s4",
+        "en": "The side door is next to the service entrance.",
+        "vi": "Cửa bên nằm cạnh lối vào dịch vụ.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-01-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-02",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-02"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-02-q1",
+        "en": "Why are the brochures printed on both sides?",
+        "vi": "Vì sao tờ giới thiệu in cả hai mặt?",
+        "options": [
+          {
+            "en": "The printer is being serviced this afternoon.",
+            "vi": "Máy in đang được bảo dưỡng chiều nay.",
+            "why": "Nói tình trạng máy in, không giải thích mục đích in hai mặt."
+          },
+          {
+            "en": "We wanted to keep printing costs down.",
+            "vi": "Chúng tôi muốn giảm chi phí in ấn.",
+            "why": "Nêu mục đích in hai mặt để giảm chi phí in."
+          },
+          {
+            "en": "The brochures are stacked by the front desk.",
+            "vi": "Các tập giới thiệu được xếp cạnh quầy lễ tân.",
+            "why": "Nêu vị trí các tập giới thiệu, không giải thích lý do in hai mặt."
+          }
+        ],
+        "correct": 1,
+        "why": "Why hỏi nguyên nhân/mục đích; giảm chi phí in là lý do in cả hai mặt.",
+        "evidence": "Why are the brochures printed on both sides?\nWe wanted to keep printing costs down.",
+        "evidenceVi": "Vì sao tờ giới thiệu in cả hai mặt?\nChúng tôi muốn giảm chi phí in ấn.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-02-s1",
+        "en": "Why are the brochures printed on both sides?",
+        "vi": "Vì sao tờ giới thiệu in cả hai mặt?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-02-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-02-s2",
+        "en": "The printer is being serviced this afternoon.",
+        "vi": "Máy in đang được bảo dưỡng chiều nay.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-02-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-02-s3",
+        "en": "We wanted to keep printing costs down.",
+        "vi": "Chúng tôi muốn giảm chi phí in ấn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-02-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-02-s4",
+        "en": "The brochures are stacked by the front desk.",
+        "vi": "Các tập giới thiệu được xếp cạnh quầy lễ tân.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-02-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-03",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-03"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-03-q1",
+        "en": "Would Tuesday suit you for the wardrobe fitting?",
+        "vi": "Thứ Ba có phù hợp để bạn thử trang phục không?",
+        "options": [
+          {
+            "en": "I have a rehearsal all day Tuesday, unfortunately.",
+            "vi": "Rất tiếc, tôi có buổi tập cả ngày thứ Ba.",
+            "why": "Lịch bận cho biết thứ Ba không phù hợp."
+          },
+          {
+            "en": "The jacket sleeves need shortening.",
+            "vi": "Tay áo khoác cần cắt ngắn.",
+            "why": "Nêu việc chỉnh sửa trang phục, không trả lời lịch thử đồ."
+          },
+          {
+            "en": "The wardrobe has two shelves.",
+            "vi": "Tủ quần áo có hai kệ.",
+            "why": "Mô tả đồ đạc, không xác nhận thời gian."
+          }
+        ],
+        "correct": 0,
+        "why": "Would Tuesday suit you? hỏi lịch phù hợp; lời báo lịch bận là từ chối gián tiếp.",
+        "evidence": "Would Tuesday suit you for the wardrobe fitting?\nI have a rehearsal all day Tuesday, unfortunately.",
+        "evidenceVi": "Thứ Ba có phù hợp để bạn thử trang phục không?\nRất tiếc, tôi có buổi tập cả ngày thứ Ba.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-03-s1",
+        "en": "Would Tuesday suit you for the wardrobe fitting?",
+        "vi": "Thứ Ba có phù hợp để bạn thử trang phục không?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-03-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-03-s2",
+        "en": "I have a rehearsal all day Tuesday, unfortunately.",
+        "vi": "Rất tiếc, tôi có buổi tập cả ngày thứ Ba.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-03-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-03-s3",
+        "en": "The jacket sleeves need shortening.",
+        "vi": "Tay áo khoác cần cắt ngắn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-03-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-03-s4",
+        "en": "The wardrobe has two shelves.",
+        "vi": "Tủ quần áo có hai kệ.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-03-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-04",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-04"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-04-q1",
+        "en": "Who is responsible for replacing the aquarium filters?",
+        "vi": "Ai phụ trách thay bộ lọc bể cá?",
+        "options": [
+          {
+            "en": "They cost less if we order them in bulk.",
+            "vi": "Chúng rẻ hơn nếu đặt số lượng lớn.",
+            "why": "Nói giá, không chỉ người phụ trách thay lọc."
+          },
+          {
+            "en": "The maintenance team handles it.",
+            "vi": "Đội bảo trì phụ trách việc đó.",
+            "why": "Chỉ nhóm chịu trách nhiệm thay bộ lọc."
+          },
+          {
+            "en": "The supplier delivered the spare filters yesterday.",
+            "vi": "Nhà cung cấp đã giao bộ lọc dự phòng hôm qua.",
+            "why": "Nêu ai giao hàng, không chỉ ai chịu trách nhiệm thay lọc."
+          }
+        ],
+        "correct": 1,
+        "why": "Who is responsible for...? cần tên người/nhóm thực hiện trách nhiệm.",
+        "evidence": "Who is responsible for replacing the aquarium filters?\nThe maintenance team handles it.",
+        "evidenceVi": "Ai phụ trách thay bộ lọc bể cá?\nĐội bảo trì phụ trách việc đó.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-04-s1",
+        "en": "Who is responsible for replacing the aquarium filters?",
+        "vi": "Ai phụ trách thay bộ lọc bể cá?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-04-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-04-s2",
+        "en": "They cost less if we order them in bulk.",
+        "vi": "Chúng rẻ hơn nếu đặt số lượng lớn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-04-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-04-s3",
+        "en": "The maintenance team handles it.",
+        "vi": "Đội bảo trì phụ trách việc đó.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-04-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-04-s4",
+        "en": "The supplier delivered the spare filters yesterday.",
+        "vi": "Nhà cung cấp đã giao bộ lọc dự phòng hôm qua.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-04-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-05",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-05"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-05-q1",
+        "en": "How far in advance should we reserve a wheelchair?",
+        "vi": "Ta cần đặt xe lăn trước bao lâu?",
+        "options": [
+          {
+            "en": "The main entrance is fifty meters from the car park.",
+            "vi": "Lối vào chính cách bãi đỗ xe 50 mét.",
+            "why": "Trả lời khoảng cách, không phải thời gian đặt trước."
+          },
+          {
+            "en": "Please book one at least two business days before your visit.",
+            "vi": "Vui lòng đặt trước ít nhất hai ngày làm việc tính đến chuyến thăm.",
+            "why": "Nêu rõ cần đặt xe lăn trước ít nhất hai ngày làm việc."
+          },
+          {
+            "en": "The wheelchairs are stored near the ticket counter.",
+            "vi": "Xe lăn được cất gần quầy vé.",
+            "why": "Nêu nơi cất, không nói cần báo trước bao lâu."
+          }
+        ],
+        "correct": 1,
+        "why": "How far in advance hỏi trước bao lâu, không hỏi khoảng cách vật lý.",
+        "evidence": "How far in advance should we reserve a wheelchair?\nPlease book one at least two business days before your visit.",
+        "evidenceVi": "Ta cần đặt xe lăn trước bao lâu?\nVui lòng đặt trước ít nhất hai ngày làm việc tính đến chuyến thăm.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-05-s1",
+        "en": "How far in advance should we reserve a wheelchair?",
+        "vi": "Ta cần đặt xe lăn trước bao lâu?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-05-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-05-s2",
+        "en": "The main entrance is fifty meters from the car park.",
+        "vi": "Lối vào chính cách bãi đỗ xe 50 mét.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-05-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-05-s3",
+        "en": "Please book one at least two business days before your visit.",
+        "vi": "Vui lòng đặt trước ít nhất hai ngày làm việc tính đến chuyến thăm.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-05-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-05-s4",
+        "en": "The wheelchairs are stored near the ticket counter.",
+        "vi": "Xe lăn được cất gần quầy vé.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-05-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-06",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-06"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-06-q1",
+        "en": "I can't get the display cabinet to lock.",
+        "vi": "Tôi không khóa được tủ trưng bày.",
+        "options": [
+          {
+            "en": "Let me take a look at the latch.",
+            "vi": "Để tôi xem cái chốt.",
+            "why": "Đề nghị kiểm tra nguyên nhân tủ không khóa được."
+          },
+          {
+            "en": "We have several oak cabinets available in the showroom.",
+            "vi": "Chúng tôi có một số tủ gỗ sồi tại phòng trưng bày.",
+            "why": "Thông tin tồn kho không xử lý sự cố khóa."
+          },
+          {
+            "en": "The catalog is on the shelf.",
+            "vi": "Catalogue nằm trên kệ.",
+            "why": "Chỉ vị trí danh mục hàng, không phản hồi sự cố khóa."
+          }
+        ],
+        "correct": 0,
+        "why": "I can't get ... to lock là báo sự cố; đề nghị kiểm tra chốt là cách đáp phù hợp.",
+        "evidence": "I can't get the display cabinet to lock.\nLet me take a look at the latch.",
+        "evidenceVi": "Tôi không khóa được tủ trưng bày.\nĐể tôi xem cái chốt.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-06-s1",
+        "en": "I can't get the display cabinet to lock.",
+        "vi": "Tôi không khóa được tủ trưng bày.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-06-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-06-s2",
+        "en": "Let me take a look at the latch.",
+        "vi": "Để tôi xem cái chốt.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-06-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-06-s3",
+        "en": "We have several oak cabinets available in the showroom.",
+        "vi": "Chúng tôi có một số tủ gỗ sồi tại phòng trưng bày.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-06-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-06-s4",
+        "en": "The catalog is on the shelf.",
+        "vi": "Catalogue nằm trên kệ.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-06-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-07",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-07"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-07-q1",
+        "en": "Which version of the logo should appear on the invitation?",
+        "vi": "Phiên bản logo nào nên xuất hiện trên thiệp mời?",
+        "options": [
+          {
+            "en": "We sent the invitation list to the events coordinator yesterday.",
+            "vi": "Hôm qua chúng tôi đã gửi danh sách khách mời đến điều phối viên sự kiện.",
+            "why": "Nói việc gửi danh sách, không chọn mẫu logo."
+          },
+          {
+            "en": "Choose the version that has a plain white background.",
+            "vi": "Chọn phiên bản có nền trắng trơn.",
+            "why": "Chỉ phiên bản logo cụ thể được chọn."
+          },
+          {
+            "en": "They printed the logo on the name tags.",
+            "vi": "Họ đã in logo trên thẻ tên.",
+            "why": "Nói vị trí logo đã in, không xác định phiên bản dùng cho thiệp."
+          }
+        ],
+        "correct": 1,
+        "why": "Which version hỏi lựa chọn phiên bản; đáp án chỉ bản nền trắng.",
+        "evidence": "Which version of the logo should appear on the invitation?\nChoose the version that has a plain white background.",
+        "evidenceVi": "Phiên bản logo nào nên xuất hiện trên thiệp mời?\nChọn phiên bản có nền trắng trơn.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-07-s1",
+        "en": "Which version of the logo should appear on the invitation?",
+        "vi": "Phiên bản logo nào nên xuất hiện trên thiệp mời?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-07-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-07-s2",
+        "en": "We sent the invitation list to the events coordinator yesterday.",
+        "vi": "Hôm qua chúng tôi đã gửi danh sách khách mời đến điều phối viên sự kiện.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-07-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-07-s3",
+        "en": "Choose the version that has a plain white background.",
+        "vi": "Chọn phiên bản có nền trắng trơn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-07-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-07-s4",
+        "en": "They printed the logo on the name tags.",
+        "vi": "Họ đã in logo trên thẻ tên.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-07-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-08",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-08"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-08-q1",
+        "en": "Should I let the catering company know the final head count?",
+        "vi": "Tôi nên báo số người cuối cùng cho công ty phục vụ ăn uống không?",
+        "options": [
+          {
+            "en": "Certainly, once the last two guests have replied.",
+            "vi": "Được, khi hai khách cuối cùng đã trả lời.",
+            "why": "Đồng ý nhưng chờ đủ phản hồi trước khi báo số khách."
+          },
+          {
+            "en": "The chef has prepared a different lunch menu.",
+            "vi": "Đầu bếp đã chuẩn bị thực đơn trưa khác.",
+            "why": "Đề cập thực đơn, không xác nhận nên thông báo số khách chưa."
+          },
+          {
+            "en": "They delivered the linens.",
+            "vi": "Họ đã giao đồ vải trải bàn.",
+            "why": "Thông tin giao vật dụng, không liên quan xác nhận số khách."
+          }
+        ],
+        "correct": 0,
+        "why": "Should I let ... know? hỏi ý kiến về hành động; đáp có kèm thời điểm phù hợp.",
+        "evidence": "Should I let the catering company know the final head count?\nCertainly, once the last two guests have replied.",
+        "evidenceVi": "Tôi nên báo số người cuối cùng cho công ty phục vụ ăn uống không?\nĐược, khi hai khách cuối cùng đã trả lời.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-08-s1",
+        "en": "Should I let the catering company know the final head count?",
+        "vi": "Tôi nên báo số người cuối cùng cho công ty phục vụ ăn uống không?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-08-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-08-s2",
+        "en": "Certainly, once the last two guests have replied.",
+        "vi": "Được, khi hai khách cuối cùng đã trả lời.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-08-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-08-s3",
+        "en": "The chef has prepared a different lunch menu.",
+        "vi": "Đầu bếp đã chuẩn bị thực đơn trưa khác.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-08-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-08-s4",
+        "en": "They delivered the linens.",
+        "vi": "Họ đã giao đồ vải trải bàn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-08-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-09",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-09"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-09-q1",
+        "en": "When does the free trial of the accounting software end?",
+        "vi": "Khi nào thời gian dùng thử phần mềm kế toán kết thúc?",
+        "options": [
+          {
+            "en": "It includes several automated reporting features.",
+            "vi": "Nó có một số tính năng báo cáo tự động.",
+            "why": "Mô tả tính năng, không chỉ thời hạn dùng thử."
+          },
+          {
+            "en": "The date should be listed in the confirmation email you received.",
+            "vi": "Ngày đó chắc được ghi trong email xác nhận anh nhận được.",
+            "why": "Chỉ nơi xem mốc thời gian kết thúc, phản hồi tự nhiên khi chưa nhớ ngày."
+          },
+          {
+            "en": "The software was developed by an accounting firm.",
+            "vi": "Phần mềm được một công ty kế toán phát triển.",
+            "why": "Nêu nhà phát triển, không cho biết ngày kết thúc."
+          }
+        ],
+        "correct": 1,
+        "why": "When hỏi ngày/thời điểm; chỉ nơi tra ngày là một câu đáp gián tiếp hợp lệ.",
+        "evidence": "When does the free trial of the accounting software end?\nThe date should be listed in the confirmation email you received.",
+        "evidenceVi": "Khi nào thời gian dùng thử phần mềm kế toán kết thúc?\nNgày đó chắc được ghi trong email xác nhận anh nhận được.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-09-s1",
+        "en": "When does the free trial of the accounting software end?",
+        "vi": "Khi nào thời gian dùng thử phần mềm kế toán kết thúc?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-09-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-09-s2",
+        "en": "It includes several automated reporting features.",
+        "vi": "Nó có một số tính năng báo cáo tự động.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-09-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-09-s3",
+        "en": "The date should be listed in the confirmation email you received.",
+        "vi": "Ngày đó chắc được ghi trong email xác nhận anh nhận được.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-09-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-09-s4",
+        "en": "The software was developed by an accounting firm.",
+        "vi": "Phần mềm được một công ty kế toán phát triển.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-09-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-10",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-10"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-10-q1",
+        "en": "Have the samples been sent to the regional buyer or kept here?",
+        "vi": "Mẫu đã gửi người mua khu vực hay giữ ở đây?",
+        "options": [
+          {
+            "en": "She buys stock for several regional stores.",
+            "vi": "Cô ấy mua hàng cho một số cửa hàng trong khu vực.",
+            "why": "Nói công việc của người mua, không cho biết mẫu đã gửi hay còn lại."
+          },
+          {
+            "en": "The supplier printed the sample labels in blue.",
+            "vi": "Nhà cung cấp in nhãn mẫu bằng màu xanh.",
+            "why": "Mô tả nhãn, không cho biết tình trạng gửi hàng."
+          },
+          {
+            "en": "They haven't left the back office yet.",
+            "vi": "Chúng vẫn chưa rời văn phòng phía sau.",
+            "why": "Xác nhận hàng mẫu còn ở đây, chưa được gửi."
+          }
+        ],
+        "correct": 2,
+        "why": "Câu hỏi lựa chọn sent or kept here; phản hồi xác nhận còn giữ ở đây.",
+        "evidence": "Have the samples been sent to the regional buyer or kept here?\nThey haven't left the back office yet.",
+        "evidenceVi": "Mẫu đã gửi người mua khu vực hay giữ ở đây?\nChúng vẫn chưa rời văn phòng phía sau.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-10-s1",
+        "en": "Have the samples been sent to the regional buyer or kept here?",
+        "vi": "Mẫu đã gửi người mua khu vực hay giữ ở đây?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-10-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-10-s2",
+        "en": "She buys stock for several regional stores.",
+        "vi": "Cô ấy mua hàng cho một số cửa hàng trong khu vực.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-10-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-10-s3",
+        "en": "The supplier printed the sample labels in blue.",
+        "vi": "Nhà cung cấp in nhãn mẫu bằng màu xanh.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-10-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-10-s4",
+        "en": "They haven't left the back office yet.",
+        "vi": "Chúng vẫn chưa rời văn phòng phía sau.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-10-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-11",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-11"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-11-q1",
+        "en": "Is it possible to have the jacket shortened by Friday?",
+        "vi": "Có thể sửa áo khoác ngắn hơn trước thứ Sáu không?",
+        "options": [
+          {
+            "en": "Yes, our tailor can have it ready tomorrow.",
+            "vi": "Có, thợ may của chúng tôi có thể làm xong ngày mai.",
+            "why": "Đưa thời gian hoàn thành trước thứ Sáu."
+          },
+          {
+            "en": "The jacket comes in three different colors.",
+            "vi": "Áo khoác có ba màu khác nhau.",
+            "why": "Nêu màu sắc, không cho biết thời gian sửa."
+          },
+          {
+            "en": "We ordered a new sewing machine last month.",
+            "vi": "Chúng tôi đặt mua máy may mới tháng trước.",
+            "why": "Nêu việc mua máy, không xác nhận hoàn thành trước thứ Sáu."
+          }
+        ],
+        "correct": 0,
+        "why": "Is it possible ... by Friday hỏi khả năng đáp ứng hạn; yes và ready tomorrow xác nhận.",
+        "evidence": "Is it possible to have the jacket shortened by Friday?\nYes, our tailor can have it ready tomorrow.",
+        "evidenceVi": "Có thể sửa áo khoác ngắn hơn trước thứ Sáu không?\nCó, thợ may của chúng tôi có thể làm xong ngày mai.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-11-s1",
+        "en": "Is it possible to have the jacket shortened by Friday?",
+        "vi": "Có thể sửa áo khoác ngắn hơn trước thứ Sáu không?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-11-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-11-s2",
+        "en": "Yes, our tailor can have it ready tomorrow.",
+        "vi": "Có, thợ may của chúng tôi có thể làm xong ngày mai.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-11-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-11-s3",
+        "en": "The jacket comes in three different colors.",
+        "vi": "Áo khoác có ba màu khác nhau.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-11-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-11-s4",
+        "en": "We ordered a new sewing machine last month.",
+        "vi": "Chúng tôi đặt mua máy may mới tháng trước.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-11-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-12",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-12"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-12-q1",
+        "en": "What caused the postponement of the charity auction?",
+        "vi": "Điều gì khiến buổi đấu giá từ thiện hoãn lại?",
+        "options": [
+          {
+            "en": "You can get the auction catalogue at reception.",
+            "vi": "Anh có thể lấy catalogue đấu giá tại quầy lễ tân.",
+            "why": "Nêu nơi lấy danh mục, không cho biết lý do hoãn."
+          },
+          {
+            "en": "We raised more money at last year's auction than expected.",
+            "vi": "Buổi đấu giá năm ngoái quyên góp được nhiều hơn dự kiến.",
+            "why": "Nói kết quả sự kiện khác, không nói nguyên nhân hoãn hiện tại."
+          },
+          {
+            "en": "The donated artwork didn't arrive in time for the auction.",
+            "vi": "Tác phẩm được quyên góp đã không đến kịp buổi đấu giá.",
+            "why": "Nêu lý do buổi đấu giá phải hoãn do vật phẩm không đến kịp."
+          }
+        ],
+        "correct": 2,
+        "why": "What caused hỏi nguyên nhân; tác phẩm đến không kịp là nguyên nhân hoãn.",
+        "evidence": "What caused the postponement of the charity auction?\nThe donated artwork didn't arrive in time for the auction.",
+        "evidenceVi": "Điều gì khiến buổi đấu giá từ thiện hoãn lại?\nTác phẩm được quyên góp đã không đến kịp buổi đấu giá.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-12-s1",
+        "en": "What caused the postponement of the charity auction?",
+        "vi": "Điều gì khiến buổi đấu giá từ thiện hoãn lại?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-12-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-12-s2",
+        "en": "You can get the auction catalogue at reception.",
+        "vi": "Anh có thể lấy catalogue đấu giá tại quầy lễ tân.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-12-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-12-s3",
+        "en": "We raised more money at last year's auction than expected.",
+        "vi": "Buổi đấu giá năm ngoái quyên góp được nhiều hơn dự kiến.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-12-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-12-s4",
+        "en": "The donated artwork didn't arrive in time for the auction.",
+        "vi": "Tác phẩm được quyên góp đã không đến kịp buổi đấu giá.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-12-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-13",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-13"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-13-q1",
+        "en": "Could you arrange for these portrait frames to be delivered upstairs?",
+        "vi": "Bạn có thể sắp xếp giao khung ảnh chân dung lên tầng trên không?",
+        "options": [
+          {
+            "en": "I'll ask the porter to bring them up when he gets back.",
+            "vi": "Tôi sẽ nhờ nhân viên khuân vác mang chúng lên khi anh ấy quay lại.",
+            "why": "Đồng ý bố trí việc giao khung lên tầng trên."
+          },
+          {
+            "en": "The gallery displayed several portraits by local artists this month.",
+            "vi": "Phòng tranh trưng bày một số chân dung của nghệ sĩ địa phương tháng này.",
+            "why": "Mô tả triển lãm, không đồng ý hoặc từ chối giao khung."
+          },
+          {
+            "en": "The frames were made in Italy.",
+            "vi": "Khung được làm tại Ý.",
+            "why": "Nêu xuất xứ, không phản hồi yêu cầu vận chuyển."
+          }
+        ],
+        "correct": 0,
+        "why": "Could you arrange ...? là lời nhờ; liên hệ porter là hành động đáp ứng.",
+        "evidence": "Could you arrange for these portrait frames to be delivered upstairs?\nI'll ask the porter to bring them up when he gets back.",
+        "evidenceVi": "Bạn có thể sắp xếp giao khung ảnh chân dung lên tầng trên không?\nTôi sẽ nhờ nhân viên khuân vác mang chúng lên khi anh ấy quay lại.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-13-s1",
+        "en": "Could you arrange for these portrait frames to be delivered upstairs?",
+        "vi": "Bạn có thể sắp xếp giao khung ảnh chân dung lên tầng trên không?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-13-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-13-s2",
+        "en": "I'll ask the porter to bring them up when he gets back.",
+        "vi": "Tôi sẽ nhờ nhân viên khuân vác mang chúng lên khi anh ấy quay lại.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-13-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-13-s3",
+        "en": "The gallery displayed several portraits by local artists this month.",
+        "vi": "Phòng tranh trưng bày một số chân dung của nghệ sĩ địa phương tháng này.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-13-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-13-s4",
+        "en": "The frames were made in Italy.",
+        "vi": "Khung được làm tại Ý.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-13-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-14",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-14"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-14-q1",
+        "en": "Why don't we send a digital receipt instead of a printed one?",
+        "vi": "Sao chúng ta không gửi biên lai điện tử thay cho biên lai in?",
+        "options": [
+          {
+            "en": "The printer's serial number is on the label.",
+            "vi": "Số sê-ri của máy in nằm trên nhãn.",
+            "why": "Nêu nơi tìm số sê-ri máy in, không phản hồi đề xuất gửi biên lai điện tử."
+          },
+          {
+            "en": "Good idea; returns would be easier to track.",
+            "vi": "Ý hay, việc trả hàng sẽ dễ theo dõi hơn.",
+            "why": "Đồng tình và nêu lợi ích."
+          },
+          {
+            "en": "The receipt has the store's address at the bottom.",
+            "vi": "Biên lai có địa chỉ cửa hàng ở cuối.",
+            "why": "Nêu nội dung biên lai, không nhận xét đề xuất."
+          }
+        ],
+        "correct": 1,
+        "why": "Why don't we...? là đề nghị, đồng ý và nêu lợi ích là tự nhiên.",
+        "evidence": "Why don't we send a digital receipt instead of a printed one?\nGood idea; returns would be easier to track.",
+        "evidenceVi": "Sao chúng ta không gửi biên lai điện tử thay cho biên lai in?\nÝ hay, việc trả hàng sẽ dễ theo dõi hơn.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-14-s1",
+        "en": "Why don't we send a digital receipt instead of a printed one?",
+        "vi": "Sao chúng ta không gửi biên lai điện tử thay cho biên lai in?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-14-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-14-s2",
+        "en": "The printer's serial number is on the label.",
+        "vi": "Số sê-ri của máy in nằm trên nhãn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-14-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-14-s3",
+        "en": "Good idea; returns would be easier to track.",
+        "vi": "Ý hay, việc trả hàng sẽ dễ theo dõi hơn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-14-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-14-s4",
+        "en": "The receipt has the store's address at the bottom.",
+        "vi": "Biên lai có địa chỉ cửa hàng ở cuối.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-14-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-15",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-15"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-15-q1",
+        "en": "Where can I pick up the nameplates for the panelists?",
+        "vi": "Tôi lấy bảng tên diễn giả ở đâu?",
+        "options": [
+          {
+            "en": "The panel discussion is scheduled for ninety minutes.",
+            "vi": "Buổi thảo luận được xếp lịch trong 90 phút.",
+            "why": "Nêu thời lượng, không chỉ nơi lấy bảng tên."
+          },
+          {
+            "en": "At the atrium desk.",
+            "vi": "Tại quầy ở sảnh lớn.",
+            "why": "Nêu đúng vị trí lấy bảng tên."
+          },
+          {
+            "en": "The panelists submitted short biographies last week.",
+            "vi": "Các diễn giả đã gửi tiểu sử ngắn tuần trước.",
+            "why": "Nói thông tin diễn giả đã gửi, không chỉ nơi lấy bảng tên."
+          }
+        ],
+        "correct": 1,
+        "why": "Where can I pick up...? hỏi nơi nhận đồ; at the atrium desk chỉ địa điểm.",
+        "evidence": "Where can I pick up the nameplates for the panelists?\nAt the atrium desk.",
+        "evidenceVi": "Tôi lấy bảng tên diễn giả ở đâu?\nTại quầy ở sảnh lớn.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-15-s1",
+        "en": "Where can I pick up the nameplates for the panelists?",
+        "vi": "Tôi lấy bảng tên diễn giả ở đâu?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-15-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-15-s2",
+        "en": "The panel discussion is scheduled for ninety minutes.",
+        "vi": "Buổi thảo luận được xếp lịch trong 90 phút.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-15-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-15-s3",
+        "en": "At the atrium desk.",
+        "vi": "Tại quầy ở sảnh lớn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-15-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-15-s4",
+        "en": "The panelists submitted short biographies last week.",
+        "vi": "Các diễn giả đã gửi tiểu sử ngắn tuần trước.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-15-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-16",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-16"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-16-q1",
+        "en": "Was the change of address recorded in the customer database?",
+        "vi": "Việc thay đổi địa chỉ đã được ghi nhận trong cơ sở dữ liệu khách hàng chưa?",
+        "options": [
+          {
+            "en": "We mailed two replacement envelopes last week.",
+            "vi": "Tuần trước chúng tôi gửi hai phong bì thay thế.",
+            "why": "Nói việc gửi phong bì, không xác minh cập nhật địa chỉ."
+          },
+          {
+            "en": "The customer ordered a set of kitchen appliances yesterday.",
+            "vi": "Khách hàng đặt mua một bộ thiết bị nhà bếp hôm qua.",
+            "why": "Nêu đơn hàng, không xác định thông tin địa chỉ."
+          },
+          {
+            "en": "I'll check the address before I process the order.",
+            "vi": "Tôi sẽ kiểm tra địa chỉ trước khi xử lý đơn hàng.",
+            "why": "Đề nghị kiểm tra địa chỉ, vì chưa biết đã ghi nhận hay chưa."
+          }
+        ],
+        "correct": 2,
+        "why": "Was ... recorded? hỏi đã ghi vào cơ sở dữ liệu chưa; đề nghị kiểm tra hồ sơ là phản hồi tự nhiên.",
+        "evidence": "Was the change of address recorded in the customer database?\nI'll check the address before I process the order.",
+        "evidenceVi": "Việc thay đổi địa chỉ đã được ghi nhận trong cơ sở dữ liệu khách hàng chưa?\nTôi sẽ kiểm tra địa chỉ trước khi xử lý đơn hàng.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-16-s1",
+        "en": "Was the change of address recorded in the customer database?",
+        "vi": "Việc thay đổi địa chỉ đã được ghi nhận trong cơ sở dữ liệu khách hàng chưa?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-16-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-16-s2",
+        "en": "We mailed two replacement envelopes last week.",
+        "vi": "Tuần trước chúng tôi gửi hai phong bì thay thế.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-16-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-16-s3",
+        "en": "The customer ordered a set of kitchen appliances yesterday.",
+        "vi": "Khách hàng đặt mua một bộ thiết bị nhà bếp hôm qua.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-16-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-16-s4",
+        "en": "I'll check the address before I process the order.",
+        "vi": "Tôi sẽ kiểm tra địa chỉ trước khi xử lý đơn hàng.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-16-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-17",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Thiết bị phòng thí nghiệm",
+    "topic": "Thiết bị phòng thí nghiệm",
+    "level": "B1-B2",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v700-repair-r1-lr12-p2-17"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-17-q1",
+        "en": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+        "vi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?",
+        "options": [
+          {
+            "en": "The cabinet is made of stainless steel.",
+            "vi": "Tủ được làm bằng thép không gỉ.",
+            "why": "Nói vật liệu, không xác nhận đã lắp nhiệt kế."
+          },
+          {
+            "en": "The storage room will be checked first thing tomorrow.",
+            "vi": "Phòng lưu trữ sẽ được kiểm tra vào đầu giờ ngày mai.",
+            "why": "Nêu lịch kiểm tra phòng, không xác nhận nhiệt kế tủ."
+          },
+          {
+            "en": "Not yet.",
+            "vi": "Chưa.",
+            "why": "Trả lời trực tiếp tình trạng chưa lắp thiết bị."
+          }
+        ],
+        "correct": 2,
+        "why": "Has ... been fitted? là câu hỏi xác nhận việc lắp đặt đã hoàn tất chưa; not yet trả lời phủ định rõ ràng.",
+        "evidence": "Has the refrigerated cabinet been fitted with a backup thermometer?\nNot yet.",
+        "evidenceVi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?\nChưa.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-17-s1",
+        "en": "Has the refrigerated cabinet been fitted with a backup thermometer?",
+        "vi": "Tủ làm lạnh đã được lắp nhiệt kế dự phòng chưa?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-17-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-17-s2",
+        "en": "The cabinet is made of stainless steel.",
+        "vi": "Tủ được làm bằng thép không gỉ.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-17-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-17-s3",
+        "en": "The storage room will be checked first thing tomorrow.",
+        "vi": "Phòng lưu trữ sẽ được kiểm tra vào đầu giờ ngày mai.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-17-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-17-s4",
+        "en": "Not yet.",
+        "vi": "Chưa.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-17-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-18",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-18"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-18-q1",
+        "en": "A few of the guest-room lamps are flickering.",
+        "vi": "Một vài chiếc đèn trong phòng của khách lưu trú đang nhấp nháy.",
+        "options": [
+          {
+            "en": "The lamps are listed in our furniture catalogue.",
+            "vi": "Các mẫu đèn có trong catalogue đồ nội thất.",
+            "why": "Nói danh mục, không xử lý đèn chập chờn."
+          },
+          {
+            "en": "The guests asked for two extra towels this morning.",
+            "vi": "Khách yêu cầu thêm hai khăn sáng nay.",
+            "why": "Thông báo nhu cầu khác, không phản hồi sự cố đèn."
+          },
+          {
+            "en": "I'll ask the electrician to inspect them before the next guests arrive.",
+            "vi": "Tôi sẽ nhờ thợ điện kiểm tra các đèn trước khi những khách tiếp theo đến.",
+            "why": "Đề xuất xử lý đèn chập chờn trực tiếp."
+          }
+        ],
+        "correct": 2,
+        "why": "Câu báo sự cố cần phản hồi xử lý, gọi thợ điện là phù hợp.",
+        "evidence": "A few of the guest-room lamps are flickering.\nI'll ask the electrician to inspect them before the next guests arrive.",
+        "evidenceVi": "Một vài chiếc đèn trong phòng của khách lưu trú đang nhấp nháy.\nTôi sẽ nhờ thợ điện kiểm tra các đèn trước khi những khách tiếp theo đến.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-18-s1",
+        "en": "A few of the guest-room lamps are flickering.",
+        "vi": "Một vài chiếc đèn trong phòng của khách lưu trú đang nhấp nháy.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-18-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-18-s2",
+        "en": "The lamps are listed in our furniture catalogue.",
+        "vi": "Các mẫu đèn có trong catalogue đồ nội thất.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-18-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-18-s3",
+        "en": "The guests asked for two extra towels this morning.",
+        "vi": "Khách yêu cầu thêm hai khăn sáng nay.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-18-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-18-s4",
+        "en": "I'll ask the electrician to inspect them before the next guests arrive.",
+        "vi": "Tôi sẽ nhờ thợ điện kiểm tra các đèn trước khi những khách tiếp theo đến.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-18-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-19",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-19"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-19-q1",
+        "en": "Do you prefer a direct flight or one with a stopover?",
+        "vi": "Bạn thích bay thẳng hay có quá cảnh?",
+        "options": [
+          {
+            "en": "The travel agency is just across from the train station.",
+            "vi": "Đại lý du lịch ở ngay đối diện ga tàu.",
+            "why": "Nêu vị trí, không lựa chọn chuyến bay."
+          },
+          {
+            "en": "A direct flight, please.",
+            "vi": "Cho tôi chuyến bay thẳng.",
+            "why": "Chọn một trong hai phương án."
+          },
+          {
+            "en": "The flight arrived ten minutes ahead of schedule.",
+            "vi": "Chuyến bay đến sớm mười phút.",
+            "why": "Nêu thời gian chuyến bay khác, không nói sở thích."
+          }
+        ],
+        "correct": 1,
+        "why": "Do you prefer ... or ...? hỏi lựa chọn; đáp direct flight.",
+        "evidence": "Do you prefer a direct flight or one with a stopover?\nA direct flight, please.",
+        "evidenceVi": "Bạn thích bay thẳng hay có quá cảnh?\nCho tôi chuyến bay thẳng.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-19-s1",
+        "en": "Do you prefer a direct flight or one with a stopover?",
+        "vi": "Bạn thích bay thẳng hay có quá cảnh?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-19-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-19-s2",
+        "en": "The travel agency is just across from the train station.",
+        "vi": "Đại lý du lịch ở ngay đối diện ga tàu.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-19-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-19-s3",
+        "en": "A direct flight, please.",
+        "vi": "Cho tôi chuyến bay thẳng.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-19-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-19-s4",
+        "en": "The flight arrived ten minutes ahead of schedule.",
+        "vi": "Chuyến bay đến sớm mười phút.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-19-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-20",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-20"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-20-q1",
+        "en": "Who was consulted about the revised display layout?",
+        "vi": "Ai được tham vấn về bố cục trưng bày đã sửa?",
+        "options": [
+          {
+            "en": "We discussed it with the person in charge of visual merchandising.",
+            "vi": "Chúng tôi bàn việc đó với người phụ trách bài trí hàng hóa.",
+            "why": "Nêu người đã được hỏi ý kiến."
+          },
+          {
+            "en": "The display takes up most of the front wall.",
+            "vi": "Khu trưng bày chiếm phần lớn tường phía trước.",
+            "why": "Nêu kích thước/vị trí, không xác định người."
+          },
+          {
+            "en": "We revised the layout before the store opened.",
+            "vi": "Chúng tôi sửa bố cục trước khi cửa hàng mở.",
+            "why": "Nêu thời điểm sửa, không nói ai được hỏi."
+          }
+        ],
+        "correct": 0,
+        "why": "Who was consulted? hỏi danh tính người được tham vấn; người phụ trách trưng bày là câu đáp trực tiếp.",
+        "evidence": "Who was consulted about the revised display layout?\nWe discussed it with the person in charge of visual merchandising.",
+        "evidenceVi": "Ai được tham vấn về bố cục trưng bày đã sửa?\nChúng tôi bàn việc đó với người phụ trách bài trí hàng hóa.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-20-s1",
+        "en": "Who was consulted about the revised display layout?",
+        "vi": "Ai được tham vấn về bố cục trưng bày đã sửa?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-20-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-20-s2",
+        "en": "We discussed it with the person in charge of visual merchandising.",
+        "vi": "Chúng tôi bàn việc đó với người phụ trách bài trí hàng hóa.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-20-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-20-s3",
+        "en": "The display takes up most of the front wall.",
+        "vi": "Khu trưng bày chiếm phần lớn tường phía trước.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-20-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-20-s4",
+        "en": "We revised the layout before the store opened.",
+        "vi": "Chúng tôi sửa bố cục trước khi cửa hàng mở.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-20-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-21",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-21"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-21-q1",
+        "en": "What if the fabric we ordered doesn't match the swatch?",
+        "vi": "Nếu vải đặt không giống mẫu vải thì sao?",
+        "options": [
+          {
+            "en": "We can ask the supplier to send a replacement.",
+            "vi": "Chúng ta có thể yêu cầu nhà cung cấp gửi sản phẩm thay thế.",
+            "why": "Đưa ra phương án nếu vải không khớp mẫu."
+          },
+          {
+            "en": "The fabric is available in several shades.",
+            "vi": "Vải có nhiều sắc thái màu.",
+            "why": "Mô tả lựa chọn vải, không giải quyết nếu hàng không khớp."
+          },
+          {
+            "en": "I folded the jacket and hung it in the fitting room.",
+            "vi": "Tôi gấp áo khoác và treo trong phòng thử đồ.",
+            "why": "Hành động khác, không nêu giải pháp cho hàng không đúng mẫu."
+          }
+        ],
+        "correct": 0,
+        "why": "What if...? hỏi cách xử lý tình huống giả định; yêu cầu đổi hàng là phù hợp.",
+        "evidence": "What if the fabric we ordered doesn't match the swatch?\nWe can ask the supplier to send a replacement.",
+        "evidenceVi": "Nếu vải đặt không giống mẫu vải thì sao?\nChúng ta có thể yêu cầu nhà cung cấp gửi sản phẩm thay thế.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-21-s1",
+        "en": "What if the fabric we ordered doesn't match the swatch?",
+        "vi": "Nếu vải đặt không giống mẫu vải thì sao?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-21-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-21-s2",
+        "en": "We can ask the supplier to send a replacement.",
+        "vi": "Chúng ta có thể yêu cầu nhà cung cấp gửi sản phẩm thay thế.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-21-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-21-s3",
+        "en": "The fabric is available in several shades.",
+        "vi": "Vải có nhiều sắc thái màu.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-21-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-21-s4",
+        "en": "I folded the jacket and hung it in the fitting room.",
+        "vi": "Tôi gấp áo khoác và treo trong phòng thử đồ.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-21-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-22",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-22"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-22-q1",
+        "en": "Didn't you already notify the exhibitors about the setup deadline?",
+        "vi": "Chẳng phải bạn đã thông báo cho các đơn vị triển lãm về hạn dựng gian hàng rồi sao?",
+        "options": [
+          {
+            "en": "I was waiting for security to confirm the time.",
+            "vi": "Tôi đang chờ bộ phận an ninh xác nhận thời gian.",
+            "why": "Giải thích vì sao chưa thông báo các đơn vị triển lãm."
+          },
+          {
+            "en": "The poster has a photograph of last year's exhibition.",
+            "vi": "Áp phích có ảnh của triển lãm năm ngoái.",
+            "why": "Mô tả nội dung áp phích, không xác nhận việc thông báo."
+          },
+          {
+            "en": "The exhibition hall seats around five hundred people.",
+            "vi": "Hội trường triển lãm chứa khoảng 500 người.",
+            "why": "Nêu sức chứa, không trả lời tình trạng thông báo."
+          }
+        ],
+        "correct": 0,
+        "why": "Didn't you already notify...? lời đáp gián tiếp cho biết vẫn chờ xác nhận.",
+        "evidence": "Didn't you already notify the exhibitors about the setup deadline?\nI was waiting for security to confirm the time.",
+        "evidenceVi": "Chẳng phải bạn đã thông báo cho các đơn vị triển lãm về hạn dựng gian hàng rồi sao?\nTôi đang chờ bộ phận an ninh xác nhận thời gian.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-22-s1",
+        "en": "Didn't you already notify the exhibitors about the setup deadline?",
+        "vi": "Chẳng phải bạn đã thông báo cho các đơn vị triển lãm về hạn dựng gian hàng rồi sao?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-22-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-22-s2",
+        "en": "I was waiting for security to confirm the time.",
+        "vi": "Tôi đang chờ bộ phận an ninh xác nhận thời gian.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-22-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-22-s3",
+        "en": "The poster has a photograph of last year's exhibition.",
+        "vi": "Áp phích có ảnh của triển lãm năm ngoái.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-22-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-22-s4",
+        "en": "The exhibition hall seats around five hundred people.",
+        "vi": "Hội trường triển lãm chứa khoảng 500 người.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-22-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-23",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-23"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-23-q1",
+        "en": "Where did you get those reusable food containers?",
+        "vi": "Bạn kiếm các hộp thực phẩm tái sử dụng đó ở đâu?",
+        "options": [
+          {
+            "en": "At the hospitality fair.",
+            "vi": "Tại hội chợ ngành dịch vụ khách sạn.",
+            "why": "Nêu nơi mua các hộp đựng tái sử dụng."
+          },
+          {
+            "en": "The containers can be washed in the dishwasher.",
+            "vi": "Các hộp có thể rửa bằng máy rửa bát.",
+            "why": "Nêu cách vệ sinh, không nói nguồn cung."
+          },
+          {
+            "en": "We use two containers for each lunch order.",
+            "vi": "Chúng tôi dùng hai hộp cho mỗi đơn bữa trưa.",
+            "why": "Nêu số lượng sử dụng, không trả lời nơi mua."
+          }
+        ],
+        "correct": 0,
+        "why": "Where did you get...? hỏi nguồn/địa điểm mua; at the fair trả lời.",
+        "evidence": "Where did you get those reusable food containers?\nAt the hospitality fair.",
+        "evidenceVi": "Bạn kiếm các hộp thực phẩm tái sử dụng đó ở đâu?\nTại hội chợ ngành dịch vụ khách sạn.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-23-s1",
+        "en": "Where did you get those reusable food containers?",
+        "vi": "Bạn kiếm các hộp thực phẩm tái sử dụng đó ở đâu?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-23-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-23-s2",
+        "en": "At the hospitality fair.",
+        "vi": "Tại hội chợ ngành dịch vụ khách sạn.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-23-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-23-s3",
+        "en": "The containers can be washed in the dishwasher.",
+        "vi": "Các hộp có thể rửa bằng máy rửa bát.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-23-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-23-s4",
+        "en": "We use two containers for each lunch order.",
+        "vi": "Chúng tôi dùng hai hộp cho mỗi đơn bữa trưa.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-23-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-24",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-24"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-24-q1",
+        "en": "Have you arranged coverage for my afternoon shift?",
+        "vi": "Bạn đã bố trí người thay ca chiều của tôi chưa?",
+        "options": [
+          {
+            "en": "The office usually closes at six in the evening.",
+            "vi": "Văn phòng thường đóng cửa lúc sáu giờ tối.",
+            "why": "Nêu giờ mở cửa, không xác nhận có người làm thay."
+          },
+          {
+            "en": "My afternoon shift starts at two on weekdays.",
+            "vi": "Ca chiều của tôi bắt đầu lúc hai giờ các ngày trong tuần.",
+            "why": "Nói giờ ca, không nêu người thay thế."
+          },
+          {
+            "en": "Nina has offered to come in early and cover your afternoon shift.",
+            "vi": "Nina đã đề nghị đến sớm và làm thay ca chiều của anh.",
+            "why": "Xác nhận đã có người sẵn sàng làm thay."
+          }
+        ],
+        "correct": 2,
+        "why": "Have you arranged coverage...? hỏi bố trí người thay ca; Nina can cover it là phản hồi phù hợp.",
+        "evidence": "Have you arranged coverage for my afternoon shift?\nNina has offered to come in early and cover your afternoon shift.",
+        "evidenceVi": "Bạn đã bố trí người thay ca chiều của tôi chưa?\nNina đã đề nghị đến sớm và làm thay ca chiều của anh.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-24-s1",
+        "en": "Have you arranged coverage for my afternoon shift?",
+        "vi": "Bạn đã bố trí người thay ca chiều của tôi chưa?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-24-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-24-s2",
+        "en": "The office usually closes at six in the evening.",
+        "vi": "Văn phòng thường đóng cửa lúc sáu giờ tối.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-24-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-24-s3",
+        "en": "My afternoon shift starts at two on weekdays.",
+        "vi": "Ca chiều của tôi bắt đầu lúc hai giờ các ngày trong tuần.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-24-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-24-s4",
+        "en": "Nina has offered to come in early and cover your afternoon shift.",
+        "vi": "Nina đã đề nghị đến sớm và làm thay ca chiều của anh.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-24-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r2-lr12-p2-25",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR12",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r2",
+      "replaces": "v150-lr12-p2-25"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r2-lr12-p2-25-q1",
+        "en": "Can I pay the annual fee in quarterly installments?",
+        "vi": "Tôi có thể đóng phí thường niên theo từng quý không?",
+        "options": [
+          {
+            "en": "The annual report will be mailed next month.",
+            "vi": "Báo cáo năm sẽ được gửi vào tháng tới.",
+            "why": "Nói báo cáo năm, không trả lời hình thức đóng phí."
+          },
+          {
+            "en": "Yes, if you enroll in automatic payments.",
+            "vi": "Có, nếu anh đăng ký thanh toán tự động.",
+            "why": "Xác nhận có thể trả góp theo quý và nêu điều kiện."
+          },
+          {
+            "en": "The membership fee increased last year.",
+            "vi": "Phí hội viên đã tăng năm ngoái.",
+            "why": "Nêu biến động mức phí, không trả lời phương thức trả góp."
+          }
+        ],
+        "correct": 1,
+        "why": "Can I pay ... in installments? hỏi có cho phép chia kỳ; yes kèm điều kiện là phù hợp.",
+        "evidence": "Can I pay the annual fee in quarterly installments?\nYes, if you enroll in automatic payments.",
+        "evidenceVi": "Tôi có thể đóng phí thường niên theo từng quý không?\nCó, nếu anh đăng ký thanh toán tự động.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r2-lr12-p2-25-s1",
+        "en": "Can I pay the annual fee in quarterly installments?",
+        "vi": "Tôi có thể đóng phí thường niên theo từng quý không?",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-25-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-25-s2",
+        "en": "The annual report will be mailed next month.",
+        "vi": "Báo cáo năm sẽ được gửi vào tháng tới.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-25-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-25-s3",
+        "en": "Yes, if you enroll in automatic payments.",
+        "vi": "Có, nếu anh đăng ký thanh toán tự động.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-25-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r2-lr12-p2-25-s4",
+        "en": "The membership fee increased last year.",
+        "vi": "Phí hội viên đã tăng năm ngoái.",
+        "plannedAudio": "v86-audio/revisions/r2/v700-repair-r2-lr12-p2-25-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r1-lr10-p2-04",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hỏi đáp",
+    "level": "B1",
+    "topic": "Hỏi đáp",
+    "part": 2,
+    "exam": "LR10",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r1",
+      "replaces": "v90-lr10-p2-04"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r1-lr10-p2-04-q1",
+        "en": "Haven't the name tags for the conference been printed?",
+        "vi": "Chẳng phải thẻ tên cho hội nghị đã được in rồi sao?",
+        "options": [
+          {
+            "en": "The printing room is on the second floor.",
+            "vi": "Phòng in nằm ở tầng hai.",
+            "why": "Chỉ địa điểm phòng in, không xác nhận thẻ đã in chưa."
+          },
+          {
+            "en": "The sample name tag has a blue border.",
+            "vi": "Mẫu thẻ tên có viền xanh.",
+            "why": "Mô tả thiết kế của một mẫu, không xác nhận đã in toàn bộ thẻ tên."
+          },
+          {
+            "en": "Not yet; the guest list just came in.",
+            "vi": "Chưa; danh sách khách vừa được gửi đến.",
+            "why": "Xác nhận chưa, và nêu lý do chưa thể in trước đó."
+          }
+        ],
+        "correct": 2,
+        "why": "Haven’t ... been printed? hỏi xác nhận đã in chưa. Not yet trả lời phủ định rõ và danh sách khách vừa tới giải thích lý do.",
+        "evidence": "Haven't the name tags for the conference been printed?\nNot yet; the guest list just came in.",
+        "evidenceVi": "Chẳng phải thẻ tên cho hội nghị đã được in rồi sao?\nChưa; danh sách khách vừa được gửi đến.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r1-lr10-p2-04-s1",
+        "en": "Haven't the name tags for the conference been printed?",
+        "vi": "Chẳng phải thẻ tên cho hội nghị đã được in rồi sao?",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr10-p2-04-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr10-p2-04-s2",
+        "en": "The printing room is on the second floor.",
+        "vi": "Phòng in nằm ở tầng hai.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr10-p2-04-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr10-p2-04-s3",
+        "en": "The sample name tag has a blue border.",
+        "vi": "Mẫu thẻ tên có viền xanh.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr10-p2-04-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr10-p2-04-s4",
+        "en": "Not yet; the guest list just came in.",
+        "vi": "Chưa; danh sách khách vừa được gửi đến.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr10-p2-04-s4.mp3"
+      }
+    ]
+  },
+  {
+    "id": "v700-repair-r1-lr14-p2-11",
+    "track": "toeic",
+    "skill": "section",
+    "title": "Hóa đơn gốc",
+    "topic": "Hóa đơn gốc",
+    "level": "B1",
+    "part": 2,
+    "exam": "LR14",
+    "exam_type": "LR",
+    "examDuration": {
+      "listening": 45,
+      "reading": 75
+    },
+    "contentReview": "pending",
+    "releaseApproved": false,
+    "provenance": {
+      "origin": "Original English Compass; independently reviewed revision draft",
+      "revision": "r1",
+      "replaces": "v200-lr14-p2-11"
+    },
+    "vocab": [],
+    "questions": [
+      {
+        "id": "v700-repair-r1-lr14-p2-11-q1",
+        "en": "How many copies of the invoice should I send?",
+        "vi": "Tôi nên gửi bao nhiêu bản hóa đơn?",
+        "options": [
+          {
+            "en": "The invoice lists two separate delivery charges.",
+            "vi": "Hóa đơn liệt kê hai khoản phí giao hàng riêng.",
+            "why": "Nêu số lượng khoản phí, không phải số bản hóa đơn cần gửi."
+          },
+          {
+            "en": "It's due on the last business day.",
+            "vi": "Đến hạn vào ngày làm việc cuối cùng.",
+            "why": "Nêu thời điểm đến hạn, không trả lời số bản."
+          },
+          {
+            "en": "Two, one for each office.",
+            "vi": "Hai bản, mỗi văn phòng một bản.",
+            "why": "Trả lời số lượng bản cần gửi và phân bổ từng văn phòng."
+          }
+        ],
+        "correct": 2,
+        "why": "How many copies hỏi số lượng bản. Two trả lời trực tiếp; các lựa chọn kia nêu số khoản phí hoặc hạn thanh toán.",
+        "evidence": "How many copies of the invoice should I send?\nTwo, one for each office.",
+        "evidenceVi": "Tôi nên gửi bao nhiêu bản hóa đơn?\nHai bản, mỗi văn phòng một bản.",
+        "part": 2,
+        "focus": "Question–Response · phản hồi theo ngữ cảnh"
+      }
+    ],
+    "source": [
+      {
+        "id": "v700-repair-r1-lr14-p2-11-s1",
+        "en": "How many copies of the invoice should I send?",
+        "vi": "Tôi nên gửi bao nhiêu bản hóa đơn?",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr14-p2-11-s1.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr14-p2-11-s2",
+        "en": "The invoice lists two separate delivery charges.",
+        "vi": "Hóa đơn liệt kê hai khoản phí giao hàng riêng.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr14-p2-11-s2.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr14-p2-11-s3",
+        "en": "It's due on the last business day.",
+        "vi": "Đến hạn vào ngày làm việc cuối cùng.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr14-p2-11-s3.mp3"
+      },
+      {
+        "id": "v700-repair-r1-lr14-p2-11-s4",
+        "en": "Two, one for each office.",
+        "vi": "Hai bản, mỗi văn phòng một bản.",
+        "plannedAudio": "v86-audio/revisions/r1/v700-repair-r1-lr14-p2-11-s4.mp3"
+      }
+    ]
+  }
+]
