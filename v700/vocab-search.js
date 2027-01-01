@@ -247,6 +247,84 @@ async function openDetail(details,e){
  }catch(err){if(!details.isConnected)return;delete details.dataset.loaded;body.innerHTML='<p>'+E(err.message)+'</p><button type="button" data-detail-retry>Thử lại</button>';body.querySelector('[data-detail-retry]').onclick=()=>openDetail(details,e)}
 }
 
+// Cambridge-style typeahead on the local dictionaries. Common learner words first,
+// then the original TOEIC vocabulary and the open alphabet shard; never external requests.
+const commonWords=('a an and are about after all also any apple ask at again always around answer away able address agree apply appointment available '+ 
+'b be been being book business back bad bag bank before begin best big both boy bring buy break build busy better between bill because become by '+
+'c can could come call car carry change child city close company course customer cat chair check choose clean cost create cover country '+
+'d do does did day dear dog door down drink drive duty desk deal date decide doctor during different direct delivery develop '+
+'e eat each early easy evening end enjoy enough even every event example email employee expense experience explain education '+
+'f for from find first food friend family feel fine free five form follow full future fast face fact finish firm floor feel '+
+'g go good get give great group girl green game garden general gift glad goal grow guide '+
+'h hi hello have help happy home house how he her his here him has had hand head high hope hold hour hard health hear hotel history holiday happen human half heart hire '+
+'i I in is it its if into idea important information invite interest improve issue include increase industry interview invoice item inside '+
+'j just job join journey January July June judge junior jacket jeans juice '+
+'k know keep kind key kitchen kid king knock knowledge kilometer '+
+'l like love look last late learn leave let life light line little long live lunch listen large local list letter lesson level '+
+'m me my make man many may meet morning mother more most much money month move music must main mean manager market meeting mail minute '+
+'n no not now new next nice name night need near never number note news notice network north '+
+'o of on or one our out over old open only other order office offer often once own outside opportunity '+
+'p please people person place play point put part pay price plan phone paper party parent past present purchase prepare problem product project provide public possible policy '+
+'q question quick quite quiet quality quarter queue quote quit qualify quantity '+
+'r read right run room road rain red really remember return receive report request review result reason record reply rent restaurant reserve repair '+
+'s see say she so some such same school small start stop study speak sit stand stay still soon send shop show service support sale schedule sign supply staff '+
+'t the to this that these those they them there then time take thank think today tomorrow talk tell try two three train travel table team test teach teacher transport '+
+'u up us use under until understand useful usual unit university uncle update urgent user unable unique '+
+'v very visit view voice video value various valid vehicle vendor vacation visa volume village verify '+
+'w we what where when why who will would which with work world water write word way want wait walk woman watch week welcome window well white wrong workshop '+
+'x x-ray xylophone xenon xerox y yes you your year yesterday young yet yellow yard yield youth '+
+'z zero zone zoo zip zebra zinc zoom').toLowerCase().split(/\s+/);
+const commonRank=new Map();for(const w of commonWords)if((w.length>1||w==='a'||w==='i')&&!commonRank.has(w))commonRank.set(w,commonRank.size);
+const SUGGEST_LIMIT=12;
+async function prefixSuggestions(query,scope,pos){
+ const q=norm(query);if(!q||q.length>80||!/^[a-z]+(?:[-' ][a-z]*)*$/.test(q))return [];
+ const single=singleKey(q),matches=new Map();
+ const add=(key,display,senses,seen=0,general=false)=>{
+  if(!key.startsWith(q)||!senses.some(s=>posMatch(s,pos)))return;
+  if(single&&!singleKey(key))return;
+  const labels=[...new Set(senses.filter(s=>posMatch(s,pos)).flatMap(s=>posKinds(s.pos)))].map(k=>posLabels[k]);
+  const rank=key===q&&q.length>1?-1:commonRank.has(key)?commonRank.get(key):100000;
+  const item={key,display,labels,rank,seen,general};
+  const old=matches.get(key);if(!old||old.general&&!general)matches.set(key,item);
+ };
+ if(scope!=='single')for(const e of db.entries)if(e.key.startsWith(q)&&allowed(e,scope))add(e.key,e.display,e.senses,e.seenIn?.length||0);
+ if(single&&(scope==='single'||scope==='all')){
+  try{const data=await basicShard(single[0]);for(const key of Object.keys(data)){
+   if(!key.startsWith(q)||matches.has(key))continue;
+   const e=basicRow(key,data[key]);if(e)add(key,key,e.senses,0,true)
+  }}catch{/* Core suggestions still work even if open shard is temporarily unavailable. */}
+ }
+ return [...matches.values()].sort((a,b)=>a.rank-b.rank||b.seen-a.seen||Number(a.general)-Number(b.general)||a.key.length-b.key.length||a.key.localeCompare(b.key,'en')).slice(0,SUGGEST_LIMIT);
+}
+let suggestions=[],suggestActive=-1,suggestSerial=0,suggestTimer=null,suggestTyping=false;
+function clearSuggestions(){
+ suggestSerial++;clearTimeout(suggestTimer);suggestTimer=null;suggestions=[];suggestActive=-1;suggestTyping=false;
+ const input=$('ec700vs-input'),box=$('ec700vs-suggestions');if(box){box.hidden=true;box.textContent=''}if(input){input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant')}
+}
+function setSuggestActive(i){
+ suggestActive=i;const options=$('ec700vs-suggestions').querySelectorAll('[role=option]');
+ options.forEach((el,n)=>el.setAttribute('aria-selected',String(n===i)));
+ const input=$('ec700vs-input');if(i>=0&&options[i]){input.setAttribute('aria-activedescendant',options[i].id);options[i].scrollIntoView({block:'nearest'})}else input.removeAttribute('aria-activedescendant');
+}
+function commitSuggestion(i,keyboard=false){
+ const item=suggestions[i];if(!item)return;
+ const input=$('ec700vs-input');input.value=item.key;clearSuggestions();clearTimeout(inputTimer);page=0;render();
+ if(keyboard)input.focus();else input.blur();
+}
+function scheduleSuggestions(){
+ clearSuggestions();const input=$('ec700vs-input'),q=input.value,scope=$('ec700vs-scope').value,pos=$('ec700vs-pos').value;
+ if(!db||mode!=='search'||!norm(q)||!/^[a-z]+(?:[-' ][a-z]*)*$/i.test(norm(q)))return;
+ suggestTyping=true;const gen=++suggestSerial;
+ suggestTimer=setTimeout(async()=>{
+  const matches=await prefixSuggestions(q,scope,pos);
+  if(gen!==suggestSerial||!suggestTyping||!dialog?.open||input.value!==q||$('ec700vs-scope').value!==scope||$('ec700vs-pos').value!==pos)return;
+  if(!matches.length)return;
+  suggestions=matches;const box=$('ec700vs-suggestions'),k=norm(q);
+  box.innerHTML=matches.map((m,i)=>'<button type="button" role="option" aria-selected="false" tabindex="-1" id="ec700vs-option-'+i+'" data-suggest-index="'+i+'"><span lang="en"><b>'+E(m.key.slice(0,k.length))+'</b>'+E(m.key.slice(k.length))+'</span><small>'+E(m.labels.slice(0,2).join(' · '))+'</small></button>').join('');
+  box.hidden=false;input.setAttribute('aria-expanded','true');
+ },65);
+}
+
 let renderSerial=0;
 async function render(){
  const status=$('ec700vs-status'),list=$('ec700vs-list'),q=$('ec700vs-input').value,scope=$('ec700vs-scope').value,pos=$('ec700vs-pos').value,gen=++renderSerial;
@@ -273,20 +351,31 @@ async function render(){
  if(exact&&page===0){const item=list.querySelector('details');if(item){openDetail(item,rows[0].e);item.open=true}}
 }
 function switchTab(tab){
- mode=tab;page=0;for(const b of dialog.querySelectorAll('[data-vocab-tab]')){const active=b.dataset.vocabTab===tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1}
+ clearSuggestions();mode=tab;page=0;for(const b of dialog.querySelectorAll('[data-vocab-tab]')){const active=b.dataset.vocabTab===tab;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1}
  if(tab==='browse')$('ec700vs-input').value='';render();$('ec700vs-input').focus();
 }
 function create(){
  if(dialog)return dialog;
  ensureCss();
  dialog=document.createElement('dialog');dialog.id='ec700-vocab-search';dialog.className='ec700vs-dialog';dialog.setAttribute('aria-labelledby','ec700vs-title');
- dialog.innerHTML='<div class="ec700vs-head"><h2 id="ec700vs-title">Tra từ tiếng Anh</h2><button type="button" id="ec700vs-close" aria-label="Đóng tra từ">✕</button></div><div class="ec700vs-tabs" role="tablist" aria-label="Chế độ tra từ"><button type="button" role="tab" aria-selected="true" aria-controls="ec700vs-panel" data-vocab-tab="search">Tra từ</button><button type="button" role="tab" aria-selected="false" aria-controls="ec700vs-panel" tabindex="-1" data-vocab-tab="browse">Từ vựng</button></div><section id="ec700vs-panel" role="tabpanel"><label for="ec700vs-input">Tìm từ, cụm từ hoặc nghĩa tiếng Việt</label><input id="ec700vs-input" type="search" autocomplete="off" maxlength="120" placeholder="Ví dụ: hello, apple, workshop, produce"><label for="ec700vs-scope">Kho từ</label><select id="ec700vs-scope"><option value="all">Tất cả (ưu tiên từ đơn chính xác)</option></select><label for="ec700vs-pos">Từ loại</label><select id="ec700vs-pos"><option value="all">Tất cả từ loại</option><option value="n">Danh từ</option><option value="v">Động từ</option><option value="adj">Tính từ</option><option value="adv">Trạng từ</option><option value="prep">Giới từ</option><option value="conj">Liên từ</option><option value="pron">Đại từ</option><option value="det">Từ hạn định</option><option value="part">Phân từ</option><option value="intj">Thán từ</option><option value="art">Mạo từ</option><option value="num">Số từ</option><option value="phrase">Cụm từ</option><option value="other">Khác</option><option value="unknown">Chưa xác định từ loại</option></select><p id="ec700vs-status" role="status" aria-live="polite">Đang tải kho từ vựng…</p><div id="ec700vs-list"></div><div class="ec700vs-pages"><button id="ec700vs-prev" type="button" disabled>← Trước</button><span id="ec700vs-page"></span><button id="ec700vs-next" type="button" disabled>Tiếp →</button></div><p id="ec700vs-action-status" class="ec700vs-muted" aria-live="polite"></p><p class="ec700vs-muted">Kho TOEIC biên soạn + tra từ đơn Anh–Việt mở. Không dùng trợ giúp khi thi. <a href="' +E(new URL('ATTRIBUTION.html',singleRoot).href)+ '" target="_blank" rel="noopener noreferrer">Nguồn từ điển mở</a>.</p><p class="ec700vs-muted"><a href="https://dauenglish.com/tai-lieu-toeic/tu-vung-toeic-2027" target="_blank" rel="noopener noreferrer">Tham khảo bộ từ TOEIC của Đậu English (mở tab riêng) ↗</a></p><button type="button" id="ec700vs-original" hidden>Tra theo từ điển cũ</button></section>';
+ dialog.innerHTML='<div class="ec700vs-head"><h2 id="ec700vs-title">Tra từ tiếng Anh</h2><button type="button" id="ec700vs-close" aria-label="Đóng tra từ">✕</button></div><div class="ec700vs-tabs" role="tablist" aria-label="Chế độ tra từ"><button type="button" role="tab" aria-selected="true" aria-controls="ec700vs-panel" data-vocab-tab="search">Tra từ</button><button type="button" role="tab" aria-selected="false" aria-controls="ec700vs-panel" tabindex="-1" data-vocab-tab="browse">Từ vựng</button></div><section id="ec700vs-panel" role="tabpanel"><label for="ec700vs-input">Tìm từ, cụm từ hoặc nghĩa tiếng Việt</label><div class="ec700vs-combo"><input id="ec700vs-input" type="search" role="combobox" aria-autocomplete="list" aria-controls="ec700vs-suggestions" aria-expanded="false" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="Ví dụ: hello, apple, workshop, produce"><div id="ec700vs-suggestions" role="listbox" aria-label="Gợi ý từ vựng" hidden></div></div><label for="ec700vs-scope">Kho từ</label><select id="ec700vs-scope"><option value="all">Tất cả (ưu tiên từ đơn chính xác)</option></select><label for="ec700vs-pos">Từ loại</label><select id="ec700vs-pos"><option value="all">Tất cả từ loại</option><option value="n">Danh từ</option><option value="v">Động từ</option><option value="adj">Tính từ</option><option value="adv">Trạng từ</option><option value="prep">Giới từ</option><option value="conj">Liên từ</option><option value="pron">Đại từ</option><option value="det">Từ hạn định</option><option value="part">Phân từ</option><option value="intj">Thán từ</option><option value="art">Mạo từ</option><option value="num">Số từ</option><option value="phrase">Cụm từ</option><option value="other">Khác</option><option value="unknown">Chưa xác định từ loại</option></select><p id="ec700vs-status" role="status" aria-live="polite">Đang tải kho từ vựng…</p><div id="ec700vs-list"></div><div class="ec700vs-pages"><button id="ec700vs-prev" type="button" disabled>← Trước</button><span id="ec700vs-page"></span><button id="ec700vs-next" type="button" disabled>Tiếp →</button></div><p id="ec700vs-action-status" class="ec700vs-muted" aria-live="polite"></p><p class="ec700vs-muted">Kho TOEIC biên soạn + tra từ đơn Anh–Việt mở. Không dùng trợ giúp khi thi. <a href="' +E(new URL('ATTRIBUTION.html',singleRoot).href)+ '" target="_blank" rel="noopener noreferrer">Nguồn từ điển mở</a>.</p><p class="ec700vs-muted"><a href="https://dauenglish.com/tai-lieu-toeic/tu-vung-toeic-2027" target="_blank" rel="noopener noreferrer">Tham khảo bộ từ TOEIC của Đậu English (mở tab riêng) ↗</a></p><button type="button" id="ec700vs-original" hidden>Tra theo từ điển cũ</button></section>';
  document.body.append(dialog);
- $('ec700vs-close').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{renderSerial++;clearTimeout(inputTimer);if(ownPronunciation){window.EC240Dictionary?.stop?.();ownPronunciation=false}priorFocus?.focus?.()});
+ $('ec700vs-close').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{renderSerial++;clearTimeout(inputTimer);clearSuggestions();if(ownPronunciation){window.EC240Dictionary?.stop?.();ownPronunciation=false}priorFocus?.focus?.()});
  dialog.querySelectorAll('[data-vocab-tab]').forEach(b=>{b.onclick=()=>switchTab(b.dataset.vocabTab);b.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();switchTab(mode==='search'?'browse':'search');dialog.querySelector('[aria-selected=true]').focus()}}});
- $('ec700vs-input').oninput=()=>{renderSerial++;clearTimeout(inputTimer);inputTimer=setTimeout(()=>{page=0;render()},100)};
- $('ec700vs-input').onkeydown=e=>{if(e.key==='Enter'){clearTimeout(inputTimer);page=0;render()}};
- $('ec700vs-scope').onchange=$('ec700vs-pos').onchange=()=>{page=0;render()};
+ const input=$('ec700vs-input'),box=$('ec700vs-suggestions');
+ input.oninput=e=>{renderSerial++;clearTimeout(inputTimer);if(e.isComposing){clearSuggestions();return}scheduleSuggestions();inputTimer=setTimeout(()=>{page=0;render()},100)};
+ input.addEventListener('compositionend',()=>{scheduleSuggestions();clearTimeout(inputTimer);inputTimer=setTimeout(()=>{page=0;render()},100)});
+ input.onkeydown=e=>{
+  if((e.key==='ArrowDown'||e.key==='ArrowUp')&&suggestions.length){e.preventDefault();const n=suggestions.length;setSuggestActive(suggestActive<0?(e.key==='ArrowDown'?0:n-1):(suggestActive+(e.key==='ArrowDown'?1:n-1))%n);return}
+  if(e.key==='Enter'){e.preventDefault();if(suggestActive>=0){commitSuggestion(suggestActive,true);return}clearSuggestions();clearTimeout(inputTimer);page=0;render();return}
+  if(e.key==='Escape'&&!box.hidden){e.preventDefault();e.stopPropagation();clearSuggestions();return}
+  if(e.key==='Tab')clearSuggestions();
+ };
+ box.addEventListener('mousedown',e=>{if(e.target.closest('[data-suggest-index]'))e.preventDefault()});
+ box.addEventListener('click',e=>{let b=e.target.closest('[data-suggest-index]');if(b)commitSuggestion(Number(b.dataset.suggestIndex))});
+ dialog.addEventListener('pointerdown',e=>{if(!e.target.closest('.ec700vs-combo'))clearSuggestions()});
+ $('ec700vs-scope').onchange=$('ec700vs-pos').onchange=()=>{clearSuggestions();page=0;render()};
+
  $('ec700vs-prev').onclick=()=>{page--;render();$('ec700vs-input').focus()};
  $('ec700vs-next').onclick=()=>{page++;render();$('ec700vs-input').focus()};
  $('ec700vs-original').onclick=()=>{const w=$('ec700vs-input').value;dialog.close();legacy?.(w)};
@@ -306,10 +395,10 @@ function fillScope(){
 async function open({term='',ensure,legacyLookup,browse=false}={}){
  dismissQuick();helper=ensure||helper;legacy=legacyLookup||legacy;const d=create(),gen=++openGeneration;
  priorFocus=document.activeElement;if(!d.open)d.showModal();
- mode=browse?'browse':'search';page=0;$('ec700vs-input').value=String(term||'').slice(0,120);$('ec700vs-scope').value='all';$('ec700vs-pos').value='all';
+ clearSuggestions();mode=browse?'browse':'search';page=0;$('ec700vs-input').value=String(term||'').slice(0,120);$('ec700vs-scope').value='all';$('ec700vs-pos').value='all';
  for(const b of d.querySelectorAll('[data-vocab-tab]')){const active=b.dataset.vocabTab===mode;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1}
  $('ec700vs-status').textContent='Đang tải kho từ vựng…';$('ec700vs-original').hidden=true;$('ec700vs-action-status').textContent='';$('ec700vs-input').focus();
- try{await load();if(gen!==openGeneration||!d.open)return;fillScope();render()}catch(e){if(gen!==openGeneration)return;$('ec700vs-list').textContent='';$('ec700vs-status').textContent=e.message;$('ec700vs-original').hidden=!legacy}
+ try{await load();if(gen!==openGeneration||!d.open)return;fillScope();render();if($('ec700vs-input').value!==String(term||'').slice(0,120))scheduleSuggestions()}catch(e){if(gen!==openGeneration)return;$('ec700vs-list').textContent='';$('ec700vs-status').textContent=e.message;$('ec700vs-original').hidden=!legacy}
 }
 let quickPanel=null,quickGeneration=0,quickEntry=null,quickAnchor=null,quickTerm='';
 function ensureCss(){if(document.querySelector('link[data-ec700-vocab-css]'))return;const link=document.createElement('link');link.rel='stylesheet';link.dataset.ec700VocabCss='1';link.href=new URL('v700/vocab-search.css?v=__CSS_HASH__',root);document.head.append(link)}

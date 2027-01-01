@@ -56,3 +56,19 @@ html[data-theme=dark] #ec700-quick :is(.ec700q-meaning,.ec700q-head,.ec700q-foot
 html[data-theme=dark] #ec700-quick button{background:#29413f;color:#d0eee2;border-color:#4e756b}
 html[data-theme=dark] #ec700q-details summary{color:#a6d5c6}
 @media(max-width:600px){#ec700-quick{max-height:58vh;max-height:58dvh}}
+
+/* Local dictionary typeahead; in-flow under search even on narrow touch screens. */
+.ec700vs-combo{position:relative}
+#ec700vs-suggestions[hidden]{display:none!important}
+#ec700vs-suggestions{max-height:min(286px,34dvh);overflow-y:auto;overscroll-behavior:contain;border:1px solid #a5c9bb;border-radius:10px;margin-top:4px;background:#fff;box-shadow:0 6px 16px #14372b16;scrollbar-width:thin}
+#ec700vs-suggestions button{display:flex;align-items:center;justify-content:space-between;gap:9px;width:100%;min-height:44px;border:0;border-radius:0;border-bottom:1px solid #dbe9e2;background:#fff;text-align:left;font-weight:500;padding:8px 12px}
+#ec700vs-suggestions button:last-child{border-bottom:0}
+#ec700vs-suggestions button:hover,#ec700vs-suggestions button[aria-selected=true]{background:#e6f4ee}
+#ec700vs-suggestions button span{min-width:0;overflow-wrap:anywhere;color:#194a3c;font-size:16px}
+#ec700vs-suggestions button b{font-weight:800}
+#ec700vs-suggestions button small{font-size:11px;color:#517568;text-align:right;flex:0 1 100px}
+html[data-theme=dark] #ec700vs-suggestions{background:#19352e;border-color:#446459}
+html[data-theme=dark] #ec700vs-suggestions button{background:#233e35;color:#e5f3ec;border-color:#446459}
+html[data-theme=dark] #ec700vs-suggestions button:hover,html[data-theme=dark] #ec700vs-suggestions button[aria-selected=true]{background:#365a4e}
+html[data-theme=dark] #ec700vs-suggestions button span,html[data-theme=dark] #ec700vs-suggestions button small{color:#c3e8d9}
+@media(max-width:400px){#ec700vs-suggestions{max-height:min(245px,36dvh)}#ec700vs-suggestions button{padding:8px 10px}}

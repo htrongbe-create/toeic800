@@ -40,6 +40,24 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   console.log('PASS actual newest '+latest+' glossary search and filter');
 
   await search.click();await page.locator('#ec700vs-scope').selectOption('all');
+  // Cambridge-style prefix list on real open dictionary and TOEIC bank.
+  const suggest=page.locator('#ec700vs-suggestions'),opts=suggest.locator('[role=option]');
+  const typed=async(q,expected)=>{await inp.fill('');await inp.fill(q);await suggest.waitFor({timeout:45000});await page.waitForFunction(({q,expected})=>{const s=document.querySelector('#ec700vs-suggestions');const words=[...s.querySelectorAll('[role=option] span')].map(x=>x.textContent);return !s.hidden&&words.every(w=>w.startsWith(q))&&expected.every(w=>words.includes(w))},{q,expected},{timeout:45000});return await opts.locator('span').allTextContents()};
+  const h=await typed('h',['hi','hello','have','help','happy']);
+  assert.deepEqual(h.slice(0,2),['hi','hello']);assert.equal(new Set(h).size,h.length);assert.ok(h.length>=5&&h.length<=12);assert.ok(await noOverflow());
+  await opts.filter({has:page.locator('span',{hasText:/^hello$/})}).click();
+  await list.locator('.ec700vs-entry').first().getByText(/Xin chào/).first().waitFor({timeout:45000});
+  assert.equal(await inp.inputValue(),'hello');assert.equal(await suggest.isVisible(),false);
+  await typed('he',['hello','help']);await inp.press('ArrowDown');assert.equal(await inp.getAttribute('aria-activedescendant'),'ec700vs-option-0');
+  const selectedWord=await opts.first().locator('span').innerText();await inp.press('Enter');assert.equal(await inp.inputValue(),selectedWord);assert.equal(await suggest.isVisible(),false);
+  await typed('ha',['happy']);await inp.press('Escape');assert.equal(await suggest.isVisible(),false);assert.equal(await page.locator('#ec700-vocab-search[open]').count(),1);
+  await inp.fill('h');await inp.fill('ap');await page.waitForFunction(()=>{const s=document.querySelector('#ec700vs-suggestions');return !s.hidden&&[...s.querySelectorAll('[role=option] span')].every(x=>x.textContent.startsWith('ap'))&&s.textContent.includes('apple')},{},{timeout:45000});
+  await page.locator('#ec700vs-pos').selectOption('adj');const a=await typed('h',['happy']);assert.ok(!a.includes('hi'));await inp.press('Enter');
+  await page.locator('#ec700vs-pos').selectOption('all');await page.setViewportSize({width:320,height:700});
+  await typed('h',['hi','hello']);assert.ok(await noOverflow());assert.ok(await opts.first().evaluate(e=>e.getBoundingClientRect().height>=44));
+  await opts.filter({has:page.locator('span',{hasText:/^hi$/})}).click();await list.getByText(/Xin chào/).first().waitFor({timeout:45000});assert.ok(await noOverflow());
+  await page.setViewportSize({width:390,height:844});await inp.fill('');assert.equal(await suggest.isVisible(),false);
+  console.log('PASS Cambridge-style live prefix suggestions: h includes hi/hello/have/help; tap result, keyboard, filters, rapid input, Escape and 320px mobile targets');
   // User's reported basic single-word gap: exact words must precede phrases.
   await query('Hi','hi',['Xin chào']);
   assert.equal(await list.locator('.ec700vs-entry').count(),1);

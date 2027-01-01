@@ -3,7 +3,7 @@ const site=path.resolve(process.argv[2]||'site'),dir=path.join(site,'v700/single
 const manifest=JSON.parse(fs.readFileSync(path.join(dir,'manifest.json')));
 const core=JSON.parse(fs.readFileSync(path.join(site,'v700/vocab-search-index.json')));
 const file=path.join(site,'v700/vocab-search.js');
-const source=fs.readFileSync(file,'utf8').replace('window.EC700VocabSearch={open,load,quick,dismissQuick};','window.EC700VocabSearch={open,load,quick,dismissQuick,basicExact,basicPrefix,exactSingleFirst,search,posKinds};');
+const source=fs.readFileSync(file,'utf8').replace('window.EC700VocabSearch={open,load,quick,dismissQuick};','window.EC700VocabSearch={open,load,quick,dismissQuick,basicExact,basicPrefix,exactSingleFirst,search,posKinds,prefixSuggestions};');
 const all=new Set();let senses=0;
 for(const [letter,m] of Object.entries(manifest.shards)){
  const b=fs.readFileSync(path.join(dir,m.file));
@@ -28,6 +28,11 @@ function context(native){
    const entry=await v.basicExact(word);assert.ok(entry,word);
    assert.ok(entry.senses.some(s=>s.pos===pos&&re.test(s.vi)),word+': '+JSON.stringify(entry.senses.slice(0,5)));
   }
+  const h=await v.prefixSuggestions('h','all','all');
+  assert.deepEqual(Array.from(h, x=>x.key).slice(0,5),['hi','hello','have','help','happy']);
+  const he=await v.prefixSuggestions('he','all','all');assert.ok(he.some(x=>x.key==='hello')&&he.some(x=>x.key==='help'));
+  const a=await v.prefixSuggestions('h','all','adj');assert.ok(a.some(x=>x.key==='happy')&&!a.some(x=>x.key==='hi'));
+  const t=await v.prefixSuggestions('ap','all','all');assert.ok(t.some(x=>x.key==='apple'));console.log('PASS prefix ranking',Array.from(h,x=>x.key).join(', '));
   const hi=await v.exactSingleFirst(v.search('hi','all'),'hi','all','all');
   assert.equal(hi[0].e.key,'hi');assert.equal(hi[0].rank,0);
   const adj=await v.basicPrefix('hi','adj');assert.ok(!adj.some(r=>r.e.key==='hi'));
