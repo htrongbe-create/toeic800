@@ -1,6 +1,6 @@
 /* Real assembled site metadata + synthetic isolated learning profiles. */
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),http=require('node:http');
-const {chromium}=require('playwright'),A=require('./adaptive-study.js');
+const A=require('./adaptive-study.js');
 const site=path.resolve(process.argv[2]),idx=JSON.parse(fs.readFileSync(path.join(site,'v700/adaptive-index.json'),'utf8')),reg=A.registry(idx);
 assert.equal(reg.exams.size,50);assert.equal(reg.currentQ.size,10000);
 const ids=[...reg.exams.keys()];assert.equal(ids[0],'LR01');assert.equal(ids.at(-1),'LR50');
@@ -73,6 +73,7 @@ const server=http.createServer((req,res)=>{
 });
 (async()=>{
  await unitAndVm();if(process.argv.includes('--unit-only'))return;
+ const {chromium}=require('playwright');
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const baseUrl='http://127.0.0.1:'+server.address().port;
  let browser;
  try{
