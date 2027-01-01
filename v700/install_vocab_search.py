@@ -78,6 +78,14 @@ def patch_dictionary(s,js):
         start=s.index("document.addEventListener('click',e=>{let x=e.target.closest('[data-ec240-word]');")
         end=s.index('window.EC240Dictionary=',start)
         s=s[:start]+QUICK_INLINE+s[end:]
+    # Real desktop Chrome drags initiated on a tabindex=0 span focus the
+    # inline "button" and collapse selection. Keep normal text spans (click
+    # lookup still delegated); the separate Tra từ control retains keyboard
+    # access, without hundreds of tab stops inside each passage.
+    old_word="if(lookup(m[0])){span.classList.add('known');span.tabIndex=0;span.setAttribute('role','button');span.setAttribute('aria-label','Tra '+m[0])}"
+    new_word="span.style.userSelect='text';span.style.webkitUserSelect='text';if(lookup(m[0])){span.classList.add('known')}"
+    if old_word in s:s=replace(s,old_word,new_word)
+    check(s.count(new_word)==1,'Inline words must be selectable text')
     if 'window.EC240Dictionary={lookup,show,say,save};' in s:s=replace(s,'window.EC240Dictionary={lookup,show,say,save};','window.EC240Dictionary={lookup,show,say,save,stop:stopOwn};')
     s,n=re.subn(r'v700/vocab-search\.js\?v=(?:__JS_HASH__|[a-f0-9]{12})','v700/vocab-search.js?v='+js,s);check(n==1,'Bad inline module anchor')
     return s

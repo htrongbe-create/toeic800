@@ -104,6 +104,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    await desk.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=7&mode=questions&group=9');
    const start=desk.locator('main [data-ec240-word="produce"]').first();
    await start.waitFor({timeout:45000});
+   assert.equal(await start.getAttribute('tabindex'),null,'Inline word must not become a focusable button that collapses text drag');
    await start.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest'}));
    const geometry=await start.evaluate(e=>{
     const end=e.nextElementSibling;if(end?.dataset.ec240Word!=='market')throw Error('Expected adjacent market word');
