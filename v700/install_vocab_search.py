@@ -1,10 +1,12 @@
 """Publish only generated local vocabulary search index/UI after ordinary release assembly."""
 from pathlib import Path
-import argparse,json,re,tempfile,os,hashlib
+import argparse,json,re,tempfile,os,hashlib,string,gzip
 from build_vocab_search import build,compact,hash_
 SRC=Path(__file__).resolve().parent
 DETAILS=tuple(f'v700/vocab-search-details-{i:02x}.json' for i in range(32))
-EXTRA={'v700/vocab-search-index.json','v700/vocab-search.js','v700/vocab-search.css','v700/vocab-word-families.json',*DETAILS}
+SINGLE_FILES=tuple('v700/single-words/'+x for x in ('manifest.json','ATTRIBUTION.html','pako-inflate.min.js','PAKO-LICENSE.txt',*(c+'.bin' for c in string.ascii_lowercase)))
+SINGLE_EXTRA=set(SINGLE_FILES)
+EXTRA={'v700/vocab-search-index.json','v700/vocab-search.js','v700/vocab-search.css','v700/vocab-word-families.json',*DETAILS,*SINGLE_EXTRA}
 MODIFIED={'v260/assist.js','v240/dictionary.js','v700/index.html','v201/v700.html','v120/v700.html','v700/vocab-study.html','v700/app.js','v700/grammar-practice.html'}
 def check(ok,msg):
     if not ok:raise ValueError(msg)
@@ -22,8 +24,17 @@ def outputs(data):
     manifest={k:hash_(detail_files[f'v700/vocab-search-details-{k}.json']) for k in shards}
     index=bytes_({'schema':1,'stats':data['stats'],'details':manifest,'entries':summary})
     css=(SRC/'vocab-search.css').read_bytes()
-    js=(SRC/'vocab-search.js').read_text().replace('__INDEX_HASH__',hash_(index)[:12]).replace('__CSS_HASH__',hash_(css)[:12]).encode()
-    return {**detail_files,'v700/vocab-search-index.json':index,'v700/vocab-search.css':css,'v700/vocab-search.js':js,'v700/vocab-word-families.json':(SRC/'vocab-word-families.json').read_bytes()}
+    single={k:(SRC/k.removeprefix('v700/')).read_bytes() for k in SINGLE_FILES}
+    basic_key='v700/single-words/manifest.json';meta=json.loads(single[basic_key])
+    check(meta['schema']==1 and meta['count']>100000 and meta['license']=='CC BY-SA 4.0','Single-word provenance or count missing')
+    check(set(meta['shards'])==set(string.ascii_lowercase),'Incomplete single-word alphabet')
+    for letter,rec in meta['shards'].items():
+        b=single['v700/single-words/'+rec['file']]
+        check(rec['file']==letter+'.bin' and hash_(b)==rec['sha256'] and len(b)==rec['bytes'],'Single-word shard hash mismatch')
+        raw=gzip.decompress(b);check(len(raw)==rec['rawBytes'] and len(json.loads(raw))==rec['words'],'Single-word shard count mismatch')
+    check(sum(rec['words'] for rec in meta['shards'].values())==meta['count'],'Single-word total mismatch')
+    js=(SRC/'vocab-search.js').read_text().replace('__INDEX_HASH__',hash_(index)[:12]).replace('__CSS_HASH__',hash_(css)[:12]).replace('__SINGLE_HASH__',hash_(single[basic_key])[:12]).replace('__PAKO_HASH__',hash_(single['v700/single-words/pako-inflate.min.js'])[:12]).replace('__SINGLE_COUNT__',str(meta['count'])).encode()
+    return {**detail_files,**single,'v700/vocab-search-index.json':index,'v700/vocab-search.css':css,'v700/vocab-search.js':js,'v700/vocab-word-families.json':(SRC/'vocab-word-families.json').read_bytes()}
 STRICT="""const exam=(/^v120\\/(?:index|v700)\\.html$/.test(rel)&&query.get('tab')==='exams')||rel==='v600/strict.html'||(/^pro-v\\d+\\.html$/.test(rel)&&query.get('page')==='exam')||((rel==='program-v86.html'||rel==='v86/program-v86.html')&&query.get('skill')==='exams');"""
 HELPER="""// ec700-full-vocab-search: local, lazy; legacy dialog remains fallback.
 let fullPending=null;
@@ -133,7 +144,9 @@ def install(site):
         out[rel]=patch_html(rel,(site/rel).read_text(),ah,dh).encode()
     out['v700/app.js']=patch_hub((site/'v700/app.js').read_text()).encode()
     check(set(out)==EXTRA|MODIFIED,'Unexpected vocabulary output paths')
-    for k,data in out.items():atomic(site/k,data)
+    for k,data in out.items():
+        (site/k).parent.mkdir(parents=True,exist_ok=True)
+        atomic(site/k,data)
     stats=d['stats'];print('Vocabulary search:',stats['headwords'],'terms/phrases,',stats['senses'],'meaning/POS pairs;',stats['releasedExams'],'released exams;',stats['courseDays'],'course days; summary bytes',len(out['v700/vocab-search-index.json']),'total bytes',sum(len(out[k]) for k in EXTRA))
     print('Summary SHA',hash_(out['v700/vocab-search-index.json']))
     return stats

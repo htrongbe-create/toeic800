@@ -40,6 +40,25 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   console.log('PASS actual newest '+latest+' glossary search and filter');
 
   await search.click();await page.locator('#ec700vs-scope').selectOption('all');
+  // User's reported basic single-word gap: exact words must precede phrases.
+  await query('Hi','hi',['Xin chào']);
+  assert.equal(await list.locator('.ec700vs-entry').count(),1);
+  await query('hello','hello',['Xin chào']);
+  assert.equal(await list.locator('.ec700vs-entry').count(),1);
+  await page.locator('#ec700vs-pos').selectOption('adj');await inp.fill('hi');await inp.press('Enter');
+  await page.waitForFunction(()=>document.querySelector('#ec700vs-status')?.textContent.includes('Không có nghĩa chính xác phù hợp từ loại'));
+  assert.equal(await list.locator('.ec700vs-term').filter({hasText:/^hi$/}).count(),0);
+  await page.locator('#ec700vs-pos').selectOption('intj');await query('hi','hi',['Xin chào']);
+  assert.match(await list.locator('.ec700vs-entry').first().innerText(),/Thán từ/);
+  await page.locator('#ec700vs-pos').selectOption('all');
+  await query('apple','apple',['Quả táo']);await query('happy','happy',['hạnh phúc']);await query('hello','hello',['Xin chào']);
+  await query('children','children',['Đứa bé, đứa trẻ']);
+  await page.locator('#ec700vs-scope').selectOption('single');await query('hello','hello',['Xin chào']);
+  assert.equal((await list.locator('.ec700vs-term').first().innerText()),'hello');
+  await page.locator('#ec700vs-scope').selectOption('all');
+  await query('counter','counter',['quầy']);await list.locator('[data-single-open="counter"]').first().click();await query('counter','counter',['Quầy giao dịch','Phản bác']);
+  await page.locator('#ec700vs-scope').selectOption('all');
+  console.log('PASS broad open single-word exact-first vocabulary hi/hello, noun/adj/verb/interjection, children base form, and additional counter meanings');
   await query('produce','produce',['rau quả','sản xuất']);if(process.env.EC_VOCAB_SCREENSHOT)await page.screenshot({path:process.env.EC_VOCAB_SCREENSHOT});
   await page.locator('#ec700vs-pos').selectOption('n');await query('produce','produce',['rau quả']);
   await query('removal','removal',['việc gỡ bỏ','việc loại bỏ']);assert.match(await list.locator('.ec700vs-entry').first().innerText(),/Danh từ/);
@@ -64,7 +83,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await query('set aside','set aside',['dành riêng']);
   const morph='cartons';assert.ok(!idx.entries.find(x=>x.key===morph),'Pick another inflection test; exact takes precedence');
   await query(morph,'carton',['hộp bìa']);assert.match(await list.locator('.ec700vs-entry').first().innerText(),/dạng gốc/);
-  await inp.fill('zqxvnotaword');await inp.press('Enter');assert.match(await list.innerText(),/Chưa có mục từ phù hợp/);
+  await inp.fill('zqxvnotaword');await inp.press('Enter');await list.getByText(/Chưa có mục từ phù hợp/).waitFor({timeout:45000});assert.match(await list.innerText(),/Chưa có mục từ phù hợp/);
   assert.ok(await noOverflow());await page.setViewportSize({width:320,height:700});await query('issue a refund','issue a refund',['hoàn tiền']);assert.ok(await noOverflow(),'320px viewport overflow');await page.setViewportSize({width:390,height:844});assert.deepEqual(await stored(),seeds,'Browse/search changed history');
   await page.locator('#ec700vs-close').click();
   // "produce" is actually present in LR01 Reading Part 7 group 9 source.
@@ -160,6 +179,15 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    await phone.locator('#ec700q-detail > .ec700vs-actions [data-vocab-say="en-US"]').click();
    await phone.waitForFunction(()=>/Giọng thiết bị|Đang phát MP3/.test(document.querySelector('#ec700q-status')?.textContent||''),{},{timeout:45000});
    await phone.locator('#ec700q-close').click();assert.equal(await phone.locator('#ec700-quick:not([hidden])').count(),0);
+   await phone.evaluate(()=>{
+    const walker=document.createTreeWalker(document.querySelector('main'),NodeFilter.SHOW_TEXT);let t;
+    while(t=walker.nextNode()){const i=t.textContent.indexOf('evening');if(i<0||!t.parentElement.getClientRects().length)continue;t.parentElement.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,pointerType:'touch',isPrimary:true}));const r=document.createRange();r.setStart(t,i);r.setEnd(t,i+7);const sel=getSelection();sel.removeAllRanges();sel.addRange(r);return}throw Error('Actual evening word missing');
+   });
+   await phone.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+   assert.equal(await phone.locator('#ec700q-title').innerText(),'evening');
+   await phone.locator('#ec700q-body').getByText(/Buổi chiều/).first().waitFor({timeout:45000});
+   console.log('PASS actual LR01 Part5 previously missing single word evening: touch selection, open Vietnamese noun meaning');
+   await phone.locator('#ec700q-close').click();
   }finally{await phone.close()}
   console.log('PASS actual LR01 Part 5 workshop selection in touch-capable browser with native-style selection and no pointerup');
   // The user's iPhone example selects a word in a grammar-practice prompt.
@@ -185,9 +213,9 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.goto(base+'/v600/strict.html?exam=LR35');await page.waitForFunction(()=>document.querySelector('#exam')?.value==='LR35',{},{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);
   assert.equal(await page.evaluate(()=>typeof window.EC700VocabSearch),'undefined');await page.evaluate(()=>{const el=document.querySelector('main')||document.body;const r=document.createRange();r.selectNodeContents(el);const sel=getSelection();sel.removeAllRanges();sel.addRange(r)});await page.waitForTimeout(450);assert.equal(await page.locator('#ec700-quick').count(),0);
   await page.goto(base+'/v120/v700.html?tab=exams&exam=LR35');await page.waitForFunction(()=>document.querySelector('main')?.innerText.includes('LR35'),{},{timeout:45000});
-  assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')));
+  assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')||x.includes('/single-words/')));
   await page.goto(base+'/v600/strict.html?exam='+latest);await page.waitForFunction(id=>document.querySelector('#exam')?.value===id,latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);
-  await page.goto(base+'/v120/v700.html?tab=exams&exam='+latest);await page.waitForFunction(id=>document.querySelector('main')?.innerText.includes(id),latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')));
+  await page.goto(base+'/v120/v700.html?tab=exams&exam='+latest);await page.waitForFunction(id=>document.querySelector('main')?.innerText.includes(id),latest,{timeout:45000});assert.equal(await page.locator('#ec700-vocab-search,.ec260-lookup-button,#ec700-quick').count(),0);assert.ok(!reqs.slice(oldreq).some(x=>x.includes('vocab-search-index')||x.includes('vocab-search.js')||x.includes('/single-words/')));
   assert.deepEqual(await stored(),seeds,'Existing history changed by lookup');
   console.log('PASS strict and guided no vocabulary module/lookup; all seeded histories unchanged');
   await page.goto(base+'/v700/index.html#home');await page.locator('.ec260-lookup-button').click();await page.locator('#ec700-vocab-search[open]').waitFor();await query('obstruct','obstruct',['cản trở']);
