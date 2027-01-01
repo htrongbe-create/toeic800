@@ -325,6 +325,9 @@ def install(site,root=SRC):
     if (root/'install_backup.py').is_file():
         from install_backup import install as install_backup_ui
         install_backup_ui(site)
+    if (root/'install_quality.py').is_file():
+        from install_quality import install as install_quality_review
+        install_quality_review(site,root)
     size=sum(f.stat().st_size for f in site.rglob('*') if f.is_file());check(size<970_000_000,'Assembled site exceeds 970 MB conservative Pages limit');print('Current assembled bytes:',size,'headroom before 970 MB limit:',970_000_000-size)
     print('Preserved',len(legacy),'original lessons; publication includes',len(BASE_IDS)+len(stats),'LR exams.',json.dumps(stats,ensure_ascii=False))
     return stats
@@ -356,6 +359,9 @@ def publication_paths(root=SRC):
         result.update('v86/'+x for x in read(revision_root/'media.json'))
     if (root/'option-reasons/manifest.json').is_file():
         result.add('v700/part2-option-reasons.js')
+    if (root/'install_quality.py').is_file():
+        from install_quality import PUBLIC_ADDED as quality_added
+        result.update(quality_added)
     return result
 
 if __name__=='__main__':

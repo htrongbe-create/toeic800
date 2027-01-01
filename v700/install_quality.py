@@ -1,0 +1,173 @@
+"""Bounded, fingerprinted pedagogical edits. Never change question wording, choices, scores or media."""
+from pathlib import Path
+from collections import Counter
+import json,hashlib,re,copy
+ROOT=Path(__file__).resolve().parent
+BANK='v86/v86-toeic.json'
+REPORT='v700/quality-report.json'
+DATA='v700/quality-reviewed.js'
+ENGINE='v700/quality-engine.js'
+PART_COUNTS={1:6,2:25,3:39,4:30,5:30,6:16,7:54}
+SOURCE='v201/v700-app.js';GRAMMAR='v700/grammar-practice.js'
+MODIFIED={SOURCE,GRAMMAR,'v201/v700.html','v700/grammar-practice.html','v600/strict.js','v600/strict.html','v120/v700-app.js','v120/v700.html'}
+PUBLIC_ADDED={REPORT,DATA,ENGINE}
+def compact(data):return json.dumps(data,ensure_ascii=False,separators=(',',':'))
+def dump(path,data):path.write_text(compact(data)+'\n',encoding='utf-8')
+def digest_bytes(b):return hashlib.sha256(b).hexdigest()
+def fingerprint(l,q):
+    match=[l['id'],l['part'],q['id'],q['en'],q.get('vi'),q['correct'],[[o['en'],o.get('vi')] for o in q['options']],l.get('source',[])]
+    return digest_bytes(json.dumps(match,ensure_ascii=False,separators=(',',':'),sort_keys=True).encode())
+def parse_js(path):
+    return json.loads(path.read_text(encoding='utf-8').strip().split('=',1)[1].rstrip(';'))
+def current_groups(data,site):
+    groups={l['id']:l for l in data['lessons'] if re.fullmatch(r'LR\d{2}',str(l.get('exam','')))}
+    archived=set(); revisions=parse_js(site/'v700/revision-data.js')
+    for r in revisions['revisions']:
+        for replacement in r['replacements']:
+            old=replacement['replacesId'];archived.add(old);assert old in groups
+            del groups[old];g=replacement['group'];groups[g['id']]=g
+    return groups,archived
+def validate_groups(groups):
+    by=Counter()
+    ids=set()
+    for g in groups.values():
+        assert g['exam'] in {f'LR{i:02d}' for i in range(1,51)}
+        for q in g['questions']:
+            assert q['id'] not in ids;ids.add(q['id'])
+            assert len(q['options'])==(3 if g['part']==2 else 4)
+            assert isinstance(q['correct'],int) and 0<=q['correct']<len(q['options'])
+            assert len({o['en'].strip().lower() for o in q['options']})==len(q['options'])
+            by[g['exam'],g['part']]+=1
+    assert len(ids)==10000
+    assert all(by[(f'LR{i:02d}',p)]==n for i in range(1,51) for p,n in PART_COUNTS.items())
+def rows_from_sources(root):
+    out={}
+    for f in sorted((root/'quality').glob('LR??-p?.json')):
+        d=json.loads(f.read_text());assert d['schema']==1 and d['reviewed']==len(d['rows'])
+        assert f.stem==d['exam']+'-p'+str(d['part'])
+        for qid,r in d['rows'].items():
+            assert qid not in out and re.fullmatch(r'[a-f0-9]{64}',r['sha'])
+            assert len(r['reasons'])==(3 if d['part']==2 else 4)
+            assert len(r['why'].split())>=8 and all(len(t.split())>=6 for t in r['reasons'])
+            out[qid]=(d['exam'],d['part'],r)
+    assert out
+    return out
+def coverage(groups,site,enhanced):
+    side=parse_js(site/'v700/part2-option-reasons.js')
+    parts={}
+    for p in range(1,8):
+        qs=[q for g in groups.values() if g['part']==p for q in g['questions']]
+        def has(q):
+            if all(isinstance(o.get('why'),str) and o['why'].strip() for o in q['options']):return True
+            row=side.get(q['id'])
+            return bool(p==2 and row and row.get('match')==[q.get('en'),q.get('vi'),q.get('correct'),q.get('why'),[[o.get('en'),o.get('vi')] for o in q['options']]] and len(row.get('reasons',[]))==3 and all(row['reasons']))
+        parts[str(p)]={'questions':len(qs),'withOptionReasons':sum(has(q) for q in qs),'newlyReviewed':sum(q['id'] in enhanced for q in qs),'evidenceEn':sum(bool(q.get('evidence')) for q in qs),'evidenceVi':sum(bool(q.get('evidenceVi')) for q in qs)}
+    return {'schema':1,'examCount':50,'questionCount':10000,'etsFormat':PART_COUNTS,'optionReasonsCount':sum(x['withOptionReasons'] for x in parts.values()),'newlyReviewedCount':len(enhanced),'parts':parts,'note':'Có lời giải từng lựa chọn không đồng nghĩa mọi lời giải đều chuyên sâu; chỉ newlyReviewedCount là số câu trong đợt kiểm tra nội dung mới. Đề mô phỏng tự biên soạn, không phải đề ETS.'}
+def patch_app(s):
+    if '// ec700-quality-evidence' in s:return s
+    start=s.index('function sourceUI(');end=s.index('// Part 2 individual reasons:',start)
+    code=r"""// ec700-quality-evidence: only match text present in the actual passage; preserve hidden answers.
+function evidencePieces(q,x){
+ const raw=Array.isArray(q.quotes)&&q.quotes.length?q.quotes:Array.isArray(q.evidence)?q.evidence:[q.evidence];
+ return raw.flatMap(v=>Number.isInteger(v)?[plain(x.source[v])]:typeof v==='string'?v.split(/\s*(?:…|\.{3}|\n+)\s*/):[]).map(v=>String(v).replace(/^[WMBFAN](?:[0-9]+)?:\s*/,'').trim()).filter(v=>v.length>=8);
+}
+function evidenceRanges(text,pieces){
+ const ranges=[],lower=text.toLowerCase();
+ for(const piece of pieces){let i=lower.indexOf(piece.toLowerCase());if(i>=0)ranges.push([i,i+piece.length]);}
+ ranges.sort((a,b)=>a[0]-b[0]);const merged=[];
+ for(const r of ranges){const prev=merged[merged.length-1];if(prev&&r[0]<=prev[1])prev[1]=Math.max(prev[1],r[1]);else merged.push(r)}
+ return merged;
+}
+function markEvidence(text,ranges){let at=0,out='';for(const [a,b] of ranges){out+=E(text.slice(at,a))+'<mark class="evidence">'+E(text.slice(a,b))+'</mark>';at=b}return out+E(text.slice(at))}
+function sourceUI(x,withVi=false){
+ const parts=withVi?x.questions.flatMap(q=>evidencePieces(q,x)):[];
+ return x.source.map(s=>{const text=plain(s),ranges=evidenceRanges(text,parts);return '<div class="source '+(ranges.length?'reading-evidence':'')+'"><p lang="en">'+(ranges.length?'<span class="evidence-tag">Dẫn chứng</span> ':'')+markEvidence(text,ranges)+'</p>'+(withVi&&s.vi?'<p class="vi v700-source-vi" hidden>'+E(s.vi)+'</p>':'')+'</div>'}).join('')
+}
+function evidence(q,x){
+ const raw=Array.isArray(q.evidence)?q.evidence.map(i=>typeof i==='number'?x.source[i]?.en:i).filter(Boolean).join(' · '):q.evidence;
+ const quotes=Array.isArray(q.quotes)?q.quotes.join(' · '):'',text=quotes||raw;
+ if(!text)return '';
+ const pieces=evidencePieces(q,x),actual=pieces.some(p=>x.source.some(s=>evidenceRanges(plain(s),[p]).length));
+ return '<p><b>'+(actual?'Dẫn chứng theo bài:':'Dẫn chứng theo lời giải:')+'</b> '+E(text)+'</p>'+(q.evidenceVi?'<p class="vi"><b>Dịch dẫn chứng:</b> '+E(q.evidenceVi)+'</p>':'');
+}
+"""
+    s=s[:start]+code+s[end:]
+    old=" return individualOptionReasons(x,q)??q.options.map((o,j)=>o.why?'<p><b>'+String.fromCharCode(65+j)+'.</b> '+E(o.why)+'</p>':'').join('');"
+    new=""" const existing=individualOptionReasons(x,q);if(existing!==null)return existing;
+ const rendered=q.options.map((o,j)=>o.why?'<p><b>'+String.fromCharCode(65+j)+'. '+(j===q.correct?'Đúng':'Sai')+':</b> '+E(o.why)+'</p>':'').join('');
+ return rendered?'<div class="v700-option-reasons"><h4>Vì sao từng lựa chọn đúng hoặc sai?</h4>'+rendered+'</div>':'';
+"""
+    assert s.count(old)==1;s=s.replace(old,new.rstrip())
+    anchor='function questionUI(x,q,i){let blind='
+    assert s.count(anchor)==1;s=s.replace(anchor,'function questionUI(x,q,i){if(submitted&&window.EC700Quality)q=window.EC700Quality.view(q);let blind=')
+    return s
+def patch_grammar(s):
+    if 'ec700-quality-reasons' in s:return s
+    old="<p><b>Dịch câu:</b> '+E(q.vi||'Chưa có bản dịch riêng.')+'</p></div>"
+    new="""<p><b>Dịch câu:</b> '+E(q.vi||'Chưa có bản dịch riêng.')+'</p>'+(seq.some(i=>q.options[i].why)?'<div class="ec700-quality-reasons"><h3>Phân tích từng lựa chọn</h3>'+seq.map((i,j)=>q.options[i].why?'<p><b>'+String.fromCharCode(65+j)+'. '+(i===q.correct?'Đúng':'Sai')+':</b> '+E(q.options[i].why)+'</p>':'').join('')+'</div>':'')+'</div>"""
+    assert s.count(old)==1;s=s.replace(old,new)
+    anchor='const x=round[pos],q=x.q,selected='
+    assert s.count(anchor)==1;s=s.replace(anchor,'const x=round[pos],q=window.EC700Quality?.view(x.q)||x.q,selected=')
+    return s
+def patch_file(site,name,fn,html,scriptname):
+    p=site/name;old=p.read_text(encoding='utf-8');new=fn(old);p.write_text(new,encoding='utf-8')
+    h=site/html;raw=h.read_text(encoding='utf-8')
+    raw,n=re.subn(r'(<script(?: defer)? src="'+re.escape(scriptname)+r')(?:\?v=[a-zA-Z0-9-]+)?("></script>)',lambda m:m[1]+'?v=quality-'+digest_bytes(p.read_bytes())[:12]+m[2],raw)
+    assert n==1,(name,html);h.write_text(raw,encoding='utf-8')
+
+def patch_guided(s):
+    if 'EC700Quality.view(q)' in s:return s
+    anchor="let source=(review||!listen)?"
+    assert s.count(anchor)==1
+    return s.replace(anchor,"if(review&&window.EC700Quality)q=window.EC700Quality.view(q);\n"+anchor)
+def patch_strict(s):
+    if 'EC700Quality.view(original)' in s:return s
+    start=s.index("qs.map(q=>'<div class=\"s-explain\">")
+    end=s.index(".join('')+(g.vocab?.length?",start)
+    segment=s[start:end];assert segment.endswith(')')
+    s=s[:start]+segment.replace("qs.map(q=>","qs.map(original=>{const q=window.EC700Quality?.view(original)||original;return ",1)[:-1]+'})'+s[end:]
+    return s
+def add_scripts(site,html,scriptname):
+    h=site/html;raw=h.read_text(encoding='utf-8')
+    # Place data and engine immediately before the app entry point.
+    # P2 existing authored explanation sidecar is reused without duplication.
+    attr=' defer' if re.search(r'<script defer src="'+re.escape(scriptname),raw) else ''
+    files=[('part2-option-reasons.js','v700/part2-option-reasons.js'),('quality-reviewed.js',DATA),('quality-engine.js',ENGINE)]
+    for filename,rel in files:
+        digest=digest_bytes((site/rel).read_bytes())[:12]
+        path='../v700/'+filename
+        pattern=r'<script(?: defer)? src="'+re.escape(path)+r'(?:\?v=[A-Za-z0-9-]+)?"></script>'
+        tag='<script'+attr+' src="'+path+'?v='+digest+'"></script>'
+        if re.search(pattern,raw):raw=re.sub(pattern,lambda _:tag,raw)
+        else:
+            entry=r'(<script(?: defer)? src="'+re.escape(scriptname)+r'(?:\?v=[A-Za-z0-9-]+)?"></script>)'
+            raw,n=re.subn(entry,lambda m:tag+m[1],raw);assert n==1,(html,filename)
+    h.write_text(raw,encoding='utf-8')
+def install(site,root=ROOT):
+    site=Path(site);root=Path(root);p=site/BANK;original=p.read_bytes();data=json.loads(original);before=copy.deepcopy(data)
+    active,archived=current_groups(data,site);validate_groups(active);rows=rows_from_sources(root)
+    orig={q['id']:(g,q) for g in data['lessons'] if str(g.get('exam','')).startswith('LR') for q in g['questions']}
+    generated={}
+    for qid,(exam,part,row) in rows.items():
+        g,q=orig[qid];assert g['id'] not in archived,'Archived scoring groups immutable'
+        assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
+        match=[q.get('en'),q.get('vi'),q['correct'],[[o['en'],o.get('vi')] for o in q['options']]]
+        generated[qid]={'match':match,'why':row['why'],'reasons':row['reasons']}
+        q['why']=row['why']
+        for o,r in zip(q['options'],row['reasons']):o['why']=r
+    # Reuse old P2 exact-match reasons, not duplicated in the generated asset.
+    side=parse_js(site/'v700/part2-option-reasons.js');synced=set()
+    for qid,row in side.items():
+        if qid in rows or qid not in orig:continue
+        g,q=orig[qid]
+        if g['id'] in archived or g['part']!=2:continue
+        m=[q.get('en'),q.get('vi'),q['correct'],q.get('why'),[[o['en'],o.get('vi')] for o in q['options']]]
+        if row.get('match')!=m or len(row.get('reasons',[]))!=3:continue
+        assert all(isinstance(t,str) and t.strip() for t in row['reasons']);synced.add(qid)
+    (site/DATA).write_text('window.EC700QualityRows='+compact(generated)+';\n',encoding='utf-8')
+    (site/ENGINE).write_bytes((root/'quality-engine.js').read_bytes())
+    report=coverage(active,site,rows);report['part2ReasonsSharedAcrossReviewRoutes']=len(synced);dump(site/REPORT,report)
+    for name,fn,html,scriptname in [(SOURCE,patch_app,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
+        patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)
+    assert p.read_bytes()==original,'Bank bytes must stay unchanged'
+    print('Quality audit:',compact(report));return report
