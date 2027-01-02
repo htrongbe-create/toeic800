@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR43",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr43-p7-01-q1": {
+      "sha": "5a971b9376dbfa570c0b0fd007a1d3d024f8c563cabb5bcc1e72e51e7919b437",
+      "why": "Đường cạnh bộ tượng ven sông đóng để thay các phiến lát không bằng phẳng.",
+      "reasons": [
+        "Cầu gần quán là lối đi thay thế, không sửa.",
+        "Đúng: Đường cạnh bộ tượng ven sông đóng để thay các phiến lát không bằng phẳng.",
+        "Không phục chế các tác phẩm điêu khắc.",
+        "Biển nhận diện mới dọc tuyến thay thế, không thay mọi biển."
+      ],
+      "evidence": "The path beside the riverside sculpture collection will remain closed until the replacement of its uneven paving stones is complete.",
+      "evidenceVi": "Đường cạnh bộ tượng ven sông đóng tới khi hoàn thành việc thay phiến lát không bằng phẳng."
+    },
+    "v700-lr43-p7-01-q2": {
+      "sha": "4bd87ec78804bab73bb64941c76ecb32cfdd36ef43980d86c39221cd4c060d25",
+      "why": "Khách tới bờ đối diện để xem tượng bằng cây cầu nằm gần quán cà phê.",
+      "reasons": [
+        "Không nhắc dịch vụ thuyền qua sông.",
+        "Đúng: Khách tới bờ đối diện để xem tượng bằng cây cầu nằm gần quán cà phê.",
+        "Đường đang sửa chưa thể sử dụng.",
+        "Không có chỉ dẫn qua lối cửa hàng quà."
+      ],
+      "evidence": "The bridge near the café provides access to that bank.",
+      "evidenceVi": "Cầu gần quán cà phê dẫn tới bờ đó."
+    },
+    "v700-lr43-p7-01-q3": {
+      "sha": "4c0189830f76ebdb46bea8e3a92a00cec92eeb4c5ce65ed8f659d0c34d80b989",
+      "why": "[3] tiếp sau cầu gần quán, giải thích tuyến ở đầu kia cầu trước thông tin biển nhận diện tượng.",
+      "reasons": [
+        "[1] mới nêu đóng đường cũ, chưa nói tuyến thay thế.",
+        "[2] đã giới thiệu bờ đối diện, nhưng chưa nêu cây cầu.",
+        "[4] sau biển nhận diện tượng, thông tin hướng tuyến nên tới trước.",
+        "Đúng: [3] tiếp sau cầu gần quán, giải thích tuyến ở đầu kia cầu trước thông tin biển nhận diện tượng."
+      ],
+      "evidence": "The bridge near the café provides access to that bank. [3] Signs have been placed along the alternative viewing route to identify each sculpture.",
+      "evidenceVi": "Cầu gần quán cho phép tới bờ đó. [3] Các biển được đặt dọc tuyến xem thay thế để nhận diện từng tượng."
+    },
+    "v700-lr43-p7-02-q1": {
+      "sha": "d8a42745fed2c55f74ddab87175cd57a3e59f5d95b5d33e0ddb32c094acf64d2",
+      "why": "Hai chữ số cuối điện thoại văn phòng phải là 38, nhưng danh bạ ghi thành 83.",
+      "reasons": [
+        "Không báo sai địa điểm văn phòng.",
+        "Đúng: Hai chữ số cuối điện thoại văn phòng phải là 38, nhưng danh bạ ghi thành 83.",
+        "Không nói tên tổ chức bị sai.",
+        "Phần mô tả dịch vụ được xác nhận đúng."
+      ],
+      "evidence": "the office telephone number ends in 38 rather than 83.",
+      "evidenceVi": "Số điện thoại văn phòng kết thúc bằng 38 thay vì 83."
+    },
+    "v700-lr43-p7-02-q2": {
+      "sha": "b5dbe69d3b112195c6964a0fcf99da1a6221ff8eb7c37f3ed802e69f832ec974",
+      "why": "Ấn bản giấy đã phân phát rồi nên Mika không yêu cầu tái in, chỉ sửa bằng thông báo và online.",
+      "reasons": [
+        "Không nói mọi người đọc đã biết số đúng.",
+        "Danh bạ trực tuyến vẫn có thể sửa.",
+        "Đúng: Ấn bản giấy đã phân phát rồi nên Mika không yêu cầu tái in, chỉ sửa bằng thông báo và online.",
+        "Tổ chức không nói đã dừng nghe điện thoại."
+      ],
+      "evidence": "We realize that the printed copies have already been distributed and do not expect you to reprint them.",
+      "evidenceVi": "Chúng tôi biết bản in đã được phân phát và không mong bạn in lại."
+    },
+    "v700-lr43-p7-02-q3": {
+      "sha": "b0aa21257283ca9b6785e811e6bb965a8192623a147daf6a03dd49d6d5994e03",
+      "why": "Ngoài sửa số trên danh bạ trực tuyến, Mika đề nghị đăng thông báo ngắn trong bản tin kế tiếp.",
+      "reasons": [
+        "Không yêu cầu gửi bản giấy mới qua bưu điện.",
+        "Đúng: Ngoài sửa số trên danh bạ trực tuyến, Mika đề nghị đăng thông báo ngắn trong bản tin kế tiếp.",
+        "Không đổi bản thân số điện thoại, chỉ sửa số ghi.",
+        "Không muốn xóa mục của tổ chức."
+      ],
+      "evidence": "Could you correct the number in the online directory and include a brief notice in your next newsletter?",
+      "evidenceVi": "Bạn có thể sửa số trong danh bạ trực tuyến và đăng thông báo ngắn ở bản tin kế tiếp không?"
+    },
+    "v700-lr43-p7-03-q1": {
+      "sha": "b466285d49b6776cbc12983bb922a3da91582154c511f692f9e4d88141f4296d",
+      "why": "Những chiếc túi nhỏ được làm hoàn toàn từ vải vụn dư của các dự án may trước.",
+      "reasons": [
+        "Không dùng bao bì nhựa tái chế.",
+        "Không mua vải mới riêng để may túi.",
+        "Không nói dùng da từ xưởng khác.",
+        "Đúng: Những chiếc túi nhỏ được làm hoàn toàn từ vải vụn dư của các dự án may trước."
+      ],
+      "evidence": "small cloth bags made entirely from leftover pieces of fabric.",
+      "evidenceVi": "Túi vải nhỏ làm hoàn toàn từ những mảnh vải dư."
+    },
+    "v700-lr43-p7-03-q2": {
+      "sha": "69a6b02b04dec8b858806f4ffc84dd10af1246013faa43a5776991506d8a6a65",
+      "why": "Một nửa tiền bán túi tặng lớp may cộng đồng, nửa còn lại mua chỉ và vật tư.",
+      "reasons": [
+        "Không chia toàn bộ tiền cho tình nguyện viên.",
+        "Không dùng tất cả tiền mua máy may.",
+        "Không quyên góp toàn bộ cho chợ địa phương.",
+        "Đúng: Một nửa tiền bán túi tặng lớp may cộng đồng, nửa còn lại mua chỉ và vật tư."
+      ],
+      "evidence": "The co-operative will donate half of the proceeds to a community sewing class and use the other half to purchase thread and other supplies.",
+      "evidenceVi": "Hợp tác xã quyên góp nửa doanh thu cho lớp may cộng đồng và dùng nửa kia mua chỉ cùng vật tư khác."
+    },
+    "v700-lr43-p7-03-q3": {
+      "sha": "be4494be60fe6523849625fabdc34aefce1475ce0780defa99f5f592cf3ccec8",
+      "why": "Nhu cầu cao hơn số túi lô đầu nên tình nguyện viên đang chuẩn bị thêm túi để đáp ứng.",
+      "reasons": [
+        "Đúng: Nhu cầu cao hơn số túi lô đầu nên tình nguyện viên đang chuẩn bị thêm túi để đáp ứng.",
+        "Không nói túi bị hỏng khi giao.",
+        "Chợ vẫn bán túi, không từ chối lô đầu.",
+        "Không nói lớp may đã bị hủy."
+      ],
+      "evidence": "Demand exceeded the first production batch, and volunteers are now preparing more bags.",
+      "evidenceVi": "Nhu cầu vượt lô sản xuất đầu, tình nguyện viên hiện chuẩn bị thêm túi."
+    },
+    "v700-lr43-p7-04-q1": {
+      "sha": "f6b53570badca4a96f165a70e0f12720d5c82f2e98304bdd0da367f3231f200a",
+      "why": "Người làm phụ đề có thể dùng bản dựng cũ, trước khi hai cảnh bị cắt tuần trước.",
+      "reasons": [
+        "Không nói phụ đề sai ngôn ngữ.",
+        "Không xác định lỗi do máy chiếu cũ.",
+        "Phim đã chỉnh sửa, bỏ hai cảnh ngắn.",
+        "Đúng: Người làm phụ đề có thể dùng bản dựng cũ, trước khi hai cảnh bị cắt tuần trước."
+      ],
+      "evidence": "The subtitler may have worked with the original edit. We removed two short scenes last week.",
+      "evidenceVi": "Người làm phụ đề có thể đã làm theo bản dựng gốc. Tuần trước chúng ta bỏ hai cảnh ngắn."
+    },
+    "v700-lr43-p7-04-q2": {
+      "sha": "eda692cb7eef10e20db916e1d8a637b452bc06fe605b23d19e736ab77ed3b691",
+      "why": "Miro gửi phiên bản phim đã dựng cuối cùng để người làm phụ đề điều chỉnh mốc thời gian.",
+      "reasons": [
+        "Không gửi báo cáo bán vé rạp.",
+        "Không định quay cảnh mới cho phim.",
+        "Đúng: Miro gửi phiên bản phim đã dựng cuối cùng để người làm phụ đề điều chỉnh mốc thời gian.",
+        "Không gửi máy chiếu dự phòng."
+      ],
+      "evidence": "I will send the final edit and ask for the timing to be adjusted.",
+      "evidenceVi": "Tôi sẽ gửi bản dựng cuối và yêu cầu chỉnh thời gian."
+    },
+    "v700-lr43-p7-04-q3": {
+      "sha": "f23ab0463c5a07974926b0c27ffe0aee40542990cfa1eebbc7ab32866fe23fa9",
+      "why": "Họ cần tệp sửa chậm nhất sáng thứ Sáu để kiểm thử trên hệ thống của rạp.",
+      "reasons": [
+        "Không chuẩn bị phát hành album nhạc nền.",
+        "Đúng: Họ cần tệp sửa chậm nhất sáng thứ Sáu để kiểm thử trên hệ thống của rạp.",
+        "Không định hủy chiếu dựa doanh số vé.",
+        "Hai cảnh đã cắt, không yêu cầu thêm vào."
+      ],
+      "evidence": "We need a corrected file by Friday morning to test it on the theater system.",
+      "evidenceVi": "Cần tệp đã sửa chậm nhất sáng thứ Sáu để thử trên hệ thống rạp."
+    },
+    "v700-lr43-p7-05-q1": {
+      "sha": "efdc11b12e68b07d2c27f6c4a5c96cbef42b9ef3fa0e947df604b6f0d4d145eb",
+      "why": "Các đơn mua hàng do chính bên trưng bày phụ trách, không thuộc nhiệm vụ trợ lý tạm thời.",
+      "reasons": [
+        "Phát chương trình sự kiện là nhiệm vụ chính.",
+        "Đón tiếp khách là nhiệm vụ đã liệt kê.",
+        "Đúng: Các đơn mua hàng do chính bên trưng bày phụ trách, không thuộc nhiệm vụ trợ lý tạm thời.",
+        "Chỉ đường trong địa điểm là một nhiệm vụ."
+      ],
+      "evidence": "No sales experience is required because purchases are handled by the exhibitors themselves.",
+      "evidenceVi": "Không cần kinh nghiệm bán hàng vì chính người trưng bày xử lý giao dịch mua."
+    },
+    "v700-lr43-p7-05-q2": {
+      "sha": "d6030f53590081ed106b36f6f2b7f0160a1c792098c5cb1029a6e538f3e5b988",
+      "why": "Người ứng tuyển phải sẵn sàng làm một trong hai ca cuối tuần đã quảng cáo.",
+      "reasons": [
+        "Chỉ phải có mặt một trong hai ca cuối tuần.",
+        "Không yêu cầu cung cấp máy tính riêng.",
+        "Không cần tự bán sản phẩm, không thuộc nhiệm vụ.",
+        "Đúng: Người ứng tuyển phải sẵn sàng làm một trong hai ca cuối tuần đã quảng cáo."
+      ],
+      "evidence": "Applicants must be available for either of the two advertised weekend shifts.",
+      "evidenceVi": "Ứng viên phải có thể làm một trong hai ca cuối tuần được quảng cáo."
+    },
+    "v700-lr43-p7-05-q3": {
+      "sha": "c6639724e9fcddc876af5917b2ef7fcc4cfc4eac7e9e3bec5e1af5f3a1ad999c",
+      "why": "[2] sau ba nhiệm vụ đón khách, phát chương trình và chỉ đường; These duties tổng kết các công việc ấy.",
+      "reasons": [
+        "Đúng: [2] sau ba nhiệm vụ đón khách, phát chương trình và chỉ đường; These duties tổng kết các công việc ấy.",
+        "[3] sau giải thích không cần kinh nghiệm bán hàng, tiền ngữ xa hơn.",
+        "[4] sau buổi đào tạo, không chỉ trực tiếp các nhiệm vụ.",
+        "[1] chưa liệt kê nhiệm vụ, thiếu tiền ngữ."
+      ],
+      "evidence": "Assistants will welcome visitors, distribute event programs, and provide directions within the venue. [2]",
+      "evidenceVi": "Trợ lý đón khách, phát chương trình và chỉ đường trong địa điểm. [2]"
+    },
+    "v700-lr43-p7-06-q1": {
+      "sha": "80738ef0edae4e077b1485c10861fade88c123c4180a01cae2d7ab23d18bd355",
+      "why": "Hệ thống gửi tin nhắn cho số di động người nhận, chứa mã truy cập riêng để mở tủ.",
+      "reasons": [
+        "Không cần xin mã từ chủ tòa nhà.",
+        "Không nhận mã trên hóa đơn giấy.",
+        "Đúng: Hệ thống gửi tin nhắn cho số di động người nhận, chứa mã truy cập riêng để mở tủ.",
+        "Không nhập số nhân viên của người giao hàng."
+      ],
+      "evidence": "The recipient will then receive a text message containing a unique access code.",
+      "evidenceVi": "Người nhận sau đó nhận tin nhắn có mã truy cập riêng."
+    },
+    "v700-lr43-p7-06-q2": {
+      "sha": "5cef726e2b6c77216f5a7e69d33b39918fca2fdb842b58f9a658a8de668368e9",
+      "why": "Tủ nhận bưu phẩm cho phép nhận hàng kể cả sau khi quầy lễ tân đã đóng cửa.",
+      "reasons": [
+        "Đúng: Tủ nhận bưu phẩm cho phép nhận hàng kể cả sau khi quầy lễ tân đã đóng cửa.",
+        "Nhân viên chuyển phát vẫn đưa kiện tới tủ.",
+        "Tủ không chứa được kiện hàng quá lớn.",
+        "Không cam kết mọi kiện đến nhanh hơn."
+      ],
+      "evidence": "This arrangement means that parcels can be collected even after the reception desk has closed.",
+      "evidenceVi": "Cách bố trí cho phép nhận bưu phẩm ngay cả sau khi lễ tân đóng."
+    },
+    "v700-lr43-p7-06-q3": {
+      "sha": "dc632d900f922eba49ce6b5acc178692793db160d872ca6d10eed8f8450b6942",
+      "why": "Kiện hàng lớn không vừa tủ vẫn phải giao thẳng cho người nhận như trước.",
+      "reasons": [
+        "Không phân biệt kiện theo giờ giao.",
+        "Không giới hạn giao trực tiếp chỉ phong bì.",
+        "Đúng: Kiện hàng lớn không vừa tủ vẫn phải giao thẳng cho người nhận như trước.",
+        "Không phải mọi kiện gửi lễ tân đều giao trực tiếp."
+      ],
+      "evidence": "Large packages that do not fit the lockers will still require direct delivery to the recipient.",
+      "evidenceVi": "Kiện lớn không vừa tủ vẫn cần giao trực tiếp cho người nhận."
+    },
+    "v700-lr43-p7-07-q1": {
+      "sha": "8b9ae177e5a1314329e8d9b2fd8b3c706ec9ed473030e97b8e88d51af385ca49",
+      "why": "Hội viên hết hạn tháng Tám nhận nhắc gia hạn sáu tuần trước ngày hết hạn riêng.",
+      "reasons": [
+        "Không gửi sau sáu ngày hết hạn.",
+        "Không có mốc cuối tháng Chín chung.",
+        "Không chờ hội viên yêu cầu mới nhắc.",
+        "Đúng: Hội viên hết hạn tháng Tám nhận nhắc gia hạn sáu tuần trước ngày hết hạn riêng."
+      ],
+      "evidence": "Members whose annual memberships expire in August will receive a renewal reminder six weeks before their expiry date.",
+      "evidenceVi": "Hội viên năm hết hạn tháng Tám nhận nhắc gia hạn trước ngày hết hạn sáu tuần."
+    },
+    "v700-lr43-p7-07-q2": {
+      "sha": "5a225be6675d25dde54fb076a6fa299c8855e8d8d11e34ede27ce27ea2758b3b",
+      "why": "Gia hạn trực tuyến kích hoạt sau hết hạn, không cần đến lễ tân và vẫn dùng thẻ hiện có.",
+      "reasons": [
+        "Thẻ hiện tại tiếp tục hoạt động, không gửi thẻ mới.",
+        "Đúng: Gia hạn trực tuyến kích hoạt sau hết hạn, không cần đến lễ tân và vẫn dùng thẻ hiện có.",
+        "Gia hạn không chỉ có hiệu lực một tuần.",
+        "Không tự chuyển hội viên sang người khác."
+      ],
+      "evidence": "Members do not need to visit reception to activate the renewal, and their current access cards will continue to work.",
+      "evidenceVi": "Hội viên không cần tới lễ tân kích hoạt gia hạn và thẻ ra vào hiện có vẫn dùng."
+    },
+    "v700-lr43-p7-07-q3": {
+      "sha": "2450a915bfb81a827eb22014f0b06d350be4dbddc5375714dd8bf4fcecf0f088",
+      "why": "Người muốn đổi loại hội viên phải liên hệ phòng hội viên trước thay vì dùng ngay biểu mẫu gia hạn trực tuyến.",
+      "reasons": [
+        "Đúng: Người muốn đổi loại hội viên phải liên hệ phòng hội viên trước thay vì dùng ngay biểu mẫu gia hạn trực tuyến.",
+        "Có thẻ hiện tại không ngăn gia hạn online.",
+        "Hết hạn tháng Tám chính là nhóm nhận nhắc gia hạn.",
+        "Nhận tin nhắc không phải lý do tránh biểu mẫu."
+      ],
+      "evidence": "Those wishing to change their membership category must first contact the membership office instead of using the online renewal form.",
+      "evidenceVi": "Người muốn đổi hạng hội viên phải liên hệ phòng hội viên trước thay vì dùng mẫu gia hạn trực tuyến."
+    },
+    "v700-lr43-p7-08-q1": {
+      "sha": "bfb5482ad4ee15756c51c973e8cfeb65d043b04bf4da851f56ea4d1cb70a13de",
+      "why": "Nhân viên giải thích kiên nhẫn các lựa chọn và Kavi chọn được giờ phù hợp lịch làm việc.",
+      "reasons": [
+        "Kavi đặt lịch, không được khám ngay không hẹn.",
+        "Không nói hoàn thành hoàn toàn giấy tờ bằng mạng.",
+        "Đúng: Nhân viên giải thích kiên nhẫn các lựa chọn và Kavi chọn được giờ phù hợp lịch làm việc.",
+        "Không nhắc báo trước toàn bộ chi phí chữa."
+      ],
+      "evidence": "I was able to book a time that suited my working hours.",
+      "evidenceVi": "Tôi đặt được giờ phù hợp với giờ làm việc."
+    },
+    "v700-lr43-p7-08-q2": {
+      "sha": "3ea786666583585a4d45697796eac2d65e6b0f71d70c3d2c776e2d264b21d6c6",
+      "why": "Tin nhắc thiếu hướng dẫn người bệnh lần đầu nên tới sớm 15 phút để làm giấy tờ.",
+      "reasons": [
+        "Không phàn nàn thiếu tên phòng khám.",
+        "Không mong liên kết video điều trị.",
+        "Tin nhắn đã ghi giờ hẹn thực tế.",
+        "Đúng: Tin nhắc thiếu hướng dẫn người bệnh lần đầu nên tới sớm 15 phút để làm giấy tờ."
+      ],
+      "evidence": "did not mention that new patients should arrive fifteen minutes earlier to complete paperwork.",
+      "evidenceVi": "Không đề cập bệnh nhân mới nên tới sớm mười lăm phút để làm giấy tờ."
+    },
+    "v700-lr43-p7-08-q3": {
+      "sha": "f211963cd99e37a16138a6e6b03cf6757e42409519767e425838987031fbf519",
+      "why": "Kavi đã đọc hướng dẫn đến sớm trên website phòng khám nên biết dù tin nhắn thiếu.",
+      "reasons": [
+        "Đúng: Kavi đã đọc hướng dẫn đến sớm trên website phòng khám nên biết dù tin nhắn thiếu.",
+        "Không được bệnh nhân khác kể trong phòng chờ.",
+        "Không học qua email nhắc lịch.",
+        "Không đến muộn rồi bị từ chối."
+      ],
+      "evidence": "Fortunately, I had already read that instruction on the website.",
+      "evidenceVi": "May mắn là tôi đã đọc hướng dẫn đó trên website."
+    },
+    "v700-lr43-p7-09-q1": {
+      "sha": "079bcf5e39bfb6b5440fdec96437dc7eecea31d13e7cf0e43e4fa65ef58a5fe5",
+      "why": "Mỗi xe đẩy hàng gấp có thể chở tối đa 40kg theo quy định kho.",
+      "reasons": [
+        "Đúng: Mỗi xe đẩy hàng gấp có thể chở tối đa 40kg theo quy định kho.",
+        "100kg vượt quá mức trọng tải được phép.",
+        "50kg vượt quá giới hạn được nêu.",
+        "20kg thấp hơn mức tải tối đa."
+      ],
+      "evidence": "Each cart can carry up to 40 kilograms.",
+      "evidenceVi": "Mỗi xe đẩy chở được tới 40kg."
+    },
+    "v700-lr43-p7-09-q2": {
+      "sha": "0e773f7555ab2eadac718a5a5d113331364752457b4f3964cbe86236cb7f3a99",
+      "why": "Khách phải trả xe đẩy trước khi rời khuôn viên kho, không được mang ra ngoài.",
+      "reasons": [
+        "Không được giữ xe tới lần lấy hàng khác.",
+        "Cấm mang xe ra ngoài để dỡ ở nhà.",
+        "Không thể trả vào cuối ngày hôm sau.",
+        "Đúng: Khách phải trả xe đẩy trước khi rời khuôn viên kho, không được mang ra ngoài."
+      ],
+      "evidence": "returned before the customer leaves the site.",
+      "evidenceVi": "Phải trả trước khi khách rời khu vực."
+    },
+    "v700-lr43-p7-09-q3": {
+      "sha": "ec4f8f3e24ae705602e5efc7ff071ebcd8b16de6aa3a51e55c4dd20fa380eb33",
+      "why": "Khách có hàng vượt 40kg phải nhờ nhân viên bốc hàng hỗ trợ thay vì quá tải xe.",
+      "reasons": [
+        "Không yêu cầu chờ tới hôm sau.",
+        "Đúng: Khách có hàng vượt 40kg phải nhờ nhân viên bốc hàng hỗ trợ thay vì quá tải xe.",
+        "Cấm đưa xe ra ngoài khuôn viên kho.",
+        "Không được chất hàng vượt quá tải cho phép."
+      ],
+      "evidence": "Customers collecting heavier goods should ask the loading staff to assist them rather than overloading a cart.",
+      "evidenceVi": "Khách lấy hàng nặng hơn nên nhờ nhân viên bốc hàng hỗ trợ thay vì làm xe quá tải."
+    },
+    "v700-lr43-p7-10-q1": {
+      "sha": "06e38a4a4175e77ca52dd5e260daaef6d2b7b6740a5c9510a8d20b50ec600e82",
+      "why": "Người bán phải ép phẳng carton trước khi bỏ vào chuồng tái chế giấy cạnh cổng sau.",
+      "reasons": [
+        "Không yêu cầu rửa bìa bằng nước.",
+        "Đúng: Người bán phải ép phẳng carton trước khi bỏ vào chuồng tái chế giấy cạnh cổng sau.",
+        "Không yêu cầu viết tên người bán lên thùng.",
+        "Bao bì nhựa đưa vào thùng riêng, không trộn."
+      ],
+      "evidence": "Traders should flatten cardboard before placing it in the cages.",
+      "evidenceVi": "Người bán nên ép phẳng bìa carton trước khi bỏ vào các chuồng chứa."
+    },
+    "v700-lr43-p7-10-q2": {
+      "sha": "0adf6f360ab8c33457d5b4d000a26b1086cc972be350cd60bfa3986d3ea85423",
+      "why": "Carton còn tại gian sau 6:30 chiều sẽ do đội dọn dẹp bỏ như rác thông thường.",
+      "reasons": [
+        "Không giao các thùng cho khách mang về.",
+        "Không tự phân loại tái chế giấy nếu để lại.",
+        "Đúng: Carton còn tại gian sau 6:30 chiều sẽ do đội dọn dẹp bỏ như rác thông thường.",
+        "Không giữ các thùng đến ngày kế tiếp."
+      ],
+      "evidence": "any cartons left at stalls after that time will be removed as general waste.",
+      "evidenceVi": "Thùng còn ở gian sau giờ đó sẽ bị dọn như rác chung."
+    },
+    "v700-lr43-p7-11-q1": {
+      "sha": "3532619a62649c5199fd4ca9b23a4dd699828ef5a7d6154f17dbe635b1d2052f",
+      "why": "Nilou yêu cầu hai mẫu khác nhau, mỗi mẫu 300 bản, tổng 600 tờ.",
+      "reasons": [
+        "Sáu là số lô 100 bản in, không phải mẫu.",
+        "Đúng: Nilou yêu cầu hai mẫu khác nhau, mỗi mẫu 300 bản, tổng 600 tờ.",
+        "Ba là số lô 100 bản mỗi mẫu.",
+        "Không dùng duy nhất một mẫu cho tất cả."
+      ],
+      "evidence": "There will be two designs, with 300 copies of each.",
+      "evidenceVi": "Sẽ có hai mẫu, mỗi mẫu 300 bản."
+    },
+    "v700-lr43-p7-11-q2": {
+      "sha": "152f505bb6df94d6277046aceab068651088dba65c95b17e13e2e10c4957fae9",
+      "why": "600 tờ giấy tái chế, giá 20 đô/100 tờ, chi phí in riêng là 6×20=120 đô.",
+      "reasons": [
+        "147 đô là tổng gồm cả chuẩn bị và giao.",
+        "138 đô gồm in và phí chuẩn bị một mẫu.",
+        "96 đô áp giá giấy thường 16 đô/100.",
+        "Đúng: 600 tờ giấy tái chế, giá 20 đô/100 tờ, chi phí in riêng là 6×20=120 đô."
+      ],
+      "evidence": "Recycled paper color leaflets: $20 per 100 copies. … Please prepare 600 color leaflets on recycled paper",
+      "evidenceVi": "Tờ rơi màu trên giấy tái chế 20 đô/100 bản. … Vui lòng in 600 tờ giấy tái chế."
+    },
+    "v700-lr43-p7-11-q3": {
+      "sha": "1cdae44d4c5f56c7d6d227f1a72d97394514f66cab41778f0f66de5d44dab9d1",
+      "why": "Tệp đầu đã đúng yêu cầu in nên miễn phí chuẩn bị; tệp thứ hai cần hỗ trợ với phí 18 đô.",
+      "reasons": [
+        "Đúng: Tệp đầu đã đúng yêu cầu in nên miễn phí chuẩn bị; tệp thứ hai cần hỗ trợ với phí 18 đô.",
+        "Không có miễn phí chung cho đơn trên 500.",
+        "Giấy tái chế không tác động phí chuẩn bị mẫu.",
+        "Mẫu đầu vẫn cần in 300 bản, không hủy."
+      ],
+      "evidence": "Artwork preparation: $18 per design, waived if a ready-to-print file is supplied. … The first file is already formatted according to your print requirements, but we will need your assistance preparing the second file.",
+      "evidenceVi": "Chuẩn bị mẫu 18 đô/mẫu, miễn với tệp sẵn in. … Tệp đầu đúng yêu cầu in, tệp hai cần hỗ trợ chuẩn bị."
+    },
+    "v700-lr43-p7-11-q4": {
+      "sha": "73eda2a19d26929f708643e54207f4f3a01bc24f9dbe9c9a64cb16df8907edc5",
+      "why": "In 600 tờ giá 120 đô, một mẫu cần chuẩn bị 18 đô, giao chung 9 đô, tổng 147 đô.",
+      "reasons": [
+        "138 đô chưa tính phí giao 9 đô.",
+        "120 đô chỉ là giá in.",
+        "165 đô tính phí chuẩn bị cho cả hai mẫu.",
+        "Đúng: In 600 tờ giá 120 đô, một mẫu cần chuẩn bị 18 đô, giao chung 9 đô, tổng 147 đô."
+      ],
+      "evidence": "Recycled paper color leaflets: $20 per 100 copies. … Artwork preparation: $18 per design, waived if a ready-to-print file is supplied. … Delivery costs $9 per order … Please prepare 600 color leaflets on recycled paper … The first file is already formatted according to your print requirements, but we will need your assistance preparing the second file.",
+      "evidenceVi": "Giấy tái chế 20 đô/100, chuẩn bị mẫu 18 đô và miễn nếu sẵn in, giao 9 đô/đơn. … 600 tờ. … Tệp đầu đúng định dạng, tệp hai cần chuẩn bị."
+    },
+    "v700-lr43-p7-11-q5": {
+      "sha": "966ce025f167e73c6239a09b938100372dee34c893d4160944d5f91d02c2e351",
+      "why": "Nilou muốn cả hai mẫu tờ rơi được chuyển tới văn phòng hội cùng một lượt.",
+      "reasons": [
+        "Không giao riêng mỗi cư dân một bộ.",
+        "Đúng: Nilou muốn cả hai mẫu tờ rơi được chuyển tới văn phòng hội cùng một lượt.",
+        "Yêu cầu giao tận văn phòng, không nhận tại xưởng.",
+        "Không giao mẫu đầu vào ngày khác."
+      ],
+      "evidence": "Please arrange for all leaflets to arrive together at the association office.",
+      "evidenceVi": "Hãy sắp cho toàn bộ tờ rơi tới văn phòng hội cùng nhau."
+    },
+    "v700-lr43-p7-12-q1": {
+      "sha": "93cd14008bd9d5e07dd12a74bcab433dc06e59c40bc9465c1e803d8df63cc934",
+      "why": "Odie và bạn đời đều là hội viên đăng ký, mỗi người được bốn cây miễn phí, tổng tám cây.",
+      "reasons": [
+        "Đúng: Odie và bạn đời đều là hội viên đăng ký, mỗi người được bốn cây miễn phí, tổng tám cây.",
+        "Bốn là mức miễn phí một hội viên.",
+        "12 là số muốn nhận, vượt nhận miễn phí.",
+        "Sáu không khớp mức bốn mỗi người."
+      ],
+      "evidence": "Each registered member receives up to four free seedlings … My partner and I are both registered members",
+      "evidenceVi": "Mỗi hội viên đăng ký nhận tới bốn cây miễn phí. … Tôi và bạn đời đều là hội viên đăng ký."
+    },
+    "v700-lr43-p7-12-q2": {
+      "sha": "f6f425c153b33e2bd81892a58d38ce7dde89da9059461798689ec5b3227cd2fd",
+      "why": "Muốn 12 cây, hai hội viên được tám miễn phí, cần mua bốn cây thêm giá 6 đô, tổng 24 đô.",
+      "reasons": [
+        "6 đô là giá một cây thêm.",
+        "72 đô tính tiền toàn bộ 12 cây.",
+        "Đúng: Muốn 12 cây, hai hội viên được tám miễn phí, cần mua bốn cây thêm giá 6 đô, tổng 24 đô.",
+        "48 đô tính tiền tám cây miễn phí hoặc dư số cây cần."
+      ],
+      "evidence": "Each registered member receives up to four free seedlings … Additional seedlings may be purchased for $6 each … My partner and I are both registered members … We would like twelve seedlings in total.",
+      "evidenceVi": "Mỗi hội viên được bốn cây miễn phí; cây thêm 6 đô. … Hai người đều hội viên. … Muốn tổng 12 cây."
+    },
+    "v700-lr43-p7-12-q3": {
+      "sha": "1571fd7210171176b63e80b088c9a5cd75cb6b001a145458a04da18e954eef29",
+      "why": "Hội xác nhận có đủ cây theo lượng yêu cầu và đã giữ chỗ ngày 12 tháng Tư.",
+      "reasons": [
+        "Chỉ xác nhận đặt, chưa giao cây.",
+        "5 tháng Tư là hạn đặt, không phải lấy.",
+        "Đúng: Hội xác nhận có đủ cây theo lượng yêu cầu và đã giữ chỗ ngày 12 tháng Tư.",
+        "Hai hội viên vẫn có quyền nhận cây miễn phí."
+      ],
+      "evidence": "We have enough seedlings for your request, and your reservation for April 12 has been confirmed.",
+      "evidenceVi": "Có đủ cây cho yêu cầu và đặt chỗ 12 tháng Tư đã được xác nhận."
+    },
+    "v700-lr43-p7-12-q4": {
+      "sha": "b065b2c75be4ff5cf8a94fa24d8c3147c3d3032ff4d726c9b0bf68f7737f1be9",
+      "why": "Cây được nhận 9 giờ tới trưa ngày 12, Odie tới 11:30 tức sớm 30 phút trước hết hạn.",
+      "reasons": [
+        "11:30 tới trước trưa, không sau hạn.",
+        "Đúng: Cây được nhận 9 giờ tới trưa ngày 12, Odie tới 11:30 tức sớm 30 phút trước hết hạn.",
+        "5 tháng Tư là hạn đặt, không ngày nhận.",
+        "9 giờ là giờ bắt đầu nhận, không hạn cuối."
+      ],
+      "evidence": "Orders are collected in person on April 12 between 9 A.M. and noon. … We can arrive at 11:30 A.M. on April 12.",
+      "evidenceVi": "Nhận đơn trực tiếp 12 tháng Tư từ 9 giờ tới trưa. … Có thể đến 11:30 sáng ngày 12."
+    },
+    "v700-lr43-p7-12-q5": {
+      "sha": "b3297bc538c932dec74b926c835c8f1f949c8d75df6ed72fa42b1df94c2617db",
+      "why": "Khi quá trưa không nhận, các cây đã đặt trở thành cây có thể cấp cho hội viên khác.",
+      "reasons": [
+        "Không giữ vô thời hạn sau trưa.",
+        "Đúng: Khi quá trưa không nhận, các cây đã đặt trở thành cây có thể cấp cho hội viên khác.",
+        "Không giao cây tận nhà sau khi bỏ lượt nhận.",
+        "Không quy định tính phí gấp đôi."
+      ],
+      "evidence": "Uncollected reservations become available to other members after noon.",
+      "evidenceVi": "Đơn giữ chỗ chưa nhận được mở cho hội viên khác sau trưa."
+    },
+    "v700-lr43-p7-13-q1": {
+      "sha": "d51b2755f5ad45fc99720f2fd1e8c3d531b405023d9750a6504bd2597a29fdcc",
+      "why": "Ben làm tài chính và không có quyền vào phòng thí nghiệm, nên thuộc nhóm văn phòng không bắt buộc học.",
+      "reasons": [
+        "Đúng: Ben làm tài chính và không có quyền vào phòng thí nghiệm, nên thuộc nhóm văn phòng không bắt buộc học.",
+        "Ravi là kỹ thuật viên phòng thí nghiệm cần học.",
+        "Yara là kỹ thuật viên phòng thí nghiệm cần học.",
+        "Mina tuy làm hành chính nhưng có quyền vào lab."
+      ],
+      "evidence": "Office employees are not required to take the course unless they have access to the laboratory. … Ben: finance clerk, no laboratory access.",
+      "evidenceVi": "Nhân viên văn phòng không cần học trừ khi có quyền vào lab. … Ben: tài chính, không có quyền vào lab."
+    },
+    "v700-lr43-p7-13-q2": {
+      "sha": "7a08155bc772ca64cf19f1be19942d9b19f10132a1bd9f377a92af3915b8aa73",
+      "why": "Mina hết hạn tương ứng 8 tháng Mười năm nay; lớp 7 tháng Mười là ngày mới nhất trước hạn.",
+      "reasons": [
+        "25 tháng Mười sau ngày Mina hết hạn 8 tháng Mười.",
+        "Đúng: Mina hết hạn tương ứng 8 tháng Mười năm nay; lớp 7 tháng Mười là ngày mới nhất trước hạn.",
+        "14 tháng Mười sau hết hạn của Mina.",
+        "12 tháng Mười Một quá muộn đối với Mina."
+      ],
+      "evidence": "A course completion date is valid through the corresponding date of the following year. … Mina: office administrator, laboratory access, last completed October 8 last year. … Available equipment-handling courses: October 7, October 14, October 25, November 12.",
+      "evidenceVi": "Ngày hoàn thành có hiệu lực tới ngày tương ứng năm sau. … Mina vào lab, học lần cuối 8 tháng Mười năm trước. … Lớp 7,14,25 tháng Mười và 12 tháng Mười Một."
+    },
+    "v700-lr43-p7-13-q3": {
+      "sha": "aac7c92c9983226467ce78812ec067176576610e1a5e4c8d4feb143745e6d79a",
+      "why": "Yara học lần cuối 18 tháng Mười năm ngoái, lớp 14 tháng Mười muộn nhất trước hạn năm nay.",
+      "reasons": [
+        "Đúng: Yara học lần cuối 18 tháng Mười năm ngoái, lớp 14 tháng Mười muộn nhất trước hạn năm nay.",
+        "12 tháng Mười Một đã quá hạn ngày 18 tháng Mười.",
+        "7 tháng Mười kịp hạn nhưng không muộn nhất.",
+        "25 tháng Mười sau hạn ngày 18."
+      ],
+      "evidence": "Yara: laboratory technician, last completed October 18 last year. … Available equipment-handling courses: October 7, October 14, October 25, November 12.",
+      "evidenceVi": "Yara kỹ thuật viên, học cuối 18 tháng Mười năm trước. … Lớp 7,14,25 tháng Mười và 12 tháng Mười Một."
+    },
+    "v700-lr43-p7-13-q4": {
+      "sha": "8aa2f788e93566de8848e3a7fe87c1e14cd510cc6a6793f3f6729e5860504dc4",
+      "why": "Ravi có chứng nhận tới 15 tháng Mười Một, lớp 12 tháng Mười Một là lựa chọn cuối trước hạn.",
+      "reasons": [
+        "Đúng: Ravi có chứng nhận tới 15 tháng Mười Một, lớp 12 tháng Mười Một là lựa chọn cuối trước hạn.",
+        "25 tháng Mười hợp hạn nhưng không muộn nhất.",
+        "14 tháng Mười sớm hơn 12 tháng Mười Một.",
+        "7 tháng Mười kịp nhưng không theo khuyến nghị muộn nhất."
+      ],
+      "evidence": "Ravi: laboratory technician, last completed November 15 last year. … Available equipment-handling courses: October 7, October 14, October 25, November 12.",
+      "evidenceVi": "Ravi kỹ thuật viên, học cuối 15 tháng Mười Một năm trước. … Lớp 7,14,25 tháng Mười và 12 tháng Mười Một."
+    },
+    "v700-lr43-p7-13-q5": {
+      "sha": "43e528430c2f2a454d108cc35ec72f971569cd5df54af398a6c9b95f10744084",
+      "why": "Điều phối viên khuyến nghị lớp hợp lệ muộn nhất để nhân viên hoàn tất những việc khác đã lên lịch trước.",
+      "reasons": [
+        "Không muốn chứng nhận hết hạn trước khóa mới.",
+        "Không nói tránh sử dụng phòng đào tạo tháng Mười.",
+        "Đúng: Điều phối viên khuyến nghị lớp hợp lệ muộn nhất để nhân viên hoàn tất những việc khác đã lên lịch trước.",
+        "Nhân viên không vào lab không phải nhóm ưu tiên."
+      ],
+      "evidence": "so that the employees can complete other scheduled work first.",
+      "evidenceVi": "Để nhân viên hoàn thành các công việc khác đã lên lịch trước."
+    },
+    "v700-lr43-p7-14-q1": {
+      "sha": "394bd44bec94c7cf9d55df7d2cd455e8451201c864845bd33a9e966b8e21f1a9",
+      "why": "Neri đặt ba bàn làm việc tiêu chuẩn cho nhóm tiếp tân, thêm một bàn cho phòng vật lý trị liệu.",
+      "reasons": [
+        "Hai không đủ số bàn quầy tiếp tân.",
+        "Bốn là toàn bộ số bàn cả phòng vật lý trị liệu.",
+        "Một là bàn nâng hạ dành phòng vật lý trị liệu.",
+        "Đúng: Neri đặt ba bàn làm việc tiêu chuẩn cho nhóm tiếp tân, thêm một bàn cho phòng vật lý trị liệu."
+      ],
+      "evidence": "We need three standard workstations for the reception team and one adjustable-height workstation for the physiotherapy room.",
+      "evidenceVi": "Cần ba bàn tiêu chuẩn cho nhóm tiếp tân và một bàn nâng hạ cho phòng vật lý trị liệu."
+    },
+    "v700-lr43-p7-14-q2": {
+      "sha": "d581797023576bbee752f5f15fb0d5eefab19499d922504c502887a398aeb7f3",
+      "why": "Ba bàn 185 đô cộng một bàn 260 đô, tổng riêng đồ nội thất 815 đô.",
+      "reasons": [
+        "895 đô gồm cả phí lắp, không riêng bàn.",
+        "555 đô chỉ ba bàn chuẩn, thiếu bàn nâng hạ.",
+        "Đúng: Ba bàn 185 đô cộng một bàn 260 đô, tổng riêng đồ nội thất 815 đô.",
+        "740 đô không khớp yêu cầu và giá từng loại."
+      ],
+      "evidence": "Standard workstation: $185. … Adjustable-height workstation: $260. … We need three standard workstations … and one adjustable-height workstation",
+      "evidenceVi": "Bàn chuẩn 185 đô, nâng hạ 260 đô. … Cần ba bàn chuẩn và một bàn nâng hạ."
+    },
+    "v700-lr43-p7-14-q3": {
+      "sha": "b2f7282d6b557b699ed30862b2f864d520544dc41c0d074c455a7fd30b461343",
+      "why": "Yêu cầu lắp toàn bộ bốn bàn giá 20 đô mỗi bàn nên chi phí lắp thêm 80 đô.",
+      "reasons": [
+        "60 đô chỉ lắp ba bàn, không phải bốn.",
+        "Đúng: Yêu cầu lắp toàn bộ bốn bàn giá 20 đô mỗi bàn nên chi phí lắp thêm 80 đô.",
+        "20 đô là phí lắp một bàn.",
+        "35 đô là phí giao đơn dưới ngưỡng, không phải lắp."
+      ],
+      "evidence": "Assembly is available for $20 per workstation, regardless of model. … Please include assembly for all four items.",
+      "evidenceVi": "Lắp 20 đô mỗi bàn bất kể mẫu. … Vui lòng lắp cả bốn món."
+    },
+    "v700-lr43-p7-14-q4": {
+      "sha": "d1b1ac77e30b78c360679c3f25aa2598025de40df96535024e564f745bcb0749",
+      "why": "Đồ nội thất 815 đô vượt ngưỡng giao miễn phí 700; lắp thêm 80 đô, tổng 895 đô.",
+      "reasons": [
+        "Đúng: Đồ nội thất 815 đô vượt ngưỡng giao miễn phí 700; lắp thêm 80 đô, tổng 895 đô.",
+        "815 đô chưa gồm lắp bốn bàn.",
+        "930 đô cộng phí giao không cần trả.",
+        "875 đô chỉ cộng 60 đô lắp ba bàn."
+      ],
+      "evidence": "Standard workstation: $185. … Adjustable-height workstation: $260. … Delivery is free for purchases totaling at least $700. … Assembly is available for $20 per workstation … three standard workstations … one adjustable-height workstation … assembly for all four items.",
+      "evidenceVi": "Bàn chuẩn 185, nâng hạ 260 đô. … Giao miễn phí từ 700 đô. … Lắp 20 đô/bàn. … Ba bàn chuẩn, một nâng hạ, lắp cả bốn."
+    },
+    "v700-lr43-p7-14-q5": {
+      "sha": "3b4d2ae4f53de072d7295a5bd7da72767756668cfdcede813e83f2a6fdecaf15",
+      "why": "Đại diện bán hàng xác nhận giao và lắp bốn bàn vào sáng thứ Sáu tuần tới.",
+      "reasons": [
+        "Không sắp lấy hàng trả vào thứ Sáu.",
+        "Không tách lịch lắp sang tháng sau.",
+        "Đúng: Đại diện bán hàng xác nhận giao và lắp bốn bàn vào sáng thứ Sáu tuần tới.",
+        "Không hẹn xem phòng trưng bày chiều thứ Sáu."
+      ],
+      "evidence": "We can deliver and assemble all four workstations next Friday morning.",
+      "evidenceVi": "Có thể giao và lắp cả bốn bàn sáng thứ Sáu tuần tới."
+    },
+    "v700-lr43-p7-15-q1": {
+      "sha": "7c2cba520f337be1f2ed14bcae6004475cd07f80f17fbeedebfc25acb2e5b5bf",
+      "why": "Bộ thực địa có mười bìa kẹp, nhu cầu 14, cần thuê thêm bốn bìa.",
+      "reasons": [
+        "Mười là số bìa kẹp đã gồm trong bộ.",
+        "Mười bốn là tổng nhu cầu, chưa trừ bộ.",
+        "Hai là số thước dây cần thêm, không bìa kẹp.",
+        "Đúng: Bộ thực địa có mười bìa kẹp, nhu cầu 14, cần thuê thêm bốn bìa."
+      ],
+      "evidence": "A complete fieldwork kit contains ten clipboards and ten measuring tapes … I need fourteen clipboards and twelve measuring tapes",
+      "evidenceVi": "Bộ thực địa có mười bìa kẹp và mười thước dây. … Cần 14 bìa kẹp và 12 thước dây."
+    },
+    "v700-lr43-p7-15-q2": {
+      "sha": "c6943d0434a136038b6c589426e3a9af6ebd0f06e6d2e93306f014f38af1eea3",
+      "why": "Nhu cầu 12 thước dây, bộ đầy đủ có mười, chỉ cần thuê thêm hai thước lẻ.",
+      "reasons": [
+        "Bốn là số bìa kẹp thêm.",
+        "Mười thước đã có trong bộ thực địa.",
+        "Đúng: Nhu cầu 12 thước dây, bộ đầy đủ có mười, chỉ cần thuê thêm hai thước lẻ.",
+        "Mười hai là toàn bộ nhu cầu trước trừ bộ."
+      ],
+      "evidence": "A complete fieldwork kit contains ten clipboards and ten measuring tapes … I need fourteen clipboards and twelve measuring tapes",
+      "evidenceVi": "Bộ thực địa có mười bìa kẹp và mười thước dây. … Cần 14 bìa kẹp và 12 thước."
+    },
+    "v700-lr43-p7-15-q3": {
+      "sha": "121180f56f95a414a742327314ffd156e56a620f2a0ca6d277b5d8b05bfc2dcb",
+      "why": "Một bộ $36 cộng bốn bìa 3 đô và hai thước 4 đô, tổng 56 đô, đủ tối thiểu.",
+      "reasons": [
+        "Đúng: Một bộ $36 cộng bốn bìa 3 đô và hai thước 4 đô, tổng 56 đô, đủ tối thiểu.",
+        "72 đô là hai bộ thực địa, thừa nhiều đồ.",
+        "66 đô là bộ lớp 18 cộng 12 thước 48, vẫn thiếu bốn bìa.",
+        "36 đô chỉ một bộ, thiếu bìa và thước."
+      ],
+      "evidence": "A complete fieldwork kit contains ten clipboards and ten measuring tapes and costs $36 per session. Additional clipboards can be rented individually for $3 each; measuring tapes can be rented individually for $4 each. … I need fourteen clipboards and twelve measuring tapes",
+      "evidenceVi": "Bộ thực địa gồm 10 bìa và 10 thước, giá 36 đô/buổi. Bìa thêm 3 đô, thước thêm 4 đô. … Cần 14 bìa, 12 thước."
+    },
+    "v700-lr43-p7-15-q4": {
+      "sha": "00fb6b4cc8410fb93a7f611747988438b3ca0e3726cafd07f52f2ca7bfcfb48d",
+      "why": "Bộ lớp chỉ gồm bìa kẹp, không có thước dây, nên thêm bìa vẫn không đáp ứng nhu cầu đo.",
+      "reasons": [
+        "Bộ lớp có đúng mười bìa kẹp, không ít hơn.",
+        "Giá bộ lớp tính theo buổi, không phải từng món.",
+        "Cả hai loại bộ đều có sẵn cho buổi.",
+        "Đúng: Bộ lớp chỉ gồm bìa kẹp, không có thước dây, nên thêm bìa vẫn không đáp ứng nhu cầu đo."
+      ],
+      "evidence": "A basic classroom kit includes ten clipboards and costs $18 per session. A complete fieldwork kit contains ten clipboards and ten measuring tapes",
+      "evidenceVi": "Bộ lớp cơ bản có mười bìa kẹp giá 18 đô/buổi. Bộ thực địa gồm mười bìa và mười thước."
+    },
+    "v700-lr43-p7-15-q5": {
+      "sha": "122c7c6ae4d28eb8764415dc5be11c24bca4806344876aced5c6fddf40a840d0",
+      "why": "Giá thuê bao gồm việc nhận và hoàn trả thiết bị, không phát sinh khoản riêng cho hai việc.",
+      "reasons": [
+        "Đúng: Giá thuê bao gồm việc nhận và hoàn trả thiết bị, không phát sinh khoản riêng cho hai việc.",
+        "Không bảo hiểm xe cá nhân của học viên.",
+        "Không bao gồm suất ăn trưa.",
+        "Không cung cấp một giáo viên thực địa riêng."
+      ],
+      "evidence": "Both collection and return of the items are covered by the rental charge.",
+      "evidenceVi": "Cả nhận và trả thiết bị đều đã bao gồm trong phí thuê."
+    }
+  }
+}

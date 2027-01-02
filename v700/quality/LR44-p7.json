@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR44",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr44-p7-01-q1": {
+      "sha": "a06a8c0747584a5d579aaeb84b90740d8137a8803122c5b483c1aef8571ba0a1",
+      "why": "Quảng trường trước điểm hẹn thường lệ ở tòa thị chính được dùng cho chợ ẩm thực cuối tuần.",
+      "reasons": [
+        "Đúng: Quảng trường trước điểm hẹn thường lệ ở tòa thị chính được dùng cho chợ ẩm thực cuối tuần.",
+        "Tuyến đi bộ không kéo dài, vẫn như cũ.",
+        "Không nói hướng dẫn viên muốn ít khách hơn.",
+        "Tòa thị chính vẫn còn, chỉ chuyển ra sân sau."
+      ],
+      "evidence": "The plaza in front of our usual meeting point at the town hall will be occupied by a weekend food market.",
+      "evidenceVi": "Quảng trường trước điểm hẹn thường lệ tại tòa thị chính sẽ có chợ ẩm thực cuối tuần."
+    },
+    "v700-lr44-p7-01-q2": {
+      "sha": "c72f9c8976431ecb670724300ecf00874203cde3a238e6e8f92e57c93040719f",
+      "why": "Hướng dẫn viên đeo khăn màu xanh lá sáng để người tham dự dễ dàng nhận ra.",
+      "reasons": [
+        "Đúng: Hướng dẫn viên đeo khăn màu xanh lá sáng để người tham dự dễ dàng nhận ra.",
+        "Không yêu cầu xem thẻ nhân viên tòa thị chính.",
+        "Không tìm người mang sản vật chợ thực phẩm.",
+        "Không có xe buýt xanh dẫn tới sân sau."
+      ],
+      "evidence": "Guides will be wearing bright green scarves for easy identification.",
+      "evidenceVi": "Hướng dẫn viên đeo khăn quàng xanh lá sáng để dễ nhận diện."
+    },
+    "v700-lr44-p7-01-q3": {
+      "sha": "24d16ac64c533a96bdddba1bd4fd47a28e0bcb993c79e5de34fec5369138a990",
+      "why": "[2] tiếp ngay câu chuyển điểm tới sân sau, This temporary relocation chỉ việc chuyển tạm ấy và nêu quãng đi không tăng.",
+      "reasons": [
+        "[3] sau mô tả khăn quàng, không nối trực tiếp chuyển điểm.",
+        "[4] trước câu tuyến và thời lượng không đổi, lặp ý về quãng đi và xa thông tin đổi điểm.",
+        "Đúng: [2] tiếp ngay câu chuyển điểm tới sân sau, This temporary relocation chỉ việc chuyển tạm ấy và nêu quãng đi không tăng.",
+        "[1] trước câu mô tả chuyển tới sân sau, chưa nêu nơi mới."
+      ],
+      "evidence": "All tours on Saturday and Sunday will therefore start in the courtyard behind the building. [2]",
+      "evidenceVi": "Do đó mọi tour thứ Bảy và Chủ nhật bắt đầu ở sân sau tòa nhà. [2]"
+    },
+    "v700-lr44-p7-02-q1": {
+      "sha": "bc329dd16b603ba7ec4d786ebd3dfbe35aeb8c39c0f73697bee7d5b2e6d710a2",
+      "why": "Kính phản chiếu của một số khung làm ảnh chân dung khó nhìn từ giữa phòng.",
+      "reasons": [
+        "Không nêu kích thước khung không vừa ảnh.",
+        "Độ sáng toàn phòng được xác nhận đủ.",
+        "Các ảnh đã có trong khung, không thiếu.",
+        "Đúng: Kính phản chiếu của một số khung làm ảnh chân dung khó nhìn từ giữa phòng."
+      ],
+      "evidence": "the reflective glass in several frames makes the photographs difficult to see from the center of the room.",
+      "evidenceVi": "Kính phản chiếu của vài khung làm khó nhìn ảnh từ giữa phòng."
+    },
+    "v700-lr44-p7-02-q2": {
+      "sha": "0ad1e2a08d3b5b513501b6f13736f5ab15e6b774bb87e7528c4ed456b25c6374",
+      "why": "Talia đề nghị điều chỉnh góc chiếu các đèn rọi trên khung có kính phản chiếu thay vì thay kính.",
+      "reasons": [
+        "Đúng: Talia đề nghị điều chỉnh góc chiếu các đèn rọi trên khung có kính phản chiếu thay vì thay kính.",
+        "Không muốn thay toàn bộ khung trước mở cửa.",
+        "Không đề nghị hoãn khai mạc sang tháng tới.",
+        "Không sửa chiều cao trần phòng."
+      ],
+      "evidence": "Rather than replacing the glass before the opening, could we adjust the angle of the spotlights above those frames?",
+      "evidenceVi": "Thay vì thay kính trước mở cửa, có thể chỉnh góc đèn rọi trên những khung đó không?"
+    },
+    "v700-lr44-p7-02-q3": {
+      "sha": "28b159e6a794304021ef8369f7b6b5b5fc047a60bd697620f9262b46bc84d12d",
+      "why": "Kỹ thuật viên có thể thử các góc đèn mới vào chiều mai trước khi nghệ sĩ tới xem trước.",
+      "reasons": [
+        "Sáng nay là lúc Talia kiểm tra ban đầu.",
+        "Phải thử trước buổi xem trước, không đợi đóng triển lãm.",
+        "Không hẹn thử cuối tuần sau.",
+        "Đúng: Kỹ thuật viên có thể thử các góc đèn mới vào chiều mai trước khi nghệ sĩ tới xem trước."
+      ],
+      "evidence": "The technician can test the revised angles tomorrow afternoon before the artists arrive for the preview.",
+      "evidenceVi": "Kỹ thuật viên có thể thử góc đã chỉnh chiều mai trước khi nghệ sĩ tới dự buổi xem trước."
+    },
+    "v700-lr44-p7-03-q1": {
+      "sha": "9a39ab35e79cb460111c2f3398c55edf0fe553c325607f77d4f112d3c8b53800",
+      "why": "Nhãn nhựa mỏng khó tháo và để lại vết keo trên sản phẩm khi mở gói.",
+      "reasons": [
+        "Không phàn nàn nhãn chỉ có một màu.",
+        "Đúng: Nhãn nhựa mỏng khó tháo và để lại vết keo trên sản phẩm khi mở gói.",
+        "Không nói chi phí in nhãn quá cao.",
+        "Nhãn vẫn giúp xác định kiện dễ vỡ."
+      ],
+      "evidence": "Customers frequently complained of sticky residue left on the products.",
+      "evidenceVi": "Khách thường phàn nàn vết keo dính còn trên sản phẩm."
+    },
+    "v700-lr44-p7-03-q2": {
+      "sha": "0fb5acf9c768f24a379617e228376ce882e50f6a46c6f0ebb44ffd256dda01cd",
+      "why": "Osa đề xuất thay nhãn dính bằng đai giấy tháo được sau khi thử các vật liệu khác.",
+      "reasons": [
+        "Đúng: Osa đề xuất thay nhãn dính bằng đai giấy tháo được sau khi thử các vật liệu khác.",
+        "Không bỏ việc nhận diện kiện dễ vỡ.",
+        "Không tăng độ dày nhựa đóng gói.",
+        "Không thay toàn bộ sản phẩm bằng đồ bền hơn."
+      ],
+      "evidence": "employee Osa Bell proposed replacing the adhesive labels with removable paper bands.",
+      "evidenceVi": "Nhân viên Osa Bell đề xuất thay nhãn dính bằng đai giấy tháo được."
+    },
+    "v700-lr44-p7-03-q3": {
+      "sha": "f308d984ca6c46ad386b96ed316976a3e2a2b34d5a2be071e8305c89bb61032b",
+      "why": "Thử hai tuần cho thấy khiếu nại giảm đáng kể mà số hư hại trong vận chuyển không tăng.",
+      "reasons": [
+        "Đúng: Thử hai tuần cho thấy khiếu nại giảm đáng kể mà số hư hại trong vận chuyển không tăng.",
+        "Không ghi nhận nhiều sản phẩm bị hỏng hơn.",
+        "Không nói khách yêu cầu dùng nhãn cũ.",
+        "Không báo chi phí đóng gói tăng gấp đôi."
+      ],
+      "evidence": "A two-week trial has shown no increase in transit damage and a significant reduction in complaints.",
+      "evidenceVi": "Thử hai tuần ghi nhận không tăng hư hại vận chuyển và giảm đáng kể khiếu nại."
+    },
+    "v700-lr44-p7-04-q1": {
+      "sha": "40654a474ba322a216505e400cd001474ac22cde19d6cbbdba070115ab6a16f0",
+      "why": "Nhiều trang bản đồ làm sổ quá dày, khiến chi phí in vượt ngân sách đã phân bổ.",
+      "reasons": [
+        "Sổ tay có bản đồ cách mỗi trang.",
+        "Không báo thiết kế sai ngôn ngữ.",
+        "Đúng: Nhiều trang bản đồ làm sổ quá dày, khiến chi phí in vượt ngân sách đã phân bổ.",
+        "Các địa danh được đánh số vẫn được nhắc."
+      ],
+      "evidence": "this makes the booklet too large for the allocated printing budget.",
+      "evidenceVi": "Điều này làm tập sách quá lớn so với ngân sách in được cấp."
+    },
+    "v700-lr44-p7-04-q2": {
+      "sha": "aa1af2278fd07b3c54f219fd2e81694bba603cf96f705d4469377c08a3725717",
+      "why": "Eira muốn dùng một bản đồ gấp mở ở cuối sách vì rẻ hơn in nhiều trang bản đồ.",
+      "reasons": [
+        "Bản đồ mỗi trang làm tăng nhiều trang.",
+        "Đúng: Eira muốn dùng một bản đồ gấp mở ở cuối sách vì rẻ hơn in nhiều trang bản đồ.",
+        "Không đề nghị in sách bản đồ riêng.",
+        "Vẫn giữ bản đồ, chỉ đổi cách trình bày."
+      ],
+      "evidence": "Could we use just one fold-out map at the back instead? … a single fold-out page would cost less than the extra printed pages.",
+      "evidenceVi": "Có thể dùng một bản đồ gấp ở cuối thay thế không? … Một trang gấp sẽ rẻ hơn các trang in thêm."
+    },
+    "v700-lr44-p7-04-q3": {
+      "sha": "81171a1a65090da707a98cfa1644228ea907ee1437194f6bedb108b336e98bdf",
+      "why": "Eira yêu cầu thêm số trang tham chiếu cạnh các địa danh đánh số trên bản đồ mới.",
+      "reasons": [
+        "Không thêm biên lai phí đỗ xe.",
+        "Đúng: Eira yêu cầu thêm số trang tham chiếu cạnh các địa danh đánh số trên bản đồ mới.",
+        "Không yêu cầu thêm logo công ty in.",
+        "Không đề cập bổ sung ảnh màu."
+      ],
+      "evidence": "We should add page references next to the numbered landmarks on the map.",
+      "evidenceVi": "Nên thêm tham chiếu trang cạnh các địa danh đánh số trên bản đồ."
+    },
+    "v700-lr44-p7-05-q1": {
+      "sha": "1da330c78474a71265e0016f94f449a84af4cbba8ee6461b59ba5a86f7984646",
+      "why": "Sau hai ngày quan sát nhân viên bộ sưu tập, sinh viên hỗ trợ làm nhãn cho vật trưng bày giáo dục.",
+      "reasons": [
+        "Không trực tiếp định giá các món đồ cổ.",
+        "Không giao sinh viên dẫn toàn bộ tour.",
+        "Không làm nhiệm vụ bán vé cổng.",
+        "Đúng: Sau hai ngày quan sát nhân viên bộ sưu tập, sinh viên hỗ trợ làm nhãn cho vật trưng bày giáo dục."
+      ],
+      "evidence": "They will then assist with preparing labels for items displayed in the education gallery.",
+      "evidenceVi": "Sau đó họ hỗ trợ chuẩn bị nhãn cho vật trưng bày trong phòng giáo dục."
+    },
+    "v700-lr44-p7-05-q2": {
+      "sha": "eaff08f2fc3fa49f8db83d9f439da2aae009871181e7e329ac61abafb45001b3",
+      "why": "Xử lý hiện vật dễ hư cần có nhân viên trực tiếp giám sát, không được tự làm.",
+      "reasons": [
+        "Sinh viên được theo dõi công việc ở văn phòng bộ sưu tập.",
+        "Đúng: Xử lý hiện vật dễ hư cần có nhân viên trực tiếp giám sát, không được tự làm.",
+        "Không quy định sinh viên tự trả vật tư.",
+        "Hoàn thành đợt thực tập nhận ghi chép bằng văn bản."
+      ],
+      "evidence": "Students will not be allowed to handle fragile artifacts without direct staff supervision.",
+      "evidenceVi": "Sinh viên không được xử lý hiện vật dễ vỡ nếu không có nhân viên giám sát trực tiếp."
+    },
+    "v700-lr44-p7-05-q3": {
+      "sha": "4e7109bef7f9d299086d03ae0f54a59897d7502dff91e41744778ceac2b95ff3",
+      "why": "[3] ngay sau hạn chế cần giám sát khi xử lý hiện vật; This rule chỉ chính quy tắc ấy.",
+      "reasons": [
+        "[1] chưa nêu quy định xử lý hiện vật.",
+        "[4] sau chứng nhận hoạt động, không nối trực tiếp quy tắc.",
+        "Đúng: [3] ngay sau hạn chế cần giám sát khi xử lý hiện vật; This rule chỉ chính quy tắc ấy.",
+        "[2] sau nhiệm vụ làm nhãn, chưa nêu quy định giám sát."
+      ],
+      "evidence": "Students will not be allowed to handle fragile artifacts without direct staff supervision. [3]",
+      "evidenceVi": "Sinh viên không được xử lý hiện vật dễ vỡ khi thiếu giám sát trực tiếp. [3]"
+    },
+    "v700-lr44-p7-06-q1": {
+      "sha": "aa007636db8e851857ab86f1707e9cff869584285db89160c78c872e621c90ee",
+      "why": "Số người thuê tăng đáng kể, một số tên công ty giống nhau gây nguy cơ nhầm thư.",
+      "reasons": [
+        "Không nêu người thuê từ chối dùng chìa khóa.",
+        "Tòa nhà vẫn tiếp nhận thư theo hệ thống mới.",
+        "Lễ tân vẫn xử lý thư giao nhầm.",
+        "Đúng: Số người thuê tăng đáng kể, một số tên công ty giống nhau gây nguy cơ nhầm thư."
+      ],
+      "evidence": "the number of tenants has increased substantially, and several companies now have very similar names.",
+      "evidenceVi": "Số người thuê tăng đáng kể và vài công ty hiện có tên rất giống nhau."
+    },
+    "v700-lr44-p7-06-q2": {
+      "sha": "5635b0fa94756a967cce56cb722dd3b8b94275aa9e547b76ad7816a668e8131f",
+      "why": "Mỗi người thuê nhận một chìa khóa và một số nhận diện khay thư riêng có khóa.",
+      "reasons": [
+        "Không được cung cấp bản sao thư của người khác.",
+        "Đúng: Mỗi người thuê nhận một chìa khóa và một số nhận diện khay thư riêng có khóa.",
+        "Không cấp hai địa chỉ bưu điện riêng.",
+        "Không thay cửa văn phòng của người thuê."
+      ],
+      "evidence": "Each tenant will receive one key and a tray number.",
+      "evidenceVi": "Mỗi người thuê nhận một chìa khóa và một số khay."
+    },
+    "v700-lr44-p7-06-q3": {
+      "sha": "a6b76a1f658f9ca796987c4993b62007d13e8223dfefc1aa7e455dff7fde0960",
+      "why": "Thư giao nhầm khay phải mang tới lễ tân thay vì tự bỏ sang khay người thuê khác.",
+      "reasons": [
+        "Không chuyển vào một khay không đánh dấu.",
+        "Không tự mở thư để kiểm tra người gửi.",
+        "Đúng: Thư giao nhầm khay phải mang tới lễ tân thay vì tự bỏ sang khay người thuê khác.",
+        "Không được vứt thư vào thùng tái chế."
+      ],
+      "evidence": "Any mail incorrectly delivered to a tray should be taken to reception rather than placed in another tenant’s tray.",
+      "evidenceVi": "Mọi thư giao nhầm khay nên mang tới lễ tân thay vì bỏ sang khay người thuê khác."
+    },
+    "v700-lr44-p7-07-q1": {
+      "sha": "e43ec91a8319cc4a3260f2c0c44d4303582ae63c909acb82c809318a97e77cb1",
+      "why": "Thông báo áp dụng giày Swiftline mang mã lô SL-27 có thể bị lỗi lớp lót.",
+      "reasons": [
+        "Chỉ lô mã SL-27, không phải mọi giày.",
+        "Không phân biệt mua online hay trực tiếp.",
+        "Đúng: Thông báo áp dụng giày Swiftline mang mã lô SL-27 có thể bị lỗi lớp lót.",
+        "Màu sắc không phải tiêu chí xác định lô lỗi."
+      ],
+      "evidence": "Customers who purchased shoes bearing the batch code SL-27 may exchange them for a replacement pair … Shoes from other batches are not affected.",
+      "evidenceVi": "Khách mua giày mã SL-27 có thể đổi đôi thay thế. … Lô khác không bị ảnh hưởng."
+    },
+    "v700-lr44-p7-07-q2": {
+      "sha": "e907667ada3ccbdd1aaea93a32cbe6c02af04a584807b7a214522fadc0b8b9ae",
+      "why": "Khách muốn đổi giày lỗi phải trình bằng chứng mua hàng ban đầu theo thông báo.",
+      "reasons": [
+        "Không yêu cầu chứng nhận y tế.",
+        "Đúng: Khách muốn đổi giày lỗi phải trình bằng chứng mua hàng ban đầu theo thông báo.",
+        "Không cần phép từ cửa hàng sửa giày.",
+        "Không yêu cầu mô tả đôi giày đã dùng trước."
+      ],
+      "evidence": "Proof of purchase is required.",
+      "evidenceVi": "Bắt buộc có bằng chứng mua hàng."
+    },
+    "v700-lr44-p7-07-q3": {
+      "sha": "4b8b221d0592c793259e6900c6bfc5ff8658f6fef7806c353518c1a044480458",
+      "why": "Nếu màu yêu cầu hết hàng, khách có thể chọn màu khác hoặc đợi hàng về.",
+      "reasons": [
+        "Khách vẫn có quyền đổi đôi giày lỗi.",
+        "Không phải trả thêm để có màu cũ ngay.",
+        "Đúng: Nếu màu yêu cầu hết hàng, khách có thể chọn màu khác hoặc đợi hàng về.",
+        "Không buộc đổi sang số giày khác."
+      ],
+      "evidence": "if the requested color is unavailable, customers may choose a different color or wait for stock to arrive.",
+      "evidenceVi": "Nếu màu yêu cầu không có, khách được chọn màu khác hoặc chờ hàng."
+    },
+    "v700-lr44-p7-08-q1": {
+      "sha": "b74df853dc9fc2980abf2101a8905b2516e7e24d6b2dbba9bd795e1d5f39a9cc",
+      "why": "Nhân viên nhận thấy trang trắng và gọi trước khi in, giúp Ekin sửa tệp tránh lãng phí giấy.",
+      "reasons": [
+        "Nhân viên gọi để Ekin tự sửa, không tự biên tập.",
+        "Ekin đến nhận bản in tại quầy.",
+        "Đúng: Nhân viên nhận thấy trang trắng và gọi trước khi in, giúp Ekin sửa tệp tránh lãng phí giấy.",
+        "Không báo đã tặng thêm bản in."
+      ],
+      "evidence": "The employee also noticed that one page was blank and telephoned me before printing",
+      "evidenceVi": "Nhân viên nhận thấy một trang trống và gọi cho tôi trước khi in."
+    },
+    "v700-lr44-p7-08-q2": {
+      "sha": "f0c67301a7c8b7388cef78533faee26987bf46d45c1374fc06baeb10197da172",
+      "why": "Quầy nhận bản in không nhìn rõ từ cửa chính nên người đến lần đầu khó tìm.",
+      "reasons": [
+        "Bản in sẵn sàng đúng như đã hứa.",
+        "Đúng: Quầy nhận bản in không nhìn rõ từ cửa chính nên người đến lần đầu khó tìm.",
+        "Không phàn nàn thiếu xác nhận qua email.",
+        "Không nhận xét chất lượng giấy kém."
+      ],
+      "evidence": "the collection counter is not clearly visible from the main entrance.",
+      "evidenceVi": "Quầy nhận hàng không dễ nhìn từ lối chính."
+    },
+    "v700-lr44-p7-08-q3": {
+      "sha": "a18701fc570107edacfc8900d64b9010b578c50433185bd1bb7c326bdb4c2c24",
+      "why": "Ekin đề nghị thêm biển chỉ đường nhỏ giúp khách lần đầu tìm tới quầy nhận hàng.",
+      "reasons": [
+        "Đúng: Ekin đề nghị thêm biển chỉ đường nhỏ giúp khách lần đầu tìm tới quầy nhận hàng.",
+        "Không yêu cầu mọi khách phải in thử một trang.",
+        "Không đề nghị đóng cửa lối chính.",
+        "Không cần đổi máy in vì lỗi tìm quầy."
+      ],
+      "evidence": "A small directional sign would make it easier for first-time customers.",
+      "evidenceVi": "Một biển chỉ đường nhỏ sẽ giúp khách lần đầu dễ hơn."
+    },
+    "v700-lr44-p7-09-q1": {
+      "sha": "c08d96ab7230cb06c773cd245413ba4089a43bb8dc47093b72a52f4c70b4b765",
+      "why": "Khách được dùng một tủ đồ miễn phí trong thời gian bơi tại trung tâm.",
+      "reasons": [
+        "Không thu phí ba đô mỗi giờ.",
+        "Không thu khoản cố định theo ngày.",
+        "Không yêu cầu cọc hội viên cho tủ thường.",
+        "Đúng: Khách được dùng một tủ đồ miễn phí trong thời gian bơi tại trung tâm."
+      ],
+      "evidence": "Visitors may use one locker without charge for the duration of their swim.",
+      "evidenceVi": "Khách có thể dùng một tủ miễn phí trong thời gian bơi."
+    },
+    "v700-lr44-p7-09-q2": {
+      "sha": "300371c3ad5c0ba6c8e63b63c197317f0c251d985fa7f806b0a1e61ec0b9ab0b",
+      "why": "Chìa khóa tủ phải trả lại quầy trước khi khách rời trung tâm, không tự giữ.",
+      "reasons": [
+        "Không giao chìa cho khách khác.",
+        "Không để chìa trong tủ không khóa.",
+        "Không giữ chìa tới lần bơi tiếp.",
+        "Đúng: Chìa khóa tủ phải trả lại quầy trước khi khách rời trung tâm, không tự giữ."
+      ],
+      "evidence": "Locker keys must be returned to the front desk before visitors leave the center.",
+      "evidenceVi": "Chìa khóa tủ phải trả ở quầy trước khi khách rời trung tâm."
+    },
+    "v700-lr44-p7-09-q3": {
+      "sha": "2362a9f785aa7ae99869ad598c9922f88d3ef977c34c3132d00cece15a8c460a",
+      "why": "Túi thể thao quá khổ không vừa tủ có thể gửi nhân viên lễ tân và lấy trước đóng cửa.",
+      "reasons": [
+        "Không để đồ có giá trị trên ghế không người trông.",
+        "Đúng: Túi thể thao quá khổ không vừa tủ có thể gửi nhân viên lễ tân và lấy trước đóng cửa.",
+        "Không yêu cầu để túi ngoài lối vào.",
+        "Không chỉ dẫn để cạnh hồ bơi."
+      ],
+      "evidence": "Oversized sports bags that cannot fit inside the lockers may be deposited with reception staff",
+      "evidenceVi": "Túi thể thao quá khổ không vừa tủ có thể gửi nhân viên lễ tân."
+    },
+    "v700-lr44-p7-10-q1": {
+      "sha": "2a1e5b2094b0b47abe1e8e5374f0a0a2591164623ac1ee8c7ab775966fbd3bad",
+      "why": "Trong thời gian thay vòi phía bắc và tây, khách dùng vòi cạnh khu vui chơi trẻ em.",
+      "reasons": [
+        "Vòi cửa tây đang được thay.",
+        "Cửa nam đóng vì nguồn nước ngắt.",
+        "Vòi cửa bắc cũng đang thay.",
+        "Đúng: Trong thời gian thay vòi phía bắc và tây, khách dùng vòi cạnh khu vui chơi trẻ em."
+      ],
+      "evidence": "Until the work is completed, visitors should use the fountain near the children’s play area.",
+      "evidenceVi": "Tới khi làm xong, khách nên dùng vòi gần khu vui chơi trẻ em."
+    },
+    "v700-lr44-p7-10-q2": {
+      "sha": "d72c8f7dc92ccb3d27e1382fe9f20adcbf6f75251e0ccf2001a5d29680da0300",
+      "why": "Lớp thể dục sáng bắt đầu trước khi quán cà phê mở, nên người tập nên mang chai đã có nước.",
+      "reasons": [
+        "Không yêu cầu chai nước mới được vào công viên.",
+        "Vẫn có vòi nước dùng được gần khu trẻ em.",
+        "Đúng: Lớp thể dục sáng bắt đầu trước khi quán cà phê mở, nên người tập nên mang chai đã có nước.",
+        "Không chuyển lớp ra ngoài công viên."
+      ],
+      "evidence": "bring a filled water bottle, as the class will start before the café opens.",
+      "evidenceVi": "Mang chai đầy nước, vì lớp sẽ bắt đầu trước khi quán cà phê mở."
+    },
+    "v700-lr44-p7-11-q1": {
+      "sha": "e3c55fce06daf424c6fe0b6f3cd1fbca0983617a296889e02b0be824fd266321",
+      "why": "Có năm banner và cần một bộ gắn trên mỗi banner, tổng năm bộ cần thuê.",
+      "reasons": [
+        "Đúng: Có năm banner và cần một bộ gắn trên mỗi banner, tổng năm bộ cần thuê.",
+        "Một bộ chỉ đủ cho một banner.",
+        "Hai bộ không đủ cho năm banner.",
+        "Ba là số khung tối ưu, không phải số phụ kiện."
+      ],
+      "evidence": "Pole attachment set: $12 per banner … We have five banners … an attachment set for each banner.",
+      "evidenceVi": "Bộ gắn 12 đô/banner. … Có năm banner. … Một bộ gắn cho từng banner."
+    },
+    "v700-lr44-p7-11-q2": {
+      "sha": "2d41de674e577029d588a2bd86b5968a6fd321be26e8359b29bfc7a396f9488a",
+      "why": "Hai khung hai mặt chứa bốn banner giá 152 đô, một khung đơn 48 đô chứa banner cuối, tổng 200 đô thấp nhất.",
+      "reasons": [
+        "Ba khung hai mặt giá 228 đô, cao hơn 200.",
+        "Năm khung đơn giá 240 đô, đắt hơn.",
+        "Đúng: Hai khung hai mặt chứa bốn banner giá 152 đô, một khung đơn 48 đô chứa banner cuối, tổng 200 đô thấp nhất.",
+        "Một khung đôi và ba đơn giá 220 đô, cao hơn."
+      ],
+      "evidence": "Single freestanding banner frame: $48 each. … Double-sided banner frame: $76 each. … A double-sided frame holds exactly two banners, a single frame exactly one. … We have five banners",
+      "evidenceVi": "Khung đơn 48 đô, đôi 76 đô. … Khung đôi chứa đúng hai, đơn một banner. … Có năm banner."
+    },
+    "v700-lr44-p7-11-q3": {
+      "sha": "150a17fc900d2e108538b3da0c34ce9cc6304992e62afdb09e614dd0f9221b4c",
+      "why": "Tối ưu hai khung đôi 2×76=152 đô và một khung đơn 48 đô, tổng riêng khung 200 đô.",
+      "reasons": [
+        "228 đô là ba khung đôi.",
+        "240 đô là năm khung đơn.",
+        "220 đô là một đôi và ba đơn.",
+        "Đúng: Tối ưu hai khung đôi 2×76=152 đô và một khung đơn 48 đô, tổng riêng khung 200 đô."
+      ],
+      "evidence": "Single freestanding banner frame: $48 each. … Double-sided banner frame: $76 each. … A double-sided frame holds exactly two banners, a single frame exactly one. … We have five banners",
+      "evidenceVi": "Khung đơn 48 đô, đôi 76 đô. … Khung đôi chứa hai và đơn một banner. … Có năm banner."
+    },
+    "v700-lr44-p7-11-q4": {
+      "sha": "38c4ccd5d9557df352d461209a4f1292c2a05f37415afbe354d1c8bfab27b987",
+      "why": "Khung tối ưu 200 đô, năm bộ gắn 5×12=60 đô, giao nhận 22 đô, tổng 282 đô.",
+      "reasons": [
+        "222 đô bỏ tiền năm bộ gắn.",
+        "302 đô dùng khung 220 đô, không tối ưu.",
+        "Đúng: Khung tối ưu 200 đô, năm bộ gắn 5×12=60 đô, giao nhận 22 đô, tổng 282 đô.",
+        "260 đô chưa cộng phí giao nhận."
+      ],
+      "evidence": "Single freestanding banner frame: $48 each. … Double-sided banner frame: $76 each. … Pole attachment set: $12 per banner … Delivery and collection: $22 per order. … We have five banners … an attachment set for each banner. … We also require delivery and collection.",
+      "evidenceVi": "Khung đơn 48, đôi 76; bộ gắn 12/banner; giao nhận 22 đô/đơn. … Năm banner, mỗi banner một bộ gắn; cần giao nhận."
+    },
+    "v700-lr44-p7-11-q5": {
+      "sha": "042fb8461c0918234a52f23633c56abbe43f76121050348956e3c67b5c36caae",
+      "why": "Địa điểm chỉ cho dùng khung đứng riêng thuê của họ, nên không thể gắn banner trực tiếp lên tường.",
+      "reasons": [
+        "Không nói banner thiếu nội dung in.",
+        "Đúng: Địa điểm chỉ cho dùng khung đứng riêng thuê của họ, nên không thể gắn banner trực tiếp lên tường.",
+        "Không có thông tin tường dành cho hàng ăn.",
+        "Không bắt di chuyển banner mỗi giờ."
+      ],
+      "evidence": "The venue allows only rented freestanding frames",
+      "evidenceVi": "Địa điểm chỉ cho dùng các khung đứng riêng thuê."
+    },
+    "v700-lr44-p7-12-q1": {
+      "sha": "f4af98ddbc3fdfe8a87692941f7b026e239ac53eb2e5e1aabc21fa5c12d09714",
+      "why": "Máy cắt laser nhận nhiều nhất 72 phiếu nên là máy được mua trong năm nay.",
+      "reasons": [
+        "Máy may nhận 54 phiếu, đứng thứ hai.",
+        "Lò gốm chỉ nhận được 18 phiếu.",
+        "Máy tiện gỗ 36 phiếu, không cao nhất.",
+        "Đúng: Máy cắt laser nhận nhiều nhất 72 phiếu nên là máy được mua trong năm nay."
+      ],
+      "evidence": "laser cutter 72; sewing machine 54; wood lathe 36; ceramics kiln 18. … we will purchase the machine receiving the greatest number of votes this year.",
+      "evidenceVi": "Máy cắt laser 72, máy may 54, tiện gỗ 36, lò gốm 18. … Mua máy nhận nhiều phiếu nhất năm nay."
+    },
+    "v700-lr44-p7-12-q2": {
+      "sha": "effed228e2643549ab93a1c01a766ed2ac07556ef9d5b73783ba4c01157c834b",
+      "why": "Máy cắt laser có 72 trong 180 phiếu, tỷ lệ 72/180=40%.",
+      "reasons": [
+        "Đúng: Máy cắt laser có 72 trong 180 phiếu, tỷ lệ 72/180=40%.",
+        "30% là 54 phiếu máy may.",
+        "20% là 36 phiếu máy tiện.",
+        "10% là tỷ lệ chọn lò gốm."
+      ],
+      "evidence": "Respondents: 180 members. … laser cutter 72",
+      "evidenceVi": "180 hội viên phản hồi. … Máy cắt laser 72."
+    },
+    "v700-lr44-p7-12-q3": {
+      "sha": "e21bbbe858c89933b514ebdb3db65631a5b42cc17a324f62b1067af3c9426eee",
+      "why": "Máy may 54 phiếu, thứ hai sau laser, có thể mua năm sau nếu được thêm tài trợ.",
+      "reasons": [
+        "Không mua thêm máy cắt laser theo lựa chọn thứ hai.",
+        "Máy tiện gỗ đứng thứ ba.",
+        "Lò gốm đứng cuối số phiếu.",
+        "Đúng: Máy may 54 phiếu, thứ hai sau laser, có thể mua năm sau nếu được thêm tài trợ."
+      ],
+      "evidence": "laser cutter 72; sewing machine 54; wood lathe 36; ceramics kiln 18. … If the additional funding is approved next year, we intend to purchase the second-most popular machine.",
+      "evidenceVi": "Laser 72, máy may 54, tiện gỗ 36, lò gốm 18. … Nếu được thêm tài trợ năm sau, định mua máy được yêu thích thứ hai."
+    },
+    "v700-lr44-p7-12-q4": {
+      "sha": "bb8f5b10a74e1d298bb05341b486d2a368ebd33f44a277c2d917aefc1fd6b8aa",
+      "why": "Kỹ thuật viên sẽ sắp buổi hướng dẫn làm quen cho hội viên trước khi máy được đưa vào dùng chung.",
+      "reasons": [
+        "Đúng: Kỹ thuật viên sẽ sắp buổi hướng dẫn làm quen cho hội viên trước khi máy được đưa vào dùng chung.",
+        "Không yêu cầu toàn bộ hội viên gia hạn.",
+        "Máy thứ hai còn phụ thuộc tài trợ, không bắt mua trước.",
+        "Không cần khảo sát ngân sách lại trước mở máy."
+      ],
+      "evidence": "Our technicians will schedule orientation sessions for members before it becomes available for general use.",
+      "evidenceVi": "Kỹ thuật viên sắp buổi hướng dẫn hội viên trước khi máy được dùng chung."
+    },
+    "v700-lr44-p7-12-q5": {
+      "sha": "bf1a83203093d3d7fad670236d6047693549895af2a13d3e659a345c45dfbece",
+      "why": "Ngân sách mua sắm hiện chỉ đủ một máy; máy thứ hai phụ thuộc khoản tài trợ năm sau.",
+      "reasons": [
+        "Không nói mọi máy đều hết hàng.",
+        "Không có kế hoạch đóng trung tâm năm tới.",
+        "Đúng: Ngân sách mua sắm hiện chỉ đủ một máy; máy thứ hai phụ thuộc khoản tài trợ năm sau.",
+        "Hai lựa chọn cao nhất không bằng phiếu: 72 và 54."
+      ],
+      "evidence": "The center’s purchasing budget can currently accommodate one new machine, but a further funding application may allow a second purchase next year.",
+      "evidenceVi": "Ngân sách hiện đủ mua một máy, hồ sơ xin tài trợ thêm có thể cho phép mua máy thứ hai năm tới."
+    },
+    "v700-lr44-p7-13-q1": {
+      "sha": "03e875cdba57ea76d5ea520e80f6599a97b7733ed5c26f8693b470211b32fabe",
+      "why": "Phòng A chứa tulip 15 thùng và cẩm chướng 12 thùng, tổng 27 thùng.",
+      "reasons": [
+        "40 là sức chứa tối đa phòng A.",
+        "18 là số thùng lan nhiệt đới cho phòng B.",
+        "Đúng: Phòng A chứa tulip 15 thùng và cẩm chướng 12 thùng, tổng 27 thùng.",
+        "15 chỉ đếm hoa tulip, thiếu cẩm chướng."
+      ],
+      "evidence": "Cool room A: 2–5°C, suitable for tulips and carnations, capacity 40 crates. … Green Valley Farms: 15 crates tulips and 12 crates carnations.",
+      "evidenceVi": "Phòng A 2–5°C cho tulip, cẩm chướng, sức chứa 40. … Giao 15 thùng tulip và 12 thùng cẩm chướng."
+    },
+    "v700-lr44-p7-13-q2": {
+      "sha": "6dab38311d324117b01fbb23f5ef021790a311c2b7f0ced23957ab095c4e6b67",
+      "why": "Phòng A chứa tối đa 40, đã xếp 15+12=27 thùng, còn trống 13 chỗ.",
+      "reasons": [
+        "3 là mức vượt nếu thêm lan ở phòng B.",
+        "22 không phải 40 trừ 27.",
+        "27 là lượng đã chiếm chỗ phòng A.",
+        "Đúng: Phòng A chứa tối đa 40, đã xếp 15+12=27 thùng, còn trống 13 chỗ."
+      ],
+      "evidence": "Cool room A: 2–5°C, suitable for tulips and carnations, capacity 40 crates. … 15 crates tulips and 12 crates carnations.",
+      "evidenceVi": "Phòng A chứa 40 thùng hoa tulip và cẩm chướng. … 15 thùng tulip, 12 thùng cẩm chướng."
+    },
+    "v700-lr44-p7-13-q3": {
+      "sha": "9415759fb0b07906d3247f5314f700c0626297a8056f843801014b53286616df",
+      "why": "Phòng B còn hai chỗ sau 18 thùng; thêm năm sẽ có 23 thùng, vượt sức chứa 20 đúng ba thùng.",
+      "reasons": [
+        "Lan phải ở phòng B, không ảnh hưởng sức chứa A.",
+        "Đúng: Phòng B còn hai chỗ sau 18 thùng; thêm năm sẽ có 23 thùng, vượt sức chứa 20 đúng ba thùng.",
+        "Không thể chứa 23 trong 20, không còn năm chỗ.",
+        "Kho khô dành hoa khô, không chứa lan."
+      ],
+      "evidence": "Cool room B: 8–12°C, suitable for tropical orchids, capacity 20 crates. … Orchid Coast Growers: 18 crates tropical orchids. … An additional shipment of five crates of tropical orchids may arrive",
+      "evidenceVi": "Phòng B 8–12°C cho lan nhiệt đới, sức chứa 20. … Lan giao 18 thùng. … Có thể tới thêm năm thùng lan."
+    },
+    "v700-lr44-p7-13-q4": {
+      "sha": "858bf966c32e2246daa9445d3d7d0abb6bb82b775633abe054813e3d3e96f925",
+      "why": "A 2–5°C dành tulip và cẩm chướng, lan nhiệt đới cần 8–12°C nên không được dùng chỗ trống A.",
+      "reasons": [
+        "Đúng: A 2–5°C dành tulip và cẩm chướng, lan nhiệt đới cần 8–12°C nên không được dùng chỗ trống A.",
+        "A vẫn còn 13 chỗ sau lịch giao.",
+        "Không nói Orchid Coast không đăng ký.",
+        "Kho khô mới dành hoa khô."
+      ],
+      "evidence": "Cool room A: 2–5°C, suitable for tulips and carnations … Cool room B: 8–12°C, suitable for tropical orchids … Crates or cartons must not be placed in an unsuitable room",
+      "evidenceVi": "A 2–5°C cho tulip/cẩm chướng; B 8–12°C cho lan nhiệt đới. … Không xếp thùng vào phòng không phù hợp."
+    },
+    "v700-lr44-p7-13-q5": {
+      "sha": "18aec564eb5e7b86a09c7e9a4fe6108839e775c680626152ba7d8e8357422a37",
+      "why": "Lô lan bổ sung năm thùng vượt sức chứa phòng B, người giám sát cần yêu cầu trì hoãn lô thêm.",
+      "reasons": [
+        "Đúng: Lô lan bổ sung năm thùng vượt sức chứa phòng B, người giám sát cần yêu cầu trì hoãn lô thêm.",
+        "Tulip ở phòng A đúng điều kiện, không dọn bỏ.",
+        "Kho khô không phù hợp lan nhiệt đới.",
+        "Không trộn lan với hoa khô trái yêu cầu nhiệt độ."
+      ],
+      "evidence": "If there is insufficient room, ask the supplier to delay the extra shipment.",
+      "evidenceVi": "Nếu không đủ chỗ, yêu cầu nhà cung cấp hoãn lô bổ sung."
+    },
+    "v700-lr44-p7-14-q1": {
+      "sha": "61b315b05206d63aee3143d7ae9ccc9faacbfc8e60878fada598aa3b46182768",
+      "why": "Nhóm sẽ dự cả bốn phim thứ Bảy và một phim Chủ nhật, tổng năm suất mỗi người.",
+      "reasons": [
+        "Ba là số buổi chiếu riêng ngày Chủ nhật.",
+        "Bảy là toàn bộ cuối tuần, nhóm không dự hết.",
+        "Đúng: Nhóm sẽ dự cả bốn phim thứ Bảy và một phim Chủ nhật, tổng năm suất mỗi người.",
+        "Bốn chỉ gồm phim thứ Bảy."
+      ],
+      "evidence": "Our group of six would like to attend all four Saturday screenings and the first Sunday screening only.",
+      "evidenceVi": "Nhóm sáu người muốn dự cả bốn suất thứ Bảy và chỉ suất đầu Chủ nhật."
+    },
+    "v700-lr44-p7-14-q2": {
+      "sha": "6ce1c13bb70e9863156c84ca550f6185655767b4f07fd99de44536d3d05cc90f",
+      "why": "Vé ngày thứ Bảy giảm 10% còn 22,50 đô, thêm một vé lẻ Chủ nhật 9 đô, tổng 31,50 đô là thấp nhất.",
+      "reasons": [
+        "Vé cuối tuần sau giảm 36 đô, cao hơn 31,50.",
+        "Đúng: Vé ngày thứ Bảy giảm 10% còn 22,50 đô, thêm một vé lẻ Chủ nhật 9 đô, tổng 31,50 đô là thấp nhất.",
+        "Cả hai vé ngày sau giảm 40,50 đô, đắt hơn.",
+        "Năm vé lẻ giá 45 đô, đắt hơn."
+      ],
+      "evidence": "Saturday day pass: $25 per person … Single screening: $9 per person. … Group discount: 10% on all pass purchases for groups of five or more; individual screening tickets are not discounted. … attend all four Saturday screenings and the first Sunday screening only.",
+      "evidenceVi": "Vé ngày thứ Bảy 25 đô, vé lẻ 9 đô. … Nhóm từ năm giảm 10% vé ngày/gói, không giảm vé lẻ. … Dự bốn suất thứ Bảy và một Chủ nhật."
+    },
+    "v700-lr44-p7-14-q3": {
+      "sha": "202bc5cea31a01d2c3f2a53000a71c7e88c281062f9610c8b03519c4ae815df9",
+      "why": "Vé ngày thứ Bảy 25×0,9=22,50 đô cộng vé lẻ Chủ nhật 9 đô, tổng 31,50 đô/người.",
+      "reasons": [
+        "Đúng: Vé ngày thứ Bảy 25×0,9=22,50 đô cộng vé lẻ Chủ nhật 9 đô, tổng 31,50 đô/người.",
+        "30,60 đô giảm sai cả vé lẻ.",
+        "34 đô là giá kết hợp chưa giảm vé ngày.",
+        "36 đô là giá vé cuối tuần sau giảm."
+      ],
+      "evidence": "Saturday day pass: $25 per person … Single screening: $9 per person. … Group discount: 10% on all pass purchases for groups of five or more; individual screening tickets are not discounted.",
+      "evidenceVi": "Vé ngày thứ Bảy 25 đô, vé lẻ 9 đô. … Nhóm ít nhất năm giảm 10% vé ngày/gói, không giảm vé lẻ."
+    },
+    "v700-lr44-p7-14-q4": {
+      "sha": "4ea752f4cc07d618c2e1bd2a5685bff5b6b405350bfb9dde3ea022304903846a",
+      "why": "Phương án tối ưu 31,50 đô mỗi người nhân sáu thành viên, tổng 189 đô.",
+      "reasons": [
+        "Đúng: Phương án tối ưu 31,50 đô mỗi người nhân sáu thành viên, tổng 189 đô.",
+        "204 đô là sáu người nhân 34 chưa giảm.",
+        "216 đô là sáu vé cuối tuần đã giảm.",
+        "270 đô là sáu người mua năm vé lẻ."
+      ],
+      "evidence": "Saturday day pass: $25 per person … Single screening: $9 per person. … Group discount: 10% on all pass purchases for groups of five or more; individual screening tickets are not discounted. … Our group of six … all four Saturday screenings and the first Sunday screening only.",
+      "evidenceVi": "Vé ngày thứ Bảy 25 đô, vé lẻ 9 đô. … Nhóm từ năm giảm 10% vé ngày/gói, không giảm vé lẻ. … Nhóm sáu dự bốn phim thứ Bảy, một Chủ nhật."
+    },
+    "v700-lr44-p7-14-q5": {
+      "sha": "1dcad01074e8e0d15ea2f33fcef9e374473535eff01fa02c6b4e1082c0d2ec79",
+      "why": "Chính sách giảm nhóm chỉ dùng cho vé ngày/gói, không giảm bất kỳ vé từng suất nào.",
+      "reasons": [
+        "Không có thông báo phim Chủ nhật hết chỗ.",
+        "Đúng: Chính sách giảm nhóm chỉ dùng cho vé ngày/gói, không giảm bất kỳ vé từng suất nào.",
+        "Nhóm sáu đủ số tối thiểu năm.",
+        "Vé ngày Chủ nhật vẫn thuộc mức giảm nhóm."
+      ],
+      "evidence": "Group discount: 10% on all pass purchases for groups of five or more; individual screening tickets are not discounted.",
+      "evidenceVi": "Giảm nhóm 10% cho các gói vé với nhóm từ năm người; vé suất lẻ không giảm."
+    },
+    "v700-lr44-p7-15-q1": {
+      "sha": "1cdb06aa6132c21d4550c7606c34dcdf3dd946f4524b2d6d0a767ebd885e1034",
+      "why": "Hai ngày thuê máy cơ bản 22 đô và máy vắt sổ 30 đô mỗi ngày: 2×(22+30)=104 đô.",
+      "reasons": [
+        "Đúng: Hai ngày thuê máy cơ bản 22 đô và máy vắt sổ 30 đô mỗi ngày: 2×(22+30)=104 đô.",
+        "114 đô gồm thêm hai bộ kim.",
+        "52 đô là chi phí hai máy trong một ngày.",
+        "184 đô gồm 80 đô tiền cọc."
+      ],
+      "evidence": "Basic sewing machine: $22 per day. … Overlock machine: $30 per day. … one basic sewing machine and one overlock machine for a two-day community costume workshop.",
+      "evidenceVi": "Máy cơ bản 22 đô/ngày, vắt sổ 30 đô/ngày. … Một máy mỗi loại cho hai ngày."
+    },
+    "v700-lr44-p7-15-q2": {
+      "sha": "654c316c268ac1711c042fb3fe368ed76cbc4053603a57624704a2428aeb494b",
+      "why": "Hai bộ kim giá 5 đô mỗi lượt thuê, không phụ thuộc số ngày, tổng 10 đô.",
+      "reasons": [
+        "20 đô tính nhầm phí kim theo ngày.",
+        "5 đô là một bộ kim, không phải hai.",
+        "40 đô là tiền cọc một máy.",
+        "Đúng: Hai bộ kim giá 5 đô mỗi lượt thuê, không phụ thuộc số ngày, tổng 10 đô."
+      ],
+      "evidence": "Needle kit: $5 per rental, regardless of rental duration. … We also require one needle kit for each machine.",
+      "evidenceVi": "Bộ kim 5 đô mỗi lượt thuê, bất kể thời lượng. … Cần một bộ kim cho mỗi máy."
+    },
+    "v700-lr44-p7-15-q3": {
+      "sha": "6f20c068bd98365974b9ac297cf334151fd77b641aae503df9f46c0f0dde455d",
+      "why": "Hai máy 104 đô, hai bộ kim 10 đô, cọc hai máy 80 đô, tổng lúc nhận 194 đô.",
+      "reasons": [
+        "114 đô chỉ phí thuê máy và kim, chưa cọc.",
+        "204 đô không khớp tổng 104+10+80.",
+        "Đúng: Hai máy 104 đô, hai bộ kim 10 đô, cọc hai máy 80 đô, tổng lúc nhận 194 đô.",
+        "154 đô chỉ tính một khoản cọc 40 đô."
+      ],
+      "evidence": "Basic sewing machine: $22 per day. … Overlock machine: $30 per day. … Needle kit: $5 per rental … A refundable security deposit of $40 is required per machine … one basic sewing machine and one overlock machine for a two-day … one needle kit for each machine.",
+      "evidenceVi": "Máy cơ bản 22, vắt sổ 30 đô/ngày; kim 5 đô/lượt, cọc 40 đô/máy. … Thuê một máy mỗi loại hai ngày, mỗi máy một bộ kim."
+    },
+    "v700-lr44-p7-15-q4": {
+      "sha": "b056ef0aef5a3abac60ba218b7e7cf5f2fb0488e2adb5987a3314a15dac39869",
+      "why": "Hai máy trả đúng hạn không hỏng, được hoàn cả hai khoản cọc 40 đô, tổng 80 đô.",
+      "reasons": [
+        "114 đô là tiền thuê thực tế, không phải cọc.",
+        "40 đô là một cọc, có hai máy.",
+        "194 đô là tổng thanh toán gồm thuê.",
+        "Đúng: Hai máy trả đúng hạn không hỏng, được hoàn cả hai khoản cọc 40 đô, tổng 80 đô."
+      ],
+      "evidence": "A refundable security deposit of $40 is required per machine … Both machines returned on time, undamaged. … Refund of both machine deposits authorized",
+      "evidenceVi": "Cọc hoàn được 40 đô mỗi máy. … Cả hai máy trả đúng hạn, không hỏng. … Phê duyệt hoàn cả hai cọc."
+    },
+    "v700-lr44-p7-15-q5": {
+      "sha": "c1ccd336271c32970d9d06f16b1c52c80f80377b0f39beb859a79cf644df617d",
+      "why": "Thuê máy 104 đô cộng hai bộ kim 10 đô, sau hoàn đủ 80 đô cọc, chi phí ròng 114 đô.",
+      "reasons": [
+        "194 đô là khoản trước hoàn cọc.",
+        "Đúng: Thuê máy 104 đô cộng hai bộ kim 10 đô, sau hoàn đủ 80 đô cọc, chi phí ròng 114 đô.",
+        "80 đô là số tiền cọc hoàn, không phải tiền thuê.",
+        "104 đô chỉ gồm hai máy, thiếu tiền kim."
+      ],
+      "evidence": "Basic sewing machine: $22 per day. … Overlock machine: $30 per day. … Needle kit: $5 per rental … one basic sewing machine and one overlock machine for a two-day … one needle kit for each machine. … Refund of both machine deposits authorized … No late fees or other charges apply.",
+      "evidenceVi": "Máy 22 và 30 đô/ngày, kim 5 đô/lượt. … Một máy mỗi loại thuê hai ngày, mỗi máy một bộ kim. … Hoàn cả hai cọc. … Không phí trễ hoặc phí khác."
+    }
+  }
+}

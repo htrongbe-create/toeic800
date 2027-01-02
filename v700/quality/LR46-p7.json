@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR46",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr46-p7-01-q1": {
+      "sha": "26707eb7f018600d498d6eb99aef035eb976eb944cd422617f6bab7bff5a0891",
+      "why": "Mở đến 8 giờ tối thứ Năm tạo thêm cơ hội xem triển lãm cho những người làm việc ban ngày.",
+      "reasons": [
+        "Không thay đổi giờ mở cửa riêng cho Chủ nhật.",
+        "Quán cà phê vẫn đóng lúc 5 giờ chiều, không kéo dài ca.",
+        "Không cung cấp không gian làm việc qua đêm cho nghệ sĩ.",
+        "Đúng: Mở đến 8 giờ tối thứ Năm tạo thêm cơ hội xem triển lãm cho những người làm việc ban ngày."
+      ],
+      "evidence": "This change is intended to give people who work during the day more opportunities to see exhibitions.",
+      "evidenceVi": "Thay đổi này nhằm cho những người làm việc ban ngày thêm cơ hội xem triển lãm."
+    },
+    "v700-lr46-p7-01-q2": {
+      "sha": "8e84ec9fe1a01ce7eb15ca64e9c1a0c156c439aaf6e9a0b92a6b1d6c28d312a7",
+      "why": "Quán cà phê vẫn đóng cửa lúc 5 giờ chiều, nên khách đến 6 giờ tối thứ Năm sẽ thấy quán đã đóng.",
+      "reasons": [
+        "Đúng: Quán cà phê vẫn đóng cửa lúc 5 giờ chiều, nên khách đến 6 giờ tối thứ Năm sẽ thấy quán đã đóng.",
+        "Không thông báo phục vụ đồ uống miễn phí.",
+        "Quán vẫn nằm trong phòng trưng bày, không chuyển ra ngoài.",
+        "Chỉ phòng trưng bày mở rộng giờ đến 8 giờ; quán giữ giờ cũ."
+      ],
+      "evidence": "The café inside the gallery will continue closing at 5 P.M. as usual.",
+      "evidenceVi": "Quán cà phê trong phòng trưng bày sẽ tiếp tục đóng lúc 5 giờ chiều như thường lệ."
+    },
+    "v700-lr46-p7-01-q3": {
+      "sha": "3fcceb253504a54a3adcd78339f39fdce39f2ccfb50a0435e9a97a09dc1ab563",
+      "why": "[2] sau thông báo và mục đích mở muộn, However dẫn tự nhiên tới ngoại lệ là quán cà phê vẫn đóng lúc 5 giờ.",
+      "reasons": [
+        "[4] sau quy định nước đóng chai, không còn giới thiệu trực tiếp giờ mở quán.",
+        "[1] tách thông báo mở muộn khỏi lý do thay đổi, dù mạch chuyển ý tương phản có thể hiểu.",
+        "[3] sau câu đã nêu rõ quán đóng sớm, nhận xét chung này bị đặt sau ví dụ chính.",
+        "Đúng: [2] sau thông báo và mục đích mở muộn, However dẫn tự nhiên tới ngoại lệ là quán cà phê vẫn đóng lúc 5 giờ."
+      ],
+      "evidence": "This change is intended to give people who work during the day more opportunities to see exhibitions. [2] The café inside the gallery will continue closing at 5 P.M. as usual.",
+      "evidenceVi": "Thay đổi nhằm cho người làm việc ban ngày thêm cơ hội xem triển lãm. [2] Quán cà phê vẫn đóng lúc 5 giờ chiều như thường lệ."
+    },
+    "v700-lr46-p7-02-q1": {
+      "sha": "602e85c9bb92766436fc2486210427a823ad60c7cc2dfe44d72a8749c2ad0c9e",
+      "why": "Hành lang bị vật liệu cải tạo chặn lối, khiến tài xế không thể chuyển các tủ vào đúng phòng.",
+      "reasons": [
+        "Khách đã nhận hàng, không hủy đơn.",
+        "Tài xế đã đến đúng tòa nhà và giao được hàng.",
+        "Đúng: Hành lang bị vật liệu cải tạo chặn lối, khiến tài xế không thể chuyển các tủ vào đúng phòng.",
+        "Không có thông tin các tủ quá lớn không lọt qua tòa nhà."
+      ],
+      "evidence": "The driver was unable to place them in their intended room because a corridor was blocked by renovation materials.",
+      "evidenceVi": "Tài xế không thể đặt các tủ vào phòng dự định vì hành lang bị vật liệu cải tạo chặn."
+    },
+    "v700-lr46-p7-02-q2": {
+      "sha": "ee0972d10d3d9e54988583af8e6497ebb26be986bc809c671c3f224496d870be",
+      "why": "Các tủ chứa đồ hiện được để tạm trong sảnh lối vào khi hành lang chưa thông.",
+      "reasons": [
+        "Các tủ chưa tới được phòng dự định.",
+        "Hàng đã giao khỏi kho nhà cung cấp.",
+        "Tài xế đã để các tủ trong tòa nhà, không còn trên xe.",
+        "Đúng: Các tủ chứa đồ hiện được để tạm trong sảnh lối vào khi hành lang chưa thông."
+      ],
+      "evidence": "The units are temporarily stored in the entrance hall.",
+      "evidenceVi": "Các tủ đang được để tạm trong sảnh lối vào."
+    },
+    "v700-lr46-p7-02-q3": {
+      "sha": "b02352f99f8f96a7e487208021fc2f4b9f7be3513ad6cf0f46c673945c0e1807",
+      "why": "Siri muốn hai nhân viên giao hàng quay lại chiều thứ Năm để di chuyển tủ vào đúng phòng.",
+      "reasons": [
+        "Siri không yêu cầu sa thải nhà thầu cải tạo.",
+        "Không đề nghị đổi sang tủ nhỏ hơn.",
+        "Không có yêu cầu hoàn lại tiền đơn hàng.",
+        "Đúng: Siri muốn hai nhân viên giao hàng quay lại chiều thứ Năm để di chuyển tủ vào đúng phòng."
+      ],
+      "evidence": "Can you arrange for two members of your delivery team to return on Thursday afternoon to move the units into the correct room?",
+      "evidenceVi": "Bạn có thể sắp xếp hai nhân viên giao hàng quay lại chiều thứ Năm để chuyển tủ vào đúng phòng không?"
+    },
+    "v700-lr46-p7-03-q1": {
+      "sha": "56e6b9b4620df83830972d22963ad57450f4ef51cb1d8ec51fd88eebad2deb33",
+      "why": "Hệ thống thử nghiệm cho phép giáo viên đặt bàn thực hành qua phương thức điện tử, không phải đến quầy lễ tân.",
+      "reasons": [
+        "Đúng: Hệ thống thử nghiệm cho phép giáo viên đặt bàn thực hành qua phương thức điện tử, không phải đến quầy lễ tân.",
+        "Không cung cấp chức năng tự động hủy đăng ký của học viên.",
+        "Không nêu chức năng cấp chứng chỉ dạy học.",
+        "Không có dịch vụ lấy mọi thiết bị miễn phí."
+      ],
+      "evidence": "A trial at Meadowwick Craft Center has enabled tutors to book worktables electronically rather than visiting the reception desk.",
+      "evidenceVi": "Một thử nghiệm tại Trung tâm Thủ công Meadowwick cho phép giáo viên đặt bàn thực hành điện tử thay vì tới quầy lễ tân."
+    },
+    "v700-lr46-p7-03-q2": {
+      "sha": "325a4297ae478c5dde37a5c736cf43c8988c6668fa10edab9bdc70178afb7fef",
+      "why": "Hệ thống cho biết bàn hiện còn trống hay không và bàn có ổ cắm điện hay không để giáo viên chọn phù hợp.",
+      "reasons": [
+        "Không nêu tên nhà sản xuất của từng bàn.",
+        "Đúng: Hệ thống cho biết bàn hiện còn trống hay không và bàn có ổ cắm điện hay không để giáo viên chọn phù hợp.",
+        "Không hiển thị chi phí vật liệu cho mỗi lớp.",
+        "Không hiển thị số lượng học viên tham gia."
+      ],
+      "evidence": "The booking system shows the current availability of each worktable and indicates whether it is equipped with a power outlet.",
+      "evidenceVi": "Hệ thống đặt chỗ hiển thị tình trạng sẵn có của từng bàn và cho biết bàn có ổ cắm điện hay không."
+    },
+    "v700-lr46-p7-03-q3": {
+      "sha": "2f12465b73ae53023daa411086ea61343f9b7a22ad76d45c6495e9700d473ddf",
+      "why": "Trước đây, giáo viên đôi khi đến nơi mới phát hiện bàn còn trống không có kết nối điện cần cho thiết bị.",
+      "reasons": [
+        "Đúng: Trước đây, giáo viên đôi khi đến nơi mới phát hiện bàn còn trống không có kết nối điện cần cho thiết bị.",
+        "Không nói lễ tân từng từ chối mở phòng.",
+        "Không đề cập đăng ký học viên quá đông.",
+        "Trung tâm có bàn thực hành, nhưng một số thiếu ổ cắm."
+      ],
+      "evidence": "Previously, tutors sometimes arrived to discover that the available tables did not have the necessary power connection.",
+      "evidenceVi": "Trước đây, đôi khi giáo viên đến nơi mới phát hiện những bàn sẵn có không có kết nối điện cần thiết."
+    },
+    "v700-lr46-p7-04-q1": {
+      "sha": "ac43d747b781d648634b7a45f31ed13a4f8a6e4100f11a29c57b59c2a3e1c8d5",
+      "why": "Bert phát hiện biển cạnh ao bị bụi cây che khuất một phần, cần di chuyển để dễ thấy hơn.",
+      "reasons": [
+        "Các biển đã lắp, không có biển nào được báo mất.",
+        "Đúng: Bert phát hiện biển cạnh ao bị bụi cây che khuất một phần, cần di chuyển để dễ thấy hơn.",
+        "Không báo biển nào được lắp ngược chiều.",
+        "Ngôn ngữ trên biển không phải vấn đề được phát hiện."
+      ],
+      "evidence": "the sign beside the pond is partially hidden by a shrub.",
+      "evidenceVi": "Biển cạnh ao bị một bụi cây che khuất một phần."
+    },
+    "v700-lr46-p7-04-q2": {
+      "sha": "6b343e065867ce8a9983998404eb5f7c9c56a46c32f108e05053d024b241d5dd",
+      "why": "Bert đã nhờ người phụ trách chăm sóc khuôn viên di chuyển biển trước bữa trưa.",
+      "reasons": [
+        "Đúng: Bert đã nhờ người phụ trách chăm sóc khuôn viên di chuyển biển trước bữa trưa.",
+        "Không nhờ nhiếp ảnh gia thăm khuôn viên thực hiện.",
+        "Người bán vé sự kiện không được giao việc di chuyển.",
+        "Không nhờ nhà sản xuất biển đến thay đổi vị trí."
+      ],
+      "evidence": "I have asked the groundskeeper to shift it before lunch.",
+      "evidenceVi": "Tôi đã nhờ người phụ trách khuôn viên chuyển nó trước bữa trưa."
+    },
+    "v700-lr46-p7-04-q3": {
+      "sha": "8a9bbfde69750a01f11a2fc037cc25899a8642ddd2ac800856538a1bb64ba42c",
+      "why": "Nella muốn Bert gửi một bức ảnh cho thấy biển đã được đặt tại vị trí điều chỉnh.",
+      "reasons": [
+        "Đúng: Nella muốn Bert gửi một bức ảnh cho thấy biển đã được đặt tại vị trí điều chỉnh.",
+        "Không yêu cầu lập lại chương trình ngày mở cửa.",
+        "Không yêu cầu danh sách cây trong khu vườn.",
+        "Không yêu cầu hóa đơn mới cho các biển."
+      ],
+      "evidence": "Please send me a photo once it has been repositioned.",
+      "evidenceVi": "Hãy gửi tôi ảnh khi biển đã được chuyển vị trí."
+    },
+    "v700-lr46-p7-05-q1": {
+      "sha": "1bf94752bcfc8be2056c14f797fd15f3fc133926faabd918708a09d238f088c0",
+      "why": "Tình nguyện viên đọc truyện thành tiếng cho các nhóm trẻ nhỏ vào các buổi chiều.",
+      "reasons": [
+        "Sách do nhân viên chọn, không phải tình nguyện viên chọn toàn bộ.",
+        "Không yêu cầu tình nguyện viên dạy thi chính quy.",
+        "Đúng: Tình nguyện viên đọc truyện thành tiếng cho các nhóm trẻ nhỏ vào các buổi chiều.",
+        "Không giao nhiệm vụ sửa chữa sách bị hư."
+      ],
+      "evidence": "Volunteers will read stories aloud to small groups of children during afternoon sessions.",
+      "evidenceVi": "Tình nguyện viên đọc truyện thành tiếng cho các nhóm trẻ nhỏ vào buổi chiều."
+    },
+    "v700-lr46-p7-05-q2": {
+      "sha": "00d9c7424ef5ae15c45bd821750345ef7d8ec38e2739dbfdedf0e086a9b4f93c",
+      "why": "Mọi tình nguyện viên phải hoàn thành buổi định hướng về bảo vệ an toàn trẻ em của thư viện.",
+      "reasons": [
+        "Không cần đào tạo chuyên môn để viết sách.",
+        "Không yêu cầu tham dự hội thảo sửa sách.",
+        "Không yêu cầu bằng chuyên môn giảng dạy.",
+        "Đúng: Mọi tình nguyện viên phải hoàn thành buổi định hướng về bảo vệ an toàn trẻ em của thư viện."
+      ],
+      "evidence": "No formal teaching qualification is required, but all volunteers must complete the library’s safeguarding orientation.",
+      "evidenceVi": "Không cần bằng giảng dạy chính quy, nhưng mọi tình nguyện viên phải hoàn thành buổi định hướng bảo vệ an toàn của thư viện."
+    },
+    "v700-lr46-p7-05-q3": {
+      "sha": "2b3951f38009f9f546142be05422cc7be4b71a444f7694bd5e63f6c1e0ae0114",
+      "why": "[2] ngay sau thông tin tài liệu được thư viện chọn và phát trước, suy ra tình nguyện viên không cần tự mang sách.",
+      "reasons": [
+        "[1] chưa nêu tài liệu được thư viện chọn và cấp để giải thích consequently.",
+        "Đúng: [2] ngay sau thông tin tài liệu được thư viện chọn và phát trước, suy ra tình nguyện viên không cần tự mang sách.",
+        "[3] đã nhắc tình nguyện viên có thể đọc làm quen trước, vẫn hiểu được nhưng quan hệ nguyên nhân trực tiếp từ tài liệu cung cấp kém rõ hơn [2].",
+        "[4] chuyển sang đào tạo bắt buộc, không hợp đặt suy luận về việc mang sách."
+      ],
+      "evidence": "The reading material is selected by library staff and will be made available to volunteers in advance. [2]",
+      "evidenceVi": "Tài liệu đọc được nhân viên thư viện chọn và cung cấp trước cho tình nguyện viên. [2]"
+    },
+    "v700-lr46-p7-06-q1": {
+      "sha": "af87fb68dcee10ef922c04d341657031b36315ce59d5127161c59b8ba8fd0fa3",
+      "why": "3:30 chiều nằm trong khung vệ sinh bếp tầng hai, nên nhân viên phải dùng bếp tầng bốn.",
+      "reasons": [
+        "Bếp tầng hai đang được vệ sinh 3–4 giờ thứ Sáu.",
+        "Đúng: 3:30 chiều nằm trong khung vệ sinh bếp tầng hai, nên nhân viên phải dùng bếp tầng bốn.",
+        "Không chỉ dẫn dùng sảnh lễ tân làm bếp.",
+        "Không yêu cầu tới văn phòng cơ sở vật chất để dùng bếp."
+      ],
+      "evidence": "The shared kitchen on the second floor will be cleaned thoroughly between 3 P.M. and 4 P.M. every Friday. During this period, staff must use the kitchen on the fourth floor.",
+      "evidenceVi": "Bếp chung ở tầng hai được dọn kỹ từ 3–4 giờ chiều mỗi thứ Sáu. Trong thời gian đó nhân viên phải dùng bếp ở tầng bốn."
+    },
+    "v700-lr46-p7-06-q2": {
+      "sha": "bc9fbaa49b9f5c605ae651fc8f94dc1ddd74e18508e8795a5bc08bf54d9b2d33",
+      "why": "Mọi thức ăn và đồ uống phải được lấy ra khỏi tủ lạnh tầng hai chậm nhất 2:30 chiều thứ Sáu.",
+      "reasons": [
+        "Đúng: Mọi thức ăn và đồ uống phải được lấy ra khỏi tủ lạnh tầng hai chậm nhất 2:30 chiều thứ Sáu.",
+        "Không yêu cầu báo hỏng bếp cho quản lý trước giờ này.",
+        "Không yêu cầu rửa toàn bộ chén đĩa tầng bốn.",
+        "Không cần tắt toàn bộ tủ lạnh trong tòa nhà."
+      ],
+      "evidence": "All food and drinks should be removed from the second-floor refrigerator by 2:30 P.M. on Fridays",
+      "evidenceVi": "Tất cả thức ăn và đồ uống nên được lấy ra khỏi tủ lạnh tầng hai chậm nhất 2:30 chiều thứ Sáu."
+    },
+    "v700-lr46-p7-06-q3": {
+      "sha": "75f277b20426bd37bbf6c6c00ca87205e240e6621ed36d307516f18ce2948a40",
+      "why": "Những món còn trong tủ sau mốc 2:30 sẽ bị đội vệ sinh vứt bỏ.",
+      "reasons": [
+        "Không nói bán thức ăn còn lại cho nhân viên khác.",
+        "Đội vệ sinh không chuyển đồ sang tủ lạnh tầng bốn.",
+        "Đúng: Những món còn trong tủ sau mốc 2:30 sẽ bị đội vệ sinh vứt bỏ.",
+        "Không có chính sách giữ đồ còn lại tới thứ Hai."
+      ],
+      "evidence": "any items remaining after that time will be discarded by the cleaning team.",
+      "evidenceVi": "Mọi món còn lại sau thời gian đó sẽ bị đội vệ sinh vứt bỏ."
+    },
+    "v700-lr46-p7-07-q1": {
+      "sha": "d0a07a2dc8bf46bdb5c39ee3a6e0c55964279481cf7a594c3fe5ef51f01e8131",
+      "why": "Cứ mỗi 5 đô mua hàng nguyên giá được một điểm, nên 20 điểm cần chi 20×5=100 đô đủ điều kiện.",
+      "reasons": [
+        "20 đô chỉ đủ bốn điểm, không phải 20 điểm.",
+        "Đúng: Cứ mỗi 5 đô mua hàng nguyên giá được một điểm, nên 20 điểm cần chi 20×5=100 đô đủ điều kiện.",
+        "50 đô chỉ được 10 điểm theo tỷ lệ đã công bố.",
+        "10 đô là giá trị phiếu đổi điểm, không phải mức mua 20 điểm."
+      ],
+      "evidence": "Customers who join our new loyalty program will receive one point for every $5 spent on regularly priced merchandise. … Once a customer has accumulated 20 points",
+      "evidenceVi": "Khách tham gia chương trình nhận một điểm mỗi 5 đô chi trên hàng nguyên giá. Khi khách tích đủ 20 điểm."
+    },
+    "v700-lr46-p7-07-q2": {
+      "sha": "15c39060f92ad6cb7873a37580615bd00acc1edba416ad0ce320f5153adfd6f2",
+      "why": "Hàng giảm giá được nêu rõ là không đem lại điểm trong chương trình khách hàng thân thiết.",
+      "reasons": [
+        "Đồ văn phòng nguyên giá trên 5 đô vẫn đủ điều kiện tích điểm.",
+        "Thành viên chính là nhóm được tích điểm cho hàng nguyên giá.",
+        "Đúng: Hàng giảm giá được nêu rõ là không đem lại điểm trong chương trình khách hàng thân thiết.",
+        "Sản phẩm giấy nguyên giá thuộc nhóm được tích điểm."
+      ],
+      "evidence": "Points cannot be earned on discounted goods.",
+      "evidenceVi": "Không được tích điểm từ hàng hóa giảm giá."
+    },
+    "v700-lr46-p7-07-q3": {
+      "sha": "70d0fcdd0906aad9c9f430c5426f4b8bbc078e08ecffb7453f44214930c18459",
+      "why": "Mỗi điểm có hiệu lực hai năm kể từ ngày điểm đó được tích lũy.",
+      "reasons": [
+        "Không quy định thời hạn một tháng từ lần sử dụng đầu.",
+        "Điểm không bị giới hạn theo năm dương lịch.",
+        "Không mất điểm sau lần mua hàng tiếp theo.",
+        "Đúng: Mỗi điểm có hiệu lực hai năm kể từ ngày điểm đó được tích lũy."
+      ],
+      "evidence": "Points remain valid for two years from the date they were earned.",
+      "evidenceVi": "Điểm vẫn có hiệu lực trong hai năm kể từ ngày kiếm được."
+    },
+    "v700-lr46-p7-08-q1": {
+      "sha": "9032b450e36ab61b4ef4cc327f6a82a09cf95611cbe8088f1b75112a88bfc56d",
+      "why": "Bản dòng thời gian lịch sử in sẵn giúp Ani dễ theo dõi các thay đổi được hướng dẫn viên mô tả.",
+      "reasons": [
+        "Không đề cập danh sách phí vào cửa giúp hiểu chuyến đi.",
+        "Không có bản dịch ghi âm sẵn được cung cấp.",
+        "Đúng: Bản dòng thời gian lịch sử in sẵn giúp Ani dễ theo dõi các thay đổi được hướng dẫn viên mô tả.",
+        "Không dùng bản đồ nhà hàng để hiểu lịch sử."
+      ],
+      "evidence": "The printed historical timeline also made it easier to follow the changes described during the walk.",
+      "evidenceVi": "Dòng thời gian lịch sử được in cũng giúp theo dõi các thay đổi được mô tả trong chuyến đi bộ dễ dàng hơn."
+    },
+    "v700-lr46-p7-08-q2": {
+      "sha": "0d6d95d46bdb7480cc54ca5eb7973d9ce260ef840b87db884ebd43b4c79967d1",
+      "why": "Ani muốn thêm vài điểm dừng nghỉ trên đường vì đoàn có một số người tham gia lớn tuổi.",
+      "reasons": [
+        "Đúng: Ani muốn thêm vài điểm dừng nghỉ trên đường vì đoàn có một số người tham gia lớn tuổi.",
+        "Không đề xuất chuyển toàn bộ chuyến đi vào trong nhà.",
+        "Ani đánh giá cao kiến thức hướng dẫn viên, không muốn giảm chất lượng.",
+        "Ani muốn thêm thời gian nghỉ, không tăng bài giảng liên tục."
+      ],
+      "evidence": "I would have appreciated a few more stops to rest because the group included some older participants.",
+      "evidenceVi": "Tôi sẽ đánh giá cao việc có thêm vài điểm dừng nghỉ vì đoàn có một số người lớn tuổi."
+    },
+    "v700-lr46-p7-08-q3": {
+      "sha": "d7756f9088b3a0085924e832d8120a1034880526bfb489ba47d875b1e414ae21",
+      "why": "Chuyến đi kết thúc sớm hơn lịch, nên còn đủ thời gian nghỉ thêm mà không kéo dài thời lượng đã công bố.",
+      "reasons": [
+        "Ani nhận xét tài liệu thời gian lịch sử hữu ích, không nói bỏ tài liệu.",
+        "Người lớn tuổi là lý do cần nghỉ; không đề nghị kéo dài thời lượng công bố.",
+        "Đúng: Chuyến đi kết thúc sớm hơn lịch, nên còn đủ thời gian nghỉ thêm mà không kéo dài thời lượng đã công bố.",
+        "Không nói hướng dẫn viên đã hủy vĩnh viễn điểm dừng."
+      ],
+      "evidence": "the tour finished ahead of schedule, so there would have been time to include an additional pause without extending the advertised duration.",
+      "evidenceVi": "Chuyến đi kết thúc sớm hơn lịch, nên vẫn có thời gian thêm một lần nghỉ mà không kéo dài thời lượng quảng cáo."
+    },
+    "v700-lr46-p7-09-q1": {
+      "sha": "e976e183c7c97a8eb6f879b7e80ffa461eaad8be46cb884605e136ea990397fd",
+      "why": "Bến chính phải đóng trong đợt kiểm tra cầu hằng năm, nên tàu chuyển sang bến gỗ đối diện nhà máy cũ.",
+      "reasons": [
+        "Không nói đổi tàu tham quan sang tàu khác.",
+        "Nhà máy cũ chỉ là địa điểm nhận dạng bến thay thế.",
+        "Đúng: Bến chính phải đóng trong đợt kiểm tra cầu hằng năm, nên tàu chuyển sang bến gỗ đối diện nhà máy cũ.",
+        "Trung tâm khách vẫn được nhắc, không thông báo đóng cửa vĩnh viễn."
+      ],
+      "evidence": "The main landing stage will be closed during the annual bridge inspection. Tours will depart from the wooden landing opposite the old mill instead.",
+      "evidenceVi": "Bến chính đóng trong đợt kiểm tra cầu hằng năm. Các chuyến sẽ khởi hành từ bến gỗ đối diện nhà máy cũ."
+    },
+    "v700-lr46-p7-09-q2": {
+      "sha": "0a26051dc89228b0c0d9017e5a7284343dcd3c95c9c5549c1baf952a553389c5",
+      "why": "Nhà vệ sinh công cộng gần nhất ở cạnh trung tâm khách, cách bến tạm khoảng năm phút đi bộ.",
+      "reasons": [
+        "Đúng: Nhà vệ sinh công cộng gần nhất ở cạnh trung tâm khách, cách bến tạm khoảng năm phút đi bộ.",
+        "Không hướng dẫn khách tới phòng máy của tàu.",
+        "Không nói có nhà vệ sinh trong văn phòng kiểm tra cầu.",
+        "Thông báo nêu rõ bến tạm không có nhà vệ sinh."
+      ],
+      "evidence": "The nearest public toilets are beside the visitor center, a five-minute walk away.",
+      "evidenceVi": "Nhà vệ sinh công cộng gần nhất nằm cạnh trung tâm khách, cách năm phút đi bộ."
+    },
+    "v700-lr46-p7-09-q3": {
+      "sha": "b53eae609d015ed3ae7cee95749d5afdccf17b4edaf29b2b6ec786d0fcf3db0d",
+      "why": "Vì bến tạm không có nhà vệ sinh và tàu có tiện nghi hạn chế, khách nên dùng nhà vệ sinh công cộng trước khi tới bến.",
+      "reasons": [
+        "Không yêu cầu mua thêm vé tại nhà máy.",
+        "Không yêu cầu hành khách tự mang thiết bị an toàn tàu.",
+        "Bến chính đóng cửa, khách không làm thủ tục tại đó.",
+        "Đúng: Vì bến tạm không có nhà vệ sinh và tàu có tiện nghi hạn chế, khách nên dùng nhà vệ sinh công cộng trước khi tới bến."
+      ],
+      "evidence": "The tour boat has limited onboard facilities, so passengers are advised to use the public toilets before proceeding to the landing.",
+      "evidenceVi": "Tàu tham quan có tiện nghi hạn chế, nên hành khách được khuyên dùng nhà vệ sinh công cộng trước khi tới bến."
+    },
+    "v700-lr46-p7-10-q1": {
+      "sha": "ecca85ec75be8f7f44a5fb3b6deecd6f97dd85b59e374507a3a86a51cee41596",
+      "why": "Thành viên muốn dùng máy trong lúc khu máy tính được đặt cho nhóm đào tạo có thể đặt một trong bốn máy tính bảng tại lễ tân.",
+      "reasons": [
+        "Không có phòng máy công cộng bổ sung được mở trong thông báo.",
+        "Không mời thành viên tham gia miễn phí khóa đào tạo.",
+        "Đúng: Thành viên muốn dùng máy trong lúc khu máy tính được đặt cho nhóm đào tạo có thể đặt một trong bốn máy tính bảng tại lễ tân.",
+        "Máy tính bảng không hỗ trợ in lúc này; không đề cập in từ thiết bị cá nhân."
+      ],
+      "evidence": "Library members wishing to use a computer during that period may reserve one of the four tablets available at the reception desk.",
+      "evidenceVi": "Thành viên thư viện muốn dùng máy tính trong khoảng đó có thể đặt một trong bốn máy tính bảng tại lễ tân."
+    },
+    "v700-lr46-p7-10-q2": {
+      "sha": "d08556e8883db9f07b6228fc196765fd6a8ed21832224443f9f924f27b929959",
+      "why": "Máy tính bảng hiện không in được; người cần bản in nên quay lại sau 11 giờ khi buổi đào tạo kết thúc.",
+      "reasons": [
+        "Đúng: Máy tính bảng hiện không in được; người cần bản in nên quay lại sau 11 giờ khi buổi đào tạo kết thúc.",
+        "Không cần đợi tới tuần sau để in.",
+        "Buổi đào tạo chiếm khu máy tính 9–11 giờ; máy tính bảng không in được.",
+        "Thông báo khuyên quay lại sau 11 giờ, không giới hạn trước 9 giờ."
+      ],
+      "evidence": "Printing from the tablets is currently unavailable, so visitors requiring printed copies should return after 11 A.M.",
+      "evidenceVi": "Hiện không thể in từ máy tính bảng, vì vậy khách cần bản in nên quay lại sau 11 giờ sáng."
+    },
+    "v700-lr46-p7-11-q1": {
+      "sha": "a5d2e91d5c630881163bfc78ca3a990846da746c229b9efc5f94703590e1ca5c",
+      "why": "Hội thảo có 15 nhân viên cộng một người thuyết trình, tổng cộng 16 chỗ ngồi cần thiết.",
+      "reasons": [
+        "24 là sức chứa phòng Oak, không phải số chỗ yêu cầu.",
+        "Đúng: Hội thảo có 15 nhân viên cộng một người thuyết trình, tổng cộng 16 chỗ ngồi cần thiết.",
+        "15 chỉ tính nhân viên, bỏ người thuyết trình.",
+        "30 là sức chứa Ash, nhiều hơn nhu cầu."
+      ],
+      "evidence": "Our introductory workshop has 15 employees attending, plus one presenter.",
+      "evidenceVi": "Hội thảo nhập môn của chúng tôi có 15 nhân viên tham gia và thêm một người thuyết trình."
+    },
+    "v700-lr46-p7-11-q2": {
+      "sha": "27ca1bc9f3a2c7c3d1c6cff8ae0338e61b6281e7ffba29d59dbe261be23b51ed",
+      "why": "Pine đủ 16 người, thuê thêm cả máy chiếu và bảng trắng với tổng 75+28+12=115 đô, thấp hơn các phòng đủ điều kiện khác.",
+      "reasons": [
+        "Ash đủ cả hai thiết bị nhưng giá 145 đô, đắt hơn Pine đủ thuê.",
+        "Pine cần thuê máy chiếu và bảng trắng để đủ hai yêu cầu.",
+        "Đúng: Pine đủ 16 người, thuê thêm cả máy chiếu và bảng trắng với tổng 75+28+12=115 đô, thấp hơn các phòng đủ điều kiện khác.",
+        "Oak có máy chiếu nhưng chưa có bảng trắng nên phương án này chưa đáp ứng."
+      ],
+      "evidence": "Room Pine: capacity 16, $75 per session, no projector. … Room Oak: capacity 24, $110 per session, projector provided. … Room Ash: capacity 30, $145 per session, projector and whiteboard provided. … Portable projectors can be rented for $28 per session for Room Pine. Portable whiteboards cost $12 per session for Room Pine or Room Oak. … We require both a projector and a whiteboard.",
+      "evidenceVi": "Pine 16 chỗ, 75 đô, không máy chiếu. Oak 24 chỗ, 110 đô, có máy chiếu. Ash 30 chỗ, 145 đô, có máy chiếu và bảng. Thuê máy chiếu cho Pine 28 đô, bảng cho Pine/Oak 12 đô. Cần cả máy chiếu và bảng trắng."
+    },
+    "v700-lr46-p7-11-q3": {
+      "sha": "246b7afdc325d907370f0e99a7d670f3695efbcb526c7d5a8fac56f262b2e2bc",
+      "why": "Room Pine 75 đô, thuê máy chiếu 28 đô và bảng trắng 12 đô, tổng chi phí phù hợp thấp nhất 115 đô.",
+      "reasons": [
+        "103 đô là Pine cộng máy chiếu nhưng còn thiếu bảng trắng.",
+        "Đúng: Room Pine 75 đô, thuê máy chiếu 28 đô và bảng trắng 12 đô, tổng chi phí phù hợp thấp nhất 115 đô.",
+        "145 đô là giá phòng Ash có thiết bị sẵn, đắt hơn.",
+        "122 đô là giá Oak với thuê bảng, cũng đắt hơn Pine."
+      ],
+      "evidence": "Room Pine: capacity 16, $75 per session, no projector. … Portable projectors can be rented for $28 per session for Room Pine. Portable whiteboards cost $12 per session for Room Pine or Room Oak.",
+      "evidenceVi": "Pine có 16 chỗ, 75 đô mỗi buổi, không máy chiếu. Thuê máy chiếu di động cho Pine 28 đô, bảng cho Pine hoặc Oak 12 đô/buổi."
+    },
+    "v700-lr46-p7-11-q4": {
+      "sha": "fe2f32d5cdbdb740f83b7a48cd5a3dd064116ef1923a2f9eb9a50683a09bb182",
+      "why": "Oak có giá 110+12=122 đô khi thuê bảng trắng; Pine đầy đủ giá 75+28+12=115 đô; Oak cao hơn 7 đô.",
+      "reasons": [
+        "35 đô không phải hiệu 122 trừ 115.",
+        "12 đô là phí thuê bảng trắng, không phải chênh lệch tổng chi phí.",
+        "30 đô là hiệu Ash 145 trừ Pine đầy đủ 115, không phải Oak.",
+        "Đúng: Oak có giá 110+12=122 đô khi thuê bảng trắng; Pine đầy đủ giá 75+28+12=115 đô; Oak cao hơn 7 đô."
+      ],
+      "evidence": "Room Pine: capacity 16, $75 per session, no projector. … Room Oak: capacity 24, $110 per session, projector provided. … Portable projectors can be rented for $28 per session for Room Pine. Portable whiteboards cost $12 per session for Room Pine or Room Oak.",
+      "evidenceVi": "Pine 75 đô, không máy chiếu; Oak 110 đô, có máy chiếu. Thuê máy chiếu cho Pine 28 đô, thuê bảng cho Pine/Oak 12 đô."
+    },
+    "v700-lr46-p7-11-q5": {
+      "sha": "5f85a7371c1ae60bd18d5448fc28c47c694de5550fd52a83ad765c742b900ddb",
+      "why": "Bảng giá ghi tất cả các phòng đều bao gồm dịch vụ cà phê, nên Elio không cần mua riêng.",
+      "reasons": [
+        "Không giới hạn cà phê chỉ ở phòng Ash.",
+        "Đúng: Bảng giá ghi tất cả các phòng đều bao gồm dịch vụ cà phê, nên Elio không cần mua riêng.",
+        "Mọi phòng đã có cà phê, không cần tự mang.",
+        "12 đô là phí thuê bảng trắng chứ không phải cà phê."
+      ],
+      "evidence": "All rooms include a coffee service.",
+      "evidenceVi": "Mọi phòng đều bao gồm dịch vụ cà phê."
+    },
+    "v700-lr46-p7-12-q1": {
+      "sha": "c681ebb302cc91ca530702107bef418c0ff035bb3d74115fbc91de8d6e8d420f",
+      "why": "Nhật ký kiểm tra ban đầu ghi 207 thùng đáp ứng tất cả yêu cầu chất lượng trước khi tái kiểm.",
+      "reasons": [
+        "215 là 207 cộng cả tám thùng cần kiểm lại, chưa kiểm.",
+        "213 là tổng đạt sau khi sáu thùng được dán nhãn và kiểm lại.",
+        "220 là tất cả thùng đã được kiểm tra, kể cả chưa đạt.",
+        "Đúng: Nhật ký kiểm tra ban đầu ghi 207 thùng đáp ứng tất cả yêu cầu chất lượng trước khi tái kiểm."
+      ],
+      "evidence": "Boxes meeting all quality requirements: 207.",
+      "evidenceVi": "Các thùng đáp ứng mọi yêu cầu chất lượng: 207."
+    },
+    "v700-lr46-p7-12-q2": {
+      "sha": "57c4fd6aeb7553cb15265aa2aba47e8899a7ab6cd8022b6e67be7d12f51795c6",
+      "why": "Ban đầu đạt 207 thùng, cộng sáu thùng dán nhãn lại đạt chuẩn, tổng 213 thùng được gửi.",
+      "reasons": [
+        "215 tính cả hai thùng chưa xử lý kịp.",
+        "Đúng: Ban đầu đạt 207 thùng, cộng sáu thùng dán nhãn lại đạt chuẩn, tổng 213 thùng được gửi.",
+        "220 gồm cả thùng bị loại và chưa hoàn tất kiểm lại.",
+        "207 bỏ sót sáu thùng đã đạt bổ sung."
+      ],
+      "evidence": "Boxes meeting all quality requirements: 207. … Of the eight boxes requiring reinspection, six have now been relabeled and passed.",
+      "evidenceVi": "207 thùng đáp ứng yêu cầu. Trong tám thùng cần kiểm lại, sáu thùng đã được dán nhãn lại và đạt."
+    },
+    "v700-lr46-p7-12-q3": {
+      "sha": "3fee4d968f69504291090bec4780696c79dcaed8b03d137a5a1d4d8d4dc584bf",
+      "why": "Tổng 207+6=213 thùng đạt được gửi, mỗi thùng 50 cuốn, nên số sách gửi là 213×50=10.650 cuốn.",
+      "reasons": [
+        "11.000 là 220×50, tính cả những thùng không được gửi.",
+        "Đúng: Tổng 207+6=213 thùng đạt được gửi, mỗi thùng 50 cuốn, nên số sách gửi là 213×50=10.650 cuốn.",
+        "10.750 là 215×50, tính thừa hai thùng chưa qua kiểm.",
+        "10.350 là 207×50, bỏ sáu thùng đã đạt bổ sung."
+      ],
+      "evidence": "Each box contains 50 booklets. … Boxes meeting all quality requirements: 207. … Of the eight boxes requiring reinspection, six have now been relabeled and passed.",
+      "evidenceVi": "Mỗi thùng chứa 50 cuốn. Có 207 thùng đạt. Trong tám thùng cần kiểm lại, sáu đã dán nhãn lại và đạt."
+    },
+    "v700-lr46-p7-12-q4": {
+      "sha": "ed044c16d50f414c52caa7166a766e773af6808d8f59b4966372f11ce80ccdb8",
+      "why": "Hai thùng còn lại không xử lý kịp trước hạn gửi, nên chưa hoàn tất kiểm tra lại để được phép xuất kho.",
+      "reasons": [
+        "Không báo hai thùng đã bị gửi nhầm trước đó.",
+        "Không có thông tin hủy một phần đơn hàng.",
+        "Đúng: Hai thùng còn lại không xử lý kịp trước hạn gửi, nên chưa hoàn tất kiểm tra lại để được phép xuất kho.",
+        "Bìa hỏng là lỗi của năm thùng bị loại ban đầu, không phải hai thùng này."
+      ],
+      "evidence": "The remaining two could not be processed before the dispatch cutoff.",
+      "evidenceVi": "Hai thùng còn lại không thể được xử lý trước hạn cuối xuất hàng."
+    },
+    "v700-lr46-p7-12-q5": {
+      "sha": "e9881ded36dd6978e0e1e44ebb29d5520b086e145ec11223c39c3227c2797008",
+      "why": "Năm thùng bị loại vì bìa hỏng phải trả về bộ phận sản xuất theo quy định và thư xác nhận.",
+      "reasons": [
+        "Không chỉ chuyển tới trạm nhãn vì lỗi bìa cần bộ phận sản xuất xử lý.",
+        "Đúng: Năm thùng bị loại vì bìa hỏng phải trả về bộ phận sản xuất theo quy định và thư xác nhận.",
+        "Khu xuất hàng chỉ nhận thùng đạt tiêu chuẩn.",
+        "Thùng bị loại không được gửi tới khách."
+      ],
+      "evidence": "Rejected boxes must be returned to production. … The five rejected boxes will be sent back to production as planned.",
+      "evidenceVi": "Các thùng bị loại phải trả về sản xuất. Năm thùng bị loại được gửi về sản xuất theo kế hoạch."
+    },
+    "v700-lr46-p7-13-q1": {
+      "sha": "7931397fd05b61621067f9153826cccd4dc6a056db79e7231237fc451fdebec7",
+      "why": "Hai chị em cùng địa chỉ đủ điều kiện một gói hộ gia đình, giá 132 đô rẻ hơn hai gói cá nhân 144 đô chưa cộng phí.",
+      "reasons": [
+        "Hai gói cá nhân đáp ứng quyền thành viên nhưng giá cao hơn một gói hộ gia đình.",
+        "Không có hội viên thì hai chị em không được hưởng giá hội viên.",
+        "Đúng: Hai chị em cùng địa chỉ đủ điều kiện một gói hộ gia đình, giá 132 đô rẻ hơn hai gói cá nhân 144 đô chưa cộng phí.",
+        "Một gói cá nhân chỉ cho một người, không đủ cả hai."
+      ],
+      "evidence": "Individual membership: $72 per year. … Household membership: $132 per year, covers two adults living at the same address. … My sister and I live at the same address … You are eligible for a single household membership",
+      "evidenceVi": "Hội viên cá nhân 72 đô/năm, hộ gia đình 132 đô/năm bao gồm hai người lớn cùng địa chỉ. Chị/em tôi và tôi cùng địa chỉ; đủ điều kiện một gói hộ gia đình."
+    },
+    "v700-lr46-p7-13-q2": {
+      "sha": "07432ca35b0b7ca9034bdbbc346e1b93c8ec515e4a25997923cbf287c4c6e725",
+      "why": "Gói hộ gia đình năm đầu giá 132 đô cộng một phí đăng ký 12 đô, tổng 144 đô.",
+      "reasons": [
+        "168 đô là tổng hai hội viên cá nhân cộng hai phí đăng ký.",
+        "156 đô không phù hợp mức gói gia đình cộng một phí.",
+        "Đúng: Gói hộ gia đình năm đầu giá 132 đô cộng một phí đăng ký 12 đô, tổng 144 đô.",
+        "132 đô chỉ là phí hội viên, chưa cộng phí đăng ký lần đầu."
+      ],
+      "evidence": "Household membership: $132 per year … A new registration fee of $12 per membership account is payable in the first year only. … You are eligible for a single household membership",
+      "evidenceVi": "Hộ gia đình giá 132 đô/năm. Phí đăng ký mới 12 đô mỗi tài khoản chỉ phải trả năm đầu. Hai người đủ điều kiện một gói hộ gia đình."
+    },
+    "v700-lr46-p7-13-q3": {
+      "sha": "04df985865e0fc5de79cc45cc4770ee5414d827ae0e2016364896b4e759acbfb",
+      "why": "Mỗi người có quyền tham dự miễn phí buổi nhóm nhập môn và trợ lý xác nhận cả hai được dự buổi khiêu vũ nhập môn không mất phí.",
+      "reasons": [
+        "Đúng: Mỗi người có quyền tham dự miễn phí buổi nhóm nhập môn và trợ lý xác nhận cả hai được dự buổi khiêu vũ nhập môn không mất phí.",
+        "16 đô là phí hai chỗ lớp bổ sung, không phải nhập môn.",
+        "30 đô là giá hai người ngoài hội viên, không áp dụng cho buổi nhập môn của họ.",
+        "8 đô là phí một người cho lớp bổ sung."
+      ],
+      "evidence": "Both of you may attend the introductory session free of charge, and each will pay the member rate for the additional class.",
+      "evidenceVi": "Cả hai có thể dự buổi nhập môn miễn phí, và mỗi người trả giá hội viên cho lớp bổ sung."
+    },
+    "v700-lr46-p7-13-q4": {
+      "sha": "2cce182e8bcd9359e29cb5b7bed4c152aacc601e1e02b2f97d982edb3c2da9da",
+      "why": "Hội viên gia đình 132 đô + phí đăng ký 12 đô + hai chỗ lớp bổ sung 2×8=16 đô, tổng 160 đô.",
+      "reasons": [
+        "Đúng: Hội viên gia đình 132 đô + phí đăng ký 12 đô + hai chỗ lớp bổ sung 2×8=16 đô, tổng 160 đô.",
+        "174 đô là 144 đô cộng hai suất giá ngoài hội viên 15 đô, không áp dụng.",
+        "176 đô không khớp phí gói và hai suất học theo giá hội viên.",
+        "144 đô mới gồm phí hội viên và đăng ký, chưa cộng hai suất lớp thêm."
+      ],
+      "evidence": "Household membership: $132 per year … A new registration fee of $12 per membership account is payable in the first year only. … Additional classes cost $8 per participant … Both of you may attend the introductory session free of charge, and each will pay the member rate for the additional class.",
+      "evidenceVi": "Gói hộ gia đình 132 đô/năm, đăng ký 12 đô mỗi tài khoản năm đầu, lớp bổ sung 8 đô/người. Cả hai dự buổi nhập môn miễn phí, mỗi người trả giá hội viên cho lớp thêm."
+    },
+    "v700-lr46-p7-13-q5": {
+      "sha": "74ab758558202291e1a14aa4329cc59f096d157094f753e392f525380081b9d1",
+      "why": "Phí đăng ký tính theo tài khoản, và một hội viên hộ gia đình là một tài khoản gồm hai chị em.",
+      "reasons": [
+        "Không phải mọi lớp khiêu vũ đã bao gồm phí đăng ký hội viên.",
+        "Cả hai mới tham gia lần đầu, không phải gia hạn.",
+        "Phí không được miễn cho người thân; vẫn phải trả một khoản.",
+        "Đúng: Phí đăng ký tính theo tài khoản, và một hội viên hộ gia đình là một tài khoản gồm hai chị em."
+      ],
+      "evidence": "A new registration fee of $12 per membership account is payable in the first year only. … You are eligible for a single household membership",
+      "evidenceVi": "Phí đăng ký mới 12 đô mỗi tài khoản chỉ trả trong năm đầu. Hai người đủ điều kiện một gói hộ gia đình."
+    },
+    "v700-lr46-p7-14-q1": {
+      "sha": "00a26688314fbe4626c7aef5d2ed78f2a886bf42447f27b9fd24e13636f6c9e4",
+      "why": "Harlow nói khách sạn ở khu vực Central, thuộc tuyến giặt là Central.",
+      "reasons": [
+        "Tuyến South nhận thứ Tư và thứ Sáu, không phục vụ địa chỉ này theo thư.",
+        "Khách sạn chỉ nêu nằm trên một tuyến cụ thể.",
+        "Tuyến North không phải tuyến khách sạn tự xác nhận.",
+        "Đúng: Harlow nói khách sạn ở khu vực Central, thuộc tuyến giặt là Central."
+      ],
+      "evidence": "We are on your Central route.",
+      "evidenceVi": "Chúng tôi thuộc tuyến Central của quý vị."
+    },
+    "v700-lr46-p7-14-q2": {
+      "sha": "f33ef1db75cce48fbf3b2ea9cd09e94285c8c47b16150c03a6793a27bb9ddb5c",
+      "why": "Đồ sẵn sau chiều thứ Hai; lịch Central gần nhất là thứ Ba 10–12 giờ, trả thứ Năm trước sự kiện thứ Sáu.",
+      "reasons": [
+        "Đúng: Đồ sẵn sau chiều thứ Hai; lịch Central gần nhất là thứ Ba 10–12 giờ, trả thứ Năm trước sự kiện thứ Sáu.",
+        "Tuyến Trung tâm không thu vào chiều thứ Tư.",
+        "Đồ có sẵn chiều thứ Hai nhưng tuyến không thu vào ngày đó.",
+        "Thu thứ Năm sẽ trả sau sự kiện thứ Sáu."
+      ],
+      "evidence": "Route Central: collections between 10:00 A.M. and noon on Tuesdays and Thursdays. … The linen can be collected from us any time after Monday afternoon. … The first available Central collection after Monday is Tuesday morning.",
+      "evidenceVi": "Central nhận hàng 10 giờ–trưa thứ Ba và thứ Năm. Đồ có thể nhận sau chiều thứ Hai. Lượt Central đầu tiên sau thứ Hai là sáng thứ Ba."
+    },
+    "v700-lr46-p7-14-q3": {
+      "sha": "7aa574ca35785c6b98fcad7568bfb6ee9e1c9c33c9a285036f64f5051969f62f",
+      "why": "Nhận đồ thứ Ba; cộng hai ngày làm việc sau ngày thu là thứ Tư và thứ Năm, nên trả vào thứ Năm.",
+      "reasons": [
+        "Thứ Sáu là ngày sự kiện, muộn hơn ngày trả dự kiến.",
+        "Đúng: Nhận đồ thứ Ba; cộng hai ngày làm việc sau ngày thu là thứ Tư và thứ Năm, nên trả vào thứ Năm.",
+        "Thứ Tư mới qua một ngày làm việc sau thu.",
+        "Thứ Bảy dịch vụ không hoạt động."
+      ],
+      "evidence": "Items collected on any route are returned two working days after collection. … The first available Central collection after Monday is Tuesday morning.",
+      "evidenceVi": "Đồ thu trên mọi tuyến được trả hai ngày làm việc sau khi thu. Lượt Central đầu tiên sau thứ Hai là sáng thứ Ba."
+    },
+    "v700-lr46-p7-14-q4": {
+      "sha": "8dc24a4586e4bde19fd1b2166fa9b8169585576def11913e1f92153d6407dd27",
+      "why": "Nếu nhận thứ Năm, hai ngày làm việc sau đó là thứ Sáu và thứ Hai vì cuối tuần không hoạt động, nên trả thứ Hai tuần sau.",
+      "reasons": [
+        "Thứ Sáu mới là ngày làm việc đầu tiên sau thứ Năm.",
+        "Đúng: Nếu nhận thứ Năm, hai ngày làm việc sau đó là thứ Sáu và thứ Hai vì cuối tuần không hoạt động, nên trả thứ Hai tuần sau.",
+        "Thứ Bảy không hoạt động, không tính ngày làm việc.",
+        "Chủ nhật không có dịch vụ, nên không trả hôm đó."
+      ],
+      "evidence": "Items collected on any route are returned two working days after collection. The service does not operate on Saturdays or Sundays. … the next available Central collection will be Thursday",
+      "evidenceVi": "Hàng được trả hai ngày làm việc sau khi thu. Dịch vụ không hoạt động thứ Bảy, Chủ nhật. Lượt Central tiếp theo là thứ Năm."
+    },
+    "v700-lr46-p7-14-q5": {
+      "sha": "54099555f5f2cc34fcbab779a00f77fc2b8cc1b59eef5af7d9b03b1b96c7e6c1",
+      "why": "Điều phối viên yêu cầu Harlow xác nhận đồ vải đã chuẩn bị tại quầy lễ tân chậm nhất 10 giờ sáng thứ Ba để nhận đúng lượt.",
+      "reasons": [
+        "Khách sạn cần khăn bàn cho sự kiện.",
+        "Sự kiện đã chuyển sang thứ Sáu, không yêu cầu chuyển lại.",
+        "Không yêu cầu hủy tuyến Central.",
+        "Đúng: Điều phối viên yêu cầu Harlow xác nhận đồ vải đã chuẩn bị tại quầy lễ tân chậm nhất 10 giờ sáng thứ Ba để nhận đúng lượt."
+      ],
+      "evidence": "Please confirm that the linen will be ready at the reception desk by 10 A.M. Tuesday.",
+      "evidenceVi": "Vui lòng xác nhận đồ vải sẽ sẵn ở quầy lễ tân chậm nhất 10 giờ sáng thứ Ba."
+    },
+    "v700-lr46-p7-15-q1": {
+      "sha": "9416e77a80f5bd3632e6eb63c9da401c7eda15fd9fcdb879601689dd60e96eca",
+      "why": "Amaris yêu cầu bữa trưa nhẹ và đồ ăn, thức uống giải lao buổi chiều cho cả 22 người.",
+      "reasons": [
+        "Đúng: Amaris yêu cầu bữa trưa nhẹ và đồ ăn, thức uống giải lao buổi chiều cho cả 22 người.",
+        "Không chọn bữa trưa tiêu chuẩn hoặc giải lao buổi sáng.",
+        "Bữa sáng không cần; cũng không chọn suất trưa tiêu chuẩn.",
+        "Chủ khóa nói rõ không cần buffet sáng."
+      ],
+      "evidence": "We would like a light lunch and afternoon refreshments for each participant. The breakfast buffet is not needed",
+      "evidenceVi": "Chúng tôi muốn bữa trưa nhẹ và đồ giải lao buổi chiều cho mỗi người. Không cần buffet sáng."
+    },
+    "v700-lr46-p7-15-q2": {
+      "sha": "9b25aca14b08494f2e1e56d32c3bac4de75c4409fa22aec583d04c9bae101592",
+      "why": "Mỗi người có suất trưa nhẹ 16 đô và giải lao chiều 9 đô, 22×(16+9)=550 đô trước giảm giá.",
+      "reasons": [
+        "352 đô chỉ là 22 suất trưa nhẹ, chưa cộng giải lao.",
+        "858 đô không khớp 16+9 đô mỗi người.",
+        "682 đô là 22 nhân tổng giá trưa tiêu chuẩn và giải lao 31 đô, nhưng chọn trưa nhẹ.",
+        "Đúng: Mỗi người có suất trưa nhẹ 16 đô và giải lao chiều 9 đô, 22×(16+9)=550 đô trước giảm giá."
+      ],
+      "evidence": "Light lunch: $16 per participant. … Afternoon refreshments: $9 per participant. … We have confirmed 22 participants … We would like a light lunch and afternoon refreshments for each participant.",
+      "evidenceVi": "Bữa trưa nhẹ 16 đô/người; giải lao chiều 9 đô/người. Có 22 người và muốn hai món dịch vụ cho mỗi người."
+    },
+    "v700-lr46-p7-15-q3": {
+      "sha": "022df68bac72a172436e4e4d9ef8d4c6c7e01fa6b5ec07340fdb587ef4d5d82a",
+      "why": "Nhóm 22 người đủ ngưỡng 20; giảm 10% trên tiền ăn 550 đô tương đương tiết kiệm 55 đô.",
+      "reasons": [
+        "58 đô là 10% cả tiền ăn và phí dịch vụ, nhưng phí cố định không giảm.",
+        "495 đô là tiền ăn sau khi giảm, không phải số tiền tiết kiệm.",
+        "Đúng: Nhóm 22 người đủ ngưỡng 20; giảm 10% trên tiền ăn 550 đô tương đương tiết kiệm 55 đô.",
+        "30 đô là phí dịch vụ phòng cố định, không phải chiết khấu."
+      ],
+      "evidence": "Light lunch: $16 per participant. … Afternoon refreshments: $9 per participant. … Groups of at least 20 participants receive a 10% discount on food charges only. … We have confirmed 22 participants",
+      "evidenceVi": "Trưa nhẹ 16 đô/người, giải lao chiều 9 đô/người. Từ 20 người giảm 10% riêng tiền ăn. Nhóm có 22 người."
+    },
+    "v700-lr46-p7-15-q4": {
+      "sha": "884c4325fd2e896d59e859b2bfd24cb86d93d4bbd70590533bb374b3ef46230e",
+      "why": "22×(16+9)=550 đô, giảm 10% còn 495 đô; cộng phí dịch vụ không giảm 30 đô, tổng 525 đô.",
+      "reasons": [
+        "495 đô chỉ là tiền ăn 550 đô sau giảm 55 đô, chưa phí phòng.",
+        "520 đô không cộng đúng khoản cố định 30 đô sau giảm.",
+        "Đúng: 22×(16+9)=550 đô, giảm 10% còn 495 đô; cộng phí dịch vụ không giảm 30 đô, tổng 525 đô.",
+        "580 đô gồm tiền ăn chưa giảm và phí cố định."
+      ],
+      "evidence": "Light lunch: $16 per participant. … Afternoon refreshments: $9 per participant. … Groups of at least 20 participants receive a 10% discount on food charges only. A fixed room service charge of $30 applies per catering order … We have confirmed 22 participants",
+      "evidenceVi": "Trưa nhẹ 16 đô/người, giải lao 9 đô/người; từ 20 người giảm 10% tiền ăn; phí dịch vụ cố định 30 đô mỗi đơn. Nhóm có 22 người."
+    },
+    "v700-lr46-p7-15-q5": {
+      "sha": "be3a31ae30dfeb4ebff91ef63eeda8f42f220d524350e1a0881be3127422d132",
+      "why": "Điều phối viên yêu cầu Amaris báo chậm nhất thứ Tư nếu tổng số học viên có thay đổi.",
+      "reasons": [
+        "Đúng: Điều phối viên yêu cầu Amaris báo chậm nhất thứ Tư nếu tổng số học viên có thay đổi.",
+        "Không yêu cầu gửi bảng giá thực đơn thay mới.",
+        "Không cần báo nội dung từng slide thuyết trình.",
+        "Không nói địa điểm tổ chức phải đổi và báo địa chỉ mới."
+      ],
+      "evidence": "Please notify us by Wednesday if the number of participants changes.",
+      "evidenceVi": "Vui lòng báo chúng tôi chậm nhất thứ Tư nếu số người tham gia thay đổi."
+    }
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR04",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v86-to-lr04-ocean-p7-r93-q1": {
+      "sha": "86ce400c7b9acbe705594194915c03fc343f2855831671fdee9d21504ae0e44b",
+      "why": "Tài xế phải làm thủ tục tại quầy kiểm soát, xuất trình giấy tờ có ảnh và mã giao hàng trước tiên.",
+      "reasons": [
+        "Không yêu cầu gọi điện cho ban tổ chức trước khi vào.",
+        "Khu chờ dành cho xe đến muộn, không hướng dẫn dỡ hàng ở đó.",
+        "Đúng: Tài xế phải làm thủ tục tại quầy kiểm soát, xuất trình giấy tờ có ảnh và mã giao hàng trước tiên.",
+        "Không có thông báo thu phí đỗ xe khi vào."
+      ],
+      "evidence": "Drivers must first check in at the access desk, which opens at 8:15 A.M., and show both a photo ID and the delivery reference number.",
+      "evidenceVi": "Tài xế trước tiên phải làm thủ tục tại quầy kiểm soát mở lúc 8:15 sáng và xuất trình giấy tờ có ảnh cùng mã giao hàng."
+    },
+    "v86-to-lr04-ocean-p7-r93-q2": {
+      "sha": "4173880dc572360164cf80fc237a065736eb4cb6675944da481437d63dc5d7e2",
+      "why": "Quầy kiểm soát mở 8:15 nên tài xế tới 8:20 có thể làm thủ tục, dù phải chờ đến khung giờ 8:30 mới được vào.",
+      "reasons": [
+        "Không phải đợi tới ngày khác vì đến sớm 10 phút.",
+        "Đến 8:20 là trước giờ đặt 8:30, không bị coi là trễ.",
+        "Giấy tờ nhận dạng vẫn bắt buộc khi làm thủ tục.",
+        "Đúng: Quầy kiểm soát mở 8:15 nên tài xế tới 8:20 có thể làm thủ tục, dù phải chờ đến khung giờ 8:30 mới được vào."
+      ],
+      "evidence": "Delivery vehicles may enter Gate 4 only during their reserved thirty-minute time slot. Drivers must first check in at the access desk, which opens at 8:15 A.M.",
+      "evidenceVi": "Xe giao hàng chỉ vào cổng 4 trong khung 30 phút đã đặt. Trước tiên tài xế phải làm thủ tục ở quầy mở lúc 8:15."
+    },
+    "v86-to-lr04-ocean-p7-r94-q1": {
+      "sha": "69c652cd004b1d17ea7dad99173f55c881d2d14b956920b5de7afac1d74449ea",
+      "why": "Vé tháng hiện có phải được gia hạn chậm nhất ngày 28/8 để còn hiệu lực từ ngày chương trình bắt đầu 1/9.",
+      "reasons": [
+        "Tàu yêu cầu đặt ghế còn bị loại khỏi chương trình.",
+        "Hướng dẫn cho doanh nghiệp được gửi riêng, không yêu cầu liên lạc mỗi chuyến đi.",
+        "Đúng: Vé tháng hiện có phải được gia hạn chậm nhất ngày 28/8 để còn hiệu lực từ ngày chương trình bắt đầu 1/9.",
+        "Người có thẻ hiện tại không cần đổi thẻ."
+      ],
+      "evidence": "Current pass holders do not need a replacement card, but monthly passes must be renewed by August 28 to remain active on the first day of the new program.",
+      "evidenceVi": "Người đang có thẻ không cần thẻ thay thế, nhưng vé tháng phải gia hạn chậm nhất 28/8 để còn hiệu lực ngày đầu chương trình mới."
+    },
+    "v86-to-lr04-ocean-p7-r94-q2": {
+      "sha": "aa547cb6e9c26b8e79025757aeb9cfe8e71f5fb0cf723ab257eced8a9ffdd369",
+      "why": "Dịch vụ tàu nhanh sân bay được nêu rõ là không nằm trong phạm vi vé đi lại kết hợp.",
+      "reasons": [
+        "Đúng: Dịch vụ tàu nhanh sân bay được nêu rõ là không nằm trong phạm vi vé đi lại kết hợp.",
+        "Xe buýt thành phố thuộc các dịch vụ được chấp nhận.",
+        "Tàu khu vực được bao gồm, trừ các dịch vụ bị loại cụ thể.",
+        "Tuyến xe buýt thành phố thông thường được bao gồm."
+      ],
+      "evidence": "the combined commuter pass will be accepted on city buses and regional trains. … Airport express services and reserved-seat trains are not included.",
+      "evidenceVi": "Vé đi lại kết hợp được chấp nhận trên xe buýt thành phố và tàu khu vực. Dịch vụ nhanh sân bay và tàu có ghế đặt trước không được bao gồm."
+    },
+    "v86-to-lr04-ocean-p7-r95-q1": {
+      "sha": "ba263a524d2ac00fb5352f5814d2fada9713618a34c4f96f51ee95802bdbb65c",
+      "why": "Khoản phí kiểm tra 45 đô được tính vào hóa đơn cuối nếu khách duyệt sửa trong vòng bảy ngày theo lịch.",
+      "reasons": [
+        "Không cần cảm biến đến muộn mới được khấu trừ.",
+        "Thời lượng lao động không quyết định quyền khấu trừ.",
+        "Không giới hạn khấu trừ cho người thanh toán tiền mặt.",
+        "Đúng: Khoản phí kiểm tra 45 đô được tính vào hóa đơn cuối nếu khách duyệt sửa trong vòng bảy ngày theo lịch."
+      ],
+      "evidence": "Inspection fee: $45 … If the repair is approved within seven calendar days, the inspection fee will be credited toward the final bill.",
+      "evidenceVi": "Phí kiểm tra 45 đô. Nếu việc sửa được duyệt trong bảy ngày theo lịch, phí kiểm tra được khấu trừ vào hóa đơn cuối."
+    },
+    "v86-to-lr04-ocean-p7-r95-q2": {
+      "sha": "5922998da90df33d149a97b93afa7386cce74a49398e81008450fcba2d65f3a5",
+      "why": "Cảm biến thay thế hiện chưa có trong kho; chỉ bắt đầu sửa khi đã duyệt và xác nhận linh kiện đến.",
+      "reasons": [
+        "Chưa có thông tin khách đã từ chối báo giá.",
+        "Chi phí lao động 80 đô đã được tính.",
+        "Đúng: Cảm biến thay thế hiện chưa có trong kho; chỉ bắt đầu sửa khi đã duyệt và xác nhận linh kiện đến.",
+        "Không thông báo hủy công việc kiểm tra."
+      ],
+      "evidence": "The sensor is not currently in stock and is expected to arrive within three business days. Work will begin after both approval and part delivery are confirmed.",
+      "evidenceVi": "Cảm biến chưa có sẵn, dự kiến tới trong ba ngày làm việc. Công việc bắt đầu sau khi xác nhận phê duyệt và linh kiện được giao."
+    },
+    "v86-to-lr04-ocean-p7-r96-q1": {
+      "sha": "7c8f90125233b19094fa3356ecb1a3dceabf172c1f237c719cbac33db4781daa",
+      "why": "Khóa nâng cao buổi chiều yêu cầu đã hoàn thành khóa nền tảng hoặc có đào tạo tương đương, nên nhân viên có đào tạo tương đương đủ điều kiện.",
+      "reasons": [
+        "Đúng: Khóa nâng cao buổi chiều yêu cầu đã hoàn thành khóa nền tảng hoặc có đào tạo tương đương, nên nhân viên có đào tạo tương đương đủ điều kiện.",
+        "Khóa dành cho nhân viên có nền tảng; mang máy tính bảng cá nhân không đáp ứng yêu cầu.",
+        "Thứ Hai chỉ là ngày đóng đăng ký, lịch học thứ Ba.",
+        "Cài phần mềm là điều kiện chuẩn bị tham dự, không xác nhận người chưa có phần mềm đủ tiền đề đào tạo để đăng ký."
+      ],
+      "evidence": "Advanced Forecast Design requires completion of the foundation workshop or equivalent training. Participants should bring a company laptop with the current analytics software installed.",
+      "evidenceVi": "Khóa thiết kế dự báo nâng cao yêu cầu học xong khóa nền tảng hoặc đào tạo tương đương. Học viên cần mang laptop công ty đã cài phần mềm phân tích hiện hành."
+    },
+    "v86-to-lr04-ocean-p7-r96-q2": {
+      "sha": "2492579322db1ffb579a48d3034d7df12be1a46984fafee74d03cf6ae31cf014",
+      "why": "Trước buổi học, học viên cần bảo đảm laptop công ty có cài phiên bản phần mềm phân tích hiện tại.",
+      "reasons": [
+        "Đúng: Trước buổi học, học viên cần bảo đảm laptop công ty có cài phiên bản phần mềm phân tích hiện tại.",
+        "Không yêu cầu nộp bản dự báo trước giờ học.",
+        "Không hướng dẫn mượn máy của giảng viên.",
+        "Hạn đăng ký là trưa thứ Hai, không phải chiều thứ Ba."
+      ],
+      "evidence": "Participants should bring a company laptop with the current analytics software installed. Registration closes at noon on Monday.",
+      "evidenceVi": "Học viên cần mang laptop công ty đã cài phần mềm phân tích hiện tại. Đăng ký đóng trưa thứ Hai."
+    },
+    "v86-to-lr04-ocean-p7-r97-q1": {
+      "sha": "3010a4d8f654a75bb3ff7d8d5f1572f4e1311aaca0a66459818c077a0e1bf487",
+      "why": "Sản phẩm tiêu chuẩn chưa mở được giao 10 ngày trước, vẫn trong thời hạn 14 ngày kể từ khi giao.",
+      "reasons": [
+        "Một tháng vượt thời hạn trả hàng 14 ngày.",
+        "Đúng: Sản phẩm tiêu chuẩn chưa mở được giao 10 ngày trước, vẫn trong thời hạn 14 ngày kể từ khi giao.",
+        "Biển in theo yêu cầu không hỏng nên không được trả.",
+        "Đồ nội thất đã lắp và không hư khi đến không được trả."
+      ],
+      "evidence": "Unopened standard products may be returned within fourteen days of delivery. … Custom-printed products and assembled furniture are not returnable unless they arrived damaged.",
+      "evidenceVi": "Sản phẩm tiêu chuẩn chưa mở có thể trả trong 14 ngày kể từ giao. Hàng in riêng và đồ nội thất đã lắp không được trả trừ khi giao đến bị hỏng."
+    },
+    "v86-to-lr04-ocean-p7-r97-q2": {
+      "sha": "aa1f7b458ae441b7c9dd3201119aa38f714cdc6c003d45751d2a7a8fcf5d1a6f",
+      "why": "Trước khi gửi món hàng trả lại, khách phải xin số cấp phép trả hàng qua cổng thông tin doanh nghiệp.",
+      "reasons": [
+        "Đúng: Trước khi gửi món hàng trả lại, khách phải xin số cấp phép trả hàng qua cổng thông tin doanh nghiệp.",
+        "Kiểm tra kho diễn ra sau khi gửi hàng, trước hoàn tiền.",
+        "Hoàn theo phương thức cũ, không cần phương thức thanh toán mới.",
+        "Không yêu cầu giấy chứng nhận lắp ráp để trả."
+      ],
+      "evidence": "Before shipping a return, customers must request a return authorization number through the business portal.",
+      "evidenceVi": "Trước khi gửi hàng trả lại, khách phải yêu cầu mã cho phép trả hàng qua cổng doanh nghiệp."
+    },
+    "v86-to-lr04-ocean-p7-r89-q1": {
+      "sha": "229069eb4bb2c07e4e982cb16743e13de166158545b914f9fd8806cac8ee08af",
+      "why": "Nina nói tàu hỏa của kỹ thuật viên bị chậm nên có thể suy ra cô ấy đang đi tàu đến Fairview.",
+      "reasons": [
+        "Kỹ thuật viên dự kiến tới ga 3:20, trước giờ walkthrough 4:00.",
+        "Đúng: Nina nói tàu hỏa của kỹ thuật viên bị chậm nên có thể suy ra cô ấy đang đi tàu đến Fairview.",
+        "Không nói cô ấy là nhân viên của khách hàng; đã thử thiết bị ở chi nhánh của họ.",
+        "Cô đã kiểm thử thiết bị hôm qua, không hủy."
+      ],
+      "evidence": "The technician's train was delayed, so she will reach Fairview Station at 3:20. … She tested the display unit at our branch yesterday.",
+      "evidenceVi": "Tàu của kỹ thuật viên bị trễ, nên cô sẽ tới ga Fairview lúc 3:20. Hôm qua cô đã thử thiết bị trưng bày tại chi nhánh của chúng ta."
+    },
+    "v86-to-lr04-ocean-p7-r89-q2": {
+      "sha": "2873d6f8b8c91fd1e90b3f700cda454c511631f2a0effb03e36b1d33bea93a34",
+      "why": "Omar tin rằng việc lắp đặt vẫn có thể kịp trước 4 giờ, vì thiết bị đã thử và chỉ còn kết nối, kiểm tra mạng.",
+      "reasons": [
+        "Việc lối nhận hàng mở lại không được khẳng định, đang khóa khi xây dựng.",
+        "Không có thông tin khách hàng đồng ý dời giờ kiểm tra.",
+        "Vẫn cần kiểm tra mạng tại địa điểm, không thể bỏ qua.",
+        "Đúng: Omar tin rằng việc lắp đặt vẫn có thể kịp trước 4 giờ, vì thiết bị đã thử và chỉ còn kết nối, kiểm tra mạng."
+      ],
+      "evidence": "She tested the display unit at our branch yesterday. At the site, she only needs to connect it and verify the network. … That should still work.",
+      "evidenceVi": "Thiết bị đã được thử tại chi nhánh hôm qua. Tới địa điểm chỉ cần kết nối và xác minh mạng. Việc đó chắc vẫn kịp."
+    },
+    "v86-to-lr04-ocean-p7-r89-q3": {
+      "sha": "f1ed41d1cc5368eefa5a20bf0eabd6a79e422da17e5722a250a2dab35eaeb241",
+      "why": "Lối giao hàng bị khóa vì đang thi công, nên Nina giải thích phải gặp kỹ thuật viên tại sảnh phía tây thay vì lối cũ.",
+      "reasons": [
+        "Đúng: Lối giao hàng bị khóa vì đang thi công, nên Nina giải thích phải gặp kỹ thuật viên tại sảnh phía tây thay vì lối cũ.",
+        "Không yêu cầu thực hiện một chuyến giao vật liệu xây dựng.",
+        "Thiết bị được thử tại chi nhánh, không ở lối giao hàng.",
+        "Không yêu cầu Omar mở khóa thiết bị hay lối đang thi công."
+      ],
+      "evidence": "The loading entrance is locked during construction. Please meet her in the west lobby after she goes through security.",
+      "evidenceVi": "Lối giao hàng bị khóa trong thời gian thi công. Hãy gặp cô ấy ở sảnh phía tây sau khi cô qua an ninh."
+    },
+    "v86-to-lr04-ocean-p7-r90-q1": {
+      "sha": "13da76b13bc066a47c43a9055e23ebe43a4874d91bf9293b1542deaa7558d0b6",
+      "why": "Các nhóm phi lợi nhuận địa phương được dùng bảng miễn phí trong thời hạn tối đa ba tuần.",
+      "reasons": [
+        "Không cho quảng cáo thương mại của mọi doanh nghiệp.",
+        "Thời hạn treo tối đa ba tuần, không vô hạn.",
+        "Bảng ở sảnh bên trong, không đặt ngoài tòa nhà.",
+        "Đúng: Các nhóm phi lợi nhuận địa phương được dùng bảng miễn phí trong thời hạn tối đa ba tuần."
+      ],
+      "evidence": "Local nonprofit groups may use the lobby display board at no charge for up to three weeks.",
+      "evidenceVi": "Các tổ chức phi lợi nhuận địa phương có thể dùng bảng trưng bày ở sảnh miễn phí tối đa ba tuần."
+    },
+    "v86-to-lr04-ocean-p7-r90-q2": {
+      "sha": "ddca29aea58a9532bd5f4eea75450df19b8e6bfaef33e0977e46f1552035ba53",
+      "why": "Quy định yêu cầu giấy A4, ngày đăng và phê duyệt, nhưng không yêu cầu chữ ký của giám đốc nhóm.",
+      "reasons": [
+        "Phải ghi ngày đầu và cuối treo thông báo.",
+        "Phải nhận sự chấp thuận nhân viên trước khi đăng.",
+        "Đúng: Quy định yêu cầu giấy A4, ngày đăng và phê duyệt, nhưng không yêu cầu chữ ký của giám đốc nhóm.",
+        "Khổ giấy A4 được nêu rõ là bắt buộc."
+      ],
+      "evidence": "Notices must be printed on A4 paper, show the first and last display dates, and receive staff approval before posting.",
+      "evidenceVi": "Thông báo phải in trên giấy A4, ghi ngày đầu/cuối đăng và được nhân viên phê duyệt trước khi treo."
+    },
+    "v86-to-lr04-ocean-p7-r90-q3": {
+      "sha": "8475b817b51e49c7c1725f8ac35845b1680459185b635e01965aa31b90dfcc1c",
+      "why": "Người đăng cần mang bản thông báo đã in hoàn chỉnh tới quầy lễ tân trong giờ 9–17 giờ.",
+      "reasons": [
+        "Đúng: Người đăng cần mang bản thông báo đã in hoàn chỉnh tới quầy lễ tân trong giờ 9–17 giờ.",
+        "Thông báo viết tay sẽ bị trả lại.",
+        "Nhóm đủ điều kiện dùng bảng miễn phí; quảng cáo thương mại bị từ chối.",
+        "Thông báo cổ động ứng viên chính trị không được chấp nhận."
+      ],
+      "evidence": "Bring the final printed notice to the reception desk between 9 A.M. and 5 P.M.",
+      "evidenceVi": "Mang bản thông báo in hoàn chỉnh đến quầy lễ tân từ 9 giờ sáng đến 5 giờ chiều."
+    },
+    "v86-to-lr04-ocean-p7-r90-q4": {
+      "sha": "85d033faed0120ea6a4f3d752eba37b2bb7d73e602252818fb83abf8075692b0",
+      "why": "[2] nằm ngay sau danh sách thông báo phải có khổ A4, ngày đăng và phê duyệt; must also thêm yêu cầu tên và điện thoại liên hệ vào cùng nhóm.",
+      "reasons": [
+        "Đúng: [2] nằm ngay sau danh sách thông báo phải có khổ A4, ngày đăng và phê duyệt; must also thêm yêu cầu tên và điện thoại liên hệ vào cùng nhóm.",
+        "[3] sau quy định vật liệu không phù hợp bị trả lại, ngắt mạch các yêu cầu trình bày.",
+        "[4] chuyển tới thủ tục và thời hạn xét duyệt, không phải quy định nội dung.",
+        "[1] mới đề cập đối tượng đủ điều kiện, chưa nêu yêu cầu hình thức để also bổ sung."
+      ],
+      "evidence": "Notices must be printed on A4 paper, show the first and last display dates, and receive staff approval before posting. [2]",
+      "evidenceVi": "Thông báo phải in A4, ghi ngày đầu/cuối đăng và nhận phê duyệt trước khi treo. [2]"
+    },
+    "v86-to-lr04-ocean-p7-r74-q1": {
+      "sha": "86157c2c90f27e826290c84954153d13472acfa4639838669245cd86bf7b3b7a",
+      "why": "Chat trực tiếp có thời gian chờ trung bình hai phút sau thử nghiệm, ngắn nhất so với điện thoại sáu phút và email chín giờ.",
+      "reasons": [
+        "Điện thoại sáu phút và email chín giờ không bằng nhau.",
+        "Điện thoại còn chờ sáu phút, lâu hơn chat hai phút.",
+        "Đúng: Chat trực tiếp có thời gian chờ trung bình hai phút sau thử nghiệm, ngắn nhất so với điện thoại sáu phút và email chín giờ.",
+        "Email mất chín giờ, là dài nhất trong ba kênh."
+      ],
+      "evidence": "Phone | 8 min | 6 min | 82% … Live chat | 5 min | 2 min | 91% … E-mail | 14 hr | 9 hr | 88%",
+      "evidenceVi": "Điện thoại trước 8 phút, sau 6 phút, hài lòng 82%; chat trước 5 phút, sau 2 phút, hài lòng 91%; email trước 14 giờ, sau 9 giờ, hài lòng 88%."
+    },
+    "v86-to-lr04-ocean-p7-r74-q2": {
+      "sha": "3dbfb3b46a2dad2bf16a2d7a37a408f35f81e725cadd29f04fb85237e8469729",
+      "why": "Hai nhân viên chat được bổ sung từ trưa đến 3 giờ chiều, tức trong khoảng ba giờ.",
+      "reasons": [
+        "Nhân sự điện thoại được giữ nguyên trong thử nghiệm.",
+        "Không thay đổi nhân sự email, không có ca đêm mới.",
+        "Không chuyển bất kỳ nhân viên nào từ điện thoại sang email.",
+        "Đúng: Hai nhân viên chat được bổ sung từ trưa đến 3 giờ chiều, tức trong khoảng ba giờ."
+      ],
+      "evidence": "The pilot added two chat agents between noon and 3 P.M., while staffing for phone and e-mail remained unchanged.",
+      "evidenceVi": "Thử nghiệm thêm hai nhân viên chat từ trưa tới 3 giờ chiều, còn nhân sự điện thoại và email không đổi."
+    },
+    "v86-to-lr04-ocean-p7-r74-q3": {
+      "sha": "9e25624d02968fc2ce3d0712118d17c1d21a1b44b690423a5fc8c6fd1aba7383",
+      "why": "Khách gửi email vẫn khó chịu vì không biết khi nào nhân viên đã bắt đầu xem xét tin nhắn của họ.",
+      "reasons": [
+        "Không có phàn nàn về việc đính kèm tài liệu.",
+        "Không nói tin nhắn email bị chuyển sang chat.",
+        "Đúng: Khách gửi email vẫn khó chịu vì không biết khi nào nhân viên đã bắt đầu xem xét tin nhắn của họ.",
+        "Không đề cập việc thu phí từng phản hồi qua email."
+      ],
+      "evidence": "survey comments show that customers still disliked not knowing when an agent had begun reviewing their message.",
+      "evidenceVi": "Ý kiến khảo sát cho thấy khách vẫn không thích việc không biết khi nào nhân viên đã bắt đầu xem xét tin nhắn của họ."
+    },
+    "v86-to-lr04-ocean-p7-r74-q4": {
+      "sha": "5e815e307d677c517a64a8026f92b9441ee9bb16acd1de995f6c68e3cd36b399",
+      "why": "Trước khi tuyển thêm nhân viên email, nhóm đề xuất trạng thái hiển thị rõ under review để khách biết tin nhắn đang được xem xét.",
+      "reasons": [
+        "Đúng: Trước khi tuyển thêm nhân viên email, nhóm đề xuất trạng thái hiển thị rõ under review để khách biết tin nhắn đang được xem xét.",
+        "Không nói hủy khảo sát mức độ hài lòng.",
+        "Không khuyến nghị hạn chế lượng yêu cầu gửi email.",
+        "Không đề nghị sao chép lịch làm việc của đội điện thoại."
+      ],
+      "evidence": "The team therefore recommends adding a visible \"under review\" status before hiring more e-mail staff.",
+      "evidenceVi": "Vì vậy nhóm khuyến nghị thêm trạng thái đang xem xét có thể nhìn thấy trước khi tuyển thêm nhân viên email."
+    },
+    "v86-to-lr04-ocean-p7-r76-q1": {
+      "sha": "9a13b96f742cda8e9fba83eae1b35fc6695a6db731e1636c079ef079454454bd",
+      "why": "Cửa hàng phản đối lúc đầu vì khách thường dùng mười chỗ đỗ chịu ảnh hưởng cho các chuyến ghé ngắn.",
+      "reasons": [
+        "Đúng: Cửa hàng phản đối lúc đầu vì khách thường dùng mười chỗ đỗ chịu ảnh hưởng cho các chuyến ghé ngắn.",
+        "Thử nghiệm dự kiến hai tháng, không hơn một năm.",
+        "Vùng mới dành cho giao hàng, không cấm xe giao hàng khỏi chợ.",
+        "Dữ liệu chỉ về mức sử dụng vùng, không phải doanh thu cửa hàng."
+      ],
+      "evidence": "Shop owners initially objected because customers often use those spaces for brief visits.",
+      "evidenceVi": "Chủ cửa hàng ban đầu phản đối vì khách thường dùng các chỗ đó cho những lần ghé ngắn."
+    },
+    "v86-to-lr04-ocean-p7-r76-q2": {
+      "sha": "9b531c77febacb1a36bfafb54386ff6a36372f67ef32cca39c398270ca48cf10",
+      "why": "Thành phố cho xe cá nhân dùng vùng giao hàng sau 6 giờ tối và công bố số liệu mỗi tuần, giúp hiệp hội chợ ủng hộ thử nghiệm.",
+      "reasons": [
+        "Đúng: Thành phố cho xe cá nhân dùng vùng giao hàng sau 6 giờ tối và công bố số liệu mỗi tuần, giúp hiệp hội chợ ủng hộ thử nghiệm.",
+        "Không rút thời gian thử nghiệm xuống còn một tuần.",
+        "Mười chỗ đỗ được chuyển thành vùng giao hàng, không xây thêm mười chỗ.",
+        "Mục tiêu là ngăn xe giao hàng chặn làn xe đạp, không cho phép chặn."
+      ],
+      "evidence": "After the city agreed to keep the zone open to private vehicles after 6 P.M. and to publish weekly usage data, the market association supported the trial.",
+      "evidenceVi": "Sau khi thành phố đồng ý mở khu vực cho xe cá nhân sau 6 giờ tối và công bố dữ liệu sử dụng hàng tuần, hiệp hội chợ ủng hộ thử nghiệm."
+    },
+    "v86-to-lr04-ocean-p7-r76-q3": {
+      "sha": "4160acec53b123f2252f9c5aff0da0c421d2b24c17feaf35916c35aebd818ff2",
+      "why": "Hiệp hội ủng hộ có thời hạn, với điều kiện thử nghiệm giúp xe giao hàng không còn chặn làn xe đạp.",
+      "reasons": [
+        "Không phải ủng hộ vĩnh viễn; phụ thuộc kết quả.",
+        "Hiệp hội đã đồng ý thử, không phản đối hoàn toàn.",
+        "Đúng: Hiệp hội ủng hộ có thời hạn, với điều kiện thử nghiệm giúp xe giao hàng không còn chặn làn xe đạp.",
+        "Hiệp hội quan tâm sát sao tới việc làn xe đạp được giải phóng."
+      ],
+      "evidence": "Its statement emphasized that support is temporary and depends on whether delivery vehicles stop blocking the bicycle lane.",
+      "evidenceVi": "Tuyên bố nhấn mạnh sự ủng hộ là tạm thời và phụ thuộc việc phương tiện giao hàng có ngừng chặn làn xe đạp hay không."
+    },
+    "v86-to-lr04-ocean-p7-r76-q4": {
+      "sha": "3749ee0346f2524c22707c23aa42514e1c69b6f9ed2236d557b0964865156e18",
+      "why": "Nếu dữ liệu cho thấy ít cải thiện, hiệp hội sẽ yêu cầu khôi phục cách bố trí chỗ đỗ xe trước đây.",
+      "reasons": [
+        "Không đề nghị cấm xe tư nhân sau 6 giờ tối.",
+        "Không nói yêu cầu hủy các báo cáo hàng tuần.",
+        "Không đề xuất kéo dài thử nghiệm nếu không cải thiện.",
+        "Đúng: Nếu dữ liệu cho thấy ít cải thiện, hiệp hội sẽ yêu cầu khôi phục cách bố trí chỗ đỗ xe trước đây."
+      ],
+      "evidence": "If the data show little improvement, the association will request that the former parking arrangement be restored.",
+      "evidenceVi": "Nếu dữ liệu cho thấy ít cải thiện, hiệp hội yêu cầu khôi phục cách bố trí đỗ xe trước đó."
+    },
+    "v86-to-lr04-ocean-p7-r72-q1": {
+      "sha": "3ee95ab560c3910ed41924e7a46aaab5102eba276c9ef46227ad47648ca02b33",
+      "why": "Bước đầu trước khi trả laptop là tải các tệp dự án đang sử dụng lên thư mục chuyển giao bảo mật.",
+      "reasons": [
+        "Bàn phím rời phải ở lại văn phòng, không gửi IT.",
+        "Đúng: Bước đầu trước khi trả laptop là tải các tệp dự án đang sử dụng lên thư mục chuyển giao bảo mật.",
+        "Biên nhận điện tử chỉ xuất hiện sau khi đơn vị vận chuyển quét nhãn.",
+        "Nhãn được tạo sau khi nộp biểu mẫu, không tháo nhãn trước."
+      ],
+      "evidence": "Before returning a company laptop, employees should upload active project files to the secure transfer folder.",
+      "evidenceVi": "Trước khi trả laptop công ty, nhân viên nên tải các tệp dự án đang dùng lên thư mục chuyển giao bảo mật."
+    },
+    "v86-to-lr04-ocean-p7-r72-q2": {
+      "sha": "2ca59f565aa70abd84dc6e7082633a6e326947172ce7a63181d9086fb13544ba",
+      "why": "Nộp biểu mẫu trả thiết bị trực tuyến làm hệ thống tạo nhãn theo dõi bưu kiện ngay tiếp theo.",
+      "reasons": [
+        "Biên nhận được gửi sau khi người vận chuyển quét nhãn, không ngay lúc nộp mẫu.",
+        "Đúng: Nộp biểu mẫu trả thiết bị trực tuyến làm hệ thống tạo nhãn theo dõi bưu kiện ngay tiếp theo.",
+        "Kiểm tra laptop thực hiện khi IT nhận thiết bị, không tự động lúc nộp mẫu.",
+        "IT chưa đóng hồ sơ cho đến khi xác minh thiết bị và phụ kiện."
+      ],
+      "evidence": "Next, they must submit the online return form; the system then creates a tracking label.",
+      "evidenceVi": "Tiếp theo họ phải nộp biểu mẫu trả trực tuyến; sau đó hệ thống tạo nhãn theo dõi."
+    },
+    "v86-to-lr04-ocean-p7-r72-q3": {
+      "sha": "eb8c7268c2312413461535e39ed4147e97a46e761f97954c8bfce33b9b5f13fc",
+      "why": "Chỉ bàn phím ngoài được ghi rõ cần để lại phòng làm việc của nhân viên thay vì cho vào túi gửi.",
+      "reasons": [
+        "Túi vận chuyển dùng đóng laptop và bộ nguồn.",
+        "Laptop là thiết bị phải trả cho công ty.",
+        "Đúng: Chỉ bàn phím ngoài được ghi rõ cần để lại phòng làm việc của nhân viên thay vì cho vào túi gửi.",
+        "Bộ đổi nguồn phải được gửi cùng laptop."
+      ],
+      "evidence": "The laptop and its power adapter should be placed in the reusable shipping sleeve, but external keyboards should remain at the employee's office.",
+      "evidenceVi": "Laptop và bộ đổi nguồn cần đặt trong túi vận chuyển tái sử dụng, nhưng bàn phím ngoài vẫn để tại văn phòng nhân viên."
+    },
+    "v86-to-lr04-ocean-p7-r72-q4": {
+      "sha": "77c78eac57a8b1a0e064f76e6ec516d938df9e2e51e018becc9e5b02ebbfa384",
+      "why": "IT chỉ đóng hồ sơ sau khi xác nhận máy khởi động bình thường và không thiếu phụ kiện nào.",
+      "reasons": [
+        "Nhận biên nhận vận chuyển chưa đủ để IT đóng hồ sơ.",
+        "Đúng: IT chỉ đóng hồ sơ sau khi xác nhận máy khởi động bình thường và không thiếu phụ kiện nào.",
+        "Nộp biểu mẫu chỉ tạo nhãn chưa đóng hồ sơ.",
+        "Thu túi gửi mới là khâu vận chuyển, chưa có kiểm tra IT."
+      ],
+      "evidence": "IT will close the equipment record only after confirming that the device starts normally and that no accessories are missing.",
+      "evidenceVi": "IT chỉ đóng hồ sơ thiết bị sau khi xác nhận thiết bị khởi động bình thường và không thiếu phụ kiện."
+    },
+    "v86-to-lr04-ocean-p7-r92-q1": {
+      "sha": "6c5142de8b74ec9c1d5b155f547d9decad55019f1d01424b0b3a29ad83dbb9f5",
+      "why": "Khách được khuyên xem portfolio trực tuyến để so sánh mẫu giọng, phong cách nói và giọng vùng miền trước khi chọn.",
+      "reasons": [
+        "Không phải gửi kịch bản y tế qua phần danh mục.",
+        "Đúng: Khách được khuyên xem portfolio trực tuyến để so sánh mẫu giọng, phong cách nói và giọng vùng miền trước khi chọn.",
+        "Không sử dụng portfolio để thanh toán hóa đơn còn nợ.",
+        "Studio cung cấp dịch vụ ghi âm, không phát thiết bị tải xuống."
+      ],
+      "evidence": "Visit our online portfolio to compare voices, speaking styles, and accents.",
+      "evidenceVi": "Hãy xem hồ sơ năng lực trực tuyến để so sánh giọng nói, phong cách nói và giọng vùng miền."
+    },
+    "v86-to-lr04-ocean-p7-r92-q2": {
+      "sha": "14388bcf07ff23afb538613a3b51773d5049ddfc0a90793f062b4f33223c884e",
+      "why": "Raman biết đến studio qua nội dung đăng trên Westside Business Newsletter, cho thấy studio quảng bá qua ấn phẩm kinh doanh tại địa phương.",
+      "reasons": [
+        "Studio cung cấp ghi âm đa ngôn ngữ, không chỉ tiếng Anh.",
+        "Kịch bản có sẵn được chấp nhận; có dịch vụ chỉnh sửa nếu cần.",
+        "Đúng: Raman biết đến studio qua nội dung đăng trên Westside Business Newsletter, cho thấy studio quảng bá qua ấn phẩm kinh doanh tại địa phương.",
+        "Raman quản lý phòng khám, studio là đơn vị ghi âm."
+      ],
+      "evidence": "I saw your listing in the Westside Business Newsletter",
+      "evidenceVi": "Tôi đã thấy mục giới thiệu của quý vị trong Bản tin Doanh nghiệp Westside."
+    },
+    "v86-to-lr04-ocean-p7-r92-q3": {
+      "sha": "49490774f2ac583976fa39fd04d91cf6b1d051ecfc8fa9fc43a9b0c44c48e7bf",
+      "why": "Chức danh Director của Harbor Health Clinic cho thấy Raman là người quản lý phòng khám sức khỏe.",
+      "reasons": [
+        "Không có thông tin Raman là diễn viên chuyên nghiệp.",
+        "Cô đọc bản tin để tìm dịch vụ, không phải biên tập viên.",
+        "Không bán thiết bị ghi âm; đang tìm mua dịch vụ.",
+        "Đúng: Chức danh Director của Harbor Health Clinic cho thấy Raman là người quản lý phòng khám sức khỏe."
+      ],
+      "evidence": "From: Priya Raman, Director, Harbor Health Clinic",
+      "evidenceVi": "Từ: Priya Raman, Giám đốc, Phòng khám Harbor Health."
+    },
+    "v86-to-lr04-ocean-p7-r92-q4": {
+      "sha": "0f4a9bd1665c1f6cd0ac29c05bfd2dfbb42b4bea1403516775a4634717c54809",
+      "why": "Raman đã hoàn thiện kịch bản nên chỉ cần ghi âm, không cần hỗ trợ chỉnh sửa hay viết kịch bản.",
+      "reasons": [
+        "Đúng: Raman đã hoàn thiện kịch bản nên chỉ cần ghi âm, không cần hỗ trợ chỉnh sửa hay viết kịch bản.",
+        "Lời chào điện thoại được ghi âm là dịch vụ chính được yêu cầu.",
+        "Cần một giọng nói bình tĩnh, trung tính, nên có yêu cầu chọn giọng chuyên nghiệp.",
+        "Yêu cầu ghi bằng cả tiếng Anh và Quan thoại, tức đa ngôn ngữ."
+      ],
+      "evidence": "I already have a finalized script, so I need recording rather than writing assistance.",
+      "evidenceVi": "Tôi đã có kịch bản hoàn chỉnh, nên cần ghi âm thay vì hỗ trợ viết."
+    },
+    "v86-to-lr04-ocean-p7-r92-q5": {
+      "sha": "074798227d0327b35bc7a7092460d7535fcc45deab8b7e850cc8f31412da6e27",
+      "why": "Studio hứa đại diện sẽ phản hồi trong một ngày làm việc với lựa chọn lịch và dự toán, phù hợp thư hỏi dịch vụ của Raman.",
+      "reasons": [
+        "Studio hứa phản hồi lịch và báo giá, không hứa ghi âm phát sóng ngay trong một ngày.",
+        "Không yêu cầu nhân viên phòng khám biên tập bản tin.",
+        "Không đặt mua thiết bị ghi âm để giao.",
+        "Đúng: Studio hứa đại diện sẽ phản hồi trong một ngày làm việc với lựa chọn lịch và dự toán, phù hợp thư hỏi dịch vụ của Raman."
+      ],
+      "evidence": "Send an inquiry with your contact information and project requirements, and a representative will respond within one business day with scheduling options and an estimate.",
+      "evidenceVi": "Gửi yêu cầu kèm thông tin liên hệ và yêu cầu dự án; đại diện sẽ phản hồi trong một ngày làm việc với lựa chọn lịch và báo giá."
+    },
+    "v86-to-lr04-ocean-p7-r47-q1": {
+      "sha": "beb78f79b22abd09c99d42178754dedf59e68fd23aa7009cbac917c45f72b179",
+      "why": "Thông báo giải thích thử nghiệm hai robot kiểm kê tự động tại kho North Dock và hướng dẫn nhân viên phối hợp.",
+      "reasons": [
+        "Không thông báo hủy kiểm tra an toàn.",
+        "Đúng: Thông báo giải thích thử nghiệm hai robot kiểm kê tự động tại kho North Dock và hướng dẫn nhân viên phối hợp.",
+        "Không đề cập nhà cung cấp căng tin mới.",
+        "Không yêu cầu gửi lịch nghỉ phép năm."
+      ],
+      "evidence": "Starting August 4, the North Dock warehouse will test two autonomous inventory robots in aisles 3 through 8.",
+      "evidenceVi": "Bắt đầu 4/8, kho North Dock thử hai robot kiểm kê tự động tại lối đi số 3 đến 8."
+    },
+    "v86-to-lr04-ocean-p7-r47-q2": {
+      "sha": "9f9c17c07f37e73b4720d4c7c3a12d8e48720f965337cdec3293a87d853c424f",
+      "why": "Trong tuần thử nghiệm đầu, nhân viên vẫn phải thực hiện việc đếm hàng buổi sáng như thường lệ.",
+      "reasons": [
+        "Không yêu cầu nhân viên gửi khảo sát cho khách.",
+        "Đúng: Trong tuần thử nghiệm đầu, nhân viên vẫn phải thực hiện việc đếm hàng buổi sáng như thường lệ.",
+        "Robot cần quét nhãn kệ, không tháo hết nhãn.",
+        "Các lối đi cần thông thoáng, không đóng tất cả."
+      ],
+      "evidence": "Employees should continue performing the regular morning count during the first week of the trial.",
+      "evidenceVi": "Nhân viên nên tiếp tục kiểm đếm buổi sáng thường lệ trong tuần thử nghiệm đầu."
+    },
+    "v86-to-lr04-ocean-p7-r47-q3": {
+      "sha": "722e1eb1ad0decd81b025958acc0b3a4f85a88670ec3348dad23f7852e5126e7",
+      "why": "Một số vị trí trong lối số 6 bị chặn, gây cản trở đường quét của robot.",
+      "reasons": [
+        "Robot quét đúng hầu hết các nhãn, không thất bại toàn bộ.",
+        "Không nói cổng bảo trì không hoạt động.",
+        "Việc kiểm đếm buổi sáng vẫn tiếp tục.",
+        "Đúng: Một số vị trí trong lối số 6 bị chặn, gây cản trở đường quét của robot."
+      ],
+      "evidence": "Yesterday's trial showed that the robots scanned most labels correctly, but aisle 6 had several blocked locations.",
+      "evidenceVi": "Thử nghiệm hôm qua cho thấy robot quét đúng hầu hết nhãn, nhưng lối 6 có vài vị trí bị chặn."
+    },
+    "v86-to-lr04-ocean-p7-r47-q4": {
+      "sha": "bac83774db1ea56c797ab1365b36b77e051ea18ef86a57d832ff10a5a8e56fed",
+      "why": "Thứ Sáu, họ đối chiếu danh sách do robot tạo ra với kết quả kiểm đếm buổi sáng trước khi quyết định gia hạn thử nghiệm.",
+      "reasons": [
+        "Không thông báo chuyển công việc của nhóm ca tối.",
+        "Không có kế hoạch đóng vĩnh viễn lối 6.",
+        "Không thông báo in nhãn kệ mới vào thứ Sáu.",
+        "Đúng: Thứ Sáu, họ đối chiếu danh sách do robot tạo ra với kết quả kiểm đếm buổi sáng trước khi quyết định gia hạn thử nghiệm."
+      ],
+      "evidence": "We will compare the robot-generated list with the morning count on Friday before deciding whether to extend the trial.",
+      "evidenceVi": "Chúng tôi sẽ so sánh danh sách robot tạo với kiểm đếm buổi sáng vào thứ Sáu trước khi quyết định kéo dài thử nghiệm."
+    },
+    "v86-to-lr04-ocean-p7-r47-q5": {
+      "sha": "08d5e23577129b712923eb9ad2c4c1f4d51049c4cd19c335a70d3c8d5d0dc15d",
+      "why": "Elena muốn nhóm ca tối giữ pallet tạm khỏi đường robot vì chúng có thể gây chặn lối và làm robot không quét được một số vị trí.",
+      "reasons": [
+        "Không có thông tin pallet được để ở căng tin.",
+        "Đúng: Elena muốn nhóm ca tối giữ pallet tạm khỏi đường robot vì chúng có thể gây chặn lối và làm robot không quét được một số vị trí.",
+        "Không nói pallet chứa sản phẩm hỏng.",
+        "Không yêu cầu kiểm đếm thủ công pallet."
+      ],
+      "evidence": "Please remind the evening team to keep temporary pallets out of the robot path.",
+      "evidenceVi": "Vui lòng nhắc nhóm ca tối để các pallet tạm tránh khỏi đường đi của robot."
+    },
+    "v86-to-lr04-ocean-p7-r91-q1": {
+      "sha": "870b6c7187f185cf8252c0331f202ef762cc2e95c4f140af76bc5e01a5931a1d",
+      "why": "Với adjacent tones, adjacent diễn tả các tông màu gần nhau để so sánh trước khi chọn màu tấm.",
+      "reasons": [
+        "Adjacent không chỉ mức độ phổ biến của màu.",
+        "Không có nghĩa cao hơn hay ở phía trên.",
+        "Đúng: Với adjacent tones, adjacent diễn tả các tông màu gần nhau để so sánh trước khi chọn màu tấm.",
+        "Không chỉ giá đắt của mẫu màu."
+      ],
+      "evidence": "customers are advised to order samples in several adjacent tones before selecting a panel color.",
+      "evidenceVi": "Khách được khuyên đặt mẫu ở vài tông màu gần nhau trước khi chọn màu tấm."
+    },
+    "v86-to-lr04-ocean-p7-r91-q2": {
+      "sha": "0b1b6c4ff435e33fe4802e416d99e497471a55483ea9f4491a68ea52d4ad9779",
+      "why": "Do màu trên màn hình có thể không chính xác, khách được khuyên so sánh nhiều mẫu có tông màu tương tự trước khi chọn.",
+      "reasons": [
+        "Mẫu chỉ giúp chọn màu, không phải tấm lắp cố định.",
+        "Màu màn hình có thể khác, không nên chỉ nhìn máy tính.",
+        "Đơn này ghi mẫu 0 đô; không có khuyến nghị trả tiền từng mẫu.",
+        "Đúng: Do màu trên màn hình có thể không chính xác, khách được khuyên so sánh nhiều mẫu có tông màu tương tự trước khi chọn."
+      ],
+      "evidence": "Because screen colors may vary, customers are advised to order samples in several adjacent tones before selecting a panel color.",
+      "evidenceVi": "Do màu màn hình có thể khác nhau, khách được khuyên đặt mẫu ở nhiều tông màu gần nhau trước khi chọn màu tấm."
+    },
+    "v86-to-lr04-ocean-p7-r91-q3": {
+      "sha": "1f468503b903d822306945b5d5078b12540b76e5323507c6814f8763db8fb7c8",
+      "why": "Đơn 5821 sử dụng giao nhanh, mà trang sản phẩm quy định đơn express tới trong vòng hai ngày làm việc.",
+      "reasons": [
+        "Hóa đơn ghi ba thùng, không phải bốn.",
+        "Đơn chọn express giá 18 đô, không giao tiêu chuẩn miễn phí.",
+        "Có ba mẫu màu được ghi trong đơn.",
+        "Đúng: Đơn 5821 sử dụng giao nhanh, mà trang sản phẩm quy định đơn express tới trong vòng hai ngày làm việc."
+      ],
+      "evidence": "express orders arrive within two business days. … Express shipping — $18.00",
+      "evidenceVi": "Đơn giao nhanh đến trong vòng hai ngày làm việc. Vận chuyển nhanh 18 đô."
+    },
+    "v86-to-lr04-ocean-p7-r91-q4": {
+      "sha": "b4289d5f136a66fa38162a3979da2b9e63da850c1abb4ac545130c1badcac1dd",
+      "why": "Ortiz nói thích Harbor Blue đã đặt và muốn so với tông gần đó trước khi lắp tại phòng hội nghị.",
+      "reasons": [
+        "Đúng: Ortiz nói thích Harbor Blue đã đặt và muốn so với tông gần đó trước khi lắp tại phòng hội nghị.",
+        "Moss Green được đặt làm mẫu, không phải màu ưa thích được nêu.",
+        "Cô có sở thích cụ thể cho Harbor Blue.",
+        "Fog Gray là màu hàng bị giao nhầm, không phải màu mong muốn."
+      ],
+      "evidence": "Please send the color I ordered and include two additional samples close to Harbor Blue. I like that shade",
+      "evidenceVi": "Xin gửi màu tôi đã đặt và kèm hai mẫu gần Harbor Blue. Tôi thích tông đó."
+    },
+    "v86-to-lr04-ocean-p7-r91-q5": {
+      "sha": "276e024914c33fa75c3df4dab0a5105fef6ab3c04ce998ddf38e2600e21f8462",
+      "why": "Ba thùng thực tế là màu Fog Gray trong khi đơn và phiếu đóng gói ghi Harbor Blue, tức giao sai màu.",
+      "reasons": [
+        "Đơn đã đến sáng nay, không nói sau quá trình lắp đặt.",
+        "Đúng: Ba thùng thực tế là màu Fog Gray trong khi đơn và phiếu đóng gói ghi Harbor Blue, tức giao sai màu.",
+        "Chỉ có một khoản giao nhanh 18 đô, không báo tính hai lần.",
+        "Không phàn nàn kích thước mẫu nhỏ hơn quảng cáo."
+      ],
+      "evidence": "the three panel boxes are Fog Gray rather than Harbor Blue. The packing slip lists Harbor Blue, so the label and contents do not match.",
+      "evidenceVi": "Ba thùng tấm màu Fog Gray chứ không phải Harbor Blue; phiếu đóng gói ghi Harbor Blue nên nhãn và nội dung không khớp."
+    },
+    "v86-to-lr04-ocean-p7-r48-q1": {
+      "sha": "407036d3d7a1ac14cf7b06ba5e3d277c17e2194d63cfc4d120037fad3233d84c",
+      "why": "Email đầu thông báo chạy thử chức năng đặt bàn trên ứng dụng công ty cho tầng ba, từ 9/9 đến 4/10.",
+      "reasons": [
+        "Không yêu cầu nhân viên gửi chi phí đi lại.",
+        "Đúng: Email đầu thông báo chạy thử chức năng đặt bàn trên ứng dụng công ty cho tầng ba, từ 9/9 đến 4/10.",
+        "Không thông báo hủy hội thảo tại nơi làm việc.",
+        "Không có thực đơn căng tin mới."
+      ],
+      "evidence": "From September 9 to October 4, employees on the third floor will test a desk-booking feature in the company app.",
+      "evidenceVi": "Từ 9/9 tới 4/10, nhân viên tầng ba thử tính năng đặt bàn trên ứng dụng công ty."
+    },
+    "v86-to-lr04-ocean-p7-r48-q2": {
+      "sha": "3bdc6d9e0f2e58a9fd88c5579102da8cba2434579a8a5a3c5c1505a83adedee4",
+      "why": "Chức năng cho phép nhân viên đặt trước một vị trí làm việc tối đa năm ngày.",
+      "reasons": [
+        "Không giới hạn chỉ đặt ngay trong ngày.",
+        "Đúng: Chức năng cho phép nhân viên đặt trước một vị trí làm việc tối đa năm ngày.",
+        "Không thể đặt trước tới bảy ngày theo quy định.",
+        "Không nêu chức năng đặt trước một tháng."
+      ],
+      "evidence": "The feature allows staff members to reserve a workstation up to five days in advance.",
+      "evidenceVi": "Tính năng cho phép nhân viên đặt trước chỗ làm việc tối đa năm ngày."
+    },
+    "v86-to-lr04-ocean-p7-r48-q3": {
+      "sha": "142552b50394db3f8af79d1f811361adc225289717ad89d053c6c4163955fb23",
+      "why": "Ravi cần màn hình đôi nhưng bàn 3B chỉ có một; Naomi khuyên đổi sang bàn có biểu tượng xanh.",
+      "reasons": [
+        "Không cần nộp các khoản chi phí đi lại.",
+        "Không yêu cầu hủy cuộc đánh giá thiết kế cần hai màn.",
+        "Đúng: Ravi cần màn hình đôi nhưng bàn 3B chỉ có một; Naomi khuyên đổi sang bàn có biểu tượng xanh.",
+        "Thẻ khách không liên quan tới yêu cầu hai màn hình."
+      ],
+      "evidence": "Please switch to a desk with a blue icon. Desk 3B has only one monitor.",
+      "evidenceVi": "Hãy chuyển sang bàn có biểu tượng xanh. Bàn 3B chỉ có một màn hình."
+    },
+    "v86-to-lr04-ocean-p7-r48-q4": {
+      "sha": "f60be8259253d5f6f5070385a61871e1ae647021fc3ee7f2cf3e8dc79e8293f8",
+      "why": "Chỗ làm việc cho khách phải yêu cầu qua lễ tân vì thẻ ra vào của khách được cấp riêng ngoài quy trình ứng dụng.",
+      "reasons": [
+        "Không nói toàn bộ bàn khách có hai màn hình.",
+        "Đúng: Chỗ làm việc cho khách phải yêu cầu qua lễ tân vì thẻ ra vào của khách được cấp riêng ngoài quy trình ứng dụng.",
+        "Không có quy định khách bị cấm lên tầng ba.",
+        "Không nói ứng dụng lỗi ở bộ phận lễ tân."
+      ],
+      "evidence": "Visitor workstations must still be requested through Reception because guest access badges are issued separately.",
+      "evidenceVi": "Chỗ làm việc của khách vẫn phải yêu cầu qua Lễ tân vì thẻ vào của khách được cấp riêng."
+    },
+    "v86-to-lr04-ocean-p7-r48-q5": {
+      "sha": "6ffbd3bab924e3fddf9509712f80721572f6d4ebd830f58781a587f92e3e54c0",
+      "why": "Email yêu cầu nhân viên gửi nhận xét qua biểu mẫu phản hồi chậm nhất ngày 7/10.",
+      "reasons": [
+        "Thứ Năm là ngày Ravi đặt bàn, không phải hạn phản hồi chung.",
+        "Năm ngày là giới hạn đặt chỗ trước, không phải thời hạn gửi phản hồi.",
+        "Đúng: Email yêu cầu nhân viên gửi nhận xét qua biểu mẫu phản hồi chậm nhất ngày 7/10.",
+        "Ngày 9/9 là ngày bắt đầu chạy thử tính năng."
+      ],
+      "evidence": "Please submit comments through the feedback form by October 7.",
+      "evidenceVi": "Vui lòng gửi nhận xét qua biểu mẫu phản hồi chậm nhất ngày 7 tháng 10."
+    },
+    "v86-to-lr04-ocean-p7-r40-q1": {
+      "sha": "1931357411fcf0c341bebdf607a11468d4a48b0fadd19e7b618f60ce0ed3c846",
+      "why": "Thông báo giải thích lịch và các công việc chuẩn bị chuyển phòng marketing lên tầng 12 ngày 14/6.",
+      "reasons": [
+        "Đúng: Thông báo giải thích lịch và các công việc chuẩn bị chuyển phòng marketing lên tầng 12 ngày 14/6.",
+        "Không nêu chính sách tuyển dụng nhân sự mới.",
+        "Không yêu cầu lập dự toán ngân sách.",
+        "Không liên quan đến khảo sát khách hàng."
+      ],
+      "evidence": "Harbor Analytics will relocate its marketing department to the twelfth floor on June 14.",
+      "evidenceVi": "Harbor Analytics chuyển phòng marketing lên tầng mười hai vào ngày 14/6."
+    },
+    "v86-to-lr04-ocean-p7-r40-q2": {
+      "sha": "8625c72533d7642fa6b0657c710c80953237142bd5992c393b47de18ffec2610",
+      "why": "Mọi máy tính cần ngắt kết nối chậm nhất 5 giờ chiều ngày 13/6 để phục vụ chuyển chỗ hôm sau.",
+      "reasons": [
+        "Đúng: Mọi máy tính cần ngắt kết nối chậm nhất 5 giờ chiều ngày 13/6 để phục vụ chuyển chỗ hôm sau.",
+        "Trưa 14/6 là giờ kích hoạt thẻ lên tầng mới.",
+        "Ngày 10/6 mới giao thùng vận chuyển.",
+        "Không đợi sau các cuộc gặp khách hàng mới ngắt kết nối."
+      ],
+      "evidence": "All computers must be disconnected by 5 P.M. on June 13.",
+      "evidenceVi": "Mọi máy tính phải được ngắt kết nối chậm nhất 5 giờ chiều ngày 13/6."
+    },
+    "v86-to-lr04-ocean-p7-r40-q3": {
+      "sha": "e3bf042b16000cd20c3c99352424436e69fb0d1be5a95e3688129c69bf64dee9",
+      "why": "Các cuộc gặp khách ngày 14/6 phải tổ chức tại khu vực lễ tân tầng 11 trong lúc chuyển phòng.",
+      "reasons": [
+        "Phòng đào tạo bố trí chỗ làm việc tạm cho nhân viên.",
+        "Tầng 12 mới được kích hoạt thẻ trưa 14/6, không phải nơi họp khách theo thư.",
+        "Phòng marketing đang chuyển địa điểm nên không họp như thường.",
+        "Đúng: Các cuộc gặp khách ngày 14/6 phải tổ chức tại khu vực lễ tân tầng 11 trong lúc chuyển phòng."
+      ],
+      "evidence": "Client meetings scheduled for June 14 should take place in the reception area on the eleventh floor.",
+      "evidenceVi": "Các cuộc gặp khách dự kiến ngày 14/6 nên diễn ra ở khu vực lễ tân tầng mười một."
+    },
+    "v86-to-lr04-ocean-p7-r40-q4": {
+      "sha": "a2e82e6f5ea1409a46a854cdca13d4e6247f7c73f42fabd80ad0578b212365aa",
+      "why": "Những vật dễ vỡ như giải thưởng hoặc thiết bị điện tử cá nhân phải được nhân viên tự mang để tránh hư trong chuyển kho.",
+      "reasons": [
+        "Không yêu cầu tự mang điện thoại văn phòng.",
+        "Đúng: Những vật dễ vỡ như giải thưởng hoặc thiết bị điện tử cá nhân phải được nhân viên tự mang để tránh hư trong chuyển kho.",
+        "Nhãn in phải dán lên thùng, không phải vật phải tự mang.",
+        "Thùng chuyển đồ được giao ngày 10/6; chỉ yêu cầu dán nhãn trước khi rời."
+      ],
+      "evidence": "Fragile items, such as awards or personal electronics, should be carried by employees.",
+      "evidenceVi": "Đồ dễ vỡ như giải thưởng hoặc thiết bị điện tử cá nhân nên được nhân viên tự mang."
+    },
+    "v86-to-lr04-ocean-p7-r40-q5": {
+      "sha": "92578e2a15bf792e724f599e74f823cb5b1b8cbf1f632c02a7f870df5fc7c326",
+      "why": "Bộ phận cơ sở vật chất xác nhận số máy lẻ điện thoại vẫn giữ nguyên sau khi chuyển phòng.",
+      "reasons": [
+        "Phòng gặp khách ngày chuyển được đổi sang lễ tân tầng 11.",
+        "Vị trí máy tính thay đổi khi chuyển lên tầng mới.",
+        "Đúng: Bộ phận cơ sở vật chất xác nhận số máy lẻ điện thoại vẫn giữ nguyên sau khi chuyển phòng.",
+        "Thẻ ra vào tầng mới được kích hoạt theo giờ mới, không nêu vẫn nguyên."
+      ],
+      "evidence": "Your phone extensions will remain the same after the move.",
+      "evidenceVi": "Số máy lẻ điện thoại của bạn vẫn giữ nguyên sau khi chuyển."
+    }
+  }
+}

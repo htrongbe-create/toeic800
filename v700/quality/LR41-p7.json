@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR41",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr41-p7-01-q1": {
+      "sha": "d96828ad3cab27312412ac72b874be002ef574a78f5b8af2530cdb06d4ddf086",
+      "why": "Khách mua trực tuyến có thể nhận tất cả đơn tại một quầy có nhân viên ở lối đông.",
+      "reasons": [
+        "Đúng: Khách mua trực tuyến có thể nhận tất cả đơn tại một quầy có nhân viên ở lối đông.",
+        "Không quy định nhận hàng vào các ngày riêng.",
+        "Đã thanh toán trước, không yêu cầu trả lại tiền.",
+        "Hình thức mới là đến nhận, không giao tận nhà."
+      ],
+      "evidence": "Online orders for the weekly market can now be collected from a staffed counter at the east entrance.",
+      "evidenceVi": "Đơn trực tuyến của chợ tuần nay có thể nhận tại quầy có nhân viên ở lối phía đông."
+    },
+    "v700-lr41-p7-01-q2": {
+      "sha": "3bead5f0505f16d120e1cc75a51037a84b9d42202f541b1eabfa192d7f984f8e",
+      "why": "Khi nhận hàng, khách phải trình tin nhắn xác nhận được gửi sau khi thanh toán.",
+      "reasons": [
+        "Giỏ đánh số do quầy chuẩn bị, không mang từ nhà.",
+        "Không cần thẻ thành viên khi nhận.",
+        "Đúng: Khi nhận hàng, khách phải trình tin nhắn xác nhận được gửi sau khi thanh toán.",
+        "Không yêu cầu danh bạ nhà bán hàng."
+      ],
+      "evidence": "When collecting an order, customers must show the confirmation message received after payment.",
+      "evidenceVi": "Khi nhận đơn, khách phải trình tin xác nhận nhận sau thanh toán."
+    },
+    "v700-lr41-p7-01-q3": {
+      "sha": "7becd5fcce25362bde7df41899412b5126c1e0e44172a964eb64ba6ffe9d7c9a",
+      "why": "[2] nối sau việc phải tới từng người bán, This chỉ bất tiện ấy đối với khách mua từ nhiều nơi.",
+      "reasons": [
+        "[4] sau hướng dẫn xuất trình xác nhận, không còn nói cách nhận cũ.",
+        "[1] trước khi nêu quy định tới từng người bán.",
+        "Đúng: [2] nối sau việc phải tới từng người bán, This chỉ bất tiện ấy đối với khách mua từ nhiều nơi.",
+        "[3] sau thông tin giỏ đánh số, đã chuyển sang quy trình mới."
+      ],
+      "evidence": "Until recently, customers had to approach each vendor separately to collect their purchases. [2]",
+      "evidenceVi": "Trước đây khách phải tới từng người bán riêng để nhận hàng. [2]"
+    },
+    "v700-lr41-p7-02-q1": {
+      "sha": "7361266fa3f37650a43bb556d0279322f307d76054e0156aab5fa6a9f0d2c253",
+      "why": "Chú thích ảnh hồ Stonebank bị ghi nhầm thành hồ Pinewater, sai tên địa điểm.",
+      "reasons": [
+        "Không nêu sai tổng cự ly đi bộ.",
+        "Đúng: Chú thích ảnh hồ Stonebank bị ghi nhầm thành hồ Pinewater, sai tên địa điểm.",
+        "Nội dung mô tả chính xác, không cần sửa.",
+        "Không báo thiếu ảnh trong bố cục."
+      ],
+      "evidence": "the caption under the photo of Stonebank Lake incorrectly identifies it as Pinewater Lake.",
+      "evidenceVi": "Chú thích dưới ảnh hồ Stonebank ghi nhầm thành hồ Pinewater."
+    },
+    "v700-lr41-p7-02-q2": {
+      "sha": "6eaa43be915820a2a39216128f5b13cc4215a8887faf4956ca6b6d4b85908f6e",
+      "why": "Mô tả văn bản chính và chú thích trang đối diện đều đúng nên giữ nguyên cả hai.",
+      "reasons": [
+        "Không giữ tên sai trong chú thích cần sửa.",
+        "Đúng: Mô tả văn bản chính và chú thích trang đối diện đều đúng nên giữ nguyên cả hai.",
+        "Chú thích sai là phần duy nhất phải sửa.",
+        "Hạn in cũng được giữ nhưng đây không phải nội dung cần xác định."
+      ],
+      "evidence": "The description in the main text is correct, so we do not need to alter that section. The image caption on the facing page is also accurate and should remain unchanged.",
+      "evidenceVi": "Mô tả trong văn bản chính đúng, không cần đổi. Chú thích ảnh trang đối diện cũng đúng và phải giữ nguyên."
+    },
+    "v700-lr41-p7-02-q3": {
+      "sha": "aa2a661f1eb7171c0f97f0660e682aedbafa9c3a13450e47e5f3b88041ba32d9",
+      "why": "Isabel cần bản in thử đã chỉnh muộn nhất 3 giờ chiều thứ Năm để kịp hạn in.",
+      "reasons": [
+        "Phải sửa bản in thử trước khi in.",
+        "Không yêu cầu gửi sáng thứ Sáu.",
+        "Đúng: Isabel cần bản in thử đã chỉnh muộn nhất 3 giờ chiều thứ Năm để kịp hạn in.",
+        "Không đặt hạn trưa thứ Tư."
+      ],
+      "evidence": "return a revised proof by 3 P.M. Thursday so the printing deadline can be met.",
+      "evidenceVi": "Trả bản in thử đã sửa chậm nhất 3 giờ chiều thứ Năm để kịp hạn in."
+    },
+    "v700-lr41-p7-03-q1": {
+      "sha": "44f4187363d7671837b8cea6e18ab0bdc0ba9c8c37ebf113021e8f52c94d56f9",
+      "why": "Luống nâng giúp người làm vườn lớn tuổi chăm cây mà không phải quỳ xuống.",
+      "reasons": [
+        "Không nêu mục đích thu gom nước mưa.",
+        "Không đề cập lưu dụng cụ bên dưới.",
+        "Đúng: Luống nâng giúp người làm vườn lớn tuổi chăm cây mà không phải quỳ xuống.",
+        "Không nói đưa luống vào trong nhà."
+      ],
+      "evidence": "The beds are designed to allow older gardeners to tend plants without kneeling.",
+      "evidenceVi": "Luống được thiết kế để người làm vườn lớn tuổi chăm cây không phải quỳ."
+    },
+    "v700-lr41-p7-03-q2": {
+      "sha": "87d982e1a48fe6cdbbf0f42a308e4b843a8ac60eaf3da2af829e8632bcdf18d7",
+      "why": "Nhóm nhận pallet gỗ vận chuyển từ kho địa phương và chỉ trả tiền vít, lớp phủ.",
+      "reasons": [
+        "Vít là vật liệu phải trả tiền.",
+        "Không nêu đất nhận từ kho.",
+        "Lớp phủ bảo vệ được nhóm mua.",
+        "Đúng: Nhóm nhận pallet gỗ vận chuyển từ kho địa phương và chỉ trả tiền vít, lớp phủ."
+      ],
+      "evidence": "The group received the pallets from a local warehouse and paid only for screws and a protective finish.",
+      "evidenceVi": "Nhóm nhận pallet từ kho địa phương và chỉ trả tiền vít và lớp phủ bảo vệ."
+    },
+    "v700-lr41-p7-03-q3": {
+      "sha": "e69c25ca9096c86812f85336c08c57dd365137c7ef19983659c68147ef23b06e",
+      "why": "Sáu luống nữa sẽ được đặt làm nếu sáu luống hiện có được người dùng đón nhận trong mùa hè.",
+      "reasons": [
+        "Không đề xuất bán khu vườn cộng đồng.",
+        "Không đợi luống hỏng vì mùa đông.",
+        "Không phụ thuộc kho bắt đầu bán pallet.",
+        "Đúng: Sáu luống nữa sẽ được đặt làm nếu sáu luống hiện có được người dùng đón nhận trong mùa hè."
+      ],
+      "evidence": "the garden committee plans to commission a further six if the initial beds prove popular during the summer.",
+      "evidenceVi": "Ủy ban vườn định đặt thêm sáu luống nếu các luống ban đầu được ưa chuộng trong mùa hè."
+    },
+    "v700-lr41-p7-04-q1": {
+      "sha": "cf30aa15f0b7a3813c793d44b7371da5e90e6d46eed39c762c79d3c45593ad2e",
+      "why": "Khách đặt cốc dành người thuận tay trái, nên logo phải in về phía đối diện.",
+      "reasons": [
+        "Cần vẫn có logo nhưng đổi mặt in.",
+        "Không yêu cầu đổi màu quai cầm.",
+        "Đúng: Khách đặt cốc dành người thuận tay trái, nên logo phải in về phía đối diện.",
+        "Không nói giảm số lượng cốc đặt."
+      ],
+      "evidence": "The client specifically requested mugs for left-handed users. We need the logo printed on the other side.",
+      "evidenceVi": "Khách yêu cầu cốc cho người thuận tay trái. Cần in logo mặt bên kia."
+    },
+    "v700-lr41-p7-04-q2": {
+      "sha": "a1d1ebb4ffabcb7b4ce7cb3d87aa2d08db4705bdb4bbd79c4e69a452c4f9bb2d",
+      "why": "Những cốc còn lại chưa in nên nhà sản xuất vẫn có thể sửa hướng đặt logo.",
+      "reasons": [
+        "Không nói cốc là chất liệu giấy.",
+        "Đúng: Những cốc còn lại chưa in nên nhà sản xuất vẫn có thể sửa hướng đặt logo.",
+        "Sự kiện của khách không bị hủy.",
+        "Chỉ mẫu đến, các cốc còn lại chưa hoàn thành."
+      ],
+      "evidence": "the remaining blank mugs have not yet been printed.",
+      "evidenceVi": "Những cốc trống còn lại chưa được in."
+    },
+    "v700-lr41-p7-04-q3": {
+      "sha": "ccf4b45ac297d6f907a7f8b28c2bc947d4f94c884032fc6b1923e7172572b211",
+      "why": "Elora sẽ yêu cầu gửi một mẫu sửa hướng in logo trước khi hoàn thành đơn đặt.",
+      "reasons": [
+        "Không đề nghị hoàn toàn bộ tiền.",
+        "Không yêu cầu bỏ quai cầm của cốc.",
+        "Không cần danh sách khách hàng trước.",
+        "Đúng: Elora sẽ yêu cầu gửi một mẫu sửa hướng in logo trước khi hoàn thành đơn đặt."
+      ],
+      "evidence": "Ask them to adjust the print orientation and send one corrected sample before completing the order.",
+      "evidenceVi": "Nhờ họ chỉnh hướng in và gửi một mẫu đã sửa trước khi hoàn thành đơn."
+    },
+    "v700-lr41-p7-05-q1": {
+      "sha": "1eb5cae6bdc646f9d06cc63f2d4f9f9c8995972167382b042e34acf17a055f1c",
+      "why": "Khu trước dành người cần ghế không bậc hoặc tầm nhìn rõ tới màn hình phụ đề.",
+      "reasons": [
+        "Không dành cho người mua đồ ăn uống.",
+        "Khách đến muộn có thể phải chờ ngoài.",
+        "Đúng: Khu trước dành người cần ghế không bậc hoặc tầm nhìn rõ tới màn hình phụ đề.",
+        "Không dành riêng cho trẻ em."
+      ],
+      "evidence": "A small section at the front is reserved for visitors who request step-free seating or need a clear view of the caption screen.",
+      "evidenceVi": "Khu nhỏ phía trước dành khách cần chỗ không bậc hoặc tầm nhìn rõ màn phụ đề."
+    },
+    "v700-lr41-p7-05-q2": {
+      "sha": "f723f9b3e55ae41e490f2d219e8f17f1f7b4567a31f96d4a109d1eb02862eac5",
+      "why": "Ghế đã dành nhưng không sử dụng được giải phóng cho khách khác mười phút trước buổi nói.",
+      "reasons": [
+        "Không chuyển ghế ra cuối hội trường.",
+        "Đúng: Ghế đã dành nhưng không sử dụng được giải phóng cho khách khác mười phút trước buổi nói.",
+        "Không áp dụng phí hủy chỗ.",
+        "Không giữ ghế trống tới khi kết thúc."
+      ],
+      "evidence": "Staff will release any unused reservations in that section ten minutes before the talk starts.",
+      "evidenceVi": "Nhân viên giải phóng các chỗ dành không dùng tại khu ấy mười phút trước giờ nói."
+    },
+    "v700-lr41-p7-05-q3": {
+      "sha": "3b8caddc9240d8f51c2702a1c26d4d66ac06d11ccbccc3dac68895a154704690",
+      "why": "[2] nối ngay sau khu dành riêng, giải thích lý do ngoại lệ của quy tắc đến trước được trước.",
+      "reasons": [
+        "[1] chưa đưa ra ngoại lệ cho ghế phía trước.",
+        "[4] sau cách giải phóng chỗ không dùng, quá xa giới thiệu ngoại lệ.",
+        "Đúng: [2] nối ngay sau khu dành riêng, giải thích lý do ngoại lệ của quy tắc đến trước được trước.",
+        "[3] đã chuyển sang cách yêu cầu ghế qua mạng, kém trực tiếp."
+      ],
+      "evidence": "A small section at the front is reserved for visitors who request step-free seating or need a clear view of the caption screen. [2]",
+      "evidenceVi": "Khu nhỏ phía trước dành khách cần ghế không bậc hoặc nhìn rõ màn phụ đề. [2]"
+    },
+    "v700-lr41-p7-06-q1": {
+      "sha": "184119c3ea842b8156024fae91d12f7060d0df8b6ee26513543a575a538750e8",
+      "why": "Trailbox Mini đổi tên thành Trailbox Go từ ngày 1 tháng Sáu và bao bì mới xuất hiện dần.",
+      "reasons": [
+        "Không thay đổi chính chiếc loa hay kích cỡ.",
+        "Không thu hồi loa đã bán trước.",
+        "Phụ kiện cũ vẫn tương thích, không đổi cổng.",
+        "Đúng: Trailbox Mini đổi tên thành Trailbox Go từ ngày 1 tháng Sáu và bao bì mới xuất hiện dần."
+      ],
+      "evidence": "will be renamed the Trailbox Go from June 1. The new packaging will appear gradually as existing stock is sold.",
+      "evidenceVi": "Đổi tên thành Trailbox Go từ 1 tháng Sáu. Bao bì mới xuất hiện dần khi hàng cũ bán hết."
+    },
+    "v700-lr41-p7-06-q2": {
+      "sha": "8ebb50b5f01db5be63da0be073bbe0255c71660566b3272cbaac83529dcc24ab",
+      "why": "Nhà bán lẻ cần cập nhật danh mục sản phẩm trực tuyến chậm nhất ngày 1 tháng Sáu.",
+      "reasons": [
+        "Đúng: Nhà bán lẻ cần cập nhật danh mục sản phẩm trực tuyến chậm nhất ngày 1 tháng Sáu.",
+        "Vẫn bán hàng trong bao cũ tới khi hết.",
+        "Không cần đặt mua phụ kiện mới.",
+        "Không phải trả lại toàn bộ hàng Mini."
+      ],
+      "evidence": "Retailers should update their online product listings by June 1",
+      "evidenceVi": "Nhà bán lẻ cần cập nhật danh mục sản phẩm trực tuyến chậm nhất 1 tháng Sáu."
+    },
+    "v700-lr41-p7-06-q3": {
+      "sha": "6ab230ca6726190b480d8a63f5baa1a3501288243332089b6b36d6ea717b4f94",
+      "why": "Tất cả phụ kiện dành cho Mini vẫn sử dụng được với Go vì loa không đổi.",
+      "reasons": [
+        "Không nói ngừng bán phụ kiện Mini.",
+        "Không cần kỹ thuật viên sửa phụ kiện.",
+        "Không yêu cầu đổi phụ kiện miễn phí.",
+        "Đúng: Tất cả phụ kiện dành cho Mini vẫn sử dụng được với Go vì loa không đổi."
+      ],
+      "evidence": "all accessories designed for the Mini are compatible with the Go.",
+      "evidenceVi": "Mọi phụ kiện thiết kế cho Mini tương thích với Go."
+    },
+    "v700-lr41-p7-07-q1": {
+      "sha": "ccc8a6fa325c91c0d8c5a1689ea51c5296a37c4466cb9f0b8a5dee9a330067a7",
+      "why": "Từ tuần tới, khách có thể yêu cầu bản số hóa báo thập niên 1950 thay vì cầm bản gốc.",
+      "reasons": [
+        "Không mở dịch vụ phục chế ảnh cá nhân.",
+        "Đúng: Từ tuần tới, khách có thể yêu cầu bản số hóa báo thập niên 1950 thay vì cầm bản gốc.",
+        "Không bán các ấn bản báo gốc.",
+        "Không đề cập giao tập báo đến nhà."
+      ],
+      "evidence": "Starting next week, visitors may request digital copies of newspapers from the 1950s rather than handling the original volumes.",
+      "evidenceVi": "Từ tuần tới, khách có thể yêu cầu bản số hóa báo những năm 1950 thay vì dùng tập gốc."
+    },
+    "v700-lr41-p7-07-q2": {
+      "sha": "cc86ebb41b019f50556a832128784fa7d3f001c42cbb357f1b7329503897350d",
+      "why": "Mười trang miễn phí, năm trang thêm giá 20 cent/trang, tổng phí là một đô.",
+      "reasons": [
+        "Đúng: Mười trang miễn phí, năm trang thêm giá 20 cent/trang, tổng phí là một đô.",
+        "Hai đô tương ứng mười trang tính phí.",
+        "20 cent chỉ là giá một trang thêm.",
+        "Ba đô tính cả 15 trang, bỏ qua miễn phí."
+      ],
+      "evidence": "The service is free for up to ten individual pages per visit. Additional pages cost twenty cents each",
+      "evidenceVi": "Dịch vụ miễn phí tới mười trang mỗi lượt. Trang thêm giá 20 cent mỗi trang."
+    },
+    "v700-lr41-p7-07-q3": {
+      "sha": "3b2d5796ced08778e41f3b8603515739d0ca08df001519b70c8f5e7e88902261",
+      "why": "Số hóa toàn bộ ấn bản cần nhiều thời gian nhân viên hơn nên yêu cầu đặt trước.",
+      "reasons": [
+        "Đúng: Số hóa toàn bộ ấn bản cần nhiều thời gian nhân viên hơn nên yêu cầu đặt trước.",
+        "Vẫn có thể yêu cầu toàn bộ ấn bản số.",
+        "Không nói ấn bản ở nơi lưu trữ khác.",
+        "Không nói đóng cửa cuối tuần."
+      ],
+      "evidence": "Requests for complete newspaper editions must be made in advance, as these require more staff time.",
+      "evidenceVi": "Yêu cầu toàn bộ ấn bản báo phải đặt trước vì cần nhiều thời gian nhân viên hơn."
+    },
+    "v700-lr41-p7-08-q1": {
+      "sha": "5fbef805d8835a2a214045f2d6ccb882e047a804edc031d4016aa0d64870679e",
+      "why": "Indra đánh giá hữu ích nhất trình diễn độ mịn khi xay ảnh hưởng hương vị cà phê ra sao.",
+      "reasons": [
+        "Không nhắc lịch sử sản xuất cà phê.",
+        "Đúng: Indra đánh giá hữu ích nhất trình diễn độ mịn khi xay ảnh hưởng hương vị cà phê ra sao.",
+        "Không học so sánh giá hạt theo vùng.",
+        "Không nói trang trí quán cà phê."
+      ],
+      "evidence": "found the demonstration of how grind size affects flavor particularly useful.",
+      "evidenceVi": "Thấy phần trình diễn kích cỡ xay ảnh hưởng hương vị đặc biệt hữu ích."
+    },
+    "v700-lr41-p7-08-q2": {
+      "sha": "454daf1a674ec6d80cc02952a675538e350eb5c93edc0f49cd6c85e8fc8a7e49",
+      "why": "Các con số chỉnh trên máy xay ở nhà khác mẫu trình diễn, khiến khó áp dụng bài học.",
+      "reasons": [
+        "Đúng: Các con số chỉnh trên máy xay ở nhà khác mẫu trình diễn, khiến khó áp dụng bài học.",
+        "Giáo viên đã trình diễn thiết bị.",
+        "Học viên được khuyến khích so sánh kết quả.",
+        "Không đề cập thiếu nguyên liệu theo công thức."
+      ],
+      "evidence": "the settings on my home machine use different numbers from the demonstration model.",
+      "evidenceVi": "Các mức trên máy ở nhà tôi dùng số khác mẫu trình diễn."
+    },
+    "v700-lr41-p7-08-q3": {
+      "sha": "8703b9b62a06eb92eaa06d0fee9677feb20e73fbdca8946b80134bff375ef0e0",
+      "why": "Indra đề nghị cho học viên mang máy xay riêng tới lớp để áp dụng thiết lập thực tế.",
+      "reasons": [
+        "Đúng: Indra đề nghị cho học viên mang máy xay riêng tới lớp để áp dụng thiết lập thực tế.",
+        "Indra thích phần trình diễn, không muốn bỏ.",
+        "Không yêu cầu tặng hạt cà phê miễn phí.",
+        "Không đề xuất thay giáo viên hiện tại."
+      ],
+      "evidence": "One improvement would be to allow customers to bring their own grinder to the class.",
+      "evidenceVi": "Một cải tiến là cho khách mang máy xay của mình tới lớp."
+    },
+    "v700-lr41-p7-09-q1": {
+      "sha": "fa4d83413065fdafba7a5e12b3db4cd4f582cf1a5aebe57f7177b566cd06b194",
+      "why": "Người trưng bày có thể dỡ từ xe cá nhân tại bãi khách sau 11 giờ sáng.",
+      "reasons": [
+        "Không cho dỡ hàng xe cá nhân trong bãi trước 7 giờ.",
+        "Không được dỡ vào mọi lúc sáng.",
+        "Đúng: Người trưng bày có thể dỡ từ xe cá nhân tại bãi khách sau 11 giờ sáng.",
+        "Khách tới lúc 1:30 nhưng có thể dỡ trước đó."
+      ],
+      "evidence": "Exhibitors may unload from private cars in the visitor parking lot after 11:00 A.M.",
+      "evidenceVi": "Người trưng bày có thể dỡ từ xe riêng tại bãi khách sau 11 giờ sáng."
+    },
+    "v700-lr41-p7-09-q2": {
+      "sha": "cac9525d7affa9242ad3fdb69a0f0ef50cc32f146594546b1e6600f9158755a8",
+      "why": "Sau dỡ hàng, người trưng bày phải chuyển xe sang chỗ đỗ thông thường ngay.",
+      "reasons": [
+        "Đúng: Sau dỡ hàng, người trưng bày phải chuyển xe sang chỗ đỗ thông thường ngay.",
+        "Không cần lấy vé khách ngay sau dỡ.",
+        "Không để xe cạnh lối giao hàng.",
+        "Không có yêu cầu tháo toàn bộ biển trong sảnh."
+      ],
+      "evidence": "provided that they move their cars to regular spaces immediately after unloading.",
+      "evidenceVi": "Với điều kiện họ chuyển xe sang chỗ đỗ thường ngay sau khi dỡ."
+    },
+    "v700-lr41-p7-09-q3": {
+      "sha": "55707ebddff075301225d09e8c230dc0ef7105ca0eb9ce879f09f97d335a8117",
+      "why": "Hạn dọn hộp lúc 1 giờ chiều, khách vào 1:30, chênh đúng ba mươi phút.",
+      "reasons": [
+        "Một giờ trước 1:30 là 12:30, không phải hạn.",
+        "Đúng: Hạn dọn hộp lúc 1 giờ chiều, khách vào 1:30, chênh đúng ba mươi phút.",
+        "Hai giờ không khớp hai mốc thời gian.",
+        "Mười phút sẽ là 1:20, quá hạn."
+      ],
+      "evidence": "All boxes must be removed from the loading area by 1:00 P.M. The hall opens to visitors at 1:30 P.M.",
+      "evidenceVi": "Phải dời mọi hộp khỏi khu bốc hàng chậm nhất 1 giờ chiều. Sảnh đón khách 1:30 chiều."
+    },
+    "v700-lr41-p7-10-q1": {
+      "sha": "bc1c4f41658452db0fb8fef1f0228c8e969dbc53f7c1c46420407c3b0e44a277",
+      "why": "Vé chưa nhận trước hoặc vào thứ Năm sẽ giữ ở quầy bán vé địa điểm lễ hội vào thứ Sáu.",
+      "reasons": [
+        "Không có điểm nhận tại ga tàu.",
+        "Quầy thư viện không làm việc thứ Sáu.",
+        "Đúng: Vé chưa nhận trước hoặc vào thứ Năm sẽ giữ ở quầy bán vé địa điểm lễ hội vào thứ Sáu.",
+        "Không giao vé về nhà khách."
+      ],
+      "evidence": "Bookings not collected by Thursday will be held at the festival venue’s box office on Friday.",
+      "evidenceVi": "Vé đặt chưa nhận chậm nhất thứ Năm được giữ tại quầy vé nơi lễ hội vào thứ Sáu."
+    },
+    "v700-lr41-p7-10-q2": {
+      "sha": "7b8b9d2a8e1b996324553412dd66f4bbfcb9e7ad250bcbf372d61e590b79e135",
+      "why": "Người giữ vé cần mang mã tham chiếu đặt chỗ khi tới nhận vé, không cần bản in xác nhận.",
+      "reasons": [
+        "Không bắt buộc bản in xác nhận.",
+        "Không yêu cầu thẻ thư viện cá nhân.",
+        "Không cần biên lai đồ ăn uống.",
+        "Đúng: Người giữ vé cần mang mã tham chiếu đặt chỗ khi tới nhận vé, không cần bản in xác nhận."
+      ],
+      "evidence": "Ticket holders should bring their booking reference number; printed confirmation messages are not necessary.",
+      "evidenceVi": "Người giữ vé nên mang mã tham chiếu đặt chỗ; không cần bản in tin xác nhận."
+    },
+    "v700-lr41-p7-11-q1": {
+      "sha": "ba8169be5545b41a6209109f66ae44c5f257f5e06ae138f001e49150b370d9cd",
+      "why": "Có 17 học sinh và hai trợ giảng cần 19 ghế hành khách; ghế người lái không tính.",
+      "reasons": [
+        "Đúng: Có 17 học sinh và hai trợ giảng cần 19 ghế hành khách; ghế người lái không tính.",
+        "12 là sức chứa xe S, không đủ.",
+        "20 là sức chứa xe L, vượt nhu cầu một.",
+        "17 bỏ qua hai trợ giảng cùng đi."
+      ],
+      "evidence": "We need transport for 17 students and two teaching assistants … The stated seating capacity excludes the driver.",
+      "evidenceVi": "Cần chở 17 học sinh và hai trợ giảng. … Sức chứa công bố không tính tài xế."
+    },
+    "v700-lr41-p7-11-q2": {
+      "sha": "fd8a97ad91f72a5e8b214f7cd58ceaffea57fc1fa0222f3e9a2fe3c256a939ec",
+      "why": "Xe L có 20 ghế chở đủ 19 người cùng lúc; đi về trước trưa nên một nửa ngày đủ.",
+      "reasons": [
+        "Xe S chỉ chở được 12 người, không đủ.",
+        "Đúng: Xe L có 20 ghế chở đủ 19 người cùng lúc; đi về trước trưa nên một nửa ngày đủ.",
+        "Hai nửa ngày xe S vẫn không đủ chỗ cùng lúc.",
+        "Hai nửa ngày xe L tốn thêm mà không cần."
+      ],
+      "evidence": "Vehicle L: 20 passenger seats, $145 per half-day. … We need transport for 17 students and two teaching assistants … The factory is thirty minutes away. The morning tour begins at 9:30 A.M. and lasts ninety minutes.",
+      "evidenceVi": "Xe L có 20 ghế, 145 đô/nửa ngày. … Cần chở 17 học sinh và hai trợ giảng. … Nhà máy cách 30 phút; tour bắt đầu 9:30, kéo dài 90 phút."
+    },
+    "v700-lr41-p7-11-q3": {
+      "sha": "0e54161e7da0b9f4ba81482d4804f2ec31a18e945ba37b2ec070856f96391249",
+      "why": "Tour 9:30 kéo dài 90 phút tới 11 giờ, thêm 30 phút đi về trường, khoảng 11:30.",
+      "reasons": [
+        "Trưa là lúc kết thúc ca thuê, không phải giờ về.",
+        "11 giờ là lúc kết thúc tour, chưa về trường.",
+        "Đúng: Tour 9:30 kéo dài 90 phút tới 11 giờ, thêm 30 phút đi về trường, khoảng 11:30.",
+        "1 giờ chiều muộn hơn thời điểm về dự kiến."
+      ],
+      "evidence": "The factory is thirty minutes away. The morning tour begins at 9:30 A.M. and lasts ninety minutes. … return to the college immediately after the tour.",
+      "evidenceVi": "Nhà máy cách 30 phút. Tour sáng bắt đầu 9:30 kéo dài 90 phút. … Về trường ngay sau tour."
+    },
+    "v700-lr41-p7-11-q4": {
+      "sha": "81fa43452bae5adcc86bed227d56d9267d613511731fe6c15a4f7296eb208d93",
+      "why": "Một nửa ngày xe L giá 145 đô, đủ 19 ghế và về trước trưa; tài xế không tính thêm.",
+      "reasons": [
+        "290 đô là thuê hai nửa ngày xe L.",
+        "95 đô thuê xe S một ca, không đủ ghế.",
+        "Đúng: Một nửa ngày xe L giá 145 đô, đủ 19 ghế và về trước trưa; tài xế không tính thêm.",
+        "190 đô là hai ca xe S, không đủ sức chứa."
+      ],
+      "evidence": "Vehicle L: 20 passenger seats, $145 per half-day. … A driver is provided without extra charge. … 17 students and two teaching assistants … The morning tour begins at 9:30 A.M. and lasts ninety minutes.",
+      "evidenceVi": "Xe L 20 ghế, 145 đô/nửa ngày. … Tài xế không phí thêm. … 17 học sinh, hai trợ giảng. … Tour 9:30, 90 phút."
+    },
+    "v700-lr41-p7-11-q5": {
+      "sha": "181c0597ee621ef99f50c430bbde932782eda656aa43f4bde1d92afa8dfbf154",
+      "why": "Số ghế công bố chỉ tính hành khách, đã loại ghế tài xế, nên không cộng người lái vào 19.",
+      "reasons": [
+        "Nhà máy không cung cấp phương tiện theo yêu cầu.",
+        "Đúng: Số ghế công bố chỉ tính hành khách, đã loại ghế tài xế, nên không cộng người lái vào 19.",
+        "Xe có tài xế, nhóm không tự lái.",
+        "Tài xế không được tính là học sinh."
+      ],
+      "evidence": "The stated seating capacity excludes the driver. A driver is provided without extra charge.",
+      "evidenceVi": "Sức chứa công bố không tính tài xế. Tài xế được cung cấp không tính thêm phí."
+    },
+    "v700-lr41-p7-12-q1": {
+      "sha": "92810812be06216f498fd4b848a90367a2681323f34722e5272eea77c2b02795",
+      "why": "18 thùng giấy, mỗi thùng 100 tờ, tương đương 1800 tờ giấy mua ban đầu.",
+      "reasons": [
+        "Đúng: 18 thùng giấy, mỗi thùng 100 tờ, tương đương 1800 tờ giấy mua ban đầu.",
+        "1200 tờ tương đương 12 thùng, không đúng.",
+        "1000 tờ tương đương 10 thùng.",
+        "180 là 18×10, nhầm số tờ mỗi thùng."
+      ],
+      "evidence": "The library purchased 18 cartons of craft paper for its summer sessions. Each carton contains 100 sheets.",
+      "evidenceVi": "Thư viện mua 18 thùng giấy thủ công. Mỗi thùng chứa 100 tờ."
+    },
+    "v700-lr41-p7-12-q2": {
+      "sha": "5ab1ed3b1601cbfdf366fa5071bea448243cac3f486c4e9c20a08ee86980f116",
+      "why": "Sau dùng 420+510 tờ và hỏng 12 tờ, còn 1800−930−12=858 tờ dùng được.",
+      "reasons": [
+        "930 là tổng đã sử dụng, không phải còn.",
+        "Đúng: Sau dùng 420+510 tờ và hỏng 12 tờ, còn 1800−930−12=858 tờ dùng được.",
+        "870 là số dư trước trừ hư hại.",
+        "780 là nhu cầu ba tuần tiếp theo."
+      ],
+      "evidence": "The library purchased 18 cartons … Each carton contains 100 sheets. The first two weeks used 420 sheets; the following two weeks used 510 sheets. … twelve sheets were damaged by spilled water yesterday",
+      "evidenceVi": "Thư viện mua 18 thùng, mỗi thùng 100 tờ; hai tuần đầu dùng 420, hai tuần sau 510. … 12 tờ bị hỏng do đổ nước hôm qua."
+    },
+    "v700-lr41-p7-12-q3": {
+      "sha": "936460b173ac9dae599d6cc2e14da8ba7130ef09c610dca7ee2e70c90ed40fb5",
+      "why": "Ba tuần còn lại dự kiến mỗi tuần 260 tờ, tổng 780 tờ.",
+      "reasons": [
+        "520 tờ là hai tuần, chưa đủ ba.",
+        "858 là tồn dùng được sau trừ hư.",
+        "260 là nhu cầu cho một tuần.",
+        "Đúng: Ba tuần còn lại dự kiến mỗi tuần 260 tờ, tổng 780 tờ."
+      ],
+      "evidence": "The remaining sessions are expected to require 260 sheets per week for three weeks.",
+      "evidenceVi": "Các buổi còn lại dự kiến cần 260 tờ mỗi tuần trong ba tuần."
+    },
+    "v700-lr41-p7-12-q4": {
+      "sha": "337668c5ee15eb65bd6a2e1ba34820edd4f3e8e674f4a08b4b4c58a088cd452d",
+      "why": "Tồn dùng được 858 tờ lớn hơn nhu cầu 780, không phải đặt thêm thùng nào.",
+      "reasons": [
+        "Ba thùng không cần vì tồn đã đủ.",
+        "Hai thùng cũng mua thừa so với nhu cầu.",
+        "Một thùng thêm cũng không cần thiết.",
+        "Đúng: Tồn dùng được 858 tờ lớn hơn nhu cầu 780, không phải đặt thêm thùng nào."
+      ],
+      "evidence": "Each carton contains 100 sheets. The first two weeks used 420 sheets; the following two weeks used 510 sheets. … 18 cartons … 260 sheets per week for three weeks. … twelve sheets were damaged",
+      "evidenceVi": "Mỗi thùng 100 tờ; đã dùng 420 và 510 tờ; mua 18 thùng. … Ba tuần mỗi tuần 260 tờ. … Hỏng 12 tờ."
+    },
+    "v700-lr41-p7-12-q5": {
+      "sha": "4642db97e429836b07bc55a12f8461d95633909749714305df3d927d5b3f8cf1",
+      "why": "Tồn dùng được 858 tờ sau khi trừ hỏng, dùng thêm 780 tờ còn 78 tờ.",
+      "reasons": [
+        "Đúng: Tồn dùng được 858 tờ sau khi trừ hỏng, dùng thêm 780 tờ còn 78 tờ.",
+        "12 là số tờ bị hỏng, không phải số dư dự kiến.",
+        "90 là số dư nếu quên trừ hư hại.",
+        "260 là nhu cầu mỗi tuần, không phải số dư."
+      ],
+      "evidence": "18 cartons … Each carton contains 100 sheets. The first two weeks used 420 sheets; the following two weeks used 510 sheets. … 260 sheets per week for three weeks. … twelve sheets were damaged",
+      "evidenceVi": "18 thùng, mỗi thùng 100 tờ; dùng 420 và 510 tờ. … Ba tuần mỗi tuần 260 tờ. … Hỏng 12 tờ."
+    },
+    "v700-lr41-p7-13-q1": {
+      "sha": "eb8092becd18fd951808f25e66a8e494d49f409b421087a190cfb0bdaa849f53",
+      "why": "Đã gửi tám trang, tối đa sáu trang, nên cần bỏ hai trang chiếu.",
+      "reasons": [
+        "Không phải xóa hết tám trang chiếu.",
+        "Xóa một vẫn còn bảy, vượt giới hạn.",
+        "Sáu là số trang tối đa còn được dùng.",
+        "Đúng: Đã gửi tám trang, tối đa sáu trang, nên cần bỏ hai trang chiếu."
+      ],
+      "evidence": "may submit up to six slides for projection. … presentation with eight slides, in PDF format.",
+      "evidenceVi": "Có thể nộp tối đa sáu trang chiếu. … Bài trình chiếu tám trang, định dạng PDF."
+    },
+    "v700-lr41-p7-13-q2": {
+      "sha": "c48439fb761a753c902d56711c5f42fe785a3d38ddd8e8416ab91ea1baea14e5",
+      "why": "Tệp đã đúng định dạng PDF bắt buộc và mở được theo kỹ thuật viên.",
+      "reasons": [
+        "Đúng: Tệp đã đúng định dạng PDF bắt buộc và mở được theo kỹ thuật viên.",
+        "Mô tả mẫu vật chưa được nộp.",
+        "Không được mang máy tính cá nhân dùng trình diễn.",
+        "Tám trang vẫn vượt mức sáu."
+      ],
+      "evidence": "Slides must be in PDF format … presentation with eight slides, in PDF format. … Your presentation file opens correctly",
+      "evidenceVi": "Trang chiếu phải là PDF. … Bài tám trang PDF. … Tệp trình chiếu mở đúng."
+    },
+    "v700-lr41-p7-13-q3": {
+      "sha": "744af644deb440a311519900860961b84087bea0b912f328d8ef738098897a30",
+      "why": "Mẫu mối nối vật lý cần mô tả một câu để đưa vào chương trình in của sự kiện.",
+      "reasons": [
+        "Không cần mô tả để nhận diện laptop.",
+        "Đúng: Mẫu mối nối vật lý cần mô tả một câu để đưa vào chương trình in của sự kiện.",
+        "Không dùng mô tả để xác định phí vào cửa.",
+        "Mẫu đã có, không cần chọn mua gỗ."
+      ],
+      "evidence": "I also need a one-sentence description of your sample joints for the printed program.",
+      "evidenceVi": "Tôi còn cần mô tả một câu về mẫu mối nối để in chương trình."
+    },
+    "v700-lr41-p7-13-q4": {
+      "sha": "9dece9363a06769b02146705ef40aeb98a229a82bb2c8636ddb7502a4c63464a",
+      "why": "Hạn nộp tệp PDF và nội dung bổ sung là trưa thứ Tư theo hướng dẫn và phản hồi kỹ thuật viên.",
+      "reasons": [
+        "Đúng: Hạn nộp tệp PDF và nội dung bổ sung là trưa thứ Tư theo hướng dẫn và phản hồi kỹ thuật viên.",
+        "Phải nộp trước trình diễn để chuẩn bị.",
+        "Thứ Ba nhận tệp ban đầu, không phải hạn sửa.",
+        "Tối thứ Năm sau thời hạn đã nêu."
+      ],
+      "evidence": "Slides must be in PDF format and supplied by Wednesday at noon. … If both items arrive by noon tomorrow, I can include them in the final preparations.",
+      "evidenceVi": "Trang chiếu PDF nộp chậm nhất trưa thứ Tư. … Nếu cả hai tới trước trưa mai, tôi có thể đưa vào chuẩn bị cuối."
+    },
+    "v700-lr41-p7-13-q5": {
+      "sha": "1310f444ed432850bad3a022bb77afbd0c2ed5aabec68e65e8c91003620879fe",
+      "why": "Linden dùng hệ thống trình chiếu được kỹ thuật viên tải lên máy tính trung tâm, không dùng laptop của mình.",
+      "reasons": [
+        "Không cần in tám trang thành áp phích.",
+        "Mẫu vật phải có mô tả cho chương trình.",
+        "Không được dùng laptop riêng trong buổi trình diễn.",
+        "Đúng: Linden dùng hệ thống trình chiếu được kỹ thuật viên tải lên máy tính trung tâm, không dùng laptop của mình."
+      ],
+      "evidence": "The fair’s technician will load all files onto one central computer. Exhibitors are not permitted to use their own laptops during demonstrations.",
+      "evidenceVi": "Kỹ thuật viên tải mọi tệp lên một máy trung tâm. Người trình diễn không được dùng laptop riêng."
+    },
+    "v700-lr41-p7-14-q1": {
+      "sha": "6c8e16759b185702a812f3551f0837b1820d17b658270cf302c54a3c324efbb0",
+      "why": "Ba món giá thường 42+36+15=93 đô được giảm; ca đong thanh lý không được giảm.",
+      "reasons": [
+        "78 đô chỉ tính bát và hộp thủy tinh.",
+        "Đúng: Ba món giá thường 42+36+15=93 đô được giảm; ca đong thanh lý không được giảm.",
+        "111 đô gồm cả món thanh lý, không đủ điều kiện giảm toàn bộ.",
+        "18 đô là giá ca đong thanh lý."
+      ],
+      "evidence": "Regular price: ceramic mixing bowl, $42. … Regular price: glass storage set, $36. … Clearance: measuring jug, $18. … Regular price: stainless-steel whisk, $15. … The member discount will be applied only to the three regular-price items.",
+      "evidenceVi": "Bát 42, hộp 36, ca thanh lý 18, phới 15 đô. … Chỉ ba món giá thường được giảm thành viên."
+    },
+    "v700-lr41-p7-14-q2": {
+      "sha": "5b3a531e4d857915e15ac458174cb76f5f17f128d5654a7b4bc7c25ac32d416f",
+      "why": "8% áp dụng 93 đô giá thường, 93×0,08=7,44 đô.",
+      "reasons": [
+        "7,20 đô không phải 8% của 93 đô.",
+        "9 đô là phí giao dưới ngưỡng, không phải giảm.",
+        "Đúng: 8% áp dụng 93 đô giá thường, 93×0,08=7,44 đô.",
+        "8,88 đô là 8% toàn bộ 111 đô, giảm nhầm thanh lý."
+      ],
+      "evidence": "Members receive 8% off the listed price of all regularly priced kitchenware. The discount does not apply to items already on clearance. … Regular price: ceramic mixing bowl, $42. … Regular price: glass storage set, $36. … Regular price: stainless-steel whisk, $15.",
+      "evidenceVi": "Giảm 8% đồ bếp giá thường, không áp dụng hàng thanh lý. … Bát 42, hộp 36, phới 15 đô."
+    },
+    "v700-lr41-p7-14-q3": {
+      "sha": "8333a4bc0245e38626fa2ce7682268d961f7312c3074957d0806bebd18c35595",
+      "why": "Tổng 111 đô của bốn món, trừ 7,44 đô giảm trên 93 đô giá thường, còn 103,56 đô.",
+      "reasons": [
+        "Đúng: Tổng 111 đô của bốn món, trừ 7,44 đô giảm trên 93 đô giá thường, còn 103,56 đô.",
+        "111 đô là tổng chưa giảm.",
+        "102,12 đô giảm sai cả món thanh lý.",
+        "85,56 đô bỏ món thanh lý 18 đô khỏi tổng."
+      ],
+      "evidence": "Members receive 8% off the listed price of all regularly priced kitchenware. The discount does not apply to items already on clearance. … Regular price: ceramic mixing bowl, $42. … Regular price: glass storage set, $36. … Clearance: measuring jug, $18. … Regular price: stainless-steel whisk, $15.",
+      "evidenceVi": "Thành viên giảm 8% đồ bếp giá thường, không giảm đồ thanh lý. … Bát trộn 42 đô, bộ hộp 36, ca thanh lý 18, phới 15."
+    },
+    "v700-lr41-p7-14-q4": {
+      "sha": "7fda9bb7ebb50f89c6b43500622364e14d3a0f605942d249b334be18b1dc0a58",
+      "why": "Sau giảm tổng 103,56 đô vượt ngưỡng 100 đô, đủ điều kiện giao nội địa miễn phí.",
+      "reasons": [
+        "7,44 đô là mức giảm giá, không phải phí giao.",
+        "Đúng: Sau giảm tổng 103,56 đô vượt ngưỡng 100 đô, đủ điều kiện giao nội địa miễn phí.",
+        "9 đô chỉ tính nếu tổng sau giảm không vượt 100.",
+        "18 đô là giá ca đong thanh lý."
+      ],
+      "evidence": "Orders over $100 after discounts qualify for free local delivery … Regular price: ceramic mixing bowl, $42. … Regular price: glass storage set, $36. … Clearance: measuring jug, $18. … Regular price: stainless-steel whisk, $15. … Members receive 8% off the listed price of all regularly priced kitchenware. The discount does not apply to items already on clearance.",
+      "evidenceVi": "Đơn trên 100 đô sau giảm giao địa phương miễn phí. … Bát 42, hộp 36, ca thanh lý 18, phới 15 đô. … Thành viên giảm 8% đồ giá thường, không giảm hàng thanh lý."
+    },
+    "v700-lr41-p7-14-q5": {
+      "sha": "8c30d0ca1317df488e254b07fcf208851443dc0eb830b68027501ce00f7da162",
+      "why": "Trợ lý cửa hàng yêu cầu Perrin xác nhận địa chỉ giao khi gửi đơn hàng cho bốn món.",
+      "reasons": [
+        "Đúng: Trợ lý cửa hàng yêu cầu Perrin xác nhận địa chỉ giao khi gửi đơn hàng cho bốn món.",
+        "Không hỏi số lần tới cửa hàng.",
+        "Không yêu cầu ngày bắt đầu hội viên.",
+        "Không hỏi tỷ lệ giảm riêng của thanh lý."
+      ],
+      "evidence": "Please confirm your delivery address when submitting the order.",
+      "evidenceVi": "Vui lòng xác nhận địa chỉ giao hàng khi gửi đơn."
+    },
+    "v700-lr41-p7-15-q1": {
+      "sha": "fef42f95ecd24c58edd8941ecadb502f8e0f148c1adac427da9c84b636a7c490",
+      "why": "Bàn gấp trả lúc 3:20 chiều thứ Hai, sau hạn 10 giờ, nên là món trả muộn.",
+      "reasons": [
+        "Quạt trả 9:45 trước hạn 10 giờ.",
+        "Dây nối trả cùng quạt trước hạn.",
+        "Chỉ một món trả muộn, không phải ba.",
+        "Đúng: Bàn gấp trả lúc 3:20 chiều thứ Hai, sau hạn 10 giờ, nên là món trả muộn."
+      ],
+      "evidence": "Return due Monday at 10 A.M. … Monday 9:45 A.M. — fan and extension cable. Monday 3:20 P.M. — folding table.",
+      "evidenceVi": "Hạn trả thứ Hai 10 giờ sáng. … 9:45 trả quạt và dây nối; 3:20 chiều trả bàn gấp."
+    },
+    "v700-lr41-p7-15-q2": {
+      "sha": "0665b923c62dcb8543b9b78822408b6efb807b1651a9bee1599b645e0fed1108",
+      "why": "Người đã đồng ý chở bàn chỉ có thể đến chiều thứ Hai, gây trễ kế hoạch vận chuyển.",
+      "reasons": [
+        "Không cần sửa bàn trước khi trả.",
+        "Đúng: Người đã đồng ý chở bàn chỉ có thể đến chiều thứ Hai, gây trễ kế hoạch vận chuyển.",
+        "Không nói thư viện bất ngờ đóng cửa.",
+        "Dara đã trả lại đủ ba món."
+      ],
+      "evidence": "The person who had agreed to transport it could not come until Monday afternoon.",
+      "evidenceVi": "Người đã đồng ý vận chuyển nó chỉ có thể đến chiều thứ Hai."
+    },
+    "v700-lr41-p7-15-q3": {
+      "sha": "5228329ff5dc7c11dcd43029dc694019c4061c1c9d67a8ebd60a7ae2d3814291",
+      "why": "Chỉ bàn gấp trễ trong một phần ngày thứ Hai, mức 5 đô mỗi món mỗi ngày hoặc phần ngày, tổng 5 đô.",
+      "reasons": [
+        "15 đô tính trễ cả ba, sai số món.",
+        "10 đô tính hai ngày hoặc hai món, không đúng.",
+        "Bàn trả sau hạn nên không miễn hết phí.",
+        "Đúng: Chỉ bàn gấp trễ trong một phần ngày thứ Hai, mức 5 đô mỗi món mỗi ngày hoặc phần ngày, tổng 5 đô."
+      ],
+      "evidence": "The late fee is $5 per item for each calendar day or part of a calendar day after 10 A.M. Monday. … Monday 3:20 P.M. — folding table.",
+      "evidenceVi": "Phí trễ 5 đô mỗi món mỗi ngày lịch hoặc phần ngày sau 10 giờ thứ Hai. … Bàn gấp trả 3:20 chiều thứ Hai."
+    },
+    "v700-lr41-p7-15-q4": {
+      "sha": "b194e9573cdffceaf8280bb1062e4b1c62bcc3e97368638664d09216b6a457d4",
+      "why": "Mỗi hội viên được đặt tối đa ba món riêng lẻ cùng lúc theo quy định chung.",
+      "reasons": [
+        "Một món thấp hơn giới hạn cho phép.",
+        "Năm món vượt mức tối đa.",
+        "Đúng: Mỗi hội viên được đặt tối đa ba món riêng lẻ cùng lúc theo quy định chung.",
+        "Hai món thấp hơn giới hạn tối đa."
+      ],
+      "evidence": "Members may reserve a maximum of three individual items at a time.",
+      "evidenceVi": "Hội viên đặt tối đa ba món riêng lẻ cùng lúc."
+    },
+    "v700-lr41-p7-15-q5": {
+      "sha": "4bcefa347804130d8d6b7b74f2475d822abc28a54ed3e01df1aabf7342e71fb1",
+      "why": "Dara xin xác nhận mình được đặt chỗ cho cuối tuần sau khi thanh toán phí trễ.",
+      "reasons": [
+        "Không hỏi giờ mở cửa Chủ nhật.",
+        "Không hỏi riêng phí quạt và dây đã đúng hạn.",
+        "Bàn đã trả lại, không hỏi giữ thêm tuần.",
+        "Đúng: Dara xin xác nhận mình được đặt chỗ cho cuối tuần sau khi thanh toán phí trễ."
+      ],
+      "evidence": "confirm that I may place another reservation for next weekend once it has been paid.",
+      "evidenceVi": "Xác nhận tôi có thể đặt chỗ khác cho cuối tuần sau khi phí được thanh toán."
+    }
+  }
+}

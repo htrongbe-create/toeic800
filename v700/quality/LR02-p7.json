@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR02",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v86-to-lr02-p7-a-q1": {
+      "sha": "3065a487bea8be11193a92e171ea06ffb5f4b7649baf92b292da61b497f93f6c",
+      "why": "Quảng trường tổ chức chợ nông sản định kỳ thứ Hai, nên trạm trả xe ở đó phải đóng vào ngày ấy.",
+      "reasons": [
+        "Không nêu nhu cầu thuê xe thấp vào thứ Hai.",
+        "Đúng: Quảng trường tổ chức chợ nông sản định kỳ thứ Hai, nên trạm trả xe ở đó phải đóng vào ngày ấy.",
+        "Không dùng trạm để sửa xe trong ngày đóng.",
+        "Không nói công ty mất quyền thuê địa điểm."
+      ],
+      "evidence": "the return station on Market Square will be closed on Mondays while the square hosts its weekly produce market.",
+      "evidenceVi": "Trạm trả tại Market Square đóng thứ Hai khi quảng trường tổ chức chợ nông sản hàng tuần."
+    },
+    "v86-to-lr02-p7-a-q2": {
+      "sha": "8f172ed640c65175d0ba26df3637720ec19d3bd2d166e53d2d9a3c91465bcec5",
+      "why": "Xác nhận đặt chỗ trực tuyến tự hiển thị địa điểm trả xe đúng cho khách theo ngày trả.",
+      "reasons": [
+        "Không nói gắn chỉ dẫn trả xe lên xe.",
+        "Không yêu cầu gọi quản lý chợ để biết.",
+        "Không cần chuyển tới một website khác.",
+        "Đúng: Xác nhận đặt chỗ trực tuyến tự hiển thị địa điểm trả xe đúng cho khách theo ngày trả."
+      ],
+      "evidence": "Our online reservation confirmations will automatically show the correct return location.",
+      "evidenceVi": "Xác nhận đặt chỗ trực tuyến sẽ tự động hiển thị đúng nơi trả xe."
+    },
+    "v86-to-lr02-p7-b-q1": {
+      "sha": "5acf55549dcafecac0f437b574691106bd84559eb4a41609a05ccf8438a7ea16",
+      "why": "Lewis để một trong hai chìa khóa thay thế trong phong bì xanh trên bàn Bianca.",
+      "reasons": [
+        "Không đề cập hóa đơn thợ khóa trên bàn.",
+        "Đúng: Lewis để một trong hai chìa khóa thay thế trong phong bì xanh trên bàn Bianca.",
+        "Không để ổ khóa mới trên bàn Bianca.",
+        "Sổ thiết bị là nơi ghi số chìa, không phải đồ Lewis để sẵn."
+      ],
+      "evidence": "I received the two replacement keys for Cabinet 14 this morning. One is in the blue envelope on your desk.",
+      "evidenceVi": "Tôi nhận hai chìa khóa thay thế cho tủ 14 sáng nay. Một chiếc trong phong bì xanh trên bàn bạn."
+    },
+    "v86-to-lr02-p7-b-q2": {
+      "sha": "2d669a405ead93a8cfb12a40d2449cdd1d242e783a4181e947e69ccfb312808c",
+      "why": "Bianca cần ghi số nhận diện chìa khóa vào sổ thiết bị trước khi đưa chìa cho một nhân viên khác.",
+      "reasons": [
+        "Không yêu cầu dời tủ đến quầy lễ tân.",
+        "Đúng: Bianca cần ghi số nhận diện chìa khóa vào sổ thiết bị trước khi đưa chìa cho một nhân viên khác.",
+        "Thiết kế chìa hạn chế, thợ khuyên không sao thêm.",
+        "Không yêu cầu thông báo thợ khóa trước giao."
+      ],
+      "evidence": "Please note the key number in our equipment register before distributing yours to another member of staff.",
+      "evidenceVi": "Hãy ghi số chìa khóa vào sổ thiết bị trước khi đưa chìa của bạn cho nhân viên khác."
+    },
+    "v86-to-lr02-p7-c-q1": {
+      "sha": "5f2b1b1326f3135767c191074ee6e7e75b536d1803225af9dfd55f12c63e7c05",
+      "why": "Ngày mở cửa tham quan nhà chuyển từ thứ Bảy sang Chủ nhật vì đội vệ sinh không kịp hoàn thành.",
+      "reasons": [
+        "Không thông báo sửa phí vào xem nhà.",
+        "Không nói thay thời lượng mỗi lượt xem.",
+        "Đúng: Ngày mở cửa tham quan nhà chuyển từ thứ Bảy sang Chủ nhật vì đội vệ sinh không kịp hoàn thành.",
+        "Vẫn là Willow Court, không dời địa điểm."
+      ],
+      "evidence": "The open house at Willow Court has been moved to Sunday because the cleaning crew cannot finish by Saturday morning.",
+      "evidenceVi": "Buổi mở cửa tham quan Willow Court chuyển sang Chủ nhật vì đội vệ sinh không xong trước sáng thứ Bảy."
+    },
+    "v86-to-lr02-p7-c-q2": {
+      "sha": "15dd3eeed9a8085290ac18fccceb454cdacc2382e17cd4f522ba01fd2c26dfff",
+      "why": "Các lịch xem giữ nguyên giờ tương ứng vào Chủ nhật, người đã đặt không phải đặt lại.",
+      "reasons": [
+        "Không bắt buộc xác nhận lịch qua điện thoại.",
+        "Chuyển sang đúng giờ cũ, không phải mọi lượt buổi sáng.",
+        "Không hủy vĩnh viễn lịch đã đặt.",
+        "Đúng: Các lịch xem giữ nguyên giờ tương ứng vào Chủ nhật, người đã đặt không phải đặt lại."
+      ],
+      "evidence": "there is no need to book again; all appointments will move to the same time on Sunday.",
+      "evidenceVi": "Không cần đặt lại; mọi lịch chuyển sang cùng giờ Chủ nhật."
+    },
+    "v86-to-lr02-p7-c-q3": {
+      "sha": "625b0519a21aa9e9deb94db0ebbf730ad7b1ed00023e9f3f5e69ffb738253e44",
+      "why": "Victor sẽ soạn và gửi email báo thay đổi cho những người đã đặt xem nhà trước trưa.",
+      "reasons": [
+        "Không định đăng bộ ảnh nhà mới trước trưa.",
+        "Đúng: Victor sẽ soạn và gửi email báo thay đổi cho những người đã đặt xem nhà trước trưa.",
+        "Không giao việc liên hệ đội vệ sinh.",
+        "Không nói Victor trực tiếp đi xem nhà."
+      ],
+      "evidence": "Do we need to send another message to the people who booked a viewing? … I'll draft an email and have it sent before noon.",
+      "evidenceVi": "Có nên gửi thêm tin cho người đã đặt xem không? … Tôi sẽ soạn email và gửi trước trưa."
+    },
+    "v86-to-lr02-p7-d-q1": {
+      "sha": "d7422cd977d120cbb2f841d90297bc7d2eef10e2225ad8ca0a43507ca53ce710",
+      "why": "Ứng viên cần thành thạo công cụ tìm kiếm trực tuyến và giải thích thủ tục đơn giản cho người khác.",
+      "reasons": [
+        "Không yêu cầu kỹ năng lập báo cáo tài chính.",
+        "Không tuyển thiết kế nội thất thư viện.",
+        "Không cần kinh nghiệm lập danh mục bản thảo quý.",
+        "Đúng: Ứng viên cần thành thạo công cụ tìm kiếm trực tuyến và giải thích thủ tục đơn giản cho người khác."
+      ],
+      "evidence": "applicants should be comfortable using online search tools and explaining simple procedures to others.",
+      "evidenceVi": "Ứng viên nên thành thạo công cụ tìm trực tuyến và giải thích quy trình đơn giản cho người khác."
+    },
+    "v86-to-lr02-p7-d-q2": {
+      "sha": "ceb85d047492c20fb7790cfaa3c383faf38525e9ec6a9f0525d6952abef06e77",
+      "why": "Người trúng tuyển dự buổi hướng dẫn có trả công vào thứ Bảy đầu tiên tháng Mười Một.",
+      "reasons": [
+        "Không nêu miễn buổi hướng dẫn cho người có kinh nghiệm.",
+        "Buổi hướng dẫn diễn ra thứ Bảy đầu tháng Mười Một.",
+        "Không nói hướng dẫn hoàn toàn trên mạng.",
+        "Đúng: Người trúng tuyển dự buổi hướng dẫn có trả công vào thứ Bảy đầu tiên tháng Mười Một."
+      ],
+      "evidence": "Successful applicants will attend a paid orientation on the first Saturday of November.",
+      "evidenceVi": "Ứng viên trúng tuyển dự buổi hướng dẫn được trả công thứ Bảy đầu tháng Mười Một."
+    },
+    "v86-to-lr02-p7-d-q3": {
+      "sha": "d15bdc6b642852d2e209c723609bed52ba89b5c3db17cd51bd89ef0309fca095",
+      "why": "Ngoài CV ngắn, hồ sơ cần một đoạn kể lần mình giúp người khác học kỹ năng mới.",
+      "reasons": [
+        "Không yêu cầu chứng chỉ sửa máy tính.",
+        "Đúng: Ngoài CV ngắn, hồ sơ cần một đoạn kể lần mình giúp người khác học kỹ năng mới.",
+        "Không bắt buộc thư từ thủ thư cũ.",
+        "Không yêu cầu mẫu danh mục sách."
+      ],
+      "evidence": "submit a brief résumé and a paragraph describing a time you helped someone learn a new skill.",
+      "evidenceVi": "Nộp CV ngắn và đoạn mô tả lần bạn giúp ai đó học kỹ năng mới."
+    },
+    "v86-to-lr02-p7-e-q1": {
+      "sha": "2c471c3adb5e8715a352bdbb0fb05601c84c610a87a6d86615dc52a245a31aa9",
+      "why": "Năm nay hội chợ chuyển từ nhà thể thao sang nhà ga vừa được phục hồi, có không gian lớn hơn.",
+      "reasons": [
+        "Đúng: Năm nay hội chợ chuyển từ nhà thể thao sang nhà ga vừa được phục hồi, có không gian lớn hơn.",
+        "Vẫn có nhà trưng bày thủ công, còn thêm 40 gian.",
+        "Hội chợ là sự kiện thường niên, không chuyển sang hàng tháng.",
+        "Có tuyến xe buýt thường dừng ngoài cửa, không yêu cầu đặt vé."
+      ],
+      "evidence": "For many years, Dunmere's annual craft fair occupied the sports hall near the high school. This year the organizers will hold the event in the recently restored train station.",
+      "evidenceVi": "Nhiều năm hội chợ thường niên ở nhà thể thao gần trường. Năm nay tổ chức tại nhà ga vừa phục hồi."
+    },
+    "v86-to-lr02-p7-e-q2": {
+      "sha": "570830f5b32456a85442a7845622a7786d49588f64ea5dbe58bc1b27ca5c4f8d",
+      "why": "Khoản đóng góp của hiệp hội doanh nghiệp địa phương chi trả phí người hướng dẫn, nên buổi trình diễn miễn phí.",
+      "reasons": [
+        "Đúng: Khoản đóng góp của hiệp hội doanh nghiệp địa phương chi trả phí người hướng dẫn, nên buổi trình diễn miễn phí.",
+        "Không nói nghệ sĩ từ chối nhận tiền.",
+        "Không giảm thời lượng trình diễn để miễn phí.",
+        "Không nói hội chợ tăng phí vào cửa."
+      ],
+      "evidence": "a contribution from a local business association now covers the instructors' fees.",
+      "evidenceVi": "Khoản đóng góp từ hiệp hội doanh nghiệp địa phương hiện chi trả phí người hướng dẫn."
+    },
+    "v86-to-lr02-p7-e-q3": {
+      "sha": "47a71b4fd4ead6e2bd22f4b09f842f0d1cfd3269353eac7e784d739826c79c6b",
+      "why": "Báo tuần tới sẽ đăng danh sách các nhà trưng bày tham gia hội chợ.",
+      "reasons": [
+        "Không đăng số tiền lương giảng viên.",
+        "Không đăng ngân sách hằng năm của hiệp hội.",
+        "Đúng: Báo tuần tới sẽ đăng danh sách các nhà trưng bày tham gia hội chợ.",
+        "Nhà ga làm địa điểm mới, không đăng lịch tàu."
+      ],
+      "evidence": "A list of participating exhibitors will appear in next week's newspaper.",
+      "evidenceVi": "Danh sách các nhà trưng bày tham gia sẽ xuất hiện trên báo tuần tới."
+    },
+    "v86-to-lr02-p7-f-q1": {
+      "sha": "3f194bda16fe44829ed75fe4a87c58873fd5b5f8d7ee02dd2341ccb2e89ff4b1",
+      "why": "Bước đầu là đăng nhập tài khoản khách hàng và chọn đúng đơn cần trả.",
+      "reasons": [
+        "Không cần tới địa chỉ giao hàng ban đầu trước.",
+        "Đúng: Bước đầu là đăng nhập tài khoản khách hàng và chọn đúng đơn cần trả.",
+        "Không yêu cầu gửi hóa đơn giấy qua thư.",
+        "Cần tạo nhãn theo dõi trước khi gửi kiện."
+      ],
+      "evidence": "To begin a return, log in to your customer account and select the relevant order.",
+      "evidenceVi": "Để bắt đầu trả hàng, đăng nhập tài khoản khách và chọn đơn tương ứng."
+    },
+    "v86-to-lr02-p7-f-q2": {
+      "sha": "ac65e5f96efe1b7b65008247d6baf800793f879c0adb8876778a17a24e26c670",
+      "why": "At no charge nghĩa nhân viên in nhãn cho khách không thu phí; charge ở đây là fee.",
+      "reasons": [
+        "Đúng: At no charge nghĩa nhân viên in nhãn cho khách không thu phí; charge ở đây là fee.",
+        "Accusation là lời buộc tội, không hợp giao dịch in.",
+        "Responsibility là trách nhiệm, không chỉ khoản tiền.",
+        "Electric current là dòng điện, không chỉ phí dịch vụ."
+      ],
+      "evidence": "Staff there can print it for you at no charge.",
+      "evidenceVi": "Nhân viên ở đó có thể in cho bạn miễn phí."
+    },
+    "v86-to-lr02-p7-f-q3": {
+      "sha": "63a4ce05d066682b89b6f4fb74c607c7b26f8d5dc01ca73a42dbc324205bd57f",
+      "why": "Biển tên khắc riêng được trả nếu lỗi chính tả do chính bên bán gây ra, như ngoại lệ quy định.",
+      "reasons": [
+        "Người mua tự sửa biển sau giao không thuộc ngoại lệ.",
+        "Sai phong cách do người mua tự chọn không phải lỗi người bán.",
+        "Đúng: Biển tên khắc riêng được trả nếu lỗi chính tả do chính bên bán gây ra, như ngoại lệ quy định.",
+        "Đổi ý về biển khắc đúng không đủ điều kiện."
+      ],
+      "evidence": "Personalized items such as engraved nameplates cannot be returned unless they arrived damaged or contain an error made by us.",
+      "evidenceVi": "Hàng cá nhân hóa như biển tên khắc không được trả trừ khi đến nơi bị hỏng hoặc có lỗi do chúng tôi gây ra."
+    },
+    "v86-to-lr02-p7-g-q1": {
+      "sha": "4b972e7e17a3638cdd157ee2c9672463f161ab0d3af2784d6d9770c3e9cf886a",
+      "why": "Tập hợp mọi bản tóm tắt tiến độ cùng thư mục giúp hội đồng so sánh kết quả hiệu quả hơn.",
+      "reasons": [
+        "Không hạn chế số phòng ban nộp báo cáo.",
+        "Không chuyển trách nhiệm sang ủy ban khác.",
+        "Đúng: Tập hợp mọi bản tóm tắt tiến độ cùng thư mục giúp hội đồng so sánh kết quả hiệu quả hơn.",
+        "Không muốn cho hội đồng chỉnh các tệp gốc."
+      ],
+      "evidence": "Having all the documents in one location will help the committee compare results more efficiently.",
+      "evidenceVi": "Có mọi tài liệu ở một nơi giúp ủy ban so sánh kết quả hiệu quả hơn."
+    },
+    "v86-to-lr02-p7-g-q2": {
+      "sha": "165dce9a699049bec6b68bcc1a867fe9cb33d1fc9e2e3fa3d620a859ba04f53b",
+      "why": "Devika yêu cầu nộp tệp PDF, không phải tệp làm việc còn chỉnh sửa được.",
+      "reasons": [
+        "Không nộp bảng tính có thể chỉnh sửa.",
+        "Không cần quét thẻ nhận dạng nhân viên.",
+        "Đúng: Devika yêu cầu nộp tệp PDF, không phải tệp làm việc còn chỉnh sửa được.",
+        "Không yêu cầu một bài trình bày video."
+      ],
+      "evidence": "Please upload a PDF; the review committee does not require access to your editable working files.",
+      "evidenceVi": "Vui lòng tải PDF; hội đồng không cần truy cập tệp làm việc chỉnh sửa được."
+    },
+    "v86-to-lr02-p7-g-q3": {
+      "sha": "3c4d93695777a5b2dd495f427db1840e7a5346f4445e3689506115417dbe2caf",
+      "why": "Nếu cần thêm thời gian, trưởng dự án liên hệ Devika trước hạn để sắp cách nộp riêng.",
+      "reasons": [
+        "Không gửi tệp gốc cho mọi thành viên.",
+        "Đúng: Nếu cần thêm thời gian, trưởng dự án liên hệ Devika trước hạn để sắp cách nộp riêng.",
+        "Không hướng dẫn nộp tệp chưa hoàn tất rồi sửa.",
+        "Không chờ thư mục đóng mới gửi khiếu nại."
+      ],
+      "evidence": "If you need more time, contact me before that deadline so I can arrange a separate submission.",
+      "evidenceVi": "Nếu cần thêm thời gian, liên hệ tôi trước hạn đó để sắp nộp riêng."
+    },
+    "v86-to-lr02-p7-h-q1": {
+      "sha": "5cc485696743aaf36192f8632b71abdc84ccc9ea4d640512623bfded167ec84f",
+      "why": "Thay vì chạy tốc độ cố định, hệ thống thay đổi hoạt động theo số người sử dụng từng khu.",
+      "reasons": [
+        "Không nói hệ thống chỉ hoạt động mùa hè.",
+        "Hệ thống giảm điện tiêu thụ gần một phần năm.",
+        "Hệ thống tự điều chỉnh, khách không tự bật.",
+        "Đúng: Thay vì chạy tốc độ cố định, hệ thống thay đổi hoạt động theo số người sử dụng từng khu."
+      ],
+      "evidence": "Instead of running at a constant speed, the system automatically adjusts to the number of people using each area.",
+      "evidenceVi": "Thay vì chạy tốc độ cố định, hệ thống tự điều chỉnh theo số người dùng mỗi khu."
+    },
+    "v86-to-lr02-p7-h-q2": {
+      "sha": "c6f8765e71589f2f647e3c7b79d7c54850ce30e6cdb37f41796b8826171308ef",
+      "why": "Cũng theo chương trình tiết kiệm năng lượng đô thị, trung tâm dự định thay đèn ngoại thất cũ vào mùa xuân tới.",
+      "reasons": [
+        "Đúng: Cũng theo chương trình tiết kiệm năng lượng đô thị, trung tâm dự định thay đèn ngoại thất cũ vào mùa xuân tới.",
+        "Không đề xuất mở rộng nhà thể thao.",
+        "Không nói xây bể bơi mới.",
+        "Không thay toàn bộ thiết bị trong nhà."
+      ],
+      "evidence": "the center plans to replace its old exterior lights next spring.",
+      "evidenceVi": "Trung tâm định thay đèn ngoài nhà cũ mùa xuân tới."
+    },
+    "v86-to-lr02-p7-h-q3": {
+      "sha": "9a24e4e57c0b9525b85455f26f790a260c52eddeff64510a810447991abebae3",
+      "why": "Báo cáo chi tiết khoản tiết kiệm tài chính sẽ được công bố sau khi hệ thống hoạt động đủ một năm.",
+      "reasons": [
+        "Đợt nóng không phải mốc công bố báo cáo.",
+        "Không báo cáo trước thử thiết bị.",
+        "Đúng: Báo cáo chi tiết khoản tiết kiệm tài chính sẽ được công bố sau khi hệ thống hoạt động đủ một năm.",
+        "Không công bố ngay sau khi mới lắp đặt."
+      ],
+      "evidence": "Officials will publish a detailed report on the financial savings after the system has been in service for a full year.",
+      "evidenceVi": "Quan chức công bố báo cáo chi tiết tiết kiệm tài chính sau khi hệ thống hoạt động trọn một năm."
+    },
+    "v86-to-lr02-p7-i-q1": {
+      "sha": "dd1fe39d9299e46e88ee1aacbba10ac8680f46253bd005c1c948292a96e9f7df",
+      "why": "Từ 8 tháng Một, hóa đơn công việc tại trung tâm phân phối phải nộp qua cổng nhà cung cấp.",
+      "reasons": [
+        "Không cắt giảm mức thanh toán cho nhà thầu.",
+        "Không mở trung tâm phân phối mới.",
+        "Không đặt hạn thanh toán sớm hơn.",
+        "Đúng: Từ 8 tháng Một, hóa đơn công việc tại trung tâm phân phối phải nộp qua cổng nhà cung cấp."
+      ],
+      "evidence": "Starting January 8, invoices for work completed at our distribution centers must be submitted through the supplier portal.",
+      "evidenceVi": "Từ 8 tháng Một, hóa đơn việc đã làm tại các trung tâm phân phối phải nộp qua cổng nhà cung cấp."
+    },
+    "v86-to-lr02-p7-i-q2": {
+      "sha": "68934f009a3246907ea8dffbb743c677f18cad252f3f3b637ea1ef49c72476c1",
+      "why": "Cổng cho nhà thầu xem hồ sơ đã nhận chưa và có cần thông tin thêm không, tức trạng thái nộp.",
+      "reasons": [
+        "Không cung cấp danh sách tên quản lý trung tâm.",
+        "Không theo dõi lộ trình giao hàng sắp tới.",
+        "Đúng: Cổng cho nhà thầu xem hồ sơ đã nhận chưa và có cần thông tin thêm không, tức trạng thái nộp.",
+        "Không cho xem giá của các đối thủ."
+      ],
+      "evidence": "The portal enables contractors to see whether a submission has been received and whether further information is required.",
+      "evidenceVi": "Cổng giúp nhà thầu xem hồ sơ đã nhận chưa và cần thêm thông tin không."
+    },
+    "v86-to-lr02-p7-i-q3": {
+      "sha": "1ec1ff345544357c3b5be1d809ba2841de143db9982e28ddc054eed79fbadc81",
+      "why": "[3] sau hướng dẫn liên hệ phòng kế toán, Your message chỉ tin liên hệ đó trước bước xác minh.",
+      "reasons": [
+        "[4] đã giải thích văn phòng xác minh đăng ký, yêu cầu ghi tên đến muộn.",
+        "Đúng: [3] sau hướng dẫn liên hệ phòng kế toán, Your message chỉ tin liên hệ đó trước bước xác minh.",
+        "[1] mới giới thiệu việc nộp hóa đơn, chưa hướng dẫn liên hệ.",
+        "[2] trước khi giới thiệu nhà thầu chưa có lời mời và cách liên hệ."
+      ],
+      "evidence": "Contractors who have not yet received a portal invitation should contact the accounts office. [3] The office will verify their registration details before issuing access credentials.",
+      "evidenceVi": "Nhà thầu chưa nhận lời mời cổng nên liên hệ phòng kế toán. [3] Phòng xác minh thông tin đăng ký trước khi cấp quyền."
+    },
+    "v86-to-lr02-p7-j-q1": {
+      "sha": "594eb10b6756d2a32410c2caa0fb3e91940f447c150d5d994ba0a022cec9e831",
+      "why": "Chương trình ghép người mới mở doanh nghiệp nhỏ với chủ doanh nghiệp có kinh nghiệm để cố vấn.",
+      "reasons": [
+        "Không dành riêng cho sinh viên chọn khóa học.",
+        "Không tuyển doanh nghiệp lớn đi tìm nhà đầu tư.",
+        "Đúng: Chương trình ghép người mới mở doanh nghiệp nhỏ với chủ doanh nghiệp có kinh nghiệm để cố vấn.",
+        "Không tuyển kế toán giàu kinh nghiệm tìm việc."
+      ],
+      "evidence": "pairs people who have recently opened a small business with experienced business owners.",
+      "evidenceVi": "Ghép những người mới mở doanh nghiệp nhỏ với các chủ doanh nghiệp có kinh nghiệm."
+    },
+    "v86-to-lr02-p7-j-q2": {
+      "sha": "996970f7421342103519c38dc4c301db095da5205ae1db986417906fb9a50525",
+      "why": "Khác lớp tập huấn ngắn, chương trình hướng đến mục tiêu cá nhân đã thống nhất giữa người tham gia và cố vấn.",
+      "reasons": [
+        "Hai bên gặp ít nhất một lần mỗi tháng.",
+        "Đúng: Khác lớp tập huấn ngắn, chương trình hướng đến mục tiêu cá nhân đã thống nhất giữa người tham gia và cố vấn.",
+        "Có thể gặp trực tiếp hoặc video, không chỉ online.",
+        "Không thu phí tham gia chương trình."
+      ],
+      "evidence": "Unlike our short training workshops, the program focuses on individual goals agreed upon by the participants and their mentors.",
+      "evidenceVi": "Khác lớp tập huấn ngắn, chương trình tập trung mục tiêu cá nhân thống nhất giữa người tham gia và cố vấn."
+    },
+    "v86-to-lr02-p7-j-q3": {
+      "sha": "7c253256b3e6db66dc9ab4d031d125aba83e3838407ff771ee8f5c16580eecb2",
+      "why": "Mạng lưới dựa mô tả, thời gian hoạt động và lĩnh vực cần lời khuyên để phân cố vấn phù hợp.",
+      "reasons": [
+        "Đúng: Mạng lưới dựa mô tả, thời gian hoạt động và lĩnh vực cần lời khuyên để phân cố vấn phù hợp.",
+        "Không thu phí nên không dùng phương thức thanh toán.",
+        "Không nói khoảng cách tới văn phòng để chọn cố vấn.",
+        "Không yêu cầu số khóa học đại học."
+      ],
+      "evidence": "Applicants should include a short description of their business, how long it has been operating, and one area in which they would particularly welcome advice. The network will use this information when assigning mentors.",
+      "evidenceVi": "Ứng viên nêu mô tả doanh nghiệp, thời gian hoạt động và lĩnh vực cần lời khuyên. Mạng lưới dùng thông tin này khi phân cố vấn."
+    },
+    "v86-to-lr02-p7-j-q4": {
+      "sha": "35fac4c7cbcc80c7f4e4e350deb44f7e4df1963d7ad3cb9c6dbdc78d1fccb359",
+      "why": "Nếu chưa có cố vấn phù hợp ngay, một số ứng viên được mời tham gia đợt tiếp theo.",
+      "reasons": [
+        "Đúng: Nếu chưa có cố vấn phù hợp ngay, một số ứng viên được mời tham gia đợt tiếp theo.",
+        "Không yêu cầu trả phí để tham gia ngay.",
+        "Có họp qua video nên không buộc mọi lần gặp trực tiếp.",
+        "Không yêu cầu ứng viên tự có cố vấn riêng."
+      ],
+      "evidence": "We cannot guarantee that every applicant will be matched immediately; those for whom a suitable mentor is not available will be invited to join the next intake.",
+      "evidenceVi": "Không đảm bảo mọi ứng viên ghép được ngay; người chưa có cố vấn phù hợp được mời đợt sau."
+    },
+    "v86-to-lr02-p7-k-q1": {
+      "sha": "8169bfaf828ec666475948314390a985f6390a937f35196bb0655842227c5e30",
+      "why": "Dịch vụ văn phòng tiêu chuẩn gồm sàn, thùng rác và bề mặt làm việc có thể tiếp cận.",
+      "reasons": [
+        "Cửa kính ngoài không thuộc dịch vụ tiêu chuẩn.",
+        "Hút bụi ghế bọc thuộc gói toàn diện.",
+        "Chỉ gói toàn diện lau mặt ngoài thiết bị, không nói bên trong.",
+        "Đúng: Dịch vụ văn phòng tiêu chuẩn gồm sàn, thùng rác và bề mặt làm việc có thể tiếp cận."
+      ],
+      "evidence": "Standard Office Service: floors, bins, and accessible work surfaces",
+      "evidenceVi": "Dịch vụ văn phòng tiêu chuẩn: sàn, thùng rác và bề mặt làm việc tiếp cận được."
+    },
+    "v86-to-lr02-p7-k-q2": {
+      "sha": "91007a57de95fa24d4a227f1f2ae7599962300432d254162ce8b664a45cf72b0",
+      "why": "Lịch dọn ngày thường từ 6 đến 10 giờ tối, nằm trong buổi tối sau giờ làm.",
+      "reasons": [
+        "Đúng: Lịch dọn ngày thường từ 6 đến 10 giờ tối, nằm trong buổi tối sau giờ làm.",
+        "Không dọn trước khi nhân viên tới vào sáng.",
+        "Không có khung phục vụ giờ trưa.",
+        "Không làm cả ngày theo bảng dịch vụ."
+      ],
+      "evidence": "Cleaning can be scheduled between 6 P.M. and 10 P.M. on weekdays.",
+      "evidenceVi": "Có thể đặt dọn từ 6 đến 10 giờ tối ngày thường."
+    },
+    "v86-to-lr02-p7-k-q3": {
+      "sha": "bd126f2aa88bc3109fecdf30784fbeb99a0c202e46c768f91cf8e5ceea5d9f7a",
+      "why": "Gói toàn diện gồm dọn chuẩn và hút bụi đồ bọc, đáp ứng sàn, bàn và ghế vải của Rina.",
+      "reasons": [
+        "Chỉ lau kính không xử lý sàn bàn và ghế.",
+        "Tiêu chuẩn cộng kính vẫn thiếu hút bụi ghế bọc.",
+        "Đúng: Gói toàn diện gồm dọn chuẩn và hút bụi đồ bọc, đáp ứng sàn, bàn và ghế vải của Rina.",
+        "Gói tiêu chuẩn không có hút bụi ghế vải."
+      ],
+      "evidence": "Comprehensive Service: standard cleaning plus interior glass, upholstery vacuuming, and appliance exteriors … We need the floors and desks cleaned, along with the fabric chairs in the reception area.",
+      "evidenceVi": "Gói toàn diện: dọn chuẩn, kính trong, hút bụi đồ bọc và lau ngoài thiết bị. … Cần dọn sàn, bàn và ghế vải ở lễ tân."
+    },
+    "v86-to-lr02-p7-k-q4": {
+      "sha": "a7267ddd0b56be63a9aa08941c179ae1a3772a24b409bc3f5f2a8ecbc8a60517",
+      "why": "Văn phòng thường không còn người lúc 7 giờ tối nên Rina đề xuất bắt đầu khi đó.",
+      "reasons": [
+        "6 giờ là giờ sớm nhất nhà cung cấp có thể làm.",
+        "8 giờ sáng ngoài khung dịch vụ ngày thường.",
+        "10 giờ là cuối khung, không phải giờ đề xuất.",
+        "Đúng: Văn phòng thường không còn người lúc 7 giờ tối nên Rina đề xuất bắt đầu khi đó."
+      ],
+      "evidence": "The office is normally empty by seven, so that would be a suitable starting time.",
+      "evidenceVi": "Văn phòng thường trống vào 7 giờ, nên đó là giờ bắt đầu phù hợp."
+    },
+    "v86-to-lr02-p7-k-q5": {
+      "sha": "b3acf43250479c7e5c0355d895750efbcf39f769baa7ac50a58c2f25b6b0539e",
+      "why": "Nếu đặt trước sáu buổi gói toàn diện, Rina đáp ứng mức tối thiểu bốn lượt và được giảm 10%.",
+      "reasons": [
+        "Đúng: Nếu đặt trước sáu buổi gói toàn diện, Rina đáp ứng mức tối thiểu bốn lượt và được giảm 10%.",
+        "Dịch vụ cuối tuần có phụ phí, không miễn.",
+        "Gói toàn diện chỉ gồm kính bên trong.",
+        "Rina đang hỏi thời lượng, chưa cam kết mỗi giờ."
+      ],
+      "evidence": "A ten-percent discount applies to customers who arrange at least four comprehensive visits in advance. … Could you send a quotation for the first six visits?",
+      "evidenceVi": "Giảm 10% cho khách đặt trước ít nhất bốn lượt toàn diện. … Có thể báo giá sáu lượt đầu không?"
+    },
+    "v86-to-lr02-p7-l-q1": {
+      "sha": "b59d6f4d5a426798f2d4d23df68e76cb5a962610c6b4b4f5c86334c747ea0524",
+      "why": "Theo chương trình mỗi người tham gia được chọn không quá ba phiên trong diễn đàn.",
+      "reasons": [
+        "Hai buổi mới là số Webb đặt ban đầu.",
+        "Bốn là toàn bộ chương trình, vượt số tối đa.",
+        "Một buổi thấp hơn giới hạn tối đa.",
+        "Đúng: Theo chương trình mỗi người tham gia được chọn không quá ba phiên trong diễn đàn."
+      ],
+      "evidence": "Each attendee may select up to three sessions.",
+      "evidenceVi": "Mỗi người tham dự có thể chọn tới ba phiên."
+    },
+    "v86-to-lr02-p7-l-q2": {
+      "sha": "00ba7b2989f5e7900dab3a2846ce7d232e4593646d3b956b2bf584c30def0851",
+      "why": "Ms. Mensah phụ trách phiên dùng dữ liệu kinh doanh hiệu quả, và thư báo phiên của cô bị hủy.",
+      "reasons": [
+        "Gathering feedback là buổi thay thế được đề nghị.",
+        "Applying for funding là phiên chiều còn giữ.",
+        "Đúng: Ms. Mensah phụ trách phiên dùng dữ liệu kinh doanh hiệu quả, và thư báo phiên của cô bị hủy.",
+        "Practical Budgeting của Amina Cole không phải phiên bị hủy."
+      ],
+      "evidence": "Using Business Data Effectively | Priya Mensah. … Ms. Mensah's presentation has been canceled.",
+      "evidenceVi": "Sử dụng dữ liệu kinh doanh hiệu quả – Priya Mensah. … Bài trình bày của cô Mensah bị hủy."
+    },
+    "v86-to-lr02-p7-l-q3": {
+      "sha": "1396ffb88746d3ffbd0ffddb23871b8090757e4746da65b0447df4b66f7e6555",
+      "why": "Phiên feedback bắt đầu 10:30 sáng, phải đến trước ít nhất năm phút nên tới chậm nhất 10:25.",
+      "reasons": [
+        "2:25 chiều trước phiên 2:30, không phải phiên thay.",
+        "Đúng: Phiên feedback bắt đầu 10:30 sáng, phải đến trước ít nhất năm phút nên tới chậm nhất 10:25.",
+        "10:30 là giờ bắt đầu, không đủ năm phút sớm.",
+        "12:55 muộn hơn buổi thay thế sáng."
+      ],
+      "evidence": "10:30–11:45 | Hall B | Building a Customer Feedback System | Nils Berg. … arrive at least five minutes before each session begins. … We can offer you a place in the customer feedback session instead",
+      "evidenceVi": "10:30–11:45, Hội trường B, xây hệ thống phản hồi khách, Nils Berg. … Tới ít nhất năm phút trước giờ bắt đầu. … Có thể đổi sang phiên phản hồi khách."
+    },
+    "v86-to-lr02-p7-l-q4": {
+      "sha": "2a5a660e0ce543668f1571ed32c8018e9a45b728086a19fe413dbed43df63468",
+      "why": "Phiên chiều 2:30–3:45 do Amina Cole trình bày, lịch này của Webb không đổi.",
+      "reasons": [
+        "Nils Berg phụ trách phiên thay thế buổi sáng.",
+        "Phiên của Priya đã bị hủy.",
+        "Phiên chiều còn lại vẫn được giữ nguyên.",
+        "Đúng: Phiên chiều 2:30–3:45 do Amina Cole trình bày, lịch này của Webb không đổi."
+      ],
+      "evidence": "2:30–3:45 | Hall C | Writing Successful Grant Applications | Amina Cole. … We have not altered your other reservation.",
+      "evidenceVi": "2:30–3:45, Hội trường C, viết đơn tài trợ, Amina Cole. … Đặt chỗ còn lại không đổi."
+    },
+    "v86-to-lr02-p7-l-q5": {
+      "sha": "2ddeb5ddd2c506982bbb799954e482968865286ae2267359dbc7af854d24d721",
+      "why": "Webb được đảm bảo nhận liên kết tới các tài liệu phiên có sẵn dù có tham gia từng phiên hay không.",
+      "reasons": [
+        "Đúng: Webb được đảm bảo nhận liên kết tới các tài liệu phiên có sẵn dù có tham gia từng phiên hay không.",
+        "Không đề cập hoàn toàn bộ phí hội nghị.",
+        "Không hứa cấp chứng chỉ giấy cho phiên hủy.",
+        "Không sắp cuộc gặp riêng cô Mensah."
+      ],
+      "evidence": "You will receive links to all the available handouts whether or not you attend each session.",
+      "evidenceVi": "Bạn sẽ nhận liên kết mọi tài liệu có sẵn, dù tham dự từng phiên hay không."
+    },
+    "v86-to-lr02-p7-m-q1": {
+      "sha": "52a5a96fa4ac2c7b88899f337f6826c20def37ff2db76f8e8bf445662b6eeb33",
+      "why": "Áp phích gần lối vào có thể gặp hơi ẩm nên Melanie muốn cán màng bảo vệ chúng.",
+      "reasons": [
+        "Đúng: Áp phích gần lối vào có thể gặp hơi ẩm nên Melanie muốn cán màng bảo vệ chúng.",
+        "Cán màng không nhằm tăng kích thước giấy.",
+        "Không đề nghị đổi màu in.",
+        "Cán màng thêm phí, không giảm phí giao."
+      ],
+      "evidence": "The posters will hang near an entrance where they may be exposed to moisture, so I'd like them laminated.",
+      "evidenceVi": "Áp phích treo gần lối vào có thể gặp ẩm, nên tôi muốn cán màng."
+    },
+    "v86-to-lr02-p7-m-q2": {
+      "sha": "bc627b4673d4c350c28982bd7276765d0b3c8ede83519ad888b1c82911317e26",
+      "why": "Melanie đặt A2, có thời gian sản xuất tiêu chuẩn ba ngày làm việc, cán màng không làm đổi thời gian.",
+      "reasons": [
+        "Bốn ngày làm việc áp dụng kích thước A1.",
+        "Một ngày không có trong bảng thời gian chuẩn.",
+        "Đúng: Melanie đặt A2, có thời gian sản xuất tiêu chuẩn ba ngày làm việc, cán màng không làm đổi thời gian.",
+        "Hai ngày là thời gian mẫu A3."
+      ],
+      "evidence": "A2 | $6.50 | 3 business days … Protective lamination adds $1.50 per poster to any size and does not change production time. … twenty-five A2 posters",
+      "evidenceVi": "A2 6,50 đô, ba ngày làm việc; cán màng 1,50 đô mỗi tờ không đổi thời gian. … 25 tờ A2."
+    },
+    "v86-to-lr02-p7-m-q3": {
+      "sha": "34c71f7cf12a9301ec380e2499d46c7bcf3e1cae1f89d722390e387aecdf699e",
+      "why": "In và cán màng 25×(6,50+1,50)=200 đô, cộng 12 đô giao địa phương, báo giá 212 đô.",
+      "reasons": [
+        "162,50 đô chỉ có giá in 25×6,50.",
+        "Đúng: In và cán màng 25×(6,50+1,50)=200 đô, cộng 12 đô giao địa phương, báo giá 212 đô.",
+        "200 đô chỉ gồm in và cán, chưa giao.",
+        "174,50 đô gồm tiền in và giao nhưng thiếu cán."
+      ],
+      "evidence": "A2 | $6.50 | 3 business days … Protective lamination adds $1.50 per poster … Local courier delivery costs $12 per order. … twenty-five A2 posters … I'd like them laminated.",
+      "evidenceVi": "A2 6,50 đô/tờ. … Cán thêm 1,50 đô/tờ. … Giao địa phương 12 đô/đơn. … 25 áp phích A2. … Muốn cán màng."
+    },
+    "v86-to-lr02-p7-m-q4": {
+      "sha": "22a469adc862884fc56b9f675d26e0f7f0c7619b450987c441768d4485b9d979",
+      "why": "Nếu tệp tới trước trưa thứ Ba, áp phích xong chiều thứ Sáu và giao sáng hôm kế, tức sáng thứ Bảy.",
+      "reasons": [
+        "Đúng: Nếu tệp tới trước trưa thứ Ba, áp phích xong chiều thứ Sáu và giao sáng hôm kế, tức sáng thứ Bảy.",
+        "Chiều thứ Sáu là giờ xong, không phải giao tới trung tâm.",
+        "Thứ Ba mới là hạn gửi tệp.",
+        "Thứ Hai khai mạc, lịch giao trước đó."
+      ],
+      "evidence": "the posters will be ready for collection on Friday afternoon, with courier delivery scheduled for the following morning at the arts center.",
+      "evidenceVi": "Áp phích sẵn nhận chiều thứ Sáu, giao tại trung tâm nghệ thuật sáng hôm sau."
+    },
+    "v86-to-lr02-p7-m-q5": {
+      "sha": "8c9f2cf21149cb1674ccf81487276cecc6f4a1e844d8ef8070791bf1ba66d005",
+      "why": "Xưởng in cần tên nhân viên nhận hàng tại trung tâm để thực hiện giao áp phích.",
+      "reasons": [
+        "Không yêu cầu danh sách nghệ sĩ trưng bày.",
+        "Đúng: Xưởng in cần tên nhân viên nhận hàng tại trung tâm để thực hiện giao áp phích.",
+        "Kích thước A2 đã được xác định, không sửa.",
+        "Không yêu cầu giá vào xem triển lãm."
+      ],
+      "evidence": "Please send the name of the staff member who will accept delivery.",
+      "evidenceVi": "Vui lòng gửi tên nhân viên sẽ nhận hàng."
+    },
+    "v86-to-lr02-p7-n-q1": {
+      "sha": "282907b4707a01ba5166c70581438ade4d132dee7b1ff00f9468b344fbe5a492",
+      "why": "Chi nhánh West báo L24 có 0 chiếc, trong khi L40 còn tám chiếc.",
+      "reasons": [
+        "L24 hết tại West, không phải đều có.",
+        "Đúng: Chi nhánh West báo L24 có 0 chiếc, trong khi L40 còn tám chiếc.",
+        "L40 tại West còn tám chiếc.",
+        "Không hết cả hai, L40 vẫn có sẵn."
+      ],
+      "evidence": "Compact desk lamps, model L24: North Branch — 18 units; Central Branch — 4 units; West Branch — 0 units. … Adjustable desk lamps, model L40: North Branch — 5 units; Central Branch — 11 units; West Branch — 8 units.",
+      "evidenceVi": "Đèn nhỏ L24: Bắc 18, Trung tâm 4, Tây 0. … Đèn điều chỉnh L40: Bắc 5, Trung tâm 11, Tây 8."
+    },
+    "v86-to-lr02-p7-n-q2": {
+      "sha": "1cc574a793647af91195ec4b87cea0116d036abc5df582172a67cf7c437ad165",
+      "why": "Elias ưu tiên Central vì chi nhánh nằm ngay cạnh văn phòng của trung tâm đào tạo.",
+      "reasons": [
+        "Bắc có nhiều L24 hơn, và Elias cần L40.",
+        "Tự nhận miễn phí ở mọi nhánh, không riêng Central.",
+        "Đúng: Elias ưu tiên Central vì chi nhánh nằm ngay cạnh văn phòng của trung tâm đào tạo.",
+        "Giảm số lượng là chính sách chung, không địa phương."
+      ],
+      "evidence": "would prefer to collect them from your Central Branch, which is next to our office.",
+      "evidenceVi": "Muốn lấy ở chi nhánh Central nằm cạnh văn phòng chúng tôi."
+    },
+    "v86-to-lr02-p7-n-q3": {
+      "sha": "6ee0b3691f8a44da70b3a35ff6bb75d309263d2be6ebf2559de41554cb89a383",
+      "why": "Bảng tồn kho ban đầu ghi Central có sẵn 11 chiếc L40, còn thiếu một cho đơn 12.",
+      "reasons": [
+        "Tám chiếc có tại West, không Central.",
+        "Năm chiếc có tại North, không Central.",
+        "Đúng: Bảng tồn kho ban đầu ghi Central có sẵn 11 chiếc L40, còn thiếu một cho đơn 12.",
+        "Mười hai là nhu cầu của Elias, chưa đủ tồn."
+      ],
+      "evidence": "Adjustable desk lamps, model L40: North Branch — 5 units; Central Branch — 11 units; West Branch — 8 units.",
+      "evidenceVi": "Đèn điều chỉnh L40: Bắc 5, Central 11, Tây 8."
+    },
+    "v86-to-lr02-p7-n-q4": {
+      "sha": "6c9f5db39d8bff0a924096e6b18fb13429f62e658d05688e8714efda48f2a9ba",
+      "why": "Đơn 12 chiếc cùng mẫu vượt mức mười chiếc, đủ giảm 5% theo số lượng.",
+      "reasons": [
+        "Không yêu cầu tách đơn thành hai hóa đơn.",
+        "Không báo phí chuyển giữa nhánh cho khách.",
+        "Chiếc cuối dự kiến có 5 tháng Sáu, trước hạn 6 tháng Sáu.",
+        "Đúng: Đơn 12 chiếc cùng mẫu vượt mức mười chiếc, đủ giảm 5% theo số lượng."
+      ],
+      "evidence": "Bulk purchase discount: 5% on a purchase of ten or more identical items. … requires twelve adjustable desk lamps … The invoice will reflect the bulk rate.",
+      "evidenceVi": "Giảm 5% khi mua từ mười món giống nhau. … Cần 12 đèn điều chỉnh. … Hóa đơn ghi theo giá số lượng."
+    },
+    "v86-to-lr02-p7-n-q5": {
+      "sha": "1e123cf72582dbad7df023967e3f106b298921b7ec4fbc798534bcbe0c2d4ed3",
+      "why": "Elias có thể nhận trước một phần đơn khi mang bản xác nhận, phần còn lại vẫn được giữ.",
+      "reasons": [
+        "Không đề nghị chuyển sang mẫu L24 nhỏ.",
+        "Giữ đặt chỗ tới giờ đóng cửa ngày 6, không vô hạn.",
+        "Không cung cấp giao hàng không cần xác nhận.",
+        "Đúng: Elias có thể nhận trước một phần đơn khi mang bản xác nhận, phần còn lại vẫn được giữ."
+      ],
+      "evidence": "If you need to collect part of the order earlier, bring a copy of this confirmation; the remainder will stay reserved.",
+      "evidenceVi": "Nếu cần lấy sớm một phần đơn, mang bản xác nhận này; phần còn lại sẽ vẫn giữ."
+    },
+    "v86-to-lr02-p7-o-q1": {
+      "sha": "3e0c5f6b153c3411574f1a73cf91de18552e4ed93cf655eb51bc62d090b07a1e",
+      "why": "Ash 24 chỗ là sức chứa nhỏ nhất so với Elm 36 và Cedar 52.",
+      "reasons": [
+        "Elm có 36 ghế, hơn phòng Ash.",
+        "Cedar có 52 ghế, lớn nhất.",
+        "Ba phòng sức chứa khác nhau.",
+        "Đúng: Ash 24 chỗ là sức chứa nhỏ nhất so với Elm 36 và Cedar 52."
+      ],
+      "evidence": "Room Ash: capacity 24 … Room Elm: capacity 36 … Room Cedar: capacity 52",
+      "evidenceVi": "Ash 24 chỗ, Elm 36 chỗ, Cedar 52 chỗ."
+    },
+    "v86-to-lr02-p7-o-q2": {
+      "sha": "8a344691dc76df39710ca8d701e395ca5207e2f295a2624c65687268e54076f2",
+      "why": "Máy chiếu di động được phân cho buổi họp bị lỗi, thiết bị dự phòng khác đã đặt, nên phải đổi phòng.",
+      "reasons": [
+        "Đúng: Máy chiếu di động được phân cho buổi họp bị lỗi, thiết bị dự phòng khác đã đặt, nên phải đổi phòng.",
+        "Không có thông báo tăng số người dự.",
+        "Khách không yêu cầu phòng rẻ hơn.",
+        "Buổi họp vẫn 1–5 giờ chiều, không đổi buổi."
+      ],
+      "evidence": "Our maintenance team found a problem with the portable projector assigned to your meeting. As our other portable unit is booked that afternoon, we have moved your reservation to Cedar",
+      "evidenceVi": "Đội bảo trì phát hiện lỗi máy chiếu di động dành buổi họp. Thiết bị di động khác đã có người đặt, nên chuyển đặt chỗ sang Cedar."
+    },
+    "v86-to-lr02-p7-o-q3": {
+      "sha": "7684e46e02431476e3ce8ab1f16fc3bcdd5e03d6e1dd5697866e7059a863dc15",
+      "why": "Cedar có sẵn hệ thống âm thanh ngoài máy chiếu cố định, tiện ích không thấy liệt kê ở Elm.",
+      "reasons": [
+        "Bục yêu cầu được chuyển theo, không nói thêm bục thứ hai.",
+        "Đúng: Cedar có sẵn hệ thống âm thanh ngoài máy chiếu cố định, tiện ích không thấy liệt kê ở Elm.",
+        "Cedar dùng máy chiếu cố định, không có thêm máy di động.",
+        "Không liệt kê ghế ngồi ngoài trời."
+      ],
+      "evidence": "Room Elm: capacity 36, portable projector … Room Cedar: capacity 52, fixed projector and sound system",
+      "evidenceVi": "Elm 36 chỗ, máy chiếu di động. … Cedar 52 chỗ, máy chiếu cố định và hệ thống âm thanh."
+    },
+    "v86-to-lr02-p7-o-q4": {
+      "sha": "64ec0f1bc0cffb765d9a167d1671dae7271d18ece5bd4e3b25c3c845f874a9bb",
+      "why": "Đổi phòng do lỗi khách sạn vẫn giá Elm 210 đô, đồ uống 32×8=256 đô, tổng 466 đô.",
+      "reasons": [
+        "Đúng: Đổi phòng do lỗi khách sạn vẫn giá Elm 210 đô, đồ uống 32×8=256 đô, tổng 466 đô.",
+        "556 đô tính giá phòng Cedar 300 thay giá gốc.",
+        "210 đô chỉ tiền thuê phòng gốc, thiếu đồ uống.",
+        "256 đô chỉ tính tiền đồ uống."
+      ],
+      "evidence": "Room Elm: capacity 36, portable projector, $210 per half day. … Refreshments are charged separately at $8 per participant. If a reserved room becomes unavailable because of a hotel equipment problem, we provide a suitable alternative at the original room rate … Participants: 32. … we have moved your reservation to Cedar",
+      "evidenceVi": "Elm 210 đô/nửa ngày. … Đồ uống 8 đô/người. Nếu phòng không dùng được do lỗi thiết bị khách sạn, cung cấp phòng thay theo giá gốc. … 32 người. … Dời đặt chỗ sang Cedar."
+    },
+    "v86-to-lr02-p7-o-q5": {
+      "sha": "2baac9763367bf6ccb8dfe622925daec6910faf66be4929cf8269510a3673502",
+      "why": "Khách sạn đặt biển hướng dẫn ngoài phòng Elm ban đầu để người dự tìm tới Cedar.",
+      "reasons": [
+        "Đúng: Khách sạn đặt biển hướng dẫn ngoài phòng Elm ban đầu để người dự tìm tới Cedar.",
+        "Không đặt tin trên mỗi ghế.",
+        "Không đợi tới lúc cuộc họp diễn ra mới thông báo.",
+        "Không nói sẽ gọi từng người dự."
+      ],
+      "evidence": "We will place a sign outside your original room to direct participants to Cedar.",
+      "evidenceVi": "Chúng tôi đặt biển ngoài phòng ban đầu để chỉ người tham dự tới Cedar."
+    }
+  }
+}

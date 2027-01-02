@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR28",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr28-p7-01-q1": {
+      "sha": "3a33153b3620812a7a8628cd9f14c74902e96e3ecd5fd146a75b9232c178cf16",
+      "why": "Showroom vẫn mở cửa theo giờ thông thường suốt tháng Hai; đường xe vào khu bốc hàng mới bị hạn chế.",
+      "reasons": [
+        "Đúng: Showroom vẫn mở cửa theo giờ thông thường suốt tháng Hai; đường xe vào khu bốc hàng mới bị hạn chế.",
+        "Nhận đơn lớn cần đặt giờ trước 9 hoặc sau 15 giờ, không còn bất kỳ lúc nào.",
+        "Thời gian làm đường của thành phố không được nói là giữ nguyên.",
+        "Đường dẫn vào khu tải hàng đóng cho xe 9–15 giờ."
+      ],
+      "evidence": "The showroom will be open during its usual hours throughout February. … the narrow lane leading to our loading area will be closed to vehicles between 9 A.M. and 3 P.M.",
+      "evidenceVi": "Phòng trưng bày vẫn mở giờ thường lệ suốt tháng Hai; đường hẹp tới khu bốc hàng sẽ đóng đối với xe từ 9 tới 15 giờ."
+    },
+    "v700-lr28-p7-01-q2": {
+      "sha": "321069e17f7a6b817a18c24916cb41cfb6e26bb76165871dac0e24026d4cb53d",
+      "why": "[2] ngay sau việc đặt khung nhận trước 9 giờ hoặc sau 15 giờ; these permitted times có tiền ngữ rõ ở câu đó.",
+      "reasons": [
+        "[4] nằm sau thông tin giao hàng địa phương, không chỉ thời gian nhận bằng xe.",
+        "Đúng: [2] ngay sau việc đặt khung nhận trước 9 giờ hoặc sau 15 giờ; these permitted times có tiền ngữ rõ ở câu đó.",
+        "[1] sau giờ đường đóng, chưa nêu trực tiếp các khung nhận được phép.",
+        "[3] sau cách mang đồ nhỏ qua lối đi bộ, không liên quan trang đặt khung nhận xe."
+      ],
+      "evidence": "Customers collecting large orders will therefore need to reserve a collection slot either before 9 A.M. or after 3 P.M. [2]",
+      "evidenceVi": "Vì vậy, khách nhận đơn lớn cần đặt khung nhận trước 9 giờ hoặc sau 15 giờ. [2]"
+    },
+    "v700-lr28-p7-01-q3": {
+      "sha": "f811ac1885e4ac3d50b7d3b026d9f4bb8c7504e2f762d7b6b31e3a8e9e5adc1a",
+      "why": "Danh sách phí giao có ở quầy thanh toán, tức điểm bán.",
+      "reasons": [
+        "Đội thi công thoát nước giải quyết đường, không cung cấp giá giao hàng.",
+        "Đúng: Danh sách phí giao có ở quầy thanh toán, tức điểm bán.",
+        "Vé đỗ xe công cộng không ghi phí giao của cửa hàng.",
+        "Không có thông tin phí giao trên nhãn bao bì."
+      ],
+      "evidence": "A list of delivery charges is available at the checkout counter.",
+      "evidenceVi": "Danh sách phí giao hàng có tại quầy thanh toán."
+    },
+    "v700-lr28-p7-02-q1": {
+      "sha": "ad849c723cfe48c45126dfd04cefd43d98656194a31c4df1c82af047417f89f4",
+      "why": "Quy trình mới yêu cầu dữ liệu thử nghiệm từ phòng thí nghiệm độc lập cùng kết quả thử nội bộ.",
+      "reasons": [
+        "Đúng: Quy trình mới yêu cầu dữ liệu thử nghiệm từ phòng thí nghiệm độc lập cùng kết quả thử nội bộ.",
+        "Không yêu cầu bằng chứng mọi mẫu cũ đã rút khỏi thị trường; sản phẩm đã chứng nhận thường không phải xét lại.",
+        "Không cần xác nhận quảng cáo quốc tế.",
+        "Không yêu cầu nộp chứng chỉ của mọi nhân viên."
+      ],
+      "evidence": "Under the new procedure, developers must provide test data from an independent laboratory as well as their own internal performance results.",
+      "evidenceVi": "Theo quy trình mới, đội phát triển cần nộp dữ liệu thử từ phòng thí nghiệm độc lập cùng kết quả hiệu năng nội bộ."
+    },
+    "v700-lr28-p7-02-q2": {
+      "sha": "c7f82e4f42eeb261b64efdae9cd366e868b3cd9f64bff7ffb61c9130224bfe3b",
+      "why": "Nếu sản phẩm đã chứng nhận được sửa đổi ảnh hưởng hiệu năng, xin duyệt sự sửa đổi đó sẽ áp dụng quy trình mới.",
+      "reasons": [
+        "Đúng: Nếu sản phẩm đã chứng nhận được sửa đổi ảnh hưởng hiệu năng, xin duyệt sự sửa đổi đó sẽ áp dụng quy trình mới.",
+        "Hỏi giá bán hiện tại không phải thay đổi hiệu năng.",
+        "Sản phẩm bán tiếp mà không sửa đổi không phải đánh giá lại chỉ vì quy trình đổi.",
+        "Chỉ thay mã nội bộ không nêu làm ảnh hưởng hiệu năng."
+      ],
+      "evidence": "if a certified product undergoes a modification affecting its performance, the revised procedure will apply when approval for the modification is requested.",
+      "evidenceVi": "Nếu sản phẩm đã chứng nhận có sửa đổi ảnh hưởng hiệu năng, quy trình mới sẽ áp dụng khi xin phê duyệt sửa đổi."
+    },
+    "v700-lr28-p7-02-q3": {
+      "sha": "56c741d1e78eb56149ecdcf4ff78caae7841f8022e6b35d7b9298ef362d610e3",
+      "why": "Chỉ cơ sở trong danh sách đang được phê duyệt được chấp nhận, nên phải kiểm tra trước để tránh dữ liệu từ phòng không đủ điều kiện.",
+      "reasons": [
+        "Bộ phận chứng nhận không thực hiện mọi thử nghiệm; cần dữ liệu phòng độc lập.",
+        "Thử độc lập là yêu cầu mới, không chấm dứt sau 1/11.",
+        "Chỉ chấp nhận phòng thuộc danh sách duyệt; không nói riêng phòng nội bộ.",
+        "Đúng: Chỉ cơ sở trong danh sách đang được phê duyệt được chấp nhận, nên phải kiểm tra trước để tránh dữ liệu từ phòng không đủ điều kiện."
+      ],
+      "evidence": "Please check with our department before choosing a laboratory, as only facilities on the current approved list will be accepted.",
+      "evidenceVi": "Hãy kiểm tra với bộ phận chúng tôi trước khi chọn phòng thí nghiệm, vì chỉ cơ sở trong danh sách duyệt hiện tại được chấp nhận."
+    },
+    "v700-lr28-p7-03-q1": {
+      "sha": "26f42dae022fe54347c2c51d7bf08029aa78d15e081935743ad46f9f6aed10c8",
+      "why": "Trước đây nhiều trái cây chỉ bán tươi trong mùa thu hoạch ngắn, khi giá thường ở mức thấp nhất, gây bất lợi cho doanh thu.",
+      "reasons": [
+        "Không nói mỗi cửa hàng thu phí cây chưa bán; phí tháng là dịch vụ kho của hợp tác xã mới.",
+        "Đúng: Trước đây nhiều trái cây chỉ bán tươi trong mùa thu hoạch ngắn, khi giá thường ở mức thấp nhất, gây bất lợi cho doanh thu.",
+        "Kho sữa cũ là địa điểm cải tạo, không nêu đánh thuế nhập khẩu.",
+        "Không nói nhà bán buôn ép nông dân ngừng trồng trái cây tươi."
+      ],
+      "evidence": "much of the county's fruit was sold fresh during a short harvest season, when prices were often at their lowest.",
+      "evidenceVi": "Nhiều trái cây của hạt được bán tươi trong mùa thu hoạch ngắn, khi giá thường thấp nhất."
+    },
+    "v700-lr28-p7-03-q2": {
+      "sha": "6a1fe10ea2bf7199cae8b84802c7c59610481e2a3860171127f5f4bb493cca6b",
+      "why": "Shelf life là thời gian sản phẩm còn thích hợp để lưu kho, bán hay sử dụng; sấy khô giúp kéo dài thời gian đó và bán quanh năm.",
+      "reasons": [
+        "Không chỉ khoảng thời gian sản phẩm nằm trên kệ cao nhất.",
+        "Không phải thời lượng sản xuất bằng một máy.",
+        "Không phải thời gian giao hàng từ kho tới cửa hàng.",
+        "Đúng: Shelf life là thời gian sản phẩm còn thích hợp để lưu kho, bán hay sử dụng; sấy khô giúp kéo dài thời gian đó và bán quanh năm."
+      ],
+      "evidence": "The new facility allows growers to convert fruit into products with a longer shelf life and sell throughout the year.",
+      "evidenceVi": "Cơ sở mới cho phép người trồng biến trái cây thành sản phẩm có thời hạn bảo quản dài hơn và bán quanh năm."
+    },
+    "v700-lr28-p7-03-q3": {
+      "sha": "9f3f842f44020d331180c02605d757010a5ca547eaf9c4b4b5400921fa4cad7a",
+      "why": "Từ dự định chỉ bán cho nhà bán buôn, hợp tác xã mở rộng sang cung cấp trực tiếp lượng nhỏ cho cửa hàng thực phẩm địa phương.",
+      "reasons": [
+        "Không yêu cầu nhà bán lẻ mua cả vụ; cung cấp lượng nhỏ hơn.",
+        "Không nói ngừng bán buôn, chỉ bổ sung nhóm khách bán lẻ.",
+        "Đúng: Từ dự định chỉ bán cho nhà bán buôn, hợp tác xã mở rộng sang cung cấp trực tiếp lượng nhỏ cho cửa hàng thực phẩm địa phương.",
+        "Không chuyển sang chỉ bán ở chợ nước ngoài."
+      ],
+      "evidence": "The cooperative initially planned to sell dried fruit exclusively to wholesalers but has now agreed to provide smaller quantities directly to neighborhood food stores",
+      "evidenceVi": "Hợp tác xã ban đầu dự định bán trái cây sấy riêng cho nhà bán buôn, nay đồng ý cung cấp lượng nhỏ hơn trực tiếp cho cửa hàng thực phẩm khu dân cư."
+    },
+    "v700-lr28-p7-04-q1": {
+      "sha": "845dd2b889e29fe71e314a7ceb29517244600f729749898fc9568686f0cf5aae",
+      "why": "Số liệu tham dự lấy từ bảng tính cũ, nên cần thay bảng và sửa tiêu đề/đoạn liên quan.",
+      "reasons": [
+        "Đúng: Số liệu tham dự lấy từ bảng tính cũ, nên cần thay bảng và sửa tiêu đề/đoạn liên quan.",
+        "Không có yêu cầu câu lạc bộ rút thông báo.",
+        "Không nói thiếu danh sách người đăng ký nhận bản tin.",
+        "Không phải đổi hình thức theo yêu cầu của biên tập viên; cần cập nhật số liệu và nội dung."
+      ],
+      "evidence": "the attendance statistics in the final section came from an old spreadsheet. … the new numbers change the headline about the language club.",
+      "evidenceVi": "Số liệu tham dự ở phần cuối lấy từ bảng tính cũ. Số mới làm thay đổi tiêu đề về câu lạc bộ ngôn ngữ."
+    },
+    "v700-lr28-p7-04-q2": {
+      "sha": "b9730d9058eaa7544ab301e841f9b0d36ad15590848fc5b8dcb17ece1c85acd0",
+      "why": "Fair point nghĩa đồng ý lập luận của Sam rằng gửi lúc 16 giờ không khả thi vì biên tập viên họp tới 16:30; Nara dời sang sáng mai.",
+      "reasons": [
+        "Không thể hiện Nara không hài lòng công việc biên tập.",
+        "Không hỏi Sam kiểm tra tính công bằng của số liệu.",
+        "Đúng: Fair point nghĩa đồng ý lập luận của Sam rằng gửi lúc 16 giờ không khả thi vì biên tập viên họp tới 16:30; Nara dời sang sáng mai.",
+        "Cô vẫn phải sửa đoạn, không giữ nguyên nội dung cũ."
+      ],
+      "evidence": "Sam 14:24 — The editor is in meetings until 4:30, so 4 is probably not realistic. … Nara 14:26 — Fair point. I'll queue the newsletter for tomorrow morning, subject to the editor's sign-off.",
+      "evidenceVi": "Sam: Biên tập viên họp tới 16:30 nên 16 giờ có lẽ không khả thi. Nara: Đúng vậy. Tôi sẽ xếp bản tin gửi sáng mai, tùy biên tập viên phê duyệt."
+    },
+    "v700-lr28-p7-04-q3": {
+      "sha": "e40229d275d9399db8a6280148f77f0bf0abc15935d57d19cabda998fce1f1c4",
+      "why": "Subject to the editor's sign-off nghĩa chỉ gửi sáng mai nếu biên tập viên phê duyệt văn bản sửa.",
+      "reasons": [
+        "Đã có bản bảng do quản trị gửi thứ Hai, không cần câu lạc bộ nộp danh sách in mới.",
+        "Không yêu cầu Sam dự cuộc họp buổi chiều.",
+        "Không cần mọi người đăng ký xác nhận lịch mới.",
+        "Đúng: Subject to the editor's sign-off nghĩa chỉ gửi sáng mai nếu biên tập viên phê duyệt văn bản sửa."
+      ],
+      "evidence": "I'll queue the newsletter for tomorrow morning, subject to the editor's sign-off.",
+      "evidenceVi": "Tôi sẽ xếp bản tin gửi sáng mai, với điều kiện biên tập viên phê duyệt."
+    },
+    "v700-lr28-p7-05-q1": {
+      "sha": "592f742637baaf5a9c078b25215a18a2cec9c3970f69041e01a3a31d87233f7b",
+      "why": "Bếp gas di động chỉ do nhân viên được đào tạo trình diễn tại sân ngoài trời theo lịch, khác các thiết bị tự thử.",
+      "reasons": [
+        "Bàn gấp thuộc nhóm khách có thể tự thử dưới hướng dẫn.",
+        "Ghế ngoài trời được thử trước khi mua như nhóm thông thường.",
+        "Đúng: Bếp gas di động chỉ do nhân viên được đào tạo trình diễn tại sân ngoài trời theo lịch, khác các thiết bị tự thử.",
+        "Bộ lọc nước vận hành tay thuộc nhóm khách có thể thử."
+      ],
+      "evidence": "For safety reasons, portable gas stoves are demonstrated only by trained staff in the outdoor courtyard at scheduled times.",
+      "evidenceVi": "Vì lý do an toàn, bếp gas di động chỉ do nhân viên được đào tạo trình diễn tại sân ngoài theo lịch."
+    },
+    "v700-lr28-p7-05-q2": {
+      "sha": "7bf10bc142e244b859fb95a1844b5657b737babd9515e46e40eb8dcdb9419777",
+      "why": "[2] ngay sau yêu cầu hỏi nhân viên trước khi mở thiết bị, nên these employees rõ là nhân viên hỗ trợ và bước hướng dẫn đúng trình tự.",
+      "reasons": [
+        "[4] thuộc buổi trình diễn bếp gas, không nêu khách mở thiết bị gấp để thử.",
+        "[3] sau khi đã kết thúc trình diễn, không phù hợp câu hướng dẫn trước khi thử.",
+        "[1] trước khi giới thiệu nhân viên, these employees chưa có tiền ngữ.",
+        "Đúng: [2] ngay sau yêu cầu hỏi nhân viên trước khi mở thiết bị, nên these employees rõ là nhân viên hỗ trợ và bước hướng dẫn đúng trình tự."
+      ],
+      "evidence": "Customers should ask a member of staff before unfolding equipment for a demonstration. [2]",
+      "evidenceVi": "Khách nên hỏi nhân viên trước khi mở thiết bị để thử. [2]"
+    },
+    "v700-lr28-p7-05-q3": {
+      "sha": "0ee9f71c059595cd31bd77cf3f5f120d28802335e1124752ddeeffe02cd07aee",
+      "why": "Khi thử xong, báo nhân viên thay vì tự đóng lại bao bì.",
+      "reasons": [
+        "Đúng: Khi thử xong, báo nhân viên thay vì tự đóng lại bao bì.",
+        "Sân ngoài trời dành trình diễn bếp gas, không phải nơi mang bàn sau khi thử.",
+        "Không yêu cầu viết đánh giá trên lịch gần lối vào.",
+        "Không được tự đóng gói lại; thông báo nhân viên."
+      ],
+      "evidence": "When a demonstration is complete, please notify the staff member rather than attempting to repackage the equipment yourself.",
+      "evidenceVi": "Khi buổi thử kết thúc, vui lòng báo nhân viên thay vì tự đóng gói lại thiết bị."
+    },
+    "v700-lr28-p7-06-q1": {
+      "sha": "5479b36eb27182921884a272a71a151cf65f3275b8be9e91d84d523ee64cd48e",
+      "why": "Đặt dụng cụ nhãn vàng trong khay có nhãn cạnh văn phòng quản lý trước 16 giờ ngày 21/3.",
+      "reasons": [
+        "Nhãn xanh mới còn chứng nhận tới tháng Chín; nhãn vàng yêu cầu hiệu chuẩn.",
+        "Đúng: Đặt dụng cụ nhãn vàng trong khay có nhãn cạnh văn phòng quản lý trước 16 giờ ngày 21/3.",
+        "Không tháo nhãn trước khi kỹ sư tới; kỹ sư chỉ xử lý đồ trong khay.",
+        "Không yêu cầu gửi chứng chỉ chuyển phát cho kỹ sư."
+      ],
+      "evidence": "Affected equipment has a yellow Calibration Required sticker. … Please place those instruments in the labeled tray on the bench beside the laboratory manager's office before 4 P.M. on 21 March.",
+      "evidenceVi": "Thiết bị cần hiệu chuẩn có nhãn vàng. Đặt các dụng cụ đó trong khay có nhãn trên bàn cạnh văn phòng quản lý phòng thí nghiệm trước 16 giờ ngày 21/3."
+    },
+    "v700-lr28-p7-06-q2": {
+      "sha": "8e8746dddd588c86bd9757d884f4fc4c3d24522df312d58d22979236013cce7e",
+      "why": "Nhãn xanh có chứng nhận hiện còn hiệu lực tới tháng Chín, nên không cần nộp đợt này.",
+      "reasons": [
+        "Không nêu kích thước nhãn xanh khác.",
+        "Đúng: Nhãn xanh có chứng nhận hiện còn hiệu lực tới tháng Chín, nên không cần nộp đợt này.",
+        "Không có nghĩa không bao giờ hiệu chuẩn lại; chứng nhận chỉ còn hạn.",
+        "Không nói dụng cụ thuộc về kỹ sư ngoài."
+      ],
+      "evidence": "Thermometers marked with a green Validation Complete sticker need not be submitted because their certificates remain valid until September.",
+      "evidenceVi": "Nhiệt kế nhãn xanh xác nhận hoàn tất không cần nộp vì chứng nhận vẫn có hiệu lực tới tháng Chín."
+    },
+    "v700-lr28-p7-06-q3": {
+      "sha": "ab4681518670c6f0a401770ec579f32404c452995782f5e7e26c861436d3ca17",
+      "why": "Báo trước cho quản lý phòng nếu không thể ngắt thí nghiệm để được giữ dụng cụ dự phòng đã chứng nhận.",
+      "reasons": [
+        "Không đề nghị di chuyển thí nghiệm tới bãi đỗ xe.",
+        "Không được thay màu nhãn để tránh hiệu chuẩn.",
+        "Kỹ sư không cấp chứng nhận nếu thiết bị không ở trong khay.",
+        "Đúng: Báo trước cho quản lý phòng nếu không thể ngắt thí nghiệm để được giữ dụng cụ dự phòng đã chứng nhận."
+      ],
+      "evidence": "If an experiment cannot be interrupted, notify the laboratory manager in advance so that a certified spare instrument can be reserved for you.",
+      "evidenceVi": "Nếu không thể ngắt một thí nghiệm, hãy báo trước quản lý phòng để giữ một dụng cụ dự phòng đã được chứng nhận."
+    },
+    "v700-lr28-p7-07-q1": {
+      "sha": "e25ecf563c26eff86a8f0f19ae44c45a3fa42f6b72830f1af915d43882818fb8",
+      "why": "Dự đoán đơn của người dân có được duyệt hay không là việc bị cấm; tình nguyện viên không được tư vấn kết quả.",
+      "reasons": [
+        "Giúp người dân tự tạo mật khẩu là nhiệm vụ, miễn không nhập thay.",
+        "Đúng: Dự đoán đơn của người dân có được duyệt hay không là việc bị cấm; tình nguyện viên không được tư vấn kết quả.",
+        "Tìm biểu mẫu chính thức là nhiệm vụ được phép.",
+        "Hướng dẫn di chuyển giữa trang là nhiệm vụ thông thường."
+      ],
+      "evidence": "Volunteers will help users navigate the site, find official forms, and create their own account passwords. … They must not enter passwords on behalf of residents or offer advice on whether a particular application will be approved.",
+      "evidenceVi": "Tình nguyện viên giúp điều hướng website, tìm biểu mẫu và tự tạo mật khẩu. Không được nhập mật khẩu thay cư dân hoặc tư vấn liệu một đơn cụ thể có được phê duyệt."
+    },
+    "v700-lr28-p7-07-q2": {
+      "sha": "c2e3a318f85458ad798aa0994d55ac1b51f8a064ec5045aeeef3f485c6b6056f",
+      "why": "Hội thảo nhập môn hướng dẫn cả các chức năng chính của cổng và giới hạn hỗ trợ, nhằm tránh can thiệp quá mức.",
+      "reasons": [
+        "Đúng: Hội thảo nhập môn hướng dẫn cả các chức năng chính của cổng và giới hạn hỗ trợ, nhằm tránh can thiệp quá mức.",
+        "Không phải kiểm tra kiến thức pháp luật chính quyền nâng cao.",
+        "Không đào tạo nhân viên hành chính toàn thời gian, vị trí là tình nguyện.",
+        "Không xử lý trước hồ sơ cho cư dân; chỉ hướng dẫn sử dụng cổng."
+      ],
+      "evidence": "An introductory workshop will cover the portal's main functions and appropriate boundaries for volunteer support.",
+      "evidenceVi": "Buổi hướng dẫn nhập môn sẽ đề cập chức năng chính của cổng và giới hạn phù hợp cho hỗ trợ tình nguyện."
+    },
+    "v700-lr28-p7-07-q3": {
+      "sha": "3b7d564417c32abca0a67ec775d5bd640f985071d41447bca1c9994ecab4f467",
+      "why": "Experience in government administration is not required nghĩa không cần kinh nghiệm làm hành chính công.",
+      "reasons": [
+        "Kiên nhẫn là một phẩm chất mong muốn được nêu.",
+        "Đúng: Experience in government administration is not required nghĩa không cần kinh nghiệm làm hành chính công.",
+        "Ca làm việc hai giờ với lựa chọn sáng/tối vẫn cần bố trí, không được nói là không cần cam kết thời gian.",
+        "Biết dùng máy tính cơ bản là tiêu chí chào đón ứng viên, không nói không cần."
+      ],
+      "evidence": "Applications are welcomed from adults with a patient manner and basic computer literacy; experience in government administration is not required.",
+      "evidenceVi": "Chào đón đơn của người lớn kiên nhẫn, có kỹ năng máy tính cơ bản; không cần kinh nghiệm hành chính công."
+    },
+    "v700-lr28-p7-08-q1": {
+      "sha": "a5395a74f76ff49859e1712064f8e141428bbebbc6ccfcab5133de528a6b8333",
+      "why": "Chỉ khi điều kiện trời quang, nhóm ra đài ngoài dùng kính thiên văn; nếu không dùng bản ghi.",
+      "reasons": [
+        "Bản ghi là phương án trong nhà khi thời tiết xấu, không phụ thuộc trời quang để có sẵn.",
+        "Đúng: Chỉ khi điều kiện trời quang, nhóm ra đài ngoài dùng kính thiên văn; nếu không dùng bản ghi.",
+        "Khung giờ vẫn 20–22 giờ, phương án thay không đổi độ dài được nêu.",
+        "Phần trình bày đầu trong phòng diễn ra trước việc kiểm tra thời tiết."
+      ],
+      "evidence": "If conditions are clear, the group will then proceed to the outdoor viewing deck to use the telescope. … In unfavorable weather, the second half of the session takes place indoors using the observatory's recorded sky footage.",
+      "evidenceVi": "Nếu trời quang, nhóm sẽ ra đài ngoài dùng kính thiên văn. Nếu thời tiết bất lợi, nửa sau diễn ra trong nhà sử dụng hình ảnh bầu trời đã ghi."
+    },
+    "v700-lr28-p7-08-q2": {
+      "sha": "1e6caf0111995aa30dedc1ae6c00b781122e7f85cc0b57cc654f817aebf57a85",
+      "why": "Vì có hoạt động xem hình ghi trong nhà thay phần quan sát trời, buổi không bị hủy chỉ vì mây.",
+      "reasons": [
+        "Không hứa đặt thêm một buổi miễn phí khi trời nhiều mây.",
+        "Không yêu cầu dùng kính thiên văn ngoài trời lúc nhiều mây.",
+        "Không tự hoàn tiền mọi buổi nhiều mây; có lựa chọn trong nhà.",
+        "Đúng: Vì có hoạt động xem hình ghi trong nhà thay phần quan sát trời, buổi không bị hủy chỉ vì mây."
+      ],
+      "evidence": "Because an indoor alternative has been arranged, sessions are not canceled solely on account of cloudy conditions.",
+      "evidenceVi": "Vì đã có phương án thay thế trong nhà, các buổi không bị hủy chỉ vì trời nhiều mây."
+    },
+    "v700-lr28-p7-08-q3": {
+      "sha": "8d3f59cb560b035e25ef089b05c3f8799a61b7e7398cedf2712a2eb198ce1b85",
+      "why": "72 giờ là ba ngày, đếm lùi từ thứ Bảy 20 giờ đến thứ Tư 20 giờ.",
+      "reasons": [
+        "Thứ Bảy 17 giờ trước buổi chỉ ba giờ, chưa đủ 72.",
+        "Đúng: 72 giờ là ba ngày, đếm lùi từ thứ Bảy 20 giờ đến thứ Tư 20 giờ.",
+        "Thứ Năm 20 giờ chỉ trước hai ngày, thiếu 24 giờ.",
+        "Thứ Sáu 8 giờ trước 36 giờ, không đủ 72."
+      ],
+      "evidence": "Sessions are held on selected Saturday evenings from 8 to 10 P.M. … Cancellations initiated by participants require 72 hours' notice for a full refund.",
+      "evidenceVi": "Buổi diễn ra tối thứ Bảy chọn lọc từ 20–22 giờ. Người tham gia chủ động hủy phải báo trước 72 giờ để hoàn phí đầy đủ."
+    },
+    "v700-lr28-p7-09-q1": {
+      "sha": "d389da40cd90b156acb36c61ec53eef42075fe51fa470739482a714d03ef1e6b",
+      "why": "Có bệnh nhân khó xác định đúng phòng ban vì biển dùng tên cũ khác cách gọi trên thư hẹn.",
+      "reasons": [
+        "Chưa đặt biển mới, không nói nhà thầu giao sai kích cỡ.",
+        "Đúng: Có bệnh nhân khó xác định đúng phòng ban vì biển dùng tên cũ khác cách gọi trên thư hẹn.",
+        "Kế hoạch tiếp cận đã được duyệt màu, không bị nhà thầu bác.",
+        "Không có vấn đề nhân viên đọc ngày hẹn."
+      ],
+      "evidence": "We received several complaints last quarter from patients who could not identify the correct department because signage used older names.",
+      "evidenceVi": "Quý trước chúng tôi nhận một số khiếu nại của bệnh nhân không xác định được đúng khoa vì biển dùng tên cũ."
+    },
+    "v700-lr28-p7-09-q2": {
+      "sha": "9e22b5c625dc6affa058f10c512e81a24354ceb8945c1f489706fbda947918e3",
+      "why": "Trưởng phòng cần đối chiếu tên dịch vụ trên biển dự kiến với thuật ngữ dùng trong thư hẹn.",
+      "reasons": [
+        "Đúng: Trưởng phòng cần đối chiếu tên dịch vụ trên biển dự kiến với thuật ngữ dùng trong thư hẹn.",
+        "Không kiểm tra số khách với số nhân viên, vấn đề là tên gọi.",
+        "Màu sắc đã duyệt, không cần so giá sơn.",
+        "Không yêu cầu so quy định đỗ xe ở bệnh viện."
+      ],
+      "evidence": "verify that the names of all services match the terms used on our appointment letters.",
+      "evidenceVi": "Xác minh tên mọi dịch vụ khớp thuật ngữ dùng trên thư hẹn."
+    },
+    "v700-lr28-p7-09-q3": {
+      "sha": "697ef480d1e3c6703c43874670f9afdff07dbe3208cbe4d19bfe1e412d61e449",
+      "why": "Bảng màu đã được duyệt như một phần kế hoạch tiếp cận, nên đề nghị không tập trung thay màu.",
+      "reasons": [
+        "Tên chính xác của dịch vụ là nội dung cần rà soát.",
+        "Thuật ngữ chữ viết chính là điều được góp ý.",
+        "Chữ cuối trên biển chưa cố định, ý kiến trước thứ Tư sẽ đưa vào.",
+        "Đúng: Bảng màu đã được duyệt như một phần kế hoạch tiếp cận, nên đề nghị không tập trung thay màu."
+      ],
+      "evidence": "Please concentrate on terminology rather than the color scheme, which has already been approved as part of the accessibility plan.",
+      "evidenceVi": "Hãy tập trung vào thuật ngữ thay vì bảng màu đã được phê duyệt trong kế hoạch tiếp cận."
+    },
+    "v700-lr28-p7-10-q1": {
+      "sha": "f2478726d7f5d3db5e4a2ddd8d336de55decd70d507c66efbb3017db38de9b53",
+      "why": "Wi-Fi được bao gồm trong phí hội viên thông thường.",
+      "reasons": [
+        "Khách không được tự đặt bàn làm việc độc lập.",
+        "In ấn tính riêng theo số trang, không miễn vô hạn.",
+        "Đúng: Wi-Fi được bao gồm trong phí hội viên thông thường.",
+        "Mỗi người tối đa ba giờ một ngày, không phải tám giờ không hạn chế."
+      ],
+      "evidence": "Printers are billed separately by page count, but wireless Internet access is included in membership dues.",
+      "evidenceVi": "Máy in tính phí riêng theo số trang, nhưng truy cập Internet không dây đã bao gồm trong phí hội viên."
+    },
+    "v700-lr28-p7-10-q2": {
+      "sha": "62fa2756f724b3f7aaaddb87091de30f43de54fed5d1c57042c30293255eb42d",
+      "why": "Một khách đăng ký ở lễ tân, cùng hội viên tại bàn đã đặt và ở cùng suốt chuyến thăm đáp ứng đúng chính sách.",
+      "reasons": [
+        "Khách phải đăng ký và ở cùng thành viên, không được ở lại khi người mời rời.",
+        "Chỉ mời một người và cần thành viên ở cùng, không hai người dùng riêng.",
+        "Khách không được tự đặt bàn.",
+        "Đúng: Một khách đăng ký ở lễ tân, cùng hội viên tại bàn đã đặt và ở cùng suốt chuyến thăm đáp ứng đúng chính sách."
+      ],
+      "evidence": "Members may invite one nonmember to a booked workstation at no additional charge, provided the guest is registered at reception. … Guests must remain with the inviting member throughout their visit",
+      "evidenceVi": "Hội viên có thể mời một người ngoài hội cùng dùng bàn đặt sẵn miễn phí, với điều kiện khách đăng ký ở lễ tân. Khách phải ở cùng người mời cả chuyến thăm."
+    },
+    "v700-lr28-p7-11-q1": {
+      "sha": "40b1082758e979f79b4ffde0a4e667b67e0b3c8e797c33b5c26acb33c10ed97f",
+      "why": "9:40 chở van cao tối đa 2,5 m; 12:10 chở mọi xe hợp lệ gồm van cao hơn.",
+      "reasons": [
+        "Mọi chuyến chở xe tải thương mại đều bắt buộc đặt trước, không ngoại lệ 12:10.",
+        "Thời gian qua biển 35 phút, không nói chuyến muộn lâu hơn.",
+        "Đúng: 9:40 chở van cao tối đa 2,5 m; 12:10 chở mọi xe hợp lệ gồm van cao hơn.",
+        "Car được nhận cả 9:40 lẫn 12:10, không chỉ chuyến sau."
+      ],
+      "evidence": "9:40 (passengers, cars, and commercial vans up to 2.5 m high) … 12:10 (all permitted vehicles, including taller vans)",
+      "evidenceVi": "9:40 chở khách, ô tô và van thương mại cao tới 2,5 m. 12:10 chở tất cả xe hợp lệ, gồm van cao hơn."
+    },
+    "v700-lr28-p7-11-q2": {
+      "sha": "6378bf9ec229bf4e0d213cb0416423457f4ec9dd773cf71257d4c8f6393e4298",
+      "why": "Van 2,7 m rời kho 10 giờ, tới bến khoảng 10:40 trước hạn check-in 11:45. Chuyến 12:10 đến đảo 12:45, thêm 20 phút tới hall 13:05, trước 14 giờ.",
+      "reasons": [
+        "Đúng: Van 2,7 m rời kho 10 giờ, tới bến khoảng 10:40 trước hạn check-in 11:45. Chuyến 12:10 đến đảo 12:45, thêm 20 phút tới hall 13:05, trước 14 giờ.",
+        "15:30 chỉ chở khách và ô tô, và đã sau hạn giao 14 giờ.",
+        "9:40 đã khởi hành trước khi van rời kho, đồng thời giới hạn 2,5 m thấp hơn van.",
+        "18:00 chở van nhưng quá hạn giao 14 giờ."
+      ],
+      "evidence": "12:10 (all permitted vehicles, including taller vans) … The crossing takes 35 minutes. … Our van, which is 2.7 meters high, will be loaded by 10 A.M. … The depot is about forty minutes from the pier. … no later than 2 P.M. … twenty minutes by road from the island ferry terminal.",
+      "evidenceVi": "Chuyến 12:10 chở mọi xe hợp lệ gồm van cao. Qua biển 35 phút. Van cao 2,7 m xếp xong lúc 10 giờ, kho cách bến 40 phút. Hạn giao 14 giờ, hall cách bến đảo 20 phút chạy xe."
+    },
+    "v700-lr28-p7-11-q3": {
+      "sha": "a92f30108efde9219dc061c84096da87b5b2f97ca2d610dcfe5f86e92e89ad5b",
+      "why": "Tất cả xe phải hoàn tất check-in ít nhất 25 phút trước giờ chạy.",
+      "reasons": [
+        "20 phút là thời gian đường từ bến đảo đến hội trường.",
+        "40 phút là quãng đường kho đến bến đất liền.",
+        "35 phút là thời gian qua biển.",
+        "Đúng: Tất cả xe phải hoàn tất check-in ít nhất 25 phút trước giờ chạy."
+      ],
+      "evidence": "All vehicle passengers must check in at least 25 minutes before departure.",
+      "evidenceVi": "Mọi hành khách đi xe phải làm thủ tục ít nhất 25 phút trước giờ khởi hành."
+    },
+    "v700-lr28-p7-11-q4": {
+      "sha": "76378dfb32606b9c73a5d0b7f1b44ebbfa3ee87b0b379ca15e02859d1f904872",
+      "why": "Qua biển 35 phút và đường từ bến đảo tới hội trường 20 phút, cộng 55 phút, không kể chờ.",
+      "reasons": [
+        "60 phút có thể cộng nhầm 35 và 25 phút check-in; câu hỏi chỉ từ lên tàu đến hall, không chờ.",
+        "Đúng: Qua biển 35 phút và đường từ bến đảo tới hội trường 20 phút, cộng 55 phút, không kể chờ.",
+        "95 phút gồm cả 40 phút từ kho tới bến, không thuộc đoạn hỏi.",
+        "35 phút chỉ thời gian qua biển, chưa tính đường tới hall."
+      ],
+      "evidence": "The crossing takes 35 minutes. … The hall is twenty minutes by road from the island ferry terminal.",
+      "evidenceVi": "Chuyến qua biển mất 35 phút. Hội trường cách bến phà đảo 20 phút đường bộ."
+    },
+    "v700-lr28-p7-11-q5": {
+      "sha": "bf028fa6f3aee6fe4d972dc726c73a63dd2829d108d38610bc201788226b649b",
+      "why": "Phà không có ổ điện cho hàng lạnh nên xe phải nối thiết bị làm mát tự dùng pin; cần kiểm tra pin đầy.",
+      "reasons": [
+        "Không để xe qua đêm tại bến; hàng cần giao cùng ngày.",
+        "Không có yêu cầu bình nhiên liệu đầy ở hội trường; vấn đề là lạnh.",
+        "Không yêu cầu mọi hành khách mang pin, chỉ xe có hàng lạnh cần tự cấp nguồn.",
+        "Đúng: Phà không có ổ điện cho hàng lạnh nên xe phải nối thiết bị làm mát tự dùng pin; cần kiểm tra pin đầy."
+      ],
+      "evidence": "Commercial vehicles carrying refrigerated goods must remain connected to their own battery-powered cooling equipment; the ferry cannot supply electrical outlets.",
+      "evidenceVi": "Xe thương mại chở hàng lạnh phải duy trì kết nối với thiết bị làm mát chạy pin của mình; phà không cung cấp ổ cắm điện."
+    },
+    "v700-lr28-p7-12-q1": {
+      "sha": "2e65a089f7ae35042696ffcb0f8d65f84a8342288d6ea41cb619af11a0a0116e",
+      "why": "Comprehensive gồm mọi bước performance, thay phớt chuẩn và khuyến nghị hiệu suất bằng văn bản.",
+      "reasons": [
+        "Không phải cả ba gói đều có khuyến nghị hiệu suất.",
+        "Performance đo lưu lượng và có hồ sơ nhưng không gồm khuyến nghị hiệu suất.",
+        "Routine chỉ kiểm thông thường, không khuyến nghị hiệu suất bằng văn bản.",
+        "Đúng: Comprehensive gồm mọi bước performance, thay phớt chuẩn và khuyến nghị hiệu suất bằng văn bản."
+      ],
+      "evidence": "Comprehensive service (150 min): includes all performance steps, replacement of standard seals, and a written efficiency recommendation.",
+      "evidenceVi": "Dịch vụ toàn diện 150 phút gồm mọi bước kiểm hiệu năng, thay phớt tiêu chuẩn và khuyến nghị hiệu suất bằng văn bản."
+    },
+    "v700-lr28-p7-12-q2": {
+      "sha": "ad874f3626689f159666fe2cd8b87824c2cfc1b96a91465802818ff96bd200b2",
+      "why": "Performance 90 phút gồm đo lưu lượng ở ba mức và hồ sơ viết, không tự thay phớt, là gói ngắn nhất đáp ứng và vừa cửa sổ hai giờ.",
+      "reasons": [
+        "Routine không có lưu lượng đo, và thay phớt tự động trái yêu cầu.",
+        "Routine chỉ 45 phút, không cung cấp các đo lưu lượng cần thiết.",
+        "Đúng: Performance 90 phút gồm đo lưu lượng ở ba mức và hồ sơ viết, không tự thay phớt, là gói ngắn nhất đáp ứng và vừa cửa sổ hai giờ.",
+        "Comprehensive 150 phút dài quá cửa sổ 10–12 giờ, và gồm thay phớt không được yêu cầu."
+      ],
+      "evidence": "Performance check (90 min): includes all routine steps plus flow-rate measurement at three operating settings. … A written record of measured results is supplied with both performance and comprehensive services. … At this stage we do not want any seals or other parts replaced unless an issue is discovered and a separate repair is approved. … The only maintenance window this week is Friday, 10 A.M. to noon.",
+      "evidenceVi": "Kiểm hiệu năng 90 phút gồm bước thường và đo lưu lượng tại ba mức. Có hồ sơ đo viết trong performance và comprehensive. Hiện chưa muốn thay phớt hoặc linh kiện nếu chưa phát hiện lỗi và duyệt sửa riêng. Cửa sổ bảo trì thứ Sáu 10–12 giờ."
+    },
+    "v700-lr28-p7-12-q3": {
+      "sha": "2387c8436d51852090c619ac4e4218b2bfd2df93ae62512db1fc3dc93fb5b1d6",
+      "why": "Văn phòng quy hoạch yêu cầu nộp lưu lượng đo được kèm báo cáo sử dụng nước hằng năm.",
+      "reasons": [
+        "Không nhà sản xuất phớt nào yêu cầu đo theo email.",
+        "Không nói khách trả hoa cần thông số.",
+        "Đúng: Văn phòng quy hoạch yêu cầu nộp lưu lượng đo được kèm báo cáo sử dụng nước hằng năm.",
+        "Không phải đối thủ cung cấp dịch vụ bơm."
+      ],
+      "evidence": "We have been asked to submit measured flow rates to the planning office with our annual water-use report.",
+      "evidenceVi": "Chúng tôi được yêu cầu nộp lưu lượng đo được cho văn phòng quy hoạch kèm báo cáo sử dụng nước hằng năm."
+    },
+    "v700-lr28-p7-12-q4": {
+      "sha": "0a47b5ba8c73a7f83bc5550a61bc595b8424b4031b16a1751f48982b47d1baf2",
+      "why": "Gói performance 90 phút bắt đầu 10:15, thêm 1 giờ 30 kết thúc 11:45, trước trưa.",
+      "reasons": [
+        "12:45 là bắt đầu 10:15 cộng 150 phút của gói comprehensive, vượt khung.",
+        "Đúng: Gói performance 90 phút bắt đầu 10:15, thêm 1 giờ 30 kết thúc 11:45, trước trưa.",
+        "11:00 là 45 phút của routine không đủ đo lưu lượng.",
+        "10:45 chỉ 30 phút, không có gói như vậy."
+      ],
+      "evidence": "Performance check (90 min): includes all routine steps plus flow-rate measurement at three operating settings.",
+      "evidenceVi": "Kiểm hiệu năng 90 phút gồm mọi bước thường cộng đo lưu lượng ở ba mức vận hành."
+    },
+    "v700-lr28-p7-12-q5": {
+      "sha": "018eee4bac0344b9cb880bc29e14e8b7ba3685515bd2dd4472401419552e5091",
+      "why": "Linh kiện bổ sung phải được khách duyệt trước khi lắp, vườn ươm cũng không muốn thay nếu chưa phát hiện vấn đề và phê duyệt riêng.",
+      "reasons": [
+        "Đúng: Linh kiện bổ sung phải được khách duyệt trước khi lắp, vườn ươm cũng không muốn thay nếu chưa phát hiện vấn đề và phê duyệt riêng.",
+        "Đo lưu lượng là yêu cầu chính đã được nêu.",
+        "Hồ sơ viết là sản phẩm cần cung cấp, không cần xin phép riêng.",
+        "Kiểm thiết bị hiện có nằm trong gói dịch vụ."
+      ],
+      "evidence": "Additional replacement parts are billed separately and must be approved by the client before installation. … we do not want any seals or other parts replaced unless an issue is discovered and a separate repair is approved.",
+      "evidenceVi": "Linh kiện thay thêm tính phí riêng và phải có khách duyệt trước lắp. Chúng tôi không muốn thay phớt hay linh kiện trừ khi phát hiện lỗi và duyệt sửa riêng."
+    },
+    "v700-lr28-p7-13-q1": {
+      "sha": "0d0a7330969cebb5b21154e7a9ea507ae90fba6d27e18f8805e9916a121d55d1",
+      "why": "Giảm 10% khi ít nhất 500 thẻ cùng loại giấy, không gộp nhiều loại.",
+      "reasons": [
+        "Đúng: Giảm 10% khi ít nhất 500 thẻ cùng loại giấy, không gộp nhiều loại.",
+        "Giao nhanh là dịch vụ riêng, không quyết định mức giảm số lượng.",
+        "Không bắt buộc mọi đơn dùng giấy tái chế, áp dụng bất kỳ một loại đạt ngưỡng.",
+        "300 thẻ là giới hạn dịch vụ nhanh giấy chuẩn, không đủ 500 để giảm."
+      ],
+      "evidence": "A 10% discount applies to orders of at least 500 cards of a single stock type.",
+      "evidenceVi": "Giảm 10% một đơn từ ít nhất 500 thẻ cùng một loại giấy."
+    },
+    "v700-lr28-p7-13-q2": {
+      "sha": "435052d83dcf17541698c21864b06ef5a2bf7ed66445a1011a449cf580e5df1e",
+      "why": "Giấy tái chế cần 5 ngày làm việc nhưng file đến thứ Năm, cần hàng thứ Sáu, thời gian quá ngắn.",
+      "reasons": [
+        "Giấy chuẩn có tối thiểu 100, không phải lý do cản đơn recycled.",
+        "Logo mới có thể in nếu duyệt; không nói không thể in.",
+        "500 recycled giá 153 sau giảm, nằm trong ngân sách 180.",
+        "Đúng: Giấy tái chế cần 5 ngày làm việc nhưng file đến thứ Năm, cần hàng thứ Sáu, thời gian quá ngắn."
+      ],
+      "evidence": "Recycled stock: minimum 100 cards, $34 per 100, ready in five business days. … Sent Thursday at 9 A.M. … There is no possibility of completing 500 recycled cards by tomorrow's opening.",
+      "evidenceVi": "Giấy tái chế tối thiểu 100, 34 đô la/100, sẵn sau năm ngày làm việc. Thư gửi thứ Năm 9 giờ; không thể hoàn thành 500 thẻ tái chế cho khai trương ngày mai."
+    },
+    "v700-lr28-p7-13-q3": {
+      "sha": "f02153ddacf687ebc84d11a2c22793270e839be7932d90a9e4168e82cba5426e",
+      "why": "500 thẻ recycled giá 5 × 34 = 170; đủ 500 cùng loại giảm 10%, còn 153 đô la.",
+      "reasons": [
+        "140 đô la là 500 thẻ chuẩn chưa giảm, không phải giá tái chế.",
+        "204 đô la không khớp 5 × 34, cũng không áp ưu đãi đúng.",
+        "Đúng: 500 thẻ recycled giá 5 × 34 = 170; đủ 500 cùng loại giảm 10%, còn 153 đô la.",
+        "170 đô la là giá trước giảm, bỏ ưu đãi."
+      ],
+      "evidence": "Recycled stock: minimum 100 cards, $34 per 100, ready in five business days. … A 10% discount applies to orders of at least 500 cards of a single stock type. … Original requirement: 500 business cards, recycled stock",
+      "evidenceVi": "Tái chế 34 đô la/100 thẻ. Đơn ít nhất 500 thẻ cùng loại giảm 10%. Yêu cầu gốc 500 thẻ tái chế."
+    },
+    "v700-lr28-p7-13-q4": {
+      "sha": "88155b305051897376874a5c0b78327255cc9e892381ddc043cd3a71ee1a7263",
+      "why": "200 thẻ chuẩn = 56, phí nhanh 20, 300 thẻ tái chế = 102, tổng 178; không còn giảm 10% vì mỗi loại dưới 500.",
+      "reasons": [
+        "Đúng: 200 thẻ chuẩn = 56, phí nhanh 20, 300 thẻ tái chế = 102, tổng 178; không còn giảm 10% vì mỗi loại dưới 500.",
+        "180 là ngân sách tối đa, không phải giá đã tính.",
+        "160,20 là sai vì giảm 10% trên 178 dù đơn tách không đủ ngưỡng.",
+        "158 là 56 + 102, quên phí nhanh 20."
+      ],
+      "evidence": "Standard stock: minimum 100 cards, $28 per 100 … Recycled stock: minimum 100 cards, $34 per 100 … a flat expedite charge of $20 applies. … produce 200 standard-stock cards using our next-business-day service … remaining 300 recycled cards … will not qualify for the bulk discount",
+      "evidenceVi": "Giấy chuẩn 28 đô la/100, tái chế 34 đô la/100, phí nhanh cố định 20. Làm 200 chuẩn ngày làm việc tiếp theo và 300 tái chế đặt thường, không đủ giảm số lượng."
+    },
+    "v700-lr28-p7-13-q5": {
+      "sha": "47c040abe3e99ef2aafdb508cfded78b2adf07c870df546d264a7294f6106ee3",
+      "why": "Phải duyệt thiết kế sửa đổi trong thứ Năm để 200 thẻ chuẩn làm nhanh kịp thứ Sáu.",
+      "reasons": [
+        "Không cần ngừng làm mọi thẻ tái chế; sẽ sản xuất 300 sau.",
+        "Đúng: Phải duyệt thiết kế sửa đổi trong thứ Năm để 200 thẻ chuẩn làm nhanh kịp thứ Sáu.",
+        "Số điện thoại giữ nguyên theo ghi chú Sales, không thay.",
+        "Tăng mỗi loại lên 500 không phù hợp phương án nhanh tối đa 300."
+      ],
+      "evidence": "we can produce 200 standard-stock cards using our next-business-day service, provided you approve the revised artwork today.",
+      "evidenceVi": "Chúng tôi có thể làm 200 thẻ giấy chuẩn giao ngày làm việc tiếp theo nếu quý vị duyệt thiết kế sửa đổi hôm nay."
+    },
+    "v700-lr28-p7-14-q1": {
+      "sha": "ada018ecad1664d739a12ff05ce3a85942f5c2277b30a1070a220d8555046e1f",
+      "why": "Loại B 24 đô la gồm vật chứa cách nhiệt dùng cho vật phẩm không nguy hiểm nhạy nhiệt.",
+      "reasons": [
+        "Chỉ loại C quá khổ phải đặt điện thoại; B không bắt buộc.",
+        "Không nói giao trả người gửi trong danh mục dịch vụ.",
+        "Đúng: Loại B 24 đô la gồm vật chứa cách nhiệt dùng cho vật phẩm không nguy hiểm nhạy nhiệt.",
+        "Không nói loại B có nhân công bốc đồ quá khổ; đó là phân nhóm khác."
+      ],
+      "evidence": "B: Temperature-sensitive nonhazardous items — $24 per collection, insulated container included",
+      "evidenceVi": "B: vật phẩm không nguy hiểm nhạy nhiệt, 24 đô la mỗi lượt thu, bao gồm vật chứa cách nhiệt."
+    },
+    "v700-lr28-p7-14-q2": {
+      "sha": "d5cc73547a6e1cc98e228ba56e4f57b6b468047d67d643cac2e24614fe03048e",
+      "why": "Keo nhạy nhiệt không nguy hiểm phù hợp loại B, cần vật chứa cách nhiệt.",
+      "reasons": [
+        "Có phân loại phù hợp: nhạy nhiệt không nguy hiểm.",
+        "A dành vật liệu đóng gói thông thường như thùng thẻ in, không phải keo nhạy nhiệt.",
+        "Đúng: Keo nhạy nhiệt không nguy hiểm phù hợp loại B, cần vật chứa cách nhiệt.",
+        "C dành đồ quá khổ; không có thông tin mẫu keo quá khổ."
+      ],
+      "evidence": "B: Temperature-sensitive nonhazardous items … 3 sealed containers of heat-sensitive adhesive samples, classified nonhazardous",
+      "evidenceVi": "B: vật phẩm không nguy hiểm nhạy nhiệt; ba hộp kín mẫu keo nhạy nhiệt, được xếp không nguy hiểm."
+    },
+    "v700-lr28-p7-14-q3": {
+      "sha": "d3520fc04040ee6722927b8913a4055c8abb6a17e5883cb976a9c08bb11f7eb6",
+      "why": "Ba gói B tại cùng địa chỉ tính một phí 24; hai gói A tính một phí 12; tổng 36 đô la, hai loại không gộp chung giá.",
+      "reasons": [
+        "Đúng: Ba gói B tại cùng địa chỉ tính một phí 24; hai gói A tính một phí 12; tổng 36 đô la, hai loại không gộp chung giá.",
+        "96 đô la tính riêng 3 × 24 + 2 × 12, bỏ quy tắc gộp theo loại.",
+        "12 đô la chỉ một lượt loại A, thiếu B.",
+        "24 đô la chỉ một lượt B, thiếu A."
+      ],
+      "evidence": "A: Ordinary packaged materials — $12 per collection … B: Temperature-sensitive nonhazardous items — $24 per collection … A minimum of two category A or B packages at the same collection address incurs just one collection charge per category. … 3 sealed containers of heat-sensitive adhesive samples, classified nonhazardous … 2 sealed cartons of printed instruction cards, ordinary materials",
+      "evidenceVi": "A vật liệu thường 12 đô la/lượt; B nhạy nhiệt 24/lượt. Ít nhất hai gói A hoặc B cùng địa chỉ chỉ tính một phí cho mỗi loại. Có ba hộp B và hai thùng A."
+    },
+    "v700-lr28-p7-14-q4": {
+      "sha": "4003fe6ae01f918ac784703cd9b104ae71434d6bff94fdd6ed53a5e20db14708",
+      "why": "Lịch 13–14 giờ vượt hạn thu B trước 11 giờ, vì xe chiều không có thiết bị làm lạnh.",
+      "reasons": [
+        "Lịch nhận ban đầu thứ Hai, không phải cuối tuần.",
+        "Cả hai nhóm sẵn sàng từ thứ Hai 8 giờ, không nói còn in thẻ.",
+        "Có thể thu hai loại cùng lần, chỉ tính riêng giá.",
+        "Đúng: Lịch 13–14 giờ vượt hạn thu B trước 11 giờ, vì xe chiều không có thiết bị làm lạnh."
+      ],
+      "evidence": "Category B is available only for collections completed before 11 A.M. because the afternoon delivery vehicle does not carry refrigeration equipment. … your pickup is initially scheduled for 1–2 P.M. Monday.",
+      "evidenceVi": "Loại B chỉ có với thu hoàn tất trước 11 giờ sáng do xe giao chiều không có hệ lạnh. Ban đầu lịch lấy 13–14 giờ thứ Hai."
+    },
+    "v700-lr28-p7-14-q5": {
+      "sha": "015f887fb215ae1fad7d347792b8b8150e7b681d008867e91ecc0ccb9f6f8ad1",
+      "why": "Hệ thống sẽ hiển thị hai khoản phí, một cho nhóm A và một cho B, thay vì tính năm món riêng.",
+      "reasons": [
+        "Tin cuối nói một lần thu cho cả hai loại, không gửi hai xe khác giờ.",
+        "Không hoãn thùng thường sang thứ Ba; thu chung thứ Hai sáng.",
+        "Đúng: Hệ thống sẽ hiển thị hai khoản phí, một cho nhóm A và một cho B, thay vì tính năm món riêng.",
+        "Không cần năm lần đặt, vì cùng địa chỉ và thu một lượt."
+      ],
+      "evidence": "Both categories will be collected during this visit. … The booking system will show two collection charges rather than five.",
+      "evidenceVi": "Cả hai loại sẽ được thu trong lần ghé này. Hệ thống đặt chỗ sẽ hiện hai khoản phí thay vì năm."
+    },
+    "v700-lr28-p7-15-q1": {
+      "sha": "5b5a6319ce6fe059743c35fb247a98c8e75bae1d514810a6a05f0a22f1e559de",
+      "why": "Bữa tối tính 18 đô la mỗi khách và không thuộc giảm giá phòng dài ngày.",
+      "reasons": [
+        "Giá phòng twin đủ bốn đêm được giảm.",
+        "Giá phòng đơn đủ bốn đêm cũng được giảm nếu giữ nguyên.",
+        "Đúng: Bữa tối tính 18 đô la mỗi khách và không thuộc giảm giá phòng dài ngày.",
+        "Tiền phòng đủ bốn đêm chính là đối tượng được giảm 12%."
+      ],
+      "evidence": "A continuous stay of four nights or more in the same room receives a 12% reduction on that room's full accommodation cost. … Additional evening meals are $18 per diner and are not eligible for the room reduction.",
+      "evidenceVi": "Ở liên tục từ bốn đêm trong một phòng được giảm 12% toàn bộ phí phòng. Bữa tối thêm 18 đô la mỗi người và không được giảm theo phòng."
+    },
+    "v700-lr28-p7-15-q2": {
+      "sha": "24f78090d6e86c0b881bf9e20547a80bd569b2d29f078c6b4ae1719bd23e5f40",
+      "why": "Patel phải ở nhà máy, trước đó dùng phòng đơn, nên yêu cầu hủy phòng đơn và giữ hai twin cho bốn người.",
+      "reasons": [
+        "Đúng: Patel phải ở nhà máy, trước đó dùng phòng đơn, nên yêu cầu hủy phòng đơn và giữ hai twin cho bốn người.",
+        "Ngày ở của các phòng còn lại không đổi, không rút ngắn một đêm.",
+        "Ngày nhận phòng vẫn 2/9, không chuyển sớm một ngày.",
+        "Hai phòng twin giữ nguyên, không đổi sang phòng đơn."
+      ],
+      "evidence": "Please cancel that room and keep the two twin rooms for the remaining four travelers. … The booking dates for all remaining rooms are unchanged.",
+      "evidenceVi": "Hãy hủy phòng đó và giữ hai phòng twin cho bốn người còn lại. Ngày đặt của các phòng giữ lại không đổi."
+    },
+    "v700-lr28-p7-15-q3": {
+      "sha": "696b5f5c7da4e4e82a3a8cce35587a14aa96715762653f3043ee4fa6114f1f55",
+      "why": "Hai twin × 98 × 4 = 784, giảm 12% còn 784 × 0,88 = 689,92 đô la, chưa cộng bữa tối/phí hủy.",
+      "reasons": [
+        "784 đô la là 2 × 98 × 4 trước khi giảm 12%.",
+        "344,96 đô la là tiền một phòng twin bốn đêm sau giảm, còn thiếu phòng thứ hai.",
+        "Đúng: Hai twin × 98 × 4 = 784, giảm 12% còn 784 × 0,88 = 689,92 đô la, chưa cộng bữa tối/phí hủy.",
+        "702,08 không đúng mức giảm 12% trên tổng 784."
+      ],
+      "evidence": "Twin room: $98 per night, breakfast included for two guests. … A continuous stay of four nights or more in the same room receives a 12% reduction … Reserved: 2 twin rooms and 1 single room, four nights each … keep the two twin rooms … The booking dates for all remaining rooms are unchanged.",
+      "evidenceVi": "Phòng twin 98 đô la/đêm; ở từ bốn đêm giảm 12%. Ban đầu đặt hai twin và một đơn, mỗi phòng bốn đêm. Giữ hai twin, ngày còn lại không đổi."
+    },
+    "v700-lr28-p7-15-q4": {
+      "sha": "ec7556081de5ad5c4aae543ab11c7f9e41d860b47bcd94dab5c31141ffb8d9a2",
+      "why": "Thư 18 giờ 1/9, nhận phòng 15 giờ 2/9 cách 21 giờ, dưới 24 giờ miễn phí nên hủy phòng đơn phải trả đêm đầu không giảm.",
+      "reasons": [
+        "Không phải mọi thay đổi đều tính phí, được miễn tới trước 24 giờ.",
+        "Không yêu cầu thêm đêm; giữ nguyên ngày.",
+        "Giảm số khách không bị cấm, chỉ giảm phòng muộn phát sinh phí.",
+        "Đúng: Thư 18 giờ 1/9, nhận phòng 15 giờ 2/9 cách 21 giờ, dưới 24 giờ miễn phí nên hủy phòng đơn phải trả đêm đầu không giảm."
+      ],
+      "evidence": "Corporate bookings can be changed without fee up to 24 hours before check-in. … Check-in: September 2, 3 P.M. … Sent September 1 at 6 P.M.",
+      "evidenceVi": "Đặt doanh nghiệp được đổi miễn phí tới trước 24 giờ nhận phòng. Nhận 2/9 lúc 15 giờ. Thư gửi 1/9 lúc 18 giờ."
+    },
+    "v700-lr28-p7-15-q5": {
+      "sha": "27b2021518cb6c244238319851b2430ced3173e6746b3f57d893504f76e7a3b8",
+      "why": "Hai twin sau giảm 689,92; phí hủy muộn một đêm đầu phòng đơn 78; bữa tối 4 × 18 = 72, tổng 839,92 đô la.",
+      "reasons": [
+        "Đúng: Hai twin sau giảm 689,92; phí hủy muộn một đêm đầu phòng đơn 78; bữa tối 4 × 18 = 72, tổng 839,92 đô la.",
+        "917,92 cộng 156 phí hủy (hai đêm), trong khi chỉ một đêm đầu 78.",
+        "761,92 = 689,92 + 72, bỏ phí hủy muộn 78.",
+        "830,56 không đúng vì phí hủy và bữa tối không được giảm theo phòng."
+      ],
+      "evidence": "Single room: $78 per night … Twin room: $98 per night … A continuous stay of four nights or more in the same room receives a 12% reduction … Additional evening meals are $18 per diner … A late reduction in reserved rooms incurs a charge equal to the canceled room's first night's undiscounted rate. … Reserved: 2 twin rooms and 1 single room, four nights each … Please cancel that room and keep the two twin rooms for the remaining four travelers. … We will require dinner for four people on the evening of September 2 only.",
+      "evidenceVi": "Phòng đơn 78/đêm, twin 98/đêm; bốn đêm giảm 12%. Bữa tối 18/khách. Hủy muộn chịu phí đêm đầu chưa giảm của phòng hủy. Đặt hai twin và một đơn bốn đêm; hủy đơn, giữ hai twin, bốn bữa tối ngày 2/9."
+    }
+  }
+}

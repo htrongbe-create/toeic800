@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR39",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr39-p7-01-q1": {
+      "sha": "2cde9d9dadde166a133b01ac19f2e5601f1b3fb0d4b98e9916cc32b8b1b86487",
+      "why": "Phòng thử quần áo tầng một đang được tân trang và sẽ mở lại thứ Năm.",
+      "reasons": [
+        "Đúng: Phòng thử quần áo tầng một đang được tân trang và sẽ mở lại thứ Năm.",
+        "Khu đồ ngoài trời trên tầng vẫn hoạt động.",
+        "Thang máy gần lối chính vẫn dùng được.",
+        "Cửa hàng không đóng hoàn toàn khi sửa phòng."
+      ],
+      "evidence": "We are refurbishing the fitting rooms on the first floor. … The first-floor rooms will reopen on Thursday.",
+      "evidenceVi": "Chúng tôi đang sửa phòng thử tầng một. … Các phòng tầng một mở lại thứ Năm."
+    },
+    "v700-lr39-p7-01-q2": {
+      "sha": "557e1ca1808c6b7ac7f51dcda290223e8be44b062d2c801d4d2883448cd50e91",
+      "why": "Khách đang thử đồ có thể bấm nút gọi bên trong phòng để nhờ lấy kích cỡ khác.",
+      "reasons": [
+        "Phòng tầng một đang sửa, không thể quay lại.",
+        "Đúng: Khách đang thử đồ có thể bấm nút gọi bên trong phòng để nhờ lấy kích cỡ khác.",
+        "Không phải đi ra tận lối chính.",
+        "Không cần gửi email quản lý cửa hàng."
+      ],
+      "evidence": "Customers who need assistance finding a different size should press the call button inside the fitting room.",
+      "evidenceVi": "Khách cần giúp tìm kích cỡ khác hãy bấm nút gọi trong phòng thử."
+    },
+    "v700-lr39-p7-01-q3": {
+      "sha": "467f4ba37ac6a2b0d8fee37f6d99e9766b75e232b4a3ab6ddbcc6bd1668c26f0",
+      "why": "[2] nối ngay sau giới thiệu các phòng thử tầng trên và chuẩn bị mạch thông tin về tiếp cận bằng thang máy.",
+      "reasons": [
+        "[3] sau câu nói về thang máy tới khu hàng, cách tiền ngữ phòng thử một câu.",
+        "[4] sau hướng dẫn bấm nút gọi, chuyển sang trợ giúp kích cỡ.",
+        "[1] chưa giới thiệu phòng thử ở tầng trên, không có tiền ngữ cho These upstairs rooms.",
+        "Đúng: [2] nối ngay sau giới thiệu các phòng thử tầng trên và chuẩn bị mạch thông tin về tiếp cận bằng thang máy."
+      ],
+      "evidence": "During the work, customers are welcome to use the larger fitting rooms beside the outdoor clothing department upstairs. [2] The elevator near the main entrance provides access to that department.",
+      "evidenceVi": "Trong lúc sửa, khách dùng phòng thử lớn hơn cạnh khu đồ ngoài trời trên tầng. [2] Thang máy gần lối chính đi tới khu đó."
+    },
+    "v700-lr39-p7-02-q1": {
+      "sha": "b1e52f548e4f48faecb8b307a54bf02e81955f54879753630c6a8f309087ced8",
+      "why": "Phần liên hệ khẩn cấp có ô tên nhưng thiếu chỗ dành cho số điện thoại.",
+      "reasons": [
+        "Trường tên đã có chỗ ghi trong phần liên hệ.",
+        "Không đề cập thiếu ô địa chỉ thư.",
+        "Đúng: Phần liên hệ khẩn cấp có ô tên nhưng thiếu chỗ dành cho số điện thoại.",
+        "Không báo thiếu ngày đăng ký sự kiện."
+      ],
+      "evidence": "the emergency contact section has space for a name only, not for a telephone number.",
+      "evidenceVi": "Phần liên hệ khẩn cấp chỉ có chỗ ghi tên, không có chỗ ghi số điện thoại."
+    },
+    "v700-lr39-p7-02-q2": {
+      "sha": "23c6710d079f073f810c1ce4dca30505dcde40d26533cd671c2eb3a2fc820904",
+      "why": "Ban tổ chức dùng mẫu đã in, yêu cầu người đăng ký ghi số điện thoại vào mặt sau.",
+      "reasons": [
+        "Không cần hủy sự kiện đợi lô thay.",
+        "Vẫn giữ phần liên hệ khẩn cấp hiện có.",
+        "Không dự định tự in biểu mẫu mới.",
+        "Đúng: Ban tổ chức dùng mẫu đã in, yêu cầu người đăng ký ghi số điện thoại vào mặt sau."
+      ],
+      "evidence": "We can use the existing forms by asking volunteers to write the number on the reverse side.",
+      "evidenceVi": "Có thể dùng mẫu hiện tại bằng cách yêu cầu tình nguyện viên ghi số ở mặt sau."
+    },
+    "v700-lr39-p7-02-q3": {
+      "sha": "ed8baab1948a3f85b620817519431e59be7dc29d4d4614f1282c800aac8550c3",
+      "why": "Lần in sau Afton cần thêm một dòng riêng cho số điện thoại ngay dưới ô tên.",
+      "reasons": [
+        "Đúng: Lần in sau Afton cần thêm một dòng riêng cho số điện thoại ngay dưới ô tên.",
+        "Không yêu cầu thay khổ giấy.",
+        "Ghi số vào mặt sau chỉ là giải pháp lần hiện tại.",
+        "Không đề nghị giao hàng miễn phí."
+      ],
+      "evidence": "For future orders, however, please add a separate line for the number immediately beneath the name field.",
+      "evidenceVi": "Tuy nhiên, đơn hàng sau vui lòng thêm dòng riêng cho số điện thoại ngay dưới ô tên."
+    },
+    "v700-lr39-p7-03-q1": {
+      "sha": "262dc0065980c8cc42846a4aa9325450035221a845c6d4f333c1090fef7704c5",
+      "why": "Bộ chuyển đổi mượn từ tủ thường bị trả vào sai ngăn kéo, khiến khó tìm lại.",
+      "reasons": [
+        "Nhân viên vẫn được mượn thiết bị.",
+        "Không báo tủ âm thanh hình ảnh thiếu chỗ.",
+        "Không nói phòng họp thiếu nguồn điện.",
+        "Đúng: Bộ chuyển đổi mượn từ tủ thường bị trả vào sai ngăn kéo, khiến khó tìm lại."
+      ],
+      "evidence": "adapters borrowed from the audio-visual cupboard were often returned to the wrong drawers.",
+      "evidenceVi": "Bộ chuyển đổi mượn từ tủ thiết bị nghe nhìn thường được trả sai ngăn kéo."
+    },
+    "v700-lr39-p7-03-q2": {
+      "sha": "0bd8b6c3c0314527b25752ab14a409468f10031b107bbc85385dda633fac7ea8",
+      "why": "Lio in ảnh nhỏ từng bộ chuyển đổi rồi dán lên ngăn tương ứng để nhận diện chỗ trả.",
+      "reasons": [
+        "Không dời tủ thiết bị tới lễ tân.",
+        "Không mua mới bộ chuyển đổi cho từng cuộc họp.",
+        "Không đặt thêm quy định xin phép bằng văn bản.",
+        "Đúng: Lio in ảnh nhỏ từng bộ chuyển đổi rồi dán lên ngăn tương ứng để nhận diện chỗ trả."
+      ],
+      "evidence": "technician Lio Shah printed small photographs of each adapter and attached them to the corresponding drawers.",
+      "evidenceVi": "Kỹ thuật viên Lio Shah in ảnh nhỏ của từng bộ chuyển đổi và gắn vào ngăn kéo tương ứng."
+    },
+    "v700-lr39-p7-03-q3": {
+      "sha": "5c206c79a09c5b18bca854a0385a96154ac91551b742bad40134d173837decba",
+      "why": "Quản lý dự định áp dụng hệ thống nhãn hình ảnh tương tự cho các thiết bị khác thường được mượn.",
+      "reasons": [
+        "Đúng: Quản lý dự định áp dụng hệ thống nhãn hình ảnh tương tự cho các thiết bị khác thường được mượn.",
+        "Không có kế hoạch gỡ nhãn đã giúp tiết kiệm thời gian.",
+        "Không định bỏ toàn bộ bộ chuyển đổi.",
+        "Không nói hủy các lượt đặt phòng hội nghị."
+      ],
+      "evidence": "The operations manager intends to use a similar system for other equipment that is frequently borrowed.",
+      "evidenceVi": "Quản lý vận hành dự định dùng hệ thống tương tự cho các thiết bị khác thường được mượn."
+    },
+    "v700-lr39-p7-04-q1": {
+      "sha": "aa095e7f89453ede37c65516e466bb23fe8923d2fef59bd34e1e53a46df9e9b6",
+      "why": "Lò nung chỉ có từ tuần tiếp theo, nên phải hoãn khâu nung và ngày học viên đến lấy.",
+      "reasons": [
+        "Phòng có đủ kệ chứa tác phẩm.",
+        "Đúng: Lò nung chỉ có từ tuần tiếp theo, nên phải hoãn khâu nung và ngày học viên đến lấy.",
+        "Giáo viên vẫn có thể dạy thứ Bảy.",
+        "Không có tình trạng học viên hủy lớp."
+      ],
+      "evidence": "She can still teach on Saturday, but the kiln will not be available until the following week.",
+      "evidenceVi": "Cô vẫn dạy được thứ Bảy, nhưng lò nung không có sẵn tới tuần sau."
+    },
+    "v700-lr39-p7-04-q2": {
+      "sha": "7ba4b7af73460a86effb2175bab24aa6bdb9722aa2465efd40da3a055e0c84bd",
+      "why": "Giữ lớp thứ Bảy, người học làm bát trước rồi để xưởng nung sau và nhận muộn một tuần.",
+      "reasons": [
+        "Không đổi sang giáo viên khác.",
+        "Học viên sẽ tự làm bát, không nhận bát cũ.",
+        "Đúng: Giữ lớp thứ Bảy, người học làm bát trước rồi để xưởng nung sau và nhận muộn một tuần.",
+        "Không cần dời toàn bộ lớp sang tuần sau."
+      ],
+      "evidence": "Could students make their bowls as planned and leave them at the studio for firing later? … Tell students that collection will be a week later than we originally advertised.",
+      "evidenceVi": "Học viên có thể làm bát như kế hoạch và để tại xưởng nung sau không? … Báo ngày nhận muộn hơn một tuần so với thông báo gốc."
+    },
+    "v700-lr39-p7-04-q3": {
+      "sha": "b84e31dd98cf36f3834975d2cf4f2f4d5db2729bb2d8797aaa71fd009d4805e7",
+      "why": "Nadine cập nhật thư xác nhận để người học biết ngày nhận sản phẩm muộn hơn dự kiến.",
+      "reasons": [
+        "Không sửa mức trả công giáo viên.",
+        "Đúng: Nadine cập nhật thư xác nhận để người học biết ngày nhận sản phẩm muộn hơn dự kiến.",
+        "Không thay sơ đồ ghế lớp học.",
+        "Kệ hiện có đủ chỗ, không cần thay."
+      ],
+      "evidence": "Tell students that collection will be a week later than we originally advertised. … I will update the confirmation email.",
+      "evidenceVi": "Báo cho học viên ngày nhận muộn hơn một tuần so với quảng cáo ban đầu. … Tôi sẽ cập nhật email xác nhận."
+    },
+    "v700-lr39-p7-05-q1": {
+      "sha": "6730944b558b0426525a4cfd703af4fb3a6f541fab29dc8a54299ae7b124e952",
+      "why": "Mọi người trưng bày phải nộp kích thước phần trưng bày trước ngày 5 tháng Mười Hai.",
+      "reasons": [
+        "Đúng: Mọi người trưng bày phải nộp kích thước phần trưng bày trước ngày 5 tháng Mười Hai.",
+        "Không yêu cầu ghi ngày triển lãm trước đây.",
+        "Không cần số khách mỗi gian mời.",
+        "Không yêu cầu tổng chi phí mô hình."
+      ],
+      "evidence": "Each exhibitor must submit the dimensions of the display before December 5.",
+      "evidenceVi": "Mỗi người trưng bày phải nộp kích thước phần trưng bày trước 5 tháng Mười Hai."
+    },
+    "v700-lr39-p7-05-q2": {
+      "sha": "03c4d55447edc1f1d05b3a2b7e898f7155792baaf3e6b7e239b95a2870939f81",
+      "why": "Ban tổ chức phân bàn theo thông tin kích thước của gian do người trưng bày nộp.",
+      "reasons": [
+        "Đúng: Ban tổ chức phân bàn theo thông tin kích thước của gian do người trưng bày nộp.",
+        "Không dựa vào giá trị mô hình.",
+        "Nhu cầu điện khai cùng mẫu nhưng không quyết định kích cỡ bàn.",
+        "Không chia bàn theo độ tuổi người trưng bày."
+      ],
+      "evidence": "The organizers will allocate tables according to the size information submitted.",
+      "evidenceVi": "Ban tổ chức phân bàn theo thông tin kích thước được nộp."
+    },
+    "v700-lr39-p7-05-q3": {
+      "sha": "20e278b7474b5a38b3dfb237e86065a02ec1af10acfd195fb5c8355d8857e29d",
+      "why": "[2] sau câu bàn chỉ có hai bề rộng chuẩn; For this reason giải thích cần đo chính xác, rồi câu sau nói cách phân.",
+      "reasons": [
+        "[3] có thể nối nghĩa nhân quả với câu phân bàn nhưng sẽ lặp ý assigning; [2] tự nhiên hơn vì giải thích từ hạn chế bề rộng trước.",
+        "[4] sau yêu cầu khai nhu cầu điện, không phải lý do cần kích thước.",
+        "[1] chưa nêu bàn chỉ có hai bề rộng, nên thiếu lý do cụ thể.",
+        "Đúng: [2] sau câu bàn chỉ có hai bề rộng chuẩn; For this reason giải thích cần đo chính xác, rồi câu sau nói cách phân."
+      ],
+      "evidence": "The venue provides tables in only two standard widths. [2] The organizers will allocate tables according to the size information submitted.",
+      "evidenceVi": "Địa điểm chỉ cung cấp bàn hai bề rộng chuẩn. [2] Ban tổ chức phân bàn theo thông tin kích thước nộp."
+    },
+    "v700-lr39-p7-06-q1": {
+      "sha": "9acd6ec5d1fad6ef04faa0629b69cbaa85a5d044d749f7afe4e39c3c63131f6b",
+      "why": "26 trên 30 máy vượt mọi kiểm tra và đủ điều kiện cho thuê; bốn máy còn lại chưa đủ.",
+      "reasons": [
+        "24 thấp hơn số máy vượt mọi kiểm tra.",
+        "30 là tổng đã kiểm tra, gồm bốn máy giữ lại.",
+        "28 tính cả hai máy thiếu nhãn hướng dẫn.",
+        "Đúng: 26 trên 30 máy vượt mọi kiểm tra và đủ điều kiện cho thuê; bốn máy còn lại chưa đủ."
+      ],
+      "evidence": "Inspection of 30 portable heaters was completed on September 7. Twenty-six passed all checks. … Only units with fully completed inspection records may be hired out.",
+      "evidenceVi": "Đã kiểm tra 30 máy sưởi di động ngày 7 tháng Chín. 26 máy vượt mọi kiểm tra. … Chỉ máy có hồ sơ kiểm tra hoàn chỉnh được cho thuê."
+    },
+    "v700-lr39-p7-06-q2": {
+      "sha": "8426d4aad88c09bff2bcd76f3af1d8da12e9bd393a85952f8d6a74aad861fea0",
+      "why": "Hai máy hoạt động tốt nhưng cần gắn nhãn hướng dẫn đã cập nhật trước khi cho thuê.",
+      "reasons": [
+        "Đúng: Hai máy hoạt động tốt nhưng cần gắn nhãn hướng dẫn đã cập nhật trước khi cho thuê.",
+        "Không nêu hợp đồng thuê hết hạn.",
+        "Hai máy khác mới có dây điện hỏng.",
+        "Không báo hai máy hoạt động đã dành cho khách."
+      ],
+      "evidence": "The remaining two were functional but lacked the updated instruction labels and have been set aside until new labels are fitted.",
+      "evidenceVi": "Hai máy còn lại hoạt động được nhưng thiếu nhãn hướng dẫn cập nhật và bị giữ cho tới khi gắn nhãn mới."
+    },
+    "v700-lr39-p7-06-q3": {
+      "sha": "c4d02b59f31ac68d50b4f9efe9ab9d3fcc79e4bc67675c1dc50c7fe245339fff",
+      "why": "Hệ thống đặt chỗ cập nhật số thiết bị khả dụng giảm tạm thời sau kiểm tra.",
+      "reasons": [
+        "Không đổi giá thuê mỗi máy.",
+        "Đúng: Hệ thống đặt chỗ cập nhật số thiết bị khả dụng giảm tạm thời sau kiểm tra.",
+        "Không đổi thông tin liên hệ nhà cung cấp.",
+        "Không nói cập nhật mọi ngày kiểm tra về sau."
+      ],
+      "evidence": "The booking system has been updated to reflect the temporary reduction in stock.",
+      "evidenceVi": "Hệ thống đặt chỗ đã cập nhật để phản ánh lượng hàng khả dụng giảm tạm thời."
+    },
+    "v700-lr39-p7-07-q1": {
+      "sha": "727b3e8804e8667e6f65eaa51c2a023297459da1b51b07610f333b940738d13d",
+      "why": "Vận chuyển hàng không chậm khiến hoa lan dự kiến đến thứ Sáu thay vì thứ Tư.",
+      "reasons": [
+        "Không nói sự kiện thứ Năm bị hủy.",
+        "Giá bán sỉ hoa thay thế vẫn bằng cũ.",
+        "Đúng: Vận chuyển hàng không chậm khiến hoa lan dự kiến đến thứ Sáu thay vì thứ Tư.",
+        "Hoa ly địa phương sẵn có ngay."
+      ],
+      "evidence": "Due to a delay in air freight, this week’s supply of orchids is expected to arrive on Friday rather than Wednesday.",
+      "evidenceVi": "Do vận tải hàng không bị chậm, nguồn hoa lan tuần này dự kiến tới thứ Sáu thay vì thứ Tư."
+    },
+    "v700-lr39-p7-07-q2": {
+      "sha": "ab07f599a22a953278c48ee240fd80884ca4a10cb04beca5b7b61be63320c33f",
+      "why": "Người cần hoa cho thứ Năm có thể chuyển đơn lan sang hoa ly địa phương có sẵn với giá cũ.",
+      "reasons": [
+        "Hoa thay thế cùng giá bán sỉ, không thấp hơn.",
+        "Đúng: Người cần hoa cho thứ Năm có thể chuyển đơn lan sang hoa ly địa phương có sẵn với giá cũ.",
+        "Không có phương án trả thêm để giao lan thứ Tư.",
+        "Lan chưa tới thứ Năm theo lịch dự kiến mới."
+      ],
+      "evidence": "Retailers who need orchids for Thursday events may transfer their existing order to our locally grown lily collection at the same wholesale price.",
+      "evidenceVi": "Nhà bán lẻ cần lan cho sự kiện thứ Năm có thể chuyển đơn sang hoa ly trồng địa phương cùng giá sỉ."
+    },
+    "v700-lr39-p7-07-q3": {
+      "sha": "854687756e9b644cb54ece9ae520f3e3ee561786d8fb43eaee09c5404430469c",
+      "why": "Không liên hệ trước hạn thì đơn hoa lan ban đầu vẫn giao ngày thứ Sáu theo lịch mới.",
+      "reasons": [
+        "Không nói mất khoản cọc của đơn.",
+        "Đơn cũ vẫn được giao, không hủy.",
+        "Đúng: Không liên hệ trước hạn thì đơn hoa lan ban đầu vẫn giao ngày thứ Sáu theo lịch mới.",
+        "Phải chủ động yêu cầu mới đổi sang hoa ly."
+      ],
+      "evidence": "Please contact the sales desk before noon on Tuesday to arrange the substitution; otherwise, the original orchid order will be delivered on Friday.",
+      "evidenceVi": "Liên hệ bàn bán hàng trước trưa thứ Ba để đổi; nếu không, đơn lan ban đầu giao thứ Sáu."
+    },
+    "v700-lr39-p7-08-q1": {
+      "sha": "f2c135e0dd9fce95544fb284ccdaed34c3112f479679cb837d1049c60019c417",
+      "why": "Mei mang cặp cũ của bố tới sửa vì quai xách đã rách khỏi phần da.",
+      "reasons": [
+        "Không nói màu da bị bạc.",
+        "Đúng: Mei mang cặp cũ của bố tới sửa vì quai xách đã rách khỏi phần da.",
+        "Không đề cập khóa bị gỉ.",
+        "Không định bán cặp của bố."
+      ],
+      "evidence": "I took my father’s old briefcase to the shop because the handle had torn away from the leather.",
+      "evidenceVi": "Tôi mang cặp cũ của bố tới tiệm vì quai xách đã rách khỏi phần da."
+    },
+    "v700-lr39-p7-08-q2": {
+      "sha": "d09c8382ff33a8f58ad64ba882e927253d3c6aa73021dbb0a13d8e23174e719c",
+      "why": "Kỹ thuật viên dùng lại phụ kiện kim loại gốc và làm dây da mới vừa với chúng.",
+      "reasons": [
+        "Đúng: Kỹ thuật viên dùng lại phụ kiện kim loại gốc và làm dây da mới vừa với chúng.",
+        "Không lấy toàn bộ da bề mặt từ cặp khác.",
+        "Dây da đã rách được thay bằng dây mới.",
+        "Không thay khung toàn bộ cặp."
+      ],
+      "evidence": "the original metal attachments could be reused if a new leather strap was made to fit them.",
+      "evidenceVi": "Các phụ kiện kim loại gốc có thể dùng lại nếu làm dây da mới vừa chúng."
+    },
+    "v700-lr39-p7-08-q3": {
+      "sha": "90a43e2c366a3b91a14826ca8001a56f22111bd350748901178742e945839719",
+      "why": "Dù mất thời gian hơn thay quai đơn giản, Mei rất vui vì cặp vẫn giữ diện mạo gốc.",
+      "reasons": [
+        "Không nhận thêm túi thay thế để giữ.",
+        "Không nói được giao cặp tới nhà.",
+        "Không đề cập sửa miễn phí.",
+        "Đúng: Dù mất thời gian hơn thay quai đơn giản, Mei rất vui vì cặp vẫn giữ diện mạo gốc."
+      ],
+      "evidence": "The finished work took longer than a simple handle replacement, but I was delighted that the briefcase retained its original appearance.",
+      "evidenceVi": "Công việc hoàn thiện lâu hơn thay quai đơn giản, nhưng tôi rất vui chiếc cặp giữ diện mạo gốc."
+    },
+    "v700-lr39-p7-09-q1": {
+      "sha": "7c58604ea8bd2f0fa6691d825b20d6d68d2e8a51a69c1808534e2f2311852728",
+      "why": "Thi công làm xe dịch vụ không tiếp cận vị trí trạm hiện tại nên điểm xe đạp phải chuyển.",
+      "reasons": [
+        "Đúng: Thi công làm xe dịch vụ không tiếp cận vị trí trạm hiện tại nên điểm xe đạp phải chuyển.",
+        "Không nói hành khách tàu ngừng dùng xe đạp.",
+        "Số lượng xe đạp vẫn giữ nguyên, không quá nhiều.",
+        "Không ra mắt ứng dụng di động mới."
+      ],
+      "evidence": "Construction work makes the current location inaccessible to service vehicles.",
+      "evidenceVi": "Công việc xây dựng khiến xe dịch vụ không tiếp cận được địa điểm hiện tại."
+    },
+    "v700-lr39-p7-09-q2": {
+      "sha": "2e57b48334172eec8ceb48e7d47aa96aed456dca8620c1756c32c73063e22685",
+      "why": "Điểm đỗ chuyển tới sân phía trước trạm xe buýt nằm liền kề nhà ga.",
+      "reasons": [
+        "Không chuyển vào phòng bán vé ga tàu.",
+        "Không đặt tại công trường của thành phố.",
+        "Không đặt sau một trung tâm mua sắm.",
+        "Đúng: Điểm đỗ chuyển tới sân phía trước trạm xe buýt nằm liền kề nhà ga."
+      ],
+      "evidence": "will be relocated to the forecourt of the adjacent bus station on October 2.",
+      "evidenceVi": "Sẽ chuyển tới sân trước trạm xe buýt liền kề ngày 2 tháng Mười."
+    },
+    "v700-lr39-p7-09-q3": {
+      "sha": "009d9fe297180a5730ba7e862290e1b1787094fe6d10a246ba9e2aaa4cde40c2",
+      "why": "Thẻ hội viên và ứng dụng hiện có vẫn dùng như cũ, nên phương thức tiếp cận xe đạp không đổi.",
+      "reasons": [
+        "Các biển tạm thời dùng ở lối ra ga không phải điều duy trì.",
+        "Đúng: Thẻ hội viên và ứng dụng hiện có vẫn dùng như cũ, nên phương thức tiếp cận xe đạp không đổi.",
+        "Vị trí vật lý của trạm được chuyển.",
+        "Công việc xây dựng làm xe dịch vụ không vào được nơi cũ."
+      ],
+      "evidence": "Membership cards and the mobile application will continue to function without any changes.",
+      "evidenceVi": "Thẻ hội viên và ứng dụng di động tiếp tục hoạt động không thay đổi."
+    },
+    "v700-lr39-p7-10-q1": {
+      "sha": "930e5ea2e5e28b67277f9b193ae7da9f2a8124ac2544aaf5b85ad6de9353d705",
+      "why": "Một lượt đặt phòng tập kéo dài tối đa hai giờ; lâu hơn phải đặt sảnh lớn.",
+      "reasons": [
+        "Mười lăm phút là khoảng nghỉ giữa nhóm.",
+        "Đúng: Một lượt đặt phòng tập kéo dài tối đa hai giờ; lâu hơn phải đặt sảnh lớn.",
+        "Một giờ chưa phải thời lượng tối đa.",
+        "Ba giờ vượt giới hạn phòng tập."
+      ],
+      "evidence": "A booking may last for a maximum of two hours.",
+      "evidenceVi": "Mỗi lượt đặt có thể kéo dài tối đa hai giờ."
+    },
+    "v700-lr39-p7-10-q2": {
+      "sha": "db183b83a1919ca2faefffd7f366638da04eb82736843bf362cf59bd4d749e70",
+      "why": "Phòng tập có keyboard cùng ghế và giá nhạc, không có nhạc cụ khác.",
+      "reasons": [
+        "Không cung cấp đàn vĩ cầm trong phòng.",
+        "Không có bộ trống được liệt kê.",
+        "Đàn ghi-ta không được cung cấp.",
+        "Đúng: Phòng tập có keyboard cùng ghế và giá nhạc, không có nhạc cụ khác."
+      ],
+      "evidence": "The practice room contains chairs, music stands, and a keyboard, but no other instruments.",
+      "evidenceVi": "Phòng tập có ghế, giá nhạc và đàn phím, không có nhạc cụ khác."
+    },
+    "v700-lr39-p7-11-q1": {
+      "sha": "9f76ed64a363c8b4e61bba5314992ae079ec47646b59ee8da73083e18c64869f",
+      "why": "Có 18 hộp bìa xanh A4 sẵn kho, mỗi hộp mười bìa, tổng 180 bìa.",
+      "reasons": [
+        "18 là số hộp, mỗi hộp có mười bìa.",
+        "Đúng: Có 18 hộp bìa xanh A4 sẵn kho, mỗi hộp mười bìa, tổng 180 bìa.",
+        "235 là lượng Aris yêu cầu, vượt tồn.",
+        "420 là lượng bìa xám A4 sẵn kho."
+      ],
+      "evidence": "Blue A4 document folders: 18 boxes, 10 folders per box.",
+      "evidenceVi": "Bìa hồ sơ xanh A4: 18 hộp, mười bìa mỗi hộp."
+    },
+    "v700-lr39-p7-11-q2": {
+      "sha": "9c279c1e3c0d9a6bd594358859958dcd511e1fd7abba275094fc2638f9698c65",
+      "why": "Cần thêm 235−180=55 bìa A4, phải làm tròn lên sáu hộp xám, mỗi hộp mười bìa.",
+      "reasons": [
+        "Đúng: Cần thêm 235−180=55 bìa A4, phải làm tròn lên sáu hộp xám, mỗi hộp mười bìa.",
+        "18 hộp là toàn bộ lượng xanh A4 có sẵn.",
+        "Năm hộp chỉ bổ sung 50 bìa, thiếu năm.",
+        "24 hộp gần tổng A4 đủ, không phải lượng xám thêm."
+      ],
+      "evidence": "Gray A4 document folders: 42 boxes, 10 folders per box. … Blue A4 document folders: 18 boxes, 10 folders per box. … We need 235 blue A4 folders … make up the remaining quantity with gray A4 folders. … you sell them by full boxes.",
+      "evidenceVi": "Bìa xám A4 42 hộp, mười bìa/hộp. … Bìa xanh A4 18 hộp, mười bìa/hộp. … Cần 235 bìa xanh A4. … Bù số còn thiếu bằng bìa xám A4. … Chỉ bán nguyên hộp."
+    },
+    "v700-lr39-p7-11-q3": {
+      "sha": "904b44e118d32599a914d20fdba693456a26a0a9e7eca68b423a617543c21ca1",
+      "why": "Cần 26 bìa xám A3; mỗi hộp năm bìa, làm tròn lên sáu hộp chứa 30 bìa.",
+      "reasons": [
+        "Năm hộp chỉ có 25 bìa, thiếu một.",
+        "Đúng: Cần 26 bìa xám A3; mỗi hộp năm bìa, làm tròn lên sáu hộp chứa 30 bìa.",
+        "Tám hộp vượt lượng cần, không cần bổ sung nhiều vậy.",
+        "12 hộp là lượng trong kho, không phải lượng đặt."
+      ],
+      "evidence": "Gray A3 document folders: 12 boxes, 5 folders per box. … We need 235 blue A4 folders and 26 gray A3 folders … you sell them by full boxes.",
+      "evidenceVi": "Bìa xám A3 12 hộp, năm bìa/hộp. … Cần 235 bìa xanh A4 và 26 bìa xám A3. … Chỉ bán nguyên hộp."
+    },
+    "v700-lr39-p7-11-q4": {
+      "sha": "34490fd837f85e5a6b5ebb9144fb8d99ce0b734a0d8c17a49e389da550c97e86",
+      "why": "180 bìa xanh A4 cộng 60 xám A4 và 30 xám A3, tổng 270 bìa vì bán nguyên hộp.",
+      "reasons": [
+        "240 là lượng A4, chưa tính A3.",
+        "261 là lượng nhu cầu ban đầu, chưa làm tròn hộp.",
+        "265 chỉ cộng 25 bìa A3, thiếu một theo nhu cầu.",
+        "Đúng: 180 bìa xanh A4 cộng 60 xám A4 và 30 xám A3, tổng 270 bìa vì bán nguyên hộp."
+      ],
+      "evidence": "Gray A4 document folders: 42 boxes, 10 folders per box. … Blue A4 document folders: 18 boxes, 10 folders per box. … Gray A3 document folders: 12 boxes, 5 folders per box. … We need 235 blue A4 folders and 26 gray A3 folders by Wednesday … make up the remaining quantity with gray A4 folders. … you sell them by full boxes.",
+      "evidenceVi": "Bìa xám A4 42 hộp, mười/hộp; xanh A4 18 hộp, mười/hộp; xám A3 12 hộp, năm/hộp. … Cần 235 xanh A4 và 26 xám A3 trước thứ Tư. … Bù thiếu bằng xám A4. … Chỉ bán nguyên hộp."
+    },
+    "v700-lr39-p7-11-q5": {
+      "sha": "3c9a6617e4b926d3554e68c0c957b3c8eddd6cdd83b2bbe44c63d7ad157fad36",
+      "why": "Chỉ có sẵn 180 bìa xanh, hàng thêm tới thứ Sáu trong khi Aris cần đủ trước thứ Tư.",
+      "reasons": [
+        "Bìa xanh A4 đúng kích cỡ yêu cầu.",
+        "Không có giá bán để so sánh.",
+        "Đúng: Chỉ có sẵn 180 bìa xanh, hàng thêm tới thứ Sáu trong khi Aris cần đủ trước thứ Tư.",
+        "Mọi sản phẩm bán nguyên hộp, không riêng màu xám."
+      ],
+      "evidence": "Blue A4 document folders: 18 boxes, 10 folders per box. … A new delivery of blue A4 folders is expected Friday. … We need 235 blue A4 folders and 26 gray A3 folders by Wednesday",
+      "evidenceVi": "Bìa xanh A4 18 hộp, mười/hộp. … Hàng xanh A4 mới dự kiến thứ Sáu. … Cần 235 xanh A4 và 26 xám A3 trước thứ Tư."
+    },
+    "v700-lr39-p7-12-q1": {
+      "sha": "1bde6bff8e1aa87cd6b2feb33b9d148652dbbb186bf2fe47e76672b551929a69",
+      "why": "750 người đi tour hướng dẫn trên 1250 khách tháng Sáu, bằng 60% tổng khách.",
+      "reasons": [
+        "Đúng: 750 người đi tour hướng dẫn trên 1250 khách tháng Sáu, bằng 60% tổng khách.",
+        "75% không khớp tỷ lệ 750/1250.",
+        "20% là tỷ lệ người trong tour yêu cầu trình diễn.",
+        "40% là tỷ lệ khách tự tham quan."
+      ],
+      "evidence": "Total visitors: 1,250. … Guided factory tours: 750 participants.",
+      "evidenceVi": "Tổng khách 1250. … Tour nhà máy có hướng dẫn: 750 người."
+    },
+    "v700-lr39-p7-12-q2": {
+      "sha": "2984911f8af0efbb047bfc0f6b45b7674e911fc1f9488c30a46b7c180b10bb08",
+      "why": "150 trong số 750 người đi tour yêu cầu xem trình diễn, tức một phần năm.",
+      "reasons": [
+        "Ba phần năm là tỷ lệ khách toàn bộ đi tour.",
+        "Một nửa là 375 người, không phải 150.",
+        "Đúng: 150 trong số 750 người đi tour yêu cầu xem trình diễn, tức một phần năm.",
+        "Một phần tám không khớp tỉ số thực tế."
+      ],
+      "evidence": "Guided factory tours: 750 participants. … Of those joining guided tours, 150 requested the extra machinery demonstration.",
+      "evidenceVi": "Tour có hướng dẫn 750 người. … Trong số đó 150 muốn thêm phần trình diễn máy móc."
+    },
+    "v700-lr39-p7-12-q3": {
+      "sha": "71875481d17a5c6f2df5e8d687818b9ec8001a4a3c681b05189566b9f989c855",
+      "why": "Có 13 khách muốn xem trình diễn, trong khi mỗi phiên chứa tối đa 12, nên cần hai phiên.",
+      "reasons": [
+        "Không nói hướng dẫn viên chỉ có nửa thời gian.",
+        "Không chia chuyến thăm theo nhóm tuổi.",
+        "Tối thiểu tám để tổ chức tour, không bắt đúng tám.",
+        "Đúng: Có 13 khách muốn xem trình diễn, trong khi mỗi phiên chứa tối đa 12, nên cần hai phiên."
+      ],
+      "evidence": "Each machinery demonstration is limited to a maximum of twelve people. … A group of thirteen people … They have all asked to attend the machinery demonstration as well.",
+      "evidenceVi": "Mỗi buổi trình diễn tối đa mười hai người. … Một nhóm 13 người. … Tất cả đều muốn dự trình diễn máy."
+    },
+    "v700-lr39-p7-12-q4": {
+      "sha": "a20d74ccf9d0f18a7fe60f3bc9f662e7380201d254b76505efd81b35556a3c0e",
+      "why": "Nhóm 13 vượt mức tối thiểu tám người đăng ký, đủ điều kiện làm tour chung.",
+      "reasons": [
+        "Tour chính tổ chức cả nhóm, chỉ chia trình diễn.",
+        "Không yêu cầu khách tự tham quan để tổ chức tour.",
+        "Đúng: Nhóm 13 vượt mức tối thiểu tám người đăng ký, đủ điều kiện làm tour chung.",
+        "Giới hạn 12 người dành cho trình diễn, không phải tour chính."
+      ],
+      "evidence": "The museum conducts a guided tour only if at least eight people have registered in advance. … A group of thirteen people … The guided tour itself can be conducted for the whole group.",
+      "evidenceVi": "Chỉ tổ chức tour khi ít nhất tám người đăng ký trước. … Nhóm 13 người. … Tour chính tổ chức được cho cả nhóm."
+    },
+    "v700-lr39-p7-12-q5": {
+      "sha": "93e833b3ffc166737e4106e0fb7032ae930c30d1a16a77a627f9fc7e7e859a71",
+      "why": "Điều phối viên còn cần xác nhận đủ nhân viên để giám sát cả hai buổi trình diễn.",
+      "reasons": [
+        "Số khách tự tham quan tháng Sáu đã ghi rõ.",
+        "Không yêu cầu xác minh giá vé bảo tàng.",
+        "Đúng: Điều phối viên còn cần xác nhận đủ nhân viên để giám sát cả hai buổi trình diễn.",
+        "Ngày nhóm yêu cầu đã là 12 tháng Bảy."
+      ],
+      "evidence": "Please confirm we have enough staff to supervise both sessions.",
+      "evidenceVi": "Vui lòng xác nhận có đủ nhân viên giám sát cả hai buổi."
+    },
+    "v700-lr39-p7-13-q1": {
+      "sha": "37f1345549852b102b66028ebebe611f6e4fba14d94851b30873b04a449fdb1b",
+      "why": "Patel muốn rời khóa khắc gỗ nhập môn vì cổ tay bị thương và phải tránh dụng cụ khắc.",
+      "reasons": [
+        "Lớp màu nước sẽ giữ nguyên đăng ký.",
+        "Đúng: Patel muốn rời khóa khắc gỗ nhập môn vì cổ tay bị thương và phải tránh dụng cụ khắc.",
+        "Lịch sử nghệ thuật là khóa chuyển đến.",
+        "Chỉ chuyển một khóa, không rời cả hai."
+      ],
+      "evidence": "I would like to transfer from wood carving to the introductory art history course … Please keep my watercolor registration unchanged.",
+      "evidenceVi": "Tôi muốn chuyển từ khắc gỗ sang lịch sử nghệ thuật nhập môn. … Hãy giữ nguyên đăng ký màu nước."
+    },
+    "v700-lr39-p7-13-q2": {
+      "sha": "3c8d4723f2d4f7c49f6b2d612307540877148a5e62666737ec21d046e62b6021",
+      "why": "Ngày 5 tháng Chín trước lúc lớp gỗ bắt đầu ngày 12, lớp mới còn chỗ nên thỏa cả hai điều kiện.",
+      "reasons": [
+        "Lịch sử nghệ thuật rẻ hơn, không đắt hơn.",
+        "Đúng: Ngày 5 tháng Chín trước lúc lớp gỗ bắt đầu ngày 12, lớp mới còn chỗ nên thỏa cả hai điều kiện.",
+        "Chấn thương xảy ra trước lúc bắt đầu lớp.",
+        "Không có điều kiện bắt buộc thanh toán tiền mặt."
+      ],
+      "evidence": "A registered student may move to another course before their original course begins, if space is available. … Start date: September 12. … Message from Chetan Patel, September 5 … There are places available in art history",
+      "evidenceVi": "Học viên có thể chuyển trước khi khóa gốc bắt đầu nếu còn chỗ. … Ngày bắt đầu 12 tháng Chín. … Tin nhắn 5 tháng Chín. … Lịch sử nghệ thuật còn chỗ."
+    },
+    "v700-lr39-p7-13-q3": {
+      "sha": "256dfc449dcc437e71cd828f6b971b04be3347b3d29e0087d66badef1a98aa0b",
+      "why": "Chênh lệch học phí 86−65=21 đô, trừ phí xử lý 7 đô, hoàn ròng 14 đô.",
+      "reasons": [
+        "7 đô là phí xử lý chuyển khóa.",
+        "28 đô cộng phí thay vì trừ.",
+        "Đúng: Chênh lệch học phí 86−65=21 đô, trừ phí xử lý 7 đô, hoàn ròng 14 đô.",
+        "21 đô là tiền hoàn trước phí xử lý."
+      ],
+      "evidence": "Fee paid: $86. … introductory art history course, which costs $65 … A $7 transfer processing fee applies per changed enrollment",
+      "evidenceVi": "Đã trả 86 đô. … Khóa lịch sử nghệ thuật giá 65 đô. … Phí xử lý chuyển mỗi đăng ký 7 đô."
+    },
+    "v700-lr39-p7-13-q4": {
+      "sha": "54fc52cba065bf2360073aa031909d613ac4b03f2b3e7b81bf395ebb58146ef5",
+      "why": "Patel yêu cầu giữ nguyên đăng ký màu nước, chỉ chuyển khóa khắc gỗ sang lịch sử nghệ thuật.",
+      "reasons": [
+        "Không hoàn phí lớp không yêu cầu chuyển.",
+        "Không chuyển lớp màu nước sang lịch sử nghệ thuật.",
+        "Ngày 18 là lớp lịch sử nghệ thuật, không đổi lịch màu nước.",
+        "Đúng: Patel yêu cầu giữ nguyên đăng ký màu nước, chỉ chuyển khóa khắc gỗ sang lịch sử nghệ thuật."
+      ],
+      "evidence": "Please keep my watercolor registration unchanged.",
+      "evidenceVi": "Vui lòng giữ nguyên đăng ký màu nước của tôi."
+    },
+    "v700-lr39-p7-13-q5": {
+      "sha": "0115f4b01027080250bcdc4ac20560d958e2db5dee6a4e108bd4486e565c8e0d",
+      "why": "Tổng chi phí thực tế gồm 74 đô màu nước, 65 đô lịch sử nghệ thuật và 7 đô phí chuyển, bằng 146 đô.",
+      "reasons": [
+        "153 đô chỉ trừ phí xử lý khỏi khoản đã đóng.",
+        "Đúng: Tổng chi phí thực tế gồm 74 đô màu nước, 65 đô lịch sử nghệ thuật và 7 đô phí chuyển, bằng 146 đô.",
+        "160 đô là tổng đã trả trước chuyển, chưa trừ hoàn ròng.",
+        "139 đô là học phí hai khóa sau chuyển, thiếu 7 đô phí."
+      ],
+      "evidence": "Course: Basic watercolor painting. Fee paid: $74. … introductory art history course, which costs $65 … A $7 transfer processing fee applies per changed enrollment",
+      "evidenceVi": "Khóa màu nước đã trả 74 đô. … Lớp lịch sử nghệ thuật giá 65 đô. … Phí chuyển đăng ký 7 đô."
+    },
+    "v700-lr39-p7-14-q1": {
+      "sha": "586a800b48a073f272c9586f16200b9edae591516f14e7937cc5d38ecfc54d39",
+      "why": "River Street là cửa hàng flagship và nộp ảnh thứ Năm trước hạn nên nhận gói thưởng.",
+      "reasons": [
+        "Meadow Road là cửa hàng tiêu chuẩn.",
+        "Old Mill là tiêu chuẩn dù mua thêm hai gói.",
+        "Northgate nộp ảnh thứ Bảy, sau hạn thứ Sáu.",
+        "Đúng: River Street là cửa hàng flagship và nộp ảnh thứ Năm trước hạn nên nhận gói thưởng."
+      ],
+      "evidence": "Flagship stores receive one additional pack, provided they submit a photograph of their display by the previous Friday. … River Street: flagship, display photo received Thursday.",
+      "evidenceVi": "Cửa hàng flagship nhận thêm một gói nếu nộp ảnh trưng bày chậm nhất thứ Sáu trước đó. … River Street: flagship, nhận ảnh thứ Năm."
+    },
+    "v700-lr39-p7-14-q2": {
+      "sha": "1ff336c1dc2c687c07e371261bd48d331cea43571009b89a2de89578bcab8ce0",
+      "why": "Northgate chỉ nhận hai gói chuẩn do ảnh đến sau hạn, không đủ điều kiện thưởng.",
+      "reasons": [
+        "Bốn gói là lượng Old Mill có hai gói bổ sung.",
+        "Ba gói gồm thưởng flagship nhưng Northgate bị loại.",
+        "Đúng: Northgate chỉ nhận hai gói chuẩn do ảnh đến sau hạn, không đủ điều kiện thưởng.",
+        "Một gói ít hơn mức chuẩn cho mọi cửa hàng."
+      ],
+      "evidence": "Participating stores receive two packs as standard. … Northgate’s photograph arrived after the deadline, so do not allocate its flagship bonus pack.",
+      "evidenceVi": "Cửa hàng tham gia nhận hai gói chuẩn. … Ảnh Northgate đến sau hạn nên không phân gói thưởng flagship."
+    },
+    "v700-lr39-p7-14-q3": {
+      "sha": "493ced820bf37a05c3b9d0108bf242aa2bd74424ce5143760f863fd293c1d3d2",
+      "why": "Old Mill nhận hai gói chuẩn cộng hai gói mua thêm, bốn gói × sáu túi mẫu =24 túi.",
+      "reasons": [
+        "Đúng: Old Mill nhận hai gói chuẩn cộng hai gói mua thêm, bốn gói × sáu túi mẫu =24 túi.",
+        "12 túi chỉ tính hai gói chuẩn.",
+        "48 túi tương ứng tám gói, gấp đôi số thực.",
+        "18 túi tính ba gói, thiếu một gói."
+      ],
+      "evidence": "Each retail display pack contains six sample sachets. Participating stores receive two packs as standard. … Old Mill: standard store, two additional packs ordered and confirmed.",
+      "evidenceVi": "Mỗi gói trưng bày chứa sáu túi mẫu; cửa hàng nhận hai gói chuẩn. … Old Mill: cửa hàng tiêu chuẩn, đặt thêm hai gói đã xác nhận."
+    },
+    "v700-lr39-p7-14-q4": {
+      "sha": "aeb5709d95236a65093f4996e35ffd60956fcd6e50b4a1a8a0d82847da134d88",
+      "why": "Old Mill mua thêm hai gói giá 12 đô mỗi gói, phải trả thêm 24 đô.",
+      "reasons": [
+        "12 đô là giá một gói bổ sung.",
+        "48 đô tính cả bốn gói, kể cả hai gói chuẩn.",
+        "Đúng: Old Mill mua thêm hai gói giá 12 đô mỗi gói, phải trả thêm 24 đô.",
+        "Gói thêm mua có phí, không miễn phí."
+      ],
+      "evidence": "Additional packs may be ordered for $12 each, subject to availability. … Old Mill: standard store, two additional packs ordered and confirmed.",
+      "evidenceVi": "Gói thêm giá 12 đô mỗi gói tùy tồn kho. … Old Mill đặt thêm hai gói đã xác nhận."
+    },
+    "v700-lr39-p7-14-q5": {
+      "sha": "7671974446aa360c9176759b9510ae5ee4d484d1f2147dd7bcd87d0ee63cf5da",
+      "why": "River Street 3 gói, Meadow Road 2, Northgate 2 và Old Mill 4; tổng 11 gói.",
+      "reasons": [
+        "Đúng: River Street 3 gói, Meadow Road 2, Northgate 2 và Old Mill 4; tổng 11 gói.",
+        "Tám chỉ tính phần chuẩn hai gói mỗi cửa hàng.",
+        "Mười bỏ qua gói thưởng hợp lệ River Street.",
+        "Mười hai cộng nhầm gói thưởng Northgate bị loại."
+      ],
+      "evidence": "Participating stores receive two packs as standard. Flagship stores receive one additional pack, provided they submit a photograph of their display by the previous Friday. … River Street: flagship, display photo received Thursday. … Meadow Road: standard store. … Northgate: flagship, display photo received Saturday. … Old Mill: standard store, two additional packs ordered and confirmed.",
+      "evidenceVi": "Cửa hàng nhận hai gói chuẩn; flagship thêm một nếu gửi ảnh chậm nhất thứ Sáu. … River Street nộp thứ Năm; Meadow Road tiêu chuẩn; Northgate nộp thứ Bảy; Old Mill tiêu chuẩn đặt thêm hai gói."
+    },
+    "v700-lr39-p7-15-q1": {
+      "sha": "5449dc8c134c092837800419082e54a4f821a63e82a583c876ebad647109eb38",
+      "why": "Thuê máy chiếu và màn riêng 48+24=72 đô, gói chung 60 đô, tiết kiệm 12 đô mỗi ngày.",
+      "reasons": [
+        "60 đô là giá gói chung mỗi ngày, không phải tiết kiệm.",
+        "14 đô là giá thuê chân máy mỗi ngày.",
+        "Đúng: Thuê máy chiếu và màn riêng 48+24=72 đô, gói chung 60 đô, tiết kiệm 12 đô mỗi ngày.",
+        "24 đô là giá thuê màn riêng, không phải tiết kiệm."
+      ],
+      "evidence": "Portable projector: $48 per calendar day. … Projection screen: $24 per calendar day. … A combined projector-and-screen package costs $60 per calendar day.",
+      "evidenceVi": "Máy chiếu di động 48 đô/ngày lịch. … Màn chiếu 24 đô/ngày. … Gói chung máy và màn giá 60 đô/ngày."
+    },
+    "v700-lr39-p7-15-q2": {
+      "sha": "5a5c39d499387b16d2f08cccb67149b311bbebdec9e51c577da47d486eebdfa7",
+      "why": "Tiền gói 60 đô/ngày và chân máy 14 đô/ngày trong hai ngày, tổng (60+14)×2=148 đô.",
+      "reasons": [
+        "Ba ngày gói chung là 180 đô, khác 148.",
+        "Một ngày các món chưa phát sinh phí trễ ban đầu.",
+        "Hai ngày thuê riêng máy và màn cộng chân máy sẽ đắt hơn.",
+        "Đúng: Tiền gói 60 đô/ngày và chân máy 14 đô/ngày trong hai ngày, tổng (60+14)×2=148 đô."
+      ],
+      "evidence": "Tripod: $14 per calendar day. … A combined projector-and-screen package costs $60 per calendar day. … Rental period: June 6 and 7 (two calendar days). … Payment at collection: $148.",
+      "evidenceVi": "Chân máy 14 đô/ngày. … Gói máy chiếu và màn 60 đô/ngày. … Thuê ngày 6 và 7 tháng Sáu, hai ngày lịch. … Trả lúc nhận 148 đô."
+    },
+    "v700-lr39-p7-15-q3": {
+      "sha": "8b3535ebf61fb9ef944e639a80bb365c53bde693b37b87a767beb6f637330591",
+      "why": "Máy chiếu và màn được trả lúc 4:45 chiều ngày 7, sớm hơn hạn 5 giờ cùng ngày.",
+      "reasons": [
+        "Chân máy không trả cùng hai món kia.",
+        "Đúng: Máy chiếu và màn được trả lúc 4:45 chiều ngày 7, sớm hơn hạn 5 giờ cùng ngày.",
+        "Chân máy tới ngày 8 mới trả.",
+        "Hai món đã được trả đúng hạn."
+      ],
+      "evidence": "All items due back by 5 P.M. June 7. … Return receipt, June 7, 4:45 P.M. … Projector and screen returned in good order. Tripod not returned.",
+      "evidenceVi": "Mọi món hạn trả 5 giờ chiều ngày 7 tháng Sáu. … Biên nhận 4:45 chiều. … Máy chiếu và màn trả tốt; chân máy chưa trả."
+    },
+    "v700-lr39-p7-15-q4": {
+      "sha": "b28137156832d76b55ab150368411340a06a7ed65726e0d1dcb5a523e898e7c7",
+      "why": "Chỉ chân máy trễ, tính thêm một ngày theo giá 14 đô/ngày, không tính lại gói máy và màn.",
+      "reasons": [
+        "28 đô là hai ngày thuê chân máy, chỉ trễ một ngày.",
+        "60 đô là phí một ngày của gói đã trả đúng hạn.",
+        "Đúng: Chỉ chân máy trễ, tính thêm một ngày theo giá 14 đô/ngày, không tính lại gói máy và màn.",
+        "74 đô tính trễ cả gói và chân máy, sai đối tượng."
+      ],
+      "evidence": "Tripod: $14 per calendar day. … A late return is charged as one additional calendar day for all items still outstanding. … Customer returned the tripod on June 8 at 10:15 A.M.",
+      "evidenceVi": "Chân máy 14 đô/ngày. … Trả trễ tính thêm một ngày cho các món chưa trả. … Khách trả chân máy ngày 8 tháng Sáu 10:15 sáng."
+    },
+    "v700-lr39-p7-15-q5": {
+      "sha": "bd2968c82d567d4a7f9d8c4b6c336047f40e844fe446f3cb559d70ceea3620e7",
+      "why": "Đã trả 148 đô khi nhận, cộng phí trễ chỉ chân máy 14 đô một ngày, tổng 162 đô.",
+      "reasons": [
+        "Đúng: Đã trả 148 đô khi nhận, cộng phí trễ chỉ chân máy 14 đô một ngày, tổng 162 đô.",
+        "148 đô là khoản đã trả, chưa gồm phí trễ.",
+        "176 đô cộng hai lần phí trễ chân máy.",
+        "222 đô tính nhầm thêm một ngày cả gói và chân máy."
+      ],
+      "evidence": "Tripod: $14 per calendar day. … A late return is charged as one additional calendar day for all items still outstanding. … Payment at collection: $148. … Please add the late return fee for the tripod only to the final invoice.",
+      "evidenceVi": "Chân máy 14 đô/ngày. … Trả trễ tính thêm một ngày cho các món chưa trả. … Đã trả 148 đô. … Chỉ thêm phí trễ chân máy vào hóa đơn cuối."
+    }
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR31",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr31-p7-01-q1": {
+      "sha": "adb76ee7681e08ac3aa5b042fa275204678f4fa16a5d022e931b8240561920dd",
+      "why": "Người đã hoàn tất đăng ký được lấy thẻ hội nghị tại kiosk tự phục vụ, dựa trên xác nhận đặt chỗ.",
+      "reasons": [
+        "Đúng: Người đã hoàn tất đăng ký được lấy thẻ hội nghị tại kiosk tự phục vụ, dựa trên xác nhận đặt chỗ.",
+        "Không chỉ nhân viên quầy đăng ký sử dụng kiosk; đối tượng là người tham dự.",
+        "Người có tên sai phải đến quầy có nhân viên, không tạo hồ sơ tên khác trên kiosk.",
+        "Người chưa đặt chỗ không có mã xác nhận và không thuộc nhóm đã hoàn tất."
+      ],
+      "evidence": "Attendees who have completed registration may collect their conference badge from the self-service kiosks in the entrance hall.",
+      "evidenceVi": "Người tham dự đã hoàn tất đăng ký có thể lấy thẻ hội nghị tại kiosk tự phục vụ trong sảnh vào."
+    },
+    "v700-lr31-p7-01-q2": {
+      "sha": "3ca277a52c3870a79189f8673f953035957de72dd601e2a96257b675a25fd30a",
+      "why": "[2] ngay sau bước quét mã và chờ hiện tên, trước ấn Confirm; this information chỉ tên vừa xuất hiện, yêu cầu kiểm đúng mình trước in.",
+      "reasons": [
+        "Đúng: [2] ngay sau bước quét mã và chờ hiện tên, trước ấn Confirm; this information chỉ tên vừa xuất hiện, yêu cầu kiểm đúng mình trước in.",
+        "[4] sau điều kiện tên sai, nơi đoạn đang chuyển sang quầy nhân viên.",
+        "[3] sau ấn Confirm để in, cảnh báo trước khi in đặt ở đó đảo trình tự.",
+        "[1] trước khi quét và tên hiện trên màn hình, chưa có thông tin để this information chỉ tới."
+      ],
+      "evidence": "Scan the barcode printed on your booking confirmation and wait for the screen to display your name. [2]",
+      "evidenceVi": "Quét mã vạch in trên xác nhận đặt chỗ và đợi màn hình hiện tên bạn. [2]"
+    },
+    "v700-lr31-p7-01-q3": {
+      "sha": "282585f43edd99b76db7c0d78ac988e6c503373279c21b452629eaa6c0f8d0f7",
+      "why": "Nếu tên trên kiosk không khớp xác nhận, tới quầy đăng ký có nhân viên cạnh cửa chính và mang giấy tờ tùy thân.",
+      "reasons": [
+        "Không xác nhận tên sai; cần xử lý ngay tại quầy, không đợi sau sự kiện.",
+        "Không thử mã khác nhiều lần hoặc tự sửa tên trên kiosk.",
+        "Không có quá trình tự thay hồ sơ qua đêm được nêu.",
+        "Đúng: Nếu tên trên kiosk không khớp xác nhận, tới quầy đăng ký có nhân viên cạnh cửa chính và mang giấy tờ tùy thân."
+      ],
+      "evidence": "Attendees whose names do not match their booking confirmations should not try to edit them at the kiosk. … Instead, please visit the staffed registration desk beside the main doors and bring some form of identification.",
+      "evidenceVi": "Người có tên không khớp xác nhận không nên sửa trên kiosk. Thay vào đó, tới quầy đăng ký có nhân viên cạnh cửa chính và mang giấy tờ tùy thân."
+    },
+    "v700-lr31-p7-02-q1": {
+      "sha": "a34f28251cf9325c37a5ba50f9904e755e7446876466327cd0570e67d8cb3e2f",
+      "why": "Các gói được trình bày trên hai trang riêng, khách gặp khó khăn vì phải chuyển qua lại để đối chiếu.",
+      "reasons": [
+        "Cả hai gói đã có mô tả, không phải thiếu mô tả Basic.",
+        "Đúng: Các gói được trình bày trên hai trang riêng, khách gặp khó khăn vì phải chuyển qua lại để đối chiếu.",
+        "Vấn đề khách phản ánh không phải chưa nhận phản hồi kế toán.",
+        "Không nói khó in trang web tại nhà."
+      ],
+      "evidence": "Both plans are described on separate pages, and customers have told us that switching back and forth makes comparison difficult.",
+      "evidenceVi": "Cả hai gói được mô tả trên các trang riêng; khách nói việc chuyển qua lại khiến so sánh khó khăn."
+    },
+    "v700-lr31-p7-02-q2": {
+      "sha": "f83f5ac6c662a4df21f01df2f40d1b944793e413bd515a47ac6245d685e2c800",
+      "why": "Kế toán chưa xác nhận mức giá mới tới thứ Sáu tới, nên bản đầu cần tránh tính giá chi tiết.",
+      "reasons": [
+        "Đúng: Kế toán chưa xác nhận mức giá mới tới thứ Sáu tới, nên bản đầu cần tránh tính giá chi tiết.",
+        "Vẫn phải nêu tính năng nào cần trả thêm; không bỏ mô tả thanh toán.",
+        "Không có kế hoạch loại bỏ mọi tính năng trả tiền.",
+        "Không phải khách muốn giữ kín giá."
+      ],
+      "evidence": "we should avoid detailed price calculations until the accounting team confirms the new rates next Friday.",
+      "evidenceVi": "Nên tránh tính giá chi tiết cho tới khi đội kế toán xác nhận mức mới thứ Sáu tới."
+    },
+    "v700-lr31-p7-02-q3": {
+      "sha": "5e63c3da05e2c4f1ed53e23aaeef3cb827435dc3df682baaab4d866dc52326e4",
+      "why": "Xin bản nháp thứ Tư để đội hỗ trợ thử xem bảng trả lời được những câu hỏi khách thường gặp hay không.",
+      "reasons": [
+        "Không dùng bảng riêng cho kiểm toán, mục tiêu là giúp khách so sánh.",
+        "Không nói trang web sẽ bị đóng vĩnh viễn thứ Năm.",
+        "Đúng: Xin bản nháp thứ Tư để đội hỗ trợ thử xem bảng trả lời được những câu hỏi khách thường gặp hay không.",
+        "Không nói đội kế toán không làm thứ Tư."
+      ],
+      "evidence": "Please send me a draft layout by Wednesday so that the support team can test whether the table addresses the most common questions.",
+      "evidenceVi": "Vui lòng gửi bản bố cục nháp chậm nhất thứ Tư để đội hỗ trợ thử xem bảng có giải quyết được những câu hỏi thường gặp nhất."
+    },
+    "v700-lr31-p7-03-q1": {
+      "sha": "0c974de15fc7f855a407c062854a31a79529c2f4af15e19d85d8ba36c40e59e9",
+      "why": "Thu riêng các dải giấy sạch rồi đưa lại vào quy trình chuẩn bị bột giấy của chính nhà máy.",
+      "reasons": [
+        "Không bán toàn bộ giấy dưới dạng dải cắt thừa.",
+        "Không mua mọi giấy từ đơn vị tái chế bên ngoài; trước đây gửi phần cắt đi.",
+        "Đúng: Thu riêng các dải giấy sạch rồi đưa lại vào quy trình chuẩn bị bột giấy của chính nhà máy.",
+        "Không thay toàn bộ dây chuyền bằng máy mới; thử quy trình trên một dây chuyền hiện có."
+      ],
+      "evidence": "an engineer proposed collecting the clean strips separately and feeding them back into the mill's existing pulp preparation process.",
+      "evidenceVi": "Kỹ sư đề xuất thu riêng những dải sạch rồi đưa trở lại quy trình chuẩn bị bột giấy hiện có của nhà máy."
+    },
+    "v700-lr31-p7-03-q2": {
+      "sha": "a6a5eee55c1fd32ece8eaac1d90179e11f18e8b7b3ad408a67582bd39b97a4b9",
+      "why": "Không ghi nhận suy giảm chất lượng thành phẩm có thể đo được, nên có cơ sở mở rộng thử nghiệm.",
+      "reasons": [
+        "Lượng vật liệu gửi đi tái chế giảm rõ rệt, không tăng mạnh.",
+        "Không bỏ quy trình thử chất lượng; nhóm kiểm soát vẫn báo kết quả.",
+        "Không có nhận xét giá giấy thành phẩm tăng.",
+        "Đúng: Không ghi nhận suy giảm chất lượng thành phẩm có thể đo được, nên có cơ sở mở rộng thử nghiệm."
+      ],
+      "evidence": "the quality-control team reported no measurable decline in finished paper quality.",
+      "evidenceVi": "Đội kiểm soát chất lượng báo không có suy giảm đo được về chất lượng giấy thành phẩm."
+    },
+    "v700-lr31-p7-03-q3": {
+      "sha": "ece984187968d8f0b08f0b29b5233aed286b23376c7cb9e436515b895741a12b",
+      "why": "Triển khai thêm hai dây chuyền quý tới rồi xem kết quả trước khi quyết định các dây chuyền còn lại, tức chưa chắc áp dụng cho chúng.",
+      "reasons": [
+        "Đúng: Triển khai thêm hai dây chuyền quý tới rồi xem kết quả trước khi quyết định các dây chuyền còn lại, tức chưa chắc áp dụng cho chúng.",
+        "Không lập tức triển khai mọi dây chuyền mà bỏ kiểm tra.",
+        "Chỉ thử trên một dây chuyền năm trước, không dùng hết.",
+        "Không có kế hoạch tháo dỡ dây chuyền trước quý tiếp."
+      ],
+      "evidence": "the procedure will be introduced on two more lines in the coming quarter, with the results reviewed before any decision about the remaining lines.",
+      "evidenceVi": "Quy trình sẽ được triển khai ở hai dây chuyền nữa quý tới, rồi xem xét kết quả trước khi quyết định về các dây chuyền còn lại."
+    },
+    "v700-lr31-p7-04-q1": {
+      "sha": "337b1befd546d1398a152743bcb65dffbc56051717633acef9a075fca2afa3ae",
+      "why": "Bản đồ vẫn đánh dấu River Road là điểm xuống xe dù đường mới được xác nhận đóng với phương tiện suốt lễ hội.",
+      "reasons": [
+        "Không thiếu toàn bộ địa điểm tổ chức, chỉ sai điểm xuống xe.",
+        "Đúng: Bản đồ vẫn đánh dấu River Road là điểm xuống xe dù đường mới được xác nhận đóng với phương tiện suốt lễ hội.",
+        "Không có thông tin đổi tên Garden Street.",
+        "Lối vào River Road vẫn mở cho người đi bộ, không bị bỏ vĩnh viễn."
+      ],
+      "evidence": "River Road will be closed to vehicles throughout the festival. … Our maps still label the River Road entrance as the main drop-off point.",
+      "evidenceVi": "River Road sẽ đóng đối với xe suốt lễ hội. Bản đồ của chúng ta vẫn ghi lối River Road là điểm xuống xe chính."
+    },
+    "v700-lr31-p7-04-q2": {
+      "sha": "15a9d3ec6836d9ee4c7790b9decad86010ff4cdf7b45e576799883f648941bc6",
+      "why": "Lối River Road còn mở cho người đi bộ nên giữ lối vào trên bản đồ, chỉ chuyển điểm xe xuống nơi khác.",
+      "reasons": [
+        "Đúng: Lối River Road còn mở cho người đi bộ nên giữ lối vào trên bản đồ, chỉ chuyển điểm xe xuống nơi khác.",
+        "Không bảo nhà in bỏ qua chỉnh sửa, Ken sẽ gửi PDF cập nhật.",
+        "Thành phố không rút thông báo đóng đường.",
+        "Xe không thể sử dụng River Road làm điểm xuống vì đường đóng với xe."
+      ],
+      "evidence": "The entrance itself will stay open to pedestrians, so we don't need to remove it. … We should mark the vehicle drop-off on Garden Street instead.",
+      "evidenceVi": "Bản thân lối vào vẫn mở cho người đi bộ nên không cần xóa. Nên đánh dấu điểm xuống xe ở Garden Street thay thế."
+    },
+    "v700-lr31-p7-04-q3": {
+      "sha": "58456fa1a3f97a096f4a45cb48c1fd30ee35fa7c2af7b542b2b9864058e53cb1",
+      "why": "Daria xin thêm tuyến nét chấm chỉ đoạn đi bộ ngắn từ Garden Street tới nơi tổ chức, tức chỉ dẫn trực quan.",
+      "reasons": [
+        "Không yêu cầu danh sách nhà hàng quanh địa điểm.",
+        "Đúng: Daria xin thêm tuyến nét chấm chỉ đoạn đi bộ ngắn từ Garden Street tới nơi tổ chức, tức chỉ dẫn trực quan.",
+        "Không đề nghị lịch xe trung chuyển.",
+        "Không yêu cầu ảnh mọi biển đường trong khu."
+      ],
+      "evidence": "Could you also add a dotted route showing the short walk from Garden Street to the venue?",
+      "evidenceVi": "Bạn có thể thêm đường nét chấm chỉ đoạn đi bộ ngắn từ Garden Street tới địa điểm không?"
+    },
+    "v700-lr31-p7-05-q1": {
+      "sha": "7d5c9be567dbd7d43d50061aa0b9398f89a26c06b6252513b6c7e3334db6e209",
+      "why": "Cần chờ máy chiếu nguội hoàn toàn vì nhiệt còn lại khi cất có thể làm hỏng lớp đệm trong hộp.",
+      "reasons": [
+        "Không yêu cầu thay hộp đựng mới trước đóng gói.",
+        "Đúng: Cần chờ máy chiếu nguội hoàn toàn vì nhiệt còn lại khi cất có thể làm hỏng lớp đệm trong hộp.",
+        "Không liên hệ giấy mượn với nhiệt độ máy.",
+        "Không nói cáp trở nên không tương thích điện sau mỗi lần dùng."
+      ],
+      "evidence": "Make sure the projector has cooled completely; storing it while hot could damage the padded lining.",
+      "evidenceVi": "Hãy chắc rằng máy chiếu đã nguội hoàn toàn; cất khi còn nóng có thể làm hỏng lớp lót đệm."
+    },
+    "v700-lr31-p7-05-q2": {
+      "sha": "ad35d3a40d1c0fa3a315c85c0f1788057d94a54d4a7838b6810ed9a9e9a53185",
+      "why": "[2] ngay sau câu tháo cáp và để vào ngăn khóa kéo riêng; these loose accessories chỉ dây, giải thích lý do tách khỏi máy.",
+      "reasons": [
+        "[4] sau khi gắn thẻ khoản mượn, thiết bị đã đóng và không phù hợp chèn hướng dẫn phụ kiện lỏng.",
+        "[3] sau bước làm nguội máy, xa câu trực tiếp chỉ dây cáp.",
+        "Đúng: [2] ngay sau câu tháo cáp và để vào ngăn khóa kéo riêng; these loose accessories chỉ dây, giải thích lý do tách khỏi máy.",
+        "[1] trước khi giới thiệu phụ kiện dây cáp, chưa có tiền ngữ cho these accessories."
+      ],
+      "evidence": "Before packing a projector, disconnect the cables and place them in the separate zippered compartment inside the case. [2]",
+      "evidenceVi": "Trước khi đóng gói máy chiếu, tháo dây và cho vào ngăn có khóa kéo riêng trong hộp. [2]"
+    },
+    "v700-lr31-p7-05-q3": {
+      "sha": "bed2ecbd8de1dadb59f9b03acdaee7668ca41e2282174086e11444538342e03c",
+      "why": "Báo vấn đề kỹ thuật cho kỹ thuật viên thiết bị truyền thông thay vì tự tháo máy.",
+      "reasons": [
+        "Không cho tự đổi ngày trả ghi trên giấy mượn.",
+        "Không tháo máy để tìm linh kiện hỏng, văn bản cấm tự tháo.",
+        "Không che giấu lỗi, phải báo và trả đủ hộp.",
+        "Đúng: Báo vấn đề kỹ thuật cho kỹ thuật viên thiết bị truyền thông thay vì tự tháo máy."
+      ],
+      "evidence": "Report any technical issues to a media technician rather than attempting to dismantle the projector.",
+      "evidenceVi": "Hãy báo mọi vấn đề kỹ thuật cho kỹ thuật viên truyền thông thay vì cố tháo máy chiếu."
+    },
+    "v700-lr31-p7-06-q1": {
+      "sha": "cf54dc104862dc39946eac8170437e0f6184bbd515aaf42a851200902deaa88c",
+      "why": "Các tổ chức đối tác địa phương quản lý góc đọc sau lắp, điều phối viên không vận hành hằng ngày ở tất cả nơi.",
+      "reasons": [
+        "Đúng: Các tổ chức đối tác địa phương quản lý góc đọc sau lắp, điều phối viên không vận hành hằng ngày ở tất cả nơi.",
+        "Sắp xếp giao sách và kệ quyên tặng là nhiệm vụ.",
+        "Khảo sát địa điểm tiềm năng là nhiệm vụ.",
+        "Ghi chi phí lắp đặt là nhiệm vụ được nêu."
+      ],
+      "evidence": "Since local partner organizations will supervise the reading corners after installation, the coordinator is not expected to run day-to-day activities at every site.",
+      "evidenceVi": "Vì các tổ chức đối tác địa phương sẽ giám sát góc đọc sau lắp, điều phối viên không phải điều hành hoạt động hằng ngày ở mỗi địa điểm."
+    },
+    "v700-lr31-p7-06-q2": {
+      "sha": "a34a5060557b173f4b883451837b69c921600c053ade78927a1911db28e9abb7",
+      "why": "A formal teaching qualification is not necessary nghĩa chứng chỉ giảng dạy chính quy không bắt buộc.",
+      "reasons": [
+        "Biết ghi chính xác chi phí là yêu cầu, không được miễn.",
+        "Sắp xếp giao hàng là nhiệm vụ có trong vị trí.",
+        "Kinh nghiệm liên quan dự án cộng đồng được yêu cầu.",
+        "Đúng: A formal teaching qualification is not necessary nghĩa chứng chỉ giảng dạy chính quy không bắt buộc."
+      ],
+      "evidence": "A formal teaching qualification is not necessary.",
+      "evidenceVi": "Không bắt buộc phải có chứng chỉ giảng dạy chính quy."
+    },
+    "v700-lr31-p7-06-q3": {
+      "sha": "931fddd9a68859eeebdfefb82546a8437a855ca78441f6b388aac086e388c496",
+      "why": "Bài phỏng vấn đưa một lịch giao giả định để ứng viên chỉ ra các xung đột logistics, kiểm khả năng nhận diện vấn đề thời gian/vận chuyển.",
+      "reasons": [
+        "Đúng: Bài phỏng vấn đưa một lịch giao giả định để ứng viên chỉ ra các xung đột logistics, kiểm khả năng nhận diện vấn đề thời gian/vận chuyển.",
+        "Không liên quan thiết kế chương trình học trẻ em.",
+        "Không phải tự đóng kệ không dụng cụ, mà sắp xếp việc giao.",
+        "Không đánh giá viết bài phê bình sách cho nhà xuất bản."
+      ],
+      "evidence": "Candidates shortlisted for an interview will receive a hypothetical delivery schedule and be asked to identify potential logistical conflicts.",
+      "evidenceVi": "Ứng viên vào danh sách phỏng vấn sẽ nhận một lịch giao giả định và được yêu cầu nhận diện các xung đột logistics có thể xảy ra."
+    },
+    "v700-lr31-p7-07-q1": {
+      "sha": "4033ecc1b9f6f734b4a9bd264515658d352af8a5e62dc35da62b50a756cf905c",
+      "why": "Đổi màu do chất tẩy rửa mài mòn bị cấm trong sách chăm sóc không thuộc bảo hành.",
+      "reasons": [
+        "Đúng: Đổi màu do chất tẩy rửa mài mòn bị cấm trong sách chăm sóc không thuộc bảo hành.",
+        "Lỗi tay nghề chế tạo trong thời hạn hai năm thuộc phạm vi bảo hành.",
+        "Cần kiểm tra tại chỗ không đồng nghĩa lỗi bị loại khỏi bảo hành.",
+        "Khuyết điểm vật liệu có thể do tay nghề thuộc nhóm được xét; không bị loại rõ như hóa chất cấm."
+      ],
+      "evidence": "The warranty does not cover discoloration caused by abrasive cleaning products that are explicitly prohibited in the supplied care manual.",
+      "evidenceVi": "Bảo hành không bao gồm đổi màu do chất tẩy rửa mài mòn bị cấm rõ trong sổ tay chăm sóc."
+    },
+    "v700-lr31-p7-07-q2": {
+      "sha": "778978a10e5739f36ccca3b28f4b7589a1fbacdafca2f61c63acd52f7a8f7b96",
+      "why": "Chân và giá đỡ mua riêng bảo hành sáu tháng, ngắn hơn hai năm của bàn.",
+      "reasons": [
+        "Không có yêu cầu chân bàn màu xanh mới được bảo hành.",
+        "Đúng: Chân và giá đỡ mua riêng bảo hành sáu tháng, ngắn hơn hai năm của bàn.",
+        "Không nói riêng chuyên viên vệ sinh thực hiện bảo hành.",
+        "Yêu cầu bảo hành vẫn cần chứng từ mua, không miễn cho chân mua riêng."
+      ],
+      "evidence": "Stainless-steel preparation tables carry a two-year warranty against defects in workmanship. … Replacement feet and adjustable brackets purchased separately are covered for six months.",
+      "evidenceVi": "Bàn inox được bảo hành hai năm với lỗi tay nghề. Chân thay thế và giá đỡ điều chỉnh mua riêng được bảo hành sáu tháng."
+    },
+    "v700-lr31-p7-07-q3": {
+      "sha": "b1264e7fd82d7dd8e85c32051768498c6447cff3baeec2b391b93e33b6e5767c",
+      "why": "Tự thuê sửa độc lập trước hướng dẫn có thể ảnh hưởng đủ điều kiện bảo hành; nên liên hệ hãng trước.",
+      "reasons": [
+        "Cổng yêu cầu ảnh lỗi, không cấm ảnh.",
+        "Không yêu cầu thay mới toàn bộ bàn để xử lý mọi lỗi.",
+        "Đúng: Tự thuê sửa độc lập trước hướng dẫn có thể ảnh hưởng đủ điều kiện bảo hành; nên liên hệ hãng trước.",
+        "Không nói đơn vị ngoài không thể sửa inox trong mọi trường hợp."
+      ],
+      "evidence": "Do not arrange an independent repair before receiving instructions, as this could affect warranty eligibility.",
+      "evidenceVi": "Không sắp xếp sửa độc lập trước khi nhận hướng dẫn vì có thể ảnh hưởng điều kiện bảo hành."
+    },
+    "v700-lr31-p7-08-q1": {
+      "sha": "ddd568f39b3bb64b9bc216d95175377018c3e0b5a3e0f26aa53c7b9929ac61b8",
+      "why": "Lối gần ga có cầu thang, khách khó di chuyển phải qua lối tây, dài thêm gần nửa kilômét.",
+      "reasons": [
+        "Ga tàu vẫn là điểm đến gần lối công viên, không nói ga ngừng hoạt động.",
+        "Đúng: Lối gần ga có cầu thang, khách khó di chuyển phải qua lối tây, dài thêm gần nửa kilômét.",
+        "Lối tây vẫn được dùng để tránh bậc, không đóng hoàn toàn.",
+        "Không hạn chế đường đi bộ cho riêng nhân viên công viên."
+      ],
+      "evidence": "Visitors with mobility difficulties must approach through the western entrance, adding nearly half a kilometer to their journey.",
+      "evidenceVi": "Khách gặp khó khăn di chuyển phải đi từ lối phía tây, khiến hành trình dài thêm gần nửa kilômét."
+    },
+    "v700-lr31-p7-08-q2": {
+      "sha": "586455a5c2fb04d36f45faa4a66af6194aff8a839f0c89e8a6eda30146759611",
+      "why": "Đường dốc dài cần chặt một số cây trưởng thành thuộc cảnh quan bảo vệ, nên quyết định nghiên cứu thang nhỏ.",
+      "reasons": [
+        "Thang nâng sẽ có chi phí kiểm tra định kỳ, không miễn chi phí vận hành.",
+        "Thang chưa xây, đang đặt nghiên cứu phương án.",
+        "Đúng: Đường dốc dài cần chặt một số cây trưởng thành thuộc cảnh quan bảo vệ, nên quyết định nghiên cứu thang nhỏ.",
+        "Không nêu khách đồng loạt phản đối lối gần ga."
+      ],
+      "evidence": "A long sloping path would require removing several mature trees. … The board agreed to commission a detailed study of the lift option because the existing trees form part of a protected landscape.",
+      "evidenceVi": "Đường dốc dài sẽ cần loại bỏ vài cây trưởng thành. Hội đồng đồng ý đặt nghiên cứu chi tiết phương án thang nâng vì cây hiện có thuộc cảnh quan được bảo vệ."
+    },
+    "v700-lr31-p7-08-q3": {
+      "sha": "0555635c694ee017a33c21a8982319dadf269fe33816fab9fcb3cf25235d78eb",
+      "why": "Tham vấn cư dân sẽ sau khi nghiên cứu có sẵn, nên họ chưa được hỏi về kết quả chi tiết của nghiên cứu thang ở thời điểm hiện tại.",
+      "reasons": [
+        "Không nói nghiên cứu do cư dân tự lập.",
+        "Không nói cư dân đã duyệt toàn bộ công trình; hợp đồng xây dựng chưa được phép.",
+        "Tham vấn cư dân sẽ diễn ra, không bị cấm.",
+        "Đúng: Tham vấn cư dân sẽ sau khi nghiên cứu có sẵn, nên họ chưa được hỏi về kết quả chi tiết của nghiên cứu thang ở thời điểm hiện tại."
+      ],
+      "evidence": "No construction contract has been authorized, and consultation with local residents will take place after the study is available.",
+      "evidenceVi": "Chưa có hợp đồng xây dựng được phê duyệt và tham vấn cư dân sẽ diễn ra sau khi nghiên cứu có sẵn."
+    },
+    "v700-lr31-p7-09-q1": {
+      "sha": "97be9100d2041aa15e03d5cf716ae668440ecfa7d95acdb73e6bcd1b8002899d",
+      "why": "Miếng dán ghi ngày trên từng trạm nêu ngày lọc được thay gần nhất.",
+      "reasons": [
+        "Biển chỉ trạm thay thế dùng trong mười phút bảo trì, không thể hiện ngày lọc thay.",
+        "Không liên quan ngày sự kiện tiếp theo của trường.",
+        "Không thể biết ngày chính xác từ hình thức nước.",
+        "Đúng: Miếng dán ghi ngày trên từng trạm nêu ngày lọc được thay gần nhất."
+      ],
+      "evidence": "Each station will display a small dated sticker showing when its filter was last changed.",
+      "evidenceVi": "Mỗi trạm sẽ hiển thị miếng dán ghi ngày nhỏ cho biết lần thay bộ lọc gần nhất."
+    },
+    "v700-lr31-p7-09-q2": {
+      "sha": "fba418d0a18fdd7d5a9933c2c1012e330d32f8723e974a1924316003d4ac10d1",
+      "why": "Lỗi kỹ thuật làm kéo dài thay lọc sẽ có biển đỏ Out of Service, đóng tới khi sửa xong.",
+      "reasons": [
+        "Thay lọc thông thường có biển dẫn tới trạm thay thế, không yêu cầu báo lỗi.",
+        "Không gỡ biển kể cả thấy nước chảy; không cần gỡ cả hai cho nước hoạt động.",
+        "Đúng: Lỗi kỹ thuật làm kéo dài thay lọc sẽ có biển đỏ Out of Service, đóng tới khi sửa xong.",
+        "Không có việc lỗi tự động gỡ mọi nhãn khỏi máy."
+      ],
+      "evidence": "If a replacement takes longer because of a technical fault, the station will be closed with a red Out of Service notice until repairs are complete.",
+      "evidenceVi": "Nếu thay lọc lâu hơn do lỗi kỹ thuật, trạm sẽ đóng với biển đỏ ngừng phục vụ tới khi sửa xong."
+    },
+    "v700-lr31-p7-09-q3": {
+      "sha": "69c6f4eca3617325e6b6a4fa42a519681cfd3c8e96952abc005742462d0e5fca",
+      "why": "Báo lỗi trên website cơ sở bằng số trạm duy nhất in ở cạnh thiết bị.",
+      "reasons": [
+        "Không cần nộp giá bộ lọc mới.",
+        "Không liên quan hồ sơ học tập sinh viên.",
+        "Đúng: Báo lỗi trên website cơ sở bằng số trạm duy nhất in ở cạnh thiết bị.",
+        "Không cần bản đồ tầng tòa nhà, số trạm đã nhận dạng chính xác."
+      ],
+      "evidence": "Fault reports can be submitted through the facilities website by entering the unique station number printed on the side of each unit.",
+      "evidenceVi": "Có thể gửi báo lỗi trên website cơ sở bằng cách nhập mã trạm duy nhất in bên cạnh từng thiết bị."
+    },
+    "v700-lr31-p7-10-q1": {
+      "sha": "dada61b503800cc002f60ae9a0c5b9462290b8f5abd2a45d7632b077892cc7d2",
+      "why": "Thường chỉ có một chuyên viên, lần này muốn người thứ hai vì nhiều câu hỏi tích hợp thiết bị vượt thông thường.",
+      "reasons": [
+        "Khách đã gửi nhiều câu hỏi về tích hợp, không bị cấm gửi trước.",
+        "Đúng: Thường chỉ có một chuyên viên, lần này muốn người thứ hai vì nhiều câu hỏi tích hợp thiết bị vượt thông thường.",
+        "Không nói dời sang tháng khác; buổi tới là 12/7.",
+        "Vẫn có người trình bày và giải đáp trực tiếp, không chỉ văn bản."
+      ],
+      "evidence": "We usually ask one product specialist to attend and answer all technical questions. … customers have submitted a considerably larger number of questions about integrating our device with existing equipment. … I would like a second specialist to join",
+      "evidenceVi": "Thường mời một chuyên viên dự và trả lời câu hỏi kỹ thuật. Lần này khách gửi nhiều câu hỏi hơn đáng kể về tích hợp thiết bị hiện có. Tôi muốn một chuyên viên thứ hai tham gia."
+    },
+    "v700-lr31-p7-10-q2": {
+      "sha": "3f5cfe5b28b5d7a272489d60afdf023741eff7d1585bc04fd9ef7376d9cd5044",
+      "why": "Danh sách các câu hỏi sẽ được gửi thứ Ba để hai chuyên viên chuẩn bị câu trả lời ngắn gọn.",
+      "reasons": [
+        "Không cung cấp thiết bị mới để tự lắp ở nhà.",
+        "Không gửi hồ sơ thanh toán riêng của khách.",
+        "Đúng: Danh sách các câu hỏi sẽ được gửi thứ Ba để hai chuyên viên chuẩn bị câu trả lời ngắn gọn.",
+        "Không gửi bản ghi buổi đã hủy, mà danh sách câu hỏi hiện tại."
+      ],
+      "evidence": "We will circulate the question list on Tuesday so that both specialists can prepare concise responses.",
+      "evidenceVi": "Chúng tôi sẽ gửi danh sách câu hỏi vào thứ Ba để cả hai chuyên viên chuẩn bị câu trả lời ngắn gọn."
+    },
+    "v700-lr31-p7-11-q1": {
+      "sha": "8b9897445d378f03345f58f832ceaefa1e8974f774a71aba4e0221dec13124e1",
+      "why": "Mỗi mẫu đều bao gồm phễu tương thích trong giá; phễu lớn là mua riêng.",
+      "reasons": [
+        "Chỉ L bảo hành ba năm, S/M hai năm.",
+        "Đúng: Mỗi mẫu đều bao gồm phễu tương thích trong giá; phễu lớn là mua riêng.",
+        "Giao trong khu thương mại 45 đô la/máy, không miễn.",
+        "Phễu dung lượng lớn tính thêm 95 và chỉ mua được cho M/L."
+      ],
+      "evidence": "Each model includes a compatible hopper. … A separate large-capacity hopper can be purchased for $95 for M and L models only.",
+      "evidenceVi": "Mỗi mẫu bao gồm phễu tương thích. Phễu dung lượng lớn mua riêng giá 95 đô la chỉ cho mẫu M và L."
+    },
+    "v700-lr31-p7-11-q2": {
+      "sha": "4dab747c72991143b674385819aef95442352efb8b63e60a9a9617c2ee796303",
+      "why": "M đặt trên mặt bàn, năng suất 20 kg/giờ vượt 18, có thể mua thêm phễu lớn; đáp ứng cả hai máy giống nhau.",
+      "reasons": [
+        "Đúng: M đặt trên mặt bàn, năng suất 20 kg/giờ vượt 18, có thể mua thêm phễu lớn; đáp ứng cả hai máy giống nhau.",
+        "S chỉ 12 kg/giờ, dưới mức 18, không có phễu lớn.",
+        "S và L là hai máy khác nhau, S không đủ tốc độ và L đặt sàn.",
+        "L dù 32 kg/giờ nhưng kiểu đặt sàn bị loại bởi vị trí."
+      ],
+      "evidence": "GrindPro S: tabletop grinder, 12 kg per hour, $460 … GrindPro M: countertop grinder, 20 kg per hour, $680 … GrindPro L: floor-standing grinder, 32 kg per hour, $980 … two identical grinders, each capable of processing at least 18 kg … neither can be floor-standing.",
+      "evidenceVi": "S đặt bàn 12 kg/giờ giá 460; M đặt mặt bàn 20 kg/giờ giá 680; L đặt sàn 32 kg/giờ giá 980. Cần hai máy giống nhau mỗi máy ít nhất 18 kg/giờ, không đặt sàn."
+    },
+    "v700-lr31-p7-11-q3": {
+      "sha": "c1f17804ae1627e9673b27cd2782c0280f5d00ee25cdbae68772f822ab5af35e",
+      "why": "Chỉ máy thứ nhất xử lý mẻ lớn cần phễu dung lượng lớn; máy kia dùng phễu tiêu chuẩn đã kèm.",
+      "reasons": [
+        "Phễu lớn giá thêm 95 không được miễn ở máy thứ hai.",
+        "Hai máy cùng mẫu M, cả hai có thể dùng phễu mua thêm.",
+        "Đúng: Chỉ máy thứ nhất xử lý mẻ lớn cần phễu dung lượng lớn; máy kia dùng phễu tiêu chuẩn đã kèm.",
+        "Không mua cho hai nhà cung cấp, cùng xưởng cần hai máy."
+      ],
+      "evidence": "One will handle larger batches and should additionally have the optional large-capacity hopper. … The other will use the included standard hopper.",
+      "evidenceVi": "Một máy xử lý mẻ lớn và cần thêm phễu dung lượng lớn; máy còn lại dùng phễu tiêu chuẩn kèm theo."
+    },
+    "v700-lr31-p7-11-q4": {
+      "sha": "3654ff5db43321875f15d01fff11486107bc021c4b935e16227c1592503ebc30",
+      "why": "Hai M × 680 = 1.360; giảm 5% còn 1.292, thêm 95 cho một phễu và 2 × 45 = 90 giao; tổng 1.477 đô la.",
+      "reasons": [
+        "1.387 đô la bằng 1.292 sau giảm cộng 95 phễu, thiếu 90 giao.",
+        "Đúng: Hai M × 680 = 1.360; giảm 5% còn 1.292, thêm 95 cho một phễu và 2 × 45 = 90 giao; tổng 1.477 đô la.",
+        "1.545 là 1.360 + 95 + 90, bỏ giảm 5%.",
+        "1.472,25 là giảm 5% cả phễu 95 (mất 4,75) sai quy tắc."
+      ],
+      "evidence": "GrindPro M: countertop grinder, 20 kg per hour, $680 … A separate large-capacity hopper can be purchased for $95 for M and L models only. … Delivery within the trade district is $45 per machine. … Orders consisting of two or more machines receive a 5% discount on the machine prices; delivery and optional hoppers are not discounted. … One will handle larger batches … Our workshop is within Meadowbrook's trade district.",
+      "evidenceVi": "M giá 680, phễu lớn thêm 95 chỉ với M/L. Giao 45 mỗi máy trong khu thương mại; từ hai máy giảm 5% chỉ giá máy. Cần một phễu lớn; xưởng nằm trong khu."
+    },
+    "v700-lr31-p7-11-q5": {
+      "sha": "0b4f155f685984117a5532e6306c0977db240a5b311609b546207b46fbf56d10",
+      "why": "L năng suất 32 kg/giờ đủ tốc độ nhưng là loại đặt sàn, không phù hợp hai quầy gia cố được nêu.",
+      "reasons": [
+        "Hai máy đặt mặt bàn là phương án cần thiết, không bị loại.",
+        "Đặt hai máy được khuyến khích bằng giảm giá, không bị loại.",
+        "Máy thứ hai được yêu cầu dùng phễu tiêu chuẩn.",
+        "Đúng: L năng suất 32 kg/giờ đủ tốc độ nhưng là loại đặt sàn, không phù hợp hai quầy gia cố được nêu."
+      ],
+      "evidence": "GrindPro L: floor-standing grinder, 32 kg per hour, $980 … The machines will sit on separate fortified counters, so neither can be floor-standing.",
+      "evidenceVi": "L là máy đặt sàn 32 kg/giờ, giá 980. Máy sẽ đặt trên hai quầy gia cố, nên không máy nào được đặt sàn."
+    },
+    "v700-lr31-p7-12-q1": {
+      "sha": "adecc402f5c7cfc72b0fbf54acb5beaba62d435eb5ad92a63ae2740d38990c50",
+      "why": "Half-day consecutive dùng cho nhóm tối đa 12 và phiên dịch viên ngắt giữa lượt nói, phù hợp thảo luận nhỏ.",
+      "reasons": [
+        "Hai là số phiên dịch viên tối thiểu mỗi ngôn ngữ đối với full-day, không phải giới hạn khách.",
+        "Đúng: Half-day consecutive dùng cho nhóm tối đa 12 và phiên dịch viên ngắt giữa lượt nói, phù hợp thảo luận nhỏ.",
+        "Thời lượng và thiết bị không giống nhau, full-day có bộ thu không dây tới 30 người.",
+        "Consecutive phù hợp nhóm thảo luận, không chỉ trực tuyến."
+      ],
+      "evidence": "Full-day simultaneous interpretation requires a minimum of two certified interpreters per language and includes wireless receivers for up to 30 participants. … Half-day consecutive interpretation is suitable for smaller discussion groups of up to 12 participants; the interpreter pauses between speakers.",
+      "evidenceVi": "Phiên dịch đồng thời cả ngày cần tối thiểu hai phiên dịch viên chứng nhận mỗi ngôn ngữ, gồm thiết bị thu tới 30 người. Phiên dịch nối tiếp nửa ngày phù hợp nhóm tới 12 người, có ngắt giữa lượt phát biểu."
+    },
+    "v700-lr31-p7-12-q2": {
+      "sha": "829ce085f40f668dda4323e109cbc2d07d7196870351602993a8d2bf249e28b0",
+      "why": "Phiên dịch nối tiếp nửa ngày đáp ứng nhóm mười người và mong muốn ngắt sau mỗi ý để cùng thảo luận.",
+      "reasons": [
+        "Cả ngày đồng thời dùng headsets không phù hợp cuộc họp ngắn muốn ngắt thảo luận.",
+        "Webinar 100 người không phù hợp 10 người đều có mặt trong phòng.",
+        "Không thể chuyển tiếp cuộc họp chỉ trong phòng nếu không sắp video trước.",
+        "Đúng: Phiên dịch nối tiếp nửa ngày đáp ứng nhóm mười người và mong muốn ngắt sau mỗi ý để cùng thảo luận."
+      ],
+      "evidence": "Half-day consecutive interpretation is suitable for smaller discussion groups of up to 12 participants; the interpreter pauses between speakers. … a two-hour roundtable discussion for ten overseas purchasing managers … our facilitator wants the group to pause after each contribution",
+      "evidenceVi": "Phiên dịch nối tiếp nửa ngày phù hợp nhóm tới 12 người, có ngắt giữa lượt. Cuộc thảo luận hai giờ cho 10 quản lý mua hàng; người điều phối muốn ngắt sau mỗi ý kiến."
+    },
+    "v700-lr31-p7-12-q3": {
+      "sha": "2a1fb6699af82c9f9ef51232a7c91ff2f0d14579df982fbaa3f9034f91d7b742",
+      "why": "Người điều phối muốn ngắt sau từng lượt phát biểu để mọi người thảo luận cùng nhau, nên phương pháp dùng headsets đồng thời trước đây không hợp bằng nối tiếp.",
+      "reasons": [
+        "Mọi người đều có mặt trong phòng, không dự từ nhà.",
+        "Một đoàn chưa xác định ngôn ngữ, vẫn cần phiên dịch.",
+        "Trung tâm vẫn cung cấp máy thu trong gói đồng thời.",
+        "Đúng: Người điều phối muốn ngắt sau từng lượt phát biểu để mọi người thảo luận cùng nhau, nên phương pháp dùng headsets đồng thời trước đây không hợp bằng nối tiếp."
+      ],
+      "evidence": "In previous events we used headsets, but our facilitator wants the group to pause after each contribution so that everyone can discuss it together.",
+      "evidenceVi": "Ở sự kiện trước dùng tai nghe, nhưng người điều phối muốn ngắt sau mỗi lượt góp ý để mọi người cùng thảo luận."
+    },
+    "v700-lr31-p7-12-q4": {
+      "sha": "ed3cc009b992b13fad341f270c18259a257c7779226d5fc19fd45d650e647b8f",
+      "why": "Đặt chỗ chỉ xác nhận khi có cặp ngôn ngữ và thời gian, còn ngôn ngữ một đoàn chưa xác định nên chưa cung cấp cặp cuối.",
+      "reasons": [
+        "Đúng: Đặt chỗ chỉ xác nhận khi có cặp ngôn ngữ và thời gian, còn ngôn ngữ một đoàn chưa xác định nên chưa cung cấp cặp cuối.",
+        "Số người đã rõ là mười quản lý mua hàng.",
+        "Thời lượng hai giờ và ngày 21/6 đã nêu.",
+        "Tất cả khách ở trong phòng, không phải online."
+      ],
+      "evidence": "A booking is confirmed only after the requested language pair and proposed session timing are supplied. … cannot supply the final language pair until next week.",
+      "evidenceVi": "Chỉ xác nhận đặt chỗ khi đã cung cấp cặp ngôn ngữ yêu cầu và thời gian đề xuất. Chưa thể cung cấp cặp ngôn ngữ cuối đến tuần tới."
+    },
+    "v700-lr31-p7-12-q5": {
+      "sha": "c14ae80c6a40f3dfb7b6f6f1b57f2f4f4d96fcb13a0f7d85d1efd78d51fc65ae",
+      "why": "Sau khi xác nhận lịch, cặp ngôn ngữ không được đổi nếu còn dưới năm ngày làm việc tới sự kiện; đó là hạn chế thay đổi muộn.",
+      "reasons": [
+        "Đúng: Sau khi xác nhận lịch, cặp ngôn ngữ không được đổi nếu còn dưới năm ngày làm việc tới sự kiện; đó là hạn chế thay đổi muộn.",
+        "Không có quy định cấm giảm người dự.",
+        "Không tự động chuyển sang phiên dịch từ xa.",
+        "Không nói mọi thay đổi thời gian đều cấm; hạn chế nêu cụ thể cặp ngôn ngữ."
+      ],
+      "evidence": "an interpreter's language pair cannot be changed less than five business days before a confirmed event.",
+      "evidenceVi": "Không thể đổi cặp ngôn ngữ của phiên dịch viên khi còn dưới năm ngày làm việc trước sự kiện đã xác nhận."
+    },
+    "v700-lr31-p7-13-q1": {
+      "sha": "49f4d037c5595ede663f33e61f657bfd6377a47a3d75b60cf2cbe93612a4f93b",
+      "why": "Đơn từ bốn thiết bị hiển thị giảm 7% chỉ giá thiết bị, không phải phụ phí.",
+      "reasons": [
+        "Không giảm giá công lắp và thiết lập.",
+        "Sửa dây điện do nhà thầu khách lo, không nằm trong báo giá thiết bị.",
+        "Giá treo giữ mức niêm yết, không được giảm.",
+        "Đúng: Đơn từ bốn thiết bị hiển thị giảm 7% chỉ giá thiết bị, không phải phụ phí."
+      ],
+      "evidence": "A trade order of four or more display devices receives a 7% reduction on the device prices only. … Brackets and setup remain at the rates shown.",
+      "evidenceVi": "Đơn thương mại từ bốn thiết bị hiển thị được giảm 7% chỉ giá thiết bị. Giá treo và thiết lập giữ nguyên."
+    },
+    "v700-lr31-p7-13-q2": {
+      "sha": "1d10a9f85f4f777d63ad6a3285e9718c65976d07d1147fbdf7a9d97348e9d7f2",
+      "why": "Hai màn hình digital sảnh chính dùng giá đang có, chỉ quầy giải khát và quầy thông tin cần giá mới.",
+      "reasons": [
+        "Không nói một giá treo gắn đồng thời bốn thiết bị.",
+        "Quầy giải khát có giá mới riêng, sảnh chính dùng hệ hiện có.",
+        "Không nói interactive kèm hai giá miễn phí, giá tính từng đơn vị.",
+        "Đúng: Hai màn hình digital sảnh chính dùng giá đang có, chỉ quầy giải khát và quầy thông tin cần giá mới."
+      ],
+      "evidence": "Main lobby — 2 digital displays, using existing wall brackets … Refreshment counter — 1 digital display, requiring a new wall bracket … Ticket information booth — 1 interactive display, requiring a new wall bracket",
+      "evidenceVi": "Sảnh chính hai digital dùng giá tường hiện có; quầy giải khát một digital cần giá mới; quầy thông tin một interactive cần giá mới."
+    },
+    "v700-lr31-p7-13-q3": {
+      "sha": "be44a9c2be75c5296987904d45142785acb7706179e1b0b36ff4ead5355f43b4",
+      "why": "3 digital × 520 + 1 interactive 760 = 2.320; giảm 7% còn 2.157,60; thêm 2 giá × 65 = 130 và 4 setup × 90 = 360, tổng 2.647,60 đô la.",
+      "reasons": [
+        "2.810 đô la là tổng 2.320 thiết bị + 130 giá + 360 công, chưa giảm 7%.",
+        "2.517,60 là 2.157,60 thiết bị đã giảm + 360 công, thiếu 130 giá.",
+        "Đúng: 3 digital × 520 + 1 interactive 760 = 2.320; giảm 7% còn 2.157,60; thêm 2 giá × 65 = 130 và 4 setup × 90 = 360, tổng 2.647,60 đô la.",
+        "2.613,30 là giảm 7% trên toàn 2.810 kể cả giá treo/setup, trái điều khoản."
+      ],
+      "evidence": "Digital lobby display: $520 per device. … Interactive lobby display: $760 per device. … Wall bracket, compatible with either model: $65 per unit. … Installation and initial setup: $90 per device. … A trade order of four or more display devices receives a 7% reduction on the device prices only. … Main lobby — 2 digital displays, using existing wall brackets … Refreshment counter — 1 digital display, requiring a new wall bracket … Ticket information booth — 1 interactive display, requiring a new wall bracket … All four displays will need supplier setup.",
+      "evidenceVi": "Digital 520, interactive 760, giá treo 65, lắp/setup 90 mỗi máy; đơn từ bốn thiết bị giảm 7% chỉ giá máy. Sảnh 2 digital dùng giá cũ; quầy giải khát 1 digital giá mới; thông tin 1 interactive giá mới; cả bốn cần setup."
+    },
+    "v700-lr31-p7-13-q4": {
+      "sha": "8a2461fa13c5c385cfc35c1843f3ccdf39ffe1b8d1fbabd468cfe3379ae52633",
+      "why": "Màn hình interactive ở quầy thông tin chỉ lắp cùng chuyến nếu ổ điện mới đã sẵn sàng; thiếu ổ sẽ không hoàn thành cả bốn.",
+      "reasons": [
+        "Có đúng bốn thiết bị giúp được giảm giá, không cản lắp cùng chuyến.",
+        "Giá cũ không tính mua, không ảnh hưởng điều kiện lắp.",
+        "Đúng: Màn hình interactive ở quầy thông tin chỉ lắp cùng chuyến nếu ổ điện mới đã sẵn sàng; thiếu ổ sẽ không hoàn thành cả bốn.",
+        "Mẫu digital ở quầy giải khát không gây vấn đề được nêu."
+      ],
+      "evidence": "The interactive display in the information booth can be installed during the same site visit only if the new outlet is ready by then.",
+      "evidenceVi": "Màn hình tương tác ở quầy thông tin chỉ có thể lắp trong cùng chuyến tới địa điểm nếu ổ điện mới đã sẵn sàng khi đó."
+    },
+    "v700-lr31-p7-13-q5": {
+      "sha": "cc483c0571a56605c435c40e8033ba42624e70c41877ac750de0ae5680698a2e",
+      "why": "Crescent phải bố trí thợ điện của mình theo ghi chú đơn, nhà cung cấp không sửa dây điện tòa nhà.",
+      "reasons": [
+        "Đúng: Crescent phải bố trí thợ điện của mình theo ghi chú đơn, nhà cung cấp không sửa dây điện tòa nhà.",
+        "Khách mua vé rạp không có trách nhiệm sửa điện.",
+        "Kỹ thuật viên Cineview không được cấp phép sửa dây điện tòa nhà.",
+        "Báo giá loại trừ phí thợ điện, không tự bao gồm người sửa."
+      ],
+      "evidence": "please arrange your own electrician as indicated in your order. … We will include the display-device discount and exclude any electrician's charges from our estimate.",
+      "evidenceVi": "Hãy bố trí thợ điện riêng như ghi trong đơn. Chúng tôi sẽ tính giảm giá màn hình và loại mọi phí thợ điện khỏi ước tính."
+    },
+    "v700-lr31-p7-14-q1": {
+      "sha": "d90c87362bfaa2b99cacff0f99f0bf69f9550b6aba3b7d068676b7af40a4e3c2",
+      "why": "Khối lượng 64 kg vượt giới hạn chuẩn 50 kg, phải dùng gói lớn tối đa 120.",
+      "reasons": [
+        "Cả chuẩn lẫn lớn đều phục vụ giao nội thành; không phải do khu vực.",
+        "Phí xử lý đứng thẳng tính một lượt, không mỗi thùng cần xe riêng.",
+        "Xe kiểm soát nhiệt là dịch vụ tùy chọn, không chỉ chở quá khổ.",
+        "Đúng: Khối lượng 64 kg vượt giới hạn chuẩn 50 kg, phải dùng gói lớn tối đa 120."
+      ],
+      "evidence": "Standard collection: $22 for a scheduled pickup and delivery within the city, up to 50 kg total. … Large collection: $38, up to 120 kg total. … combined weight 64 kg",
+      "evidenceVi": "Thu chuẩn 22 đô la, tối đa 50 kg. Thu lớn 38, tới 120 kg. Tổng khối lượng 64 kg."
+    },
+    "v700-lr31-p7-14-q2": {
+      "sha": "7d95aa44590bd3a93028d4d5169195c2898996d671151e6bdde57decd4ac259c",
+      "why": "Hàng ghi upright-only cần đứng thẳng, chịu phí 8 đô la một lần thu dù có nhiều thùng.",
+      "reasons": [
+        "Không có phụ phí xử lý vì thứ Sáu sáng.",
+        "Đúng: Hàng ghi upright-only cần đứng thẳng, chịu phí 8 đô la một lần thu dù có nhiều thùng.",
+        "Thanh toán trước không quyết định phụ phí.",
+        "Nội thành là phạm vi gói cơ bản, không tạo phí xử lý 8."
+      ],
+      "evidence": "Extra handling: fragile or upright-only cargo incurs a flat $8 per collection, regardless of number of packages. … Cargo: 5 upright-only cartons",
+      "evidenceVi": "Xử lý thêm hàng dễ vỡ hoặc chỉ đứng thẳng: 8 đô la/lượt dù bao nhiêu kiện. Hàng gồm 5 thùng chỉ được để đứng thẳng."
+    },
+    "v700-lr31-p7-14-q3": {
+      "sha": "b558341a49d1ffd278bcbf73df28fc3d6b2906bd4420b1d29ac20c5d5e4b198b",
+      "why": "Lịch lấy 11 giờ nằm trong giờ xe kiểm nhiệt hoạt động từ 8 tới 14 giờ.",
+      "reasons": [
+        "Xe kiểm nhiệt chỉ có 8–14 giờ, không phải sau khung thông thường.",
+        "Hàng 64 kg vượt chuẩn 50, không phải thấp hơn.",
+        "Đúng: Lịch lấy 11 giờ nằm trong giờ xe kiểm nhiệt hoạt động từ 8 tới 14 giờ.",
+        "Không giới hạn xe chỉ thứ Năm, lịch chuẩn thứ Sáu hợp lệ."
+      ],
+      "evidence": "Temperature-controlled vehicle: optional $14 per collection, available 8 A.M.–2 P.M. only. … Collection: Friday 18 August, 11 A.M.",
+      "evidenceVi": "Xe kiểm soát nhiệt tùy chọn 14 đô la/lượt, chỉ 8–14 giờ. Lấy thứ Sáu 18/8 lúc 11 giờ."
+    },
+    "v700-lr31-p7-14-q4": {
+      "sha": "8d8da9476ba2b15460abede129cc358ce5524fdf62e59e90433f8609e6c3acf3",
+      "why": "Hủy trước 17 giờ ngày làm việc liền trước, tức thứ Năm 17/8 trước 17 giờ.",
+      "reasons": [
+        "18 giờ là giờ đóng văn phòng, không phải hạn miễn phạt; quy định là trước 17 giờ.",
+        "Thời điểm đã trả tiền không xác định miễn phạt; cần hủy đúng hạn.",
+        "11 giờ thứ Sáu là giờ lấy, đã quá hạn hủy miễn phạt.",
+        "Đúng: Hủy trước 17 giờ ngày làm việc liền trước, tức thứ Năm 17/8 trước 17 giờ."
+      ],
+      "evidence": "Customers who cancel before 5 P.M. on the business day preceding their reserved collection receive a full refund of paid charges. … Collection: Friday 18 August, 11 A.M.",
+      "evidenceVi": "Hủy trước 17 giờ ngày làm việc liền trước buổi lấy được hoàn đầy đủ. Lấy thứ Sáu 18/8 lúc 11 giờ."
+    },
+    "v700-lr31-p7-14-q5": {
+      "sha": "f4c248e8882a31c9312788ccd3af19642b799d89421d6ab4b36c8065c70ed987",
+      "why": "Đã trả 60 = 38 gói lớn + 8 xử lý + 14 xe lạnh. Hủy muộn giữ 19 (nửa base 38), hoàn 60 − 19 = 41 đô la.",
+      "reasons": [
+        "19 đô la bằng nửa phí gói lớn 38, là khoản bị giữ lại chứ không phải hoàn.",
+        "Đúng: Đã trả 60 = 38 gói lớn + 8 xử lý + 14 xe lạnh. Hủy muộn giữ 19 (nửa base 38), hoàn 60 − 19 = 41 đô la.",
+        "60 hoàn toàn bộ chỉ khi hủy đúng hạn, không phải thư 18:20.",
+        "30 đô la là nửa tổng 60, nhưng chỉ tính phạt nửa phí cơ bản, phụ phí hoàn hết."
+      ],
+      "evidence": "Large collection: $38, up to 120 kg total. … Later cancellations incur half the base collection charge, but extra handling and optional service fees are fully refunded if the collection does not take place. … Amount prepaid: $60 … Sent: Thursday 17 August, 6:20 P.M.",
+      "evidenceVi": "Thu lớn 38 đô la; hủy muộn giữ nửa phí cơ bản, hoàn hết phụ phí nếu không thu hàng. Đã trả 60; thư gửi thứ Năm 17/8 18:20."
+    },
+    "v700-lr31-p7-15-q1": {
+      "sha": "a2a4f0b9d6e259678fb24a52451f0baf143b8d134c4dd4d0957c87619954e21f",
+      "why": "Cần bữa ăn trong một buổi đào tạo hay lập kế hoạch chính thức kéo dài ít nhất ba giờ, không phải bữa trưa thường.",
+      "reasons": [
+        "Không yêu cầu đặt bữa từ nhà hàng cụ thể.",
+        "Không yêu cầu đúng sáu người; trần tính theo người đủ điều kiện.",
+        "Đúng: Cần bữa ăn trong một buổi đào tạo hay lập kế hoạch chính thức kéo dài ít nhất ba giờ, không phải bữa trưa thường.",
+        "Không quy định sự kiện chỉ tổ chức buổi tối."
+      ],
+      "evidence": "The fund reimburses up to $20 per person for a meal held during a formal training or project-planning session lasting at least three hours. … Ordinary staff lunches are excluded.",
+      "evidenceVi": "Quỹ hoàn tối đa 20 đô la/người cho bữa ăn trong phiên đào tạo hoặc lập kế hoạch chính thức ít nhất ba giờ. Bữa trưa nhân viên thường bị loại."
+    },
+    "v700-lr31-p7-15-q2": {
+      "sha": "170a5fe0e792c6f854368b2615d0bb9bffa02d69e1ece6616eb654b078d2b2cc",
+      "why": "Hội thảo lập kế hoạch dự án chính thức 9–13 giờ, kéo dài bốn giờ vượt tối thiểu ba giờ, không chỉ bữa trưa thông thường.",
+      "reasons": [
+        "Đúng: Hội thảo lập kế hoạch dự án chính thức 9–13 giờ, kéo dài bốn giờ vượt tối thiểu ba giờ, không chỉ bữa trưa thông thường.",
+        "Đồ uống cồn không được hoàn dù dưới trần; đây là nước trái cây.",
+        "Không phải mọi người là khách ngoài, có năm thành viên làm suốt và một chuyên gia.",
+        "Chuyên gia nói một giờ nhưng sự kiện chính bốn giờ, không phải một giờ."
+      ],
+      "evidence": "a formal training or project-planning session lasting at least three hours. … Internal event record — Project planning workshop … Scheduled: 9 A.M.–1 P.M.",
+      "evidenceVi": "Phiên đào tạo hoặc lập kế hoạch chính thức kéo dài ít nhất ba giờ. Hồ sơ hội thảo lập kế hoạch ấn định 9–13 giờ."
+    },
+    "v700-lr31-p7-15-q3": {
+      "sha": "1942679994871fd158e2bf1c6add2b345092be187072c30fcfce01f993a19baf",
+      "why": "J. Pei chỉ trình bày từ 9 tới 10 giờ và rời, trước tối thiểu ba giờ nên không tính vào trần.",
+      "reasons": [
+        "Ben Ali thuộc năm người có mặt suốt, đủ điều kiện.",
+        "Đúng: J. Pei chỉ trình bày từ 9 tới 10 giờ và rời, trước tối thiểu ba giờ nên không tính vào trần.",
+        "E. Brown nằm trong danh sách ở suốt bốn giờ.",
+        "D. Knox có mặt từ đầu tới cuối, đủ điều kiện."
+      ],
+      "evidence": "Guests leaving before the three-hour minimum are not counted. … Attendees remaining throughout: Ben Ali, D. Knox, R. Tan, S. Mugabe, E. Brown … Guest specialist: J. Pei, gave a short presentation from 9 to 10 A.M. and then left.",
+      "evidenceVi": "Khách rời trước tối thiểu ba giờ không tính. Có mặt suốt: Ben Ali, D. Knox, R. Tan, S. Mugabe, E. Brown. Chuyên gia J. Pei trình bày 9–10 giờ rồi rời."
+    },
+    "v700-lr31-p7-15-q4": {
+      "sha": "35d294e24f9276e7f1831f1728fefab25f44c3e324484549de4c5d23b86f4203",
+      "why": "Phí giao 12 đô la không thuộc nhóm chi phí được hoàn ngay từ đầu, dù chưa xét trần người.",
+      "reasons": [
+        "Đúng: Phí giao 12 đô la không thuộc nhóm chi phí được hoàn ngay từ đầu, dù chưa xét trần người.",
+        "126 là toàn bộ tiền trả gồm thực phẩm và giao, không loại toàn bộ.",
+        "18 đô la nước trái cây là đồ uống không cồn, thuộc khoản có thể xét.",
+        "96 đô la hộp cơm là chi phí món ăn, trước trần vẫn đủ loại chi."
+      ],
+      "evidence": "Alcoholic drinks and delivery fees are not reimbursable. … Six lunch boxes $96 … Six fruit juices $18 … Delivery $12 … Total paid $126",
+      "evidenceVi": "Đồ uống cồn và phí giao không được hoàn. Sáu hộp cơm 96, sáu nước trái cây 18, giao 12, tổng trả 126 đô la."
+    },
+    "v700-lr31-p7-15-q5": {
+      "sha": "a65a37288dfb644ca144356f5ac605334a6c925791bc9ee2813980429d9e5ad7",
+      "why": "Năm người đủ điều kiện × 20 = 100; thực phẩm/nước 96+18=114; lấy mức thấp hơn là 100, không chia lẻ phần ăn của chuyên gia theo quy tắc.",
+      "reasons": [
+        "114 đô la là thực phẩm + nước không cồn, nhưng vượt trần năm người 100 đô la.",
+        "120 đô la tính sáu người × 20, nhầm chuyên gia rời sớm vẫn đủ điều kiện.",
+        "Đúng: Năm người đủ điều kiện × 20 = 100; thực phẩm/nước 96+18=114; lấy mức thấp hơn là 100, không chia lẻ phần ăn của chuyên gia theo quy tắc.",
+        "126 gồm cả 12 phí giao bị loại và vượt trần."
+      ],
+      "evidence": "The fund reimburses up to $20 per person … Guests leaving before the three-hour minimum are not counted. … take the lower of the total itemized food and nonalcoholic drink cost on the event receipt and the $20-per-eligible-attendee ceiling. … Attendees remaining throughout: Ben Ali, D. Knox, R. Tan, S. Mugabe, E. Brown … Six lunch boxes $96 … Six fruit juices $18",
+      "evidenceVi": "Hoàn tối đa 20 đô la mỗi người; khách rời trước ba giờ không tính. Lấy mức thấp hơn giữa tiền đồ ăn/nước không cồn và trần 20 mỗi người đủ điều kiện. Có năm người dự suốt; cơm 96 và nước quả 18."
+    }
+  }
+}

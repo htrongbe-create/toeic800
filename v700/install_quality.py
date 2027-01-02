@@ -188,7 +188,7 @@ def install(site,root=ROOT):
     active,archived=current_groups(data,site);validate_groups(active);rows=rows_from_sources(root)
     orig={q['id']:(g,q) for g in data['lessons'] if str(g.get('exam','')).startswith('LR') for q in g['questions']}
     generated={};historical=set();pub_registry=parse_js(site/'v700/revision-data.js')
-    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepBatchRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingFollowupRevisions',{}).get('preservedArchivedQualityRows',[]))
+    archived_allowed=set(pub_registry.get('readingQualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('part6QualityRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingDeepBatchRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingFollowupRevisions',{}).get('preservedArchivedQualityRows',[])) | set(pub_registry.get('readingP7CompletionRevisions',{}).get('preservedArchivedQualityRows',[]))
     for qid,(exam,part,row) in rows.items():
         g,q=orig[qid];assert g['id'] not in archived or qid in archived_allowed,'Archived scoring groups immutable'
         assert g['exam']==exam and g['part']==part and fingerprint(g,q)==row['sha'],qid
@@ -242,6 +242,7 @@ def install(site,root=ROOT):
     if 'readingDeepRevisions' in pub_registry:report['activeReadingDeepRevisions']=pub_registry['readingDeepRevisions']['questions']
     if 'readingDeepBatchRevisions' in pub_registry:report['activeReadingDeepBatchRevisions']=pub_registry['readingDeepBatchRevisions']['questions']
     if 'readingFollowupRevisions' in pub_registry:report['activeReadingFollowupRevisions']=pub_registry['readingFollowupRevisions']['questions']
+    if 'readingP7CompletionRevisions' in pub_registry:report['activeReadingP7CompletionRevisions']=pub_registry['readingP7CompletionRevisions']['questions']
     dump(site/REPORT,report)
     for name,fn,html,scriptname in [(SOURCE,patch_app_labels,'v201/v700.html','v700-app.js'),(GRAMMAR,patch_grammar_labels,'v700/grammar-practice.html','grammar-practice.js'),('v120/v700-app.js',patch_guided,'v120/v700.html','v700-app.js'),('v600/strict.js',patch_strict,'v600/strict.html','strict.js')]:
         patch_file(site,name,fn,html,scriptname);add_scripts(site,html,scriptname)

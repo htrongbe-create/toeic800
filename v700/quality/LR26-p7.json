@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR26",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr26-p7-01-q1": {
+      "sha": "59d7e895ea63d77f4ddc411ab919ce3e9d2ddcdca39b9cdc9f89c9c87aa54658",
+      "why": "Nhà máy mới bổ sung phần trình diễn cách phân loại thủy tinh tái chế ở cuối mỗi chuyến tham quan.",
+      "reasons": [
+        "Không có chuyến tham quan nhà máy thứ hai trong tuyến mới.",
+        "Khu đóng gói đã thuộc lộ trình, không nói phục vụ bữa ăn.",
+        "Buổi mới kéo dài 15 phút và nói phân loại kính, không phải bài giảng thiết kế lò một giờ.",
+        "Đúng: Nhà máy mới bổ sung phần trình diễn cách phân loại thủy tinh tái chế ở cuối mỗi chuyến tham quan."
+      ],
+      "evidence": "we have introduced a fifteen-minute demonstration of how recycled glass is sorted at the end of every tour.",
+      "evidenceVi": "Chúng tôi đã bổ sung buổi trình diễn 15 phút về cách phân loại thủy tinh tái chế vào cuối mỗi chuyến tham quan."
+    },
+    "v700-lr26-p7-01-q2": {
+      "sha": "9b7657c8837d79b1295323806dc77151374f5c246ce5c49031f58d9e0bb07ba0",
+      "why": "Người muốn trực tiếp tham gia cần lấy vòng tay màu tại quầy lễ tân trước khi nhóm xuất phát.",
+      "reasons": [
+        "Giáo viên địa phương đề nghị bổ sung trình diễn, khách không cần liên hệ trường học.",
+        "Không yêu cầu hoàn thành khóa đào tạo một giờ.",
+        "Đúng: Người muốn trực tiếp tham gia cần lấy vòng tay màu tại quầy lễ tân trước khi nhóm xuất phát.",
+        "Trình diễn miễn phí với người đã có vé, không mua vé riêng."
+      ],
+      "evidence": "The demonstration is free for all ticket holders; however, visitors who want to participate must collect a colored wristband at the reception desk before their group leaves.",
+      "evidenceVi": "Buổi trình diễn miễn phí cho mọi người có vé; tuy nhiên, người muốn tham gia cần lấy vòng tay màu ở lễ tân trước khi nhóm rời đi."
+    },
+    "v700-lr26-p7-01-q3": {
+      "sha": "360df9ae5225ced18e3dbfd8890ca0695837b830cc1c3c43bd93c9a86cfd7edf",
+      "why": "Trẻ dưới mười tuổi, gồm người chín tuổi, được quan sát nhưng không được vận hành thiết bị phân loại.",
+      "reasons": [
+        "Không giới hạn trẻ em chỉ vào chuyến 9:30.",
+        "Không có quy định trẻ không được vào khu đóng gói.",
+        "Đúng: Trẻ dưới mười tuổi, gồm người chín tuổi, được quan sát nhưng không được vận hành thiết bị phân loại.",
+        "Trẻ vẫn được xem trình diễn, không phải rời đi trước."
+      ],
+      "evidence": "Children younger than ten may watch but cannot operate the sorting equipment.",
+      "evidenceVi": "Trẻ dưới mười tuổi được xem nhưng không được vận hành thiết bị phân loại."
+    },
+    "v700-lr26-p7-02-q1": {
+      "sha": "2233227557450e560b68148dbe280c7dfe6e61e6b07db2ac6d1c6e1edeeba5a6",
+      "why": "So sánh bản đồ hiện tại với hồ sơ tên đường, đánh dấu sai lệch và gửi chỉnh sửa cho chuyên viên cấp trên.",
+      "reasons": [
+        "Cần phần mềm chỉnh ảnh cơ bản, không phải dạy lớp phần mềm.",
+        "Không phụ trách thiết kế đường mới ở khu nhà ở.",
+        "Thông báo nói rõ công việc không gồm khảo sát hiện trường.",
+        "Đúng: So sánh bản đồ hiện tại với hồ sơ tên đường, đánh dấu sai lệch và gửi chỉnh sửa cho chuyên viên cấp trên."
+      ],
+      "evidence": "The aide will compare existing maps against the latest street-name records, mark inconsistencies, and submit corrections to a senior cartographer.",
+      "evidenceVi": "Trợ lý sẽ đối chiếu bản đồ hiện có với hồ sơ tên đường mới nhất, đánh dấu sai lệch và nộp chỉnh sửa cho chuyên viên bản đồ cấp cao."
+    },
+    "v700-lr26-p7-02-q2": {
+      "sha": "00f578f0fab0c415f45e2a6543f798ad89c3c8aa2e203dff5e4c0e68ce781f25",
+      "why": "Toàn bộ dự án thực hiện tại các văn phòng chính quyền thành phố.",
+      "reasons": [
+        "Đúng: Toàn bộ dự án thực hiện tại các văn phòng chính quyền thành phố.",
+        "Không khảo sát công trường hay đường phố.",
+        "Không nói làm từ xa tại nhà máy tính cá nhân.",
+        "Vị trí thuộc văn phòng quy hoạch thành phố, không phải doanh nghiệp tư."
+      ],
+      "evidence": "The position does not involve field surveying; all work will take place in the municipal offices.",
+      "evidenceVi": "Vị trí không bao gồm khảo sát hiện trường; mọi công việc diễn ra tại văn phòng thành phố."
+    },
+    "v700-lr26-p7-02-q3": {
+      "sha": "6c2dca516b6c8edb8c886774291793545cd0e809e866901c1c64663653bf0fa8",
+      "why": "Bản đồ thử chứa sáu lỗi cố ý, phù hợp việc ứng viên phải phát hiện sai sót bản đồ.",
+      "reasons": [
+        "Sáu là số lỗi cố ý trong bản đồ, không phải sáu thành phố phải biết.",
+        "Không kiểm tra năng lực in tài liệu lớn.",
+        "Không yêu cầu biết ngoại ngữ theo tin tuyển.",
+        "Đúng: Bản đồ thử chứa sáu lỗi cố ý, phù hợp việc ứng viên phải phát hiện sai sót bản đồ."
+      ],
+      "evidence": "Applicants selected for interviews will be given a sample map containing six deliberate errors.",
+      "evidenceVi": "Ứng viên được chọn phỏng vấn sẽ nhận bản đồ mẫu có sáu lỗi cố ý."
+    },
+    "v700-lr26-p7-03-q1": {
+      "sha": "2669beba65d107f1f91e39b6065b68d2748ba529d9260f2c24a056a6417d43c2",
+      "why": "Khiếu nại về nhãn thông tin chất gây dị ứng bị thiếu trên nắp hai loại súp dẫn đến cuộc họp.",
+      "reasons": [
+        "Đúng: Khiếu nại về nhãn thông tin chất gây dị ứng bị thiếu trên nắp hai loại súp dẫn đến cuộc họp.",
+        "Không có phàn nàn về hương vị súp.",
+        "Không nói giao thùng súp chậm.",
+        "Không nêu tăng giá hai loại, mà thiếu thông tin dị ứng."
+      ],
+      "evidence": "The production team reviewed customer complaints about missing allergen labels on the lids of two soup varieties.",
+      "evidenceVi": "Đội sản xuất xem xét khiếu nại khách về nhãn chất gây dị ứng bị thiếu trên nắp hai loại súp."
+    },
+    "v700-lr26-p7-03-q2": {
+      "sha": "de255466d43a3ab443726c164efd1093ef235b981c13c232bc4efc5b13365030",
+      "why": "Máy hiện chỉ dán nắp, sửa máy để dán bên cạnh sẽ gián đoạn sản xuất trong vài ngày.",
+      "reasons": [
+        "Không có khách yêu cầu nhãn phải ở nắp; đây là giới hạn máy móc.",
+        "Không nói thành bên đã đầy quảng cáo.",
+        "Đúng: Máy hiện chỉ dán nắp, sửa máy để dán bên cạnh sẽ gián đoạn sản xuất trong vài ngày.",
+        "Không đề cập kích cỡ nhãn hay khả năng đọc."
+      ],
+      "evidence": "Malik noted that the current packing machine applies labels only to lids and that adapting it would interrupt production for several days.",
+      "evidenceVi": "Malik lưu ý máy đóng gói hiện chỉ dán nhãn trên nắp và việc chỉnh máy sẽ làm gián đoạn sản xuất vài ngày."
+    },
+    "v700-lr26-p7-03-q3": {
+      "sha": "0f936463fd0f0d0811a4a0bd33516c8c964e823f28609a98a0ef8df7389ab66b",
+      "why": "Đội chất lượng kiểm mẫu tuần đầu sau thêm bước kiểm thủ công, quyết định máy thứ hai hoãn chờ kết quả.",
+      "reasons": [
+        "Không khảo sát giá đối thủ để quyết định mua máy.",
+        "Đúng: Đội chất lượng kiểm mẫu tuần đầu sau thêm bước kiểm thủ công, quyết định máy thứ hai hoãn chờ kết quả.",
+        "Không có kế hoạch dời nhà máy tháng Mười Hai.",
+        "Đề xuất của Jo về vị trí nhãn là một lựa chọn khác, không phải tiêu chí xét mua máy."
+      ],
+      "evidence": "On 14 November, the quality team will review samples from the first week of the new procedure. … A decision on purchasing a second labeling machine was postponed pending this review.",
+      "evidenceVi": "Ngày 14/11, nhóm chất lượng sẽ xem xét mẫu từ tuần đầu quy trình mới. Quyết định mua máy dán nhãn thứ hai được hoãn chờ đánh giá đó."
+    },
+    "v700-lr26-p7-04-q1": {
+      "sha": "c572693269d8e987256929a0cf5c3836b31f89f6f4572cc0212956d9909146f9",
+      "why": "Inez xác nhận phê duyệt báo giá sửa chữa trực tuyến hôm thứ Hai.",
+      "reasons": [
+        "Inez đã đồng ý mức giá sửa, không từ chối sửa màn trập.",
+        "Chưa có thông báo máy sẵn sàng, nên chưa lấy máy.",
+        "Ảnh kiểm tra lúc nhận máy do cửa hàng có, không nói Inez chụp nắp thay.",
+        "Đúng: Inez xác nhận phê duyệt báo giá sửa chữa trực tuyến hôm thứ Hai."
+      ],
+      "evidence": "I approved the estimate online on Monday but haven't received a message saying it's ready.",
+      "evidenceVi": "Tôi đã duyệt báo giá trực tuyến hôm thứ Hai nhưng chưa nhận được thông báo rằng máy đã sẵn sàng."
+    },
+    "v700-lr26-p7-04-q2": {
+      "sha": "4551873976c8d0b893b4e6c35e77fa768db98e8996f0fc25b170504a137c3ab1",
+      "why": "Sau khi sửa màn trập, kỹ thuật viên phát hiện nắp khoang pin không đóng đúng, vấn đề nằm ngoài báo giá ban đầu.",
+      "reasons": [
+        "Không nói ảnh lúc tiếp nhận bị mất, Felix dự định kiểm tra chúng.",
+        "Đúng: Sau khi sửa màn trập, kỹ thuật viên phát hiện nắp khoang pin không đóng đúng, vấn đề nằm ngoài báo giá ban đầu.",
+        "Không phát hiện lỗi trang thanh toán trực tuyến.",
+        "Không có lỗi mẫu máy ghi trong báo giá."
+      ],
+      "evidence": "The shutter repair was completed yesterday. … During the final inspection the technician noticed that the battery cover would not close properly.",
+      "evidenceVi": "Việc sửa màn trập đã xong hôm qua. Trong kiểm tra cuối, kỹ thuật viên nhận thấy nắp pin không đóng đúng."
+    },
+    "v700-lr26-p7-04-q3": {
+      "sha": "d17fa409a0f28d0682b87c5a4898dddb5c0b85c152964d2a0cae2b75270e803a",
+      "why": "Inez nói nắp còn tốt khi giao máy, nên kiểm ảnh lúc nhận giúp xác định lỗi đã có khi máy đến cửa hàng hay không.",
+      "reasons": [
+        "Không phải ảnh du lịch cá nhân của Inez; đây là ảnh tình trạng máy lúc tiếp nhận.",
+        "Đúng: Inez nói nắp còn tốt khi giao máy, nên kiểm ảnh lúc nhận giúp xác định lỗi đã có khi máy đến cửa hàng hay không.",
+        "Không kiểm ảnh để tìm giờ mở cửa.",
+        "Không dùng ảnh để quảng cáo dịch vụ sửa chữa."
+      ],
+      "evidence": "The cover was fine when I left the camera with you. … We will check the intake photographs.",
+      "evidenceVi": "Nắp còn tốt khi tôi giao máy cho các bạn. Chúng tôi sẽ kiểm tra ảnh lúc tiếp nhận."
+    },
+    "v700-lr26-p7-05-q1": {
+      "sha": "238a0c236bf6038670ea95bc4f01f45ecd0f194f848b20b03f537d12ef6d497d",
+      "why": "Mỗi lượt một giờ và một cư dân đặt tối đa hai lượt/ngày, tổng hai giờ.",
+      "reasons": [
+        "Mười ba giờ có thể là khoảng từ đầu ca tới cuối ca, không phải giới hạn mỗi cư dân.",
+        "Mười phút là thời gian giải phóng đặt chỗ chưa sử dụng.",
+        "Một giờ là độ dài một lượt, nhưng được đặt tối đa hai lượt.",
+        "Đúng: Mỗi lượt một giờ và một cư dân đặt tối đa hai lượt/ngày, tổng hai giờ."
+      ],
+      "evidence": "residents must book one-hour laundry slots using the building portal. … A resident may reserve at most two slots on the same day, including consecutive ones.",
+      "evidenceVi": "Cư dân phải đặt các lượt giặt một giờ trên cổng tòa nhà. Mỗi người đặt tối đa hai lượt cùng ngày, kể cả hai lượt liên tiếp."
+    },
+    "v700-lr26-p7-05-q2": {
+      "sha": "ab44ecf0b0c556dae378a853d99aa37eec1091cacd39a2227fe6aa2c9bcf62ad",
+      "why": "Đặt chỗ không dùng được giải phóng sau 10 phút (15:10); tới 15:15 thì chỗ đã được mở cho người khác.",
+      "reasons": [
+        "Không gia hạn thêm 15 phút nếu đến muộn.",
+        "Đúng: Đặt chỗ không dùng được giải phóng sau 10 phút (15:10); tới 15:15 thì chỗ đã được mở cho người khác.",
+        "Không còn hiệu lực tới 16:00 bất kể có đến, vì có quy tắc giải phóng.",
+        "Không tự chuyển giờ bắt đầu sang 15:15; nếu trống phải đặt lượt khác."
+      ],
+      "evidence": "Unused bookings are released ten minutes after the start time.",
+      "evidenceVi": "Các đặt chỗ chưa được sử dụng sẽ được giải phóng mười phút sau giờ bắt đầu."
+    },
+    "v700-lr26-p7-05-q3": {
+      "sha": "a96eeecd97f58f0cd611b04bce346379b649e3b08b896e3e871b71867d1e7a3f",
+      "why": "Nhân viên tòa nhà không chịu trách nhiệm đồ để lại sau khi lượt đặt kết thúc.",
+      "reasons": [
+        "Không nói giặt lại miễn phí đồ bỏ quên.",
+        "Không nói nhân viên chuyển đồ về căn hộ người giặt.",
+        "Đúng: Nhân viên tòa nhà không chịu trách nhiệm đồ để lại sau khi lượt đặt kết thúc.",
+        "Để quần áo lại không tự động đặt lượt kế tiếp."
+      ],
+      "evidence": "Please remove clothes promptly at the end of the booking; building staff are not responsible for items left behind.",
+      "evidenceVi": "Hãy lấy quần áo ra kịp thời khi hết lượt đặt; nhân viên tòa nhà không chịu trách nhiệm các món bị bỏ lại."
+    },
+    "v700-lr26-p7-06-q1": {
+      "sha": "db9b959a4139a03c507fca121191752a7d31b3bc10e572d46d22dfd486eb7969",
+      "why": "Cửa hàng hợp tác với nhà thầu cải tạo, thu đồ còn sử dụng được tháo từ công trình thương mại.",
+      "reasons": [
+        "Đúng: Cửa hàng hợp tác với nhà thầu cải tạo, thu đồ còn sử dụng được tháo từ công trình thương mại.",
+        "Không có nhà sản xuất nội thất nước ngoài cung cấp.",
+        "Nhà kho đường sắt cũ là địa điểm cửa hàng, không phải nơi sản xuất đồ mới.",
+        "Cửa hàng không thu đồ quyên góp hộ gia đình (kể cả quần áo), mà làm với nhà thầu."
+      ],
+      "evidence": "Rather than collecting household donations, the shop works with renovation contractors who deliver usable items removed from commercial buildings.",
+      "evidenceVi": "Thay vì thu đồ quyên góp hộ gia đình, cửa hàng làm việc với nhà thầu cải tạo đem các món còn dùng được tháo từ công trình thương mại."
+    },
+    "v700-lr26-p7-06-q2": {
+      "sha": "61f5c7722d5893309293432c4b0c84d897bd18ea95db20668bf56ea939eaecdf",
+      "why": "Website chỉ liệt kê nhóm hàng chung, hàng thay đổi mỗi tuần, cần đến xem để tìm nhiều món đồng bộ.",
+      "reasons": [
+        "Đúng: Website chỉ liệt kê nhóm hàng chung, hàng thay đổi mỗi tuần, cần đến xem để tìm nhiều món đồng bộ.",
+        "Sửa chữa là lớp do lợi nhuận hỗ trợ, không phải điều kiện mua.",
+        "Không nói giảm nửa giá khi đến trực tiếp.",
+        "Không có hạn chế pháp lý về mua tay nắm trực tuyến."
+      ],
+      "evidence": "Customers interested in matching several items should visit in person because the website lists only broad product categories.",
+      "evidenceVi": "Khách muốn tìm các món đồng bộ nên đến trực tiếp vì website chỉ liệt kê nhóm sản phẩm chung."
+    },
+    "v700-lr26-p7-06-q3": {
+      "sha": "57a0ef034643a3e18c52b947763c340e9918c2e9f5842ccebac6067b5ef0cc73",
+      "why": "Lợi nhuận hỗ trợ các lớp sửa chữa miễn phí cuối tuần tại trường nghề gần đó.",
+      "reasons": [
+        "Công ty đường sắt cũ không được nói là nhận tiền từ cửa hàng.",
+        "Đúng: Lợi nhuận hỗ trợ các lớp sửa chữa miễn phí cuối tuần tại trường nghề gần đó.",
+        "Không nêu phòng nhà ở thành phố được tài trợ.",
+        "Không nói sàn bán hàng trực tuyến hưởng lợi tài chính."
+      ],
+      "evidence": "Profits from the shop support free weekend repair classes at a nearby vocational college.",
+      "evidenceVi": "Lợi nhuận cửa hàng hỗ trợ lớp sửa chữa miễn phí cuối tuần tại một trường nghề gần đó."
+    },
+    "v700-lr26-p7-07-q1": {
+      "sha": "81881523d89a517bb76d430ac72f7ba0b09ef4a450d0ca461b92412214409e20",
+      "why": "Phải gửi hành lý ở quầy 4 trước 10 giờ sáng để khách sạn tham gia nhận chậm nhất 18 giờ cùng ngày.",
+      "reasons": [
+        "Không nhận bất cứ giờ nào trong ngày nếu muốn giao khách sạn trong ngày.",
+        "Đúng: Phải gửi hành lý ở quầy 4 trước 10 giờ sáng để khách sạn tham gia nhận chậm nhất 18 giờ cùng ngày.",
+        "18 giờ là hạn giao tới khách sạn, không phải hạn gửi hành lý.",
+        "Sau 22 giờ trái yêu cầu nộp trước 10 giờ sáng."
+      ],
+      "evidence": "Drop off luggage at Counter 4 before 10 A.M. for delivery to a participating hotel by 6 P.M. the same day.",
+      "evidenceVi": "Gửi hành lý ở quầy 4 trước 10 giờ sáng để giao tới khách sạn tham gia chậm nhất 18 giờ cùng ngày."
+    },
+    "v700-lr26-p7-07-q2": {
+      "sha": "e545983b1c38fd2c96f91b017a237ba2c4576efd15532c45fd084afce2a9a0c9",
+      "why": "Nước ép trong chai thủy tinh là chất lỏng đựng trong vật chứa thủy tinh, không được nhận.",
+      "reasons": [
+        "Đúng: Nước ép trong chai thủy tinh là chất lỏng đựng trong vật chứa thủy tinh, không được nhận.",
+        "20 kg dưới giới hạn 25 kg mỗi kiện, không bị từ chối vì trọng lượng.",
+        "Có thể hẹn nhận ở tủ đối tác nếu khách sạn ngoài dịch vụ.",
+        "Quần áo bình thường không thuộc nhóm vật bị cấm."
+      ],
+      "evidence": "Each piece must weigh no more than 25 kilograms. … Items containing liquids in glass containers are not accepted.",
+      "evidenceVi": "Mỗi kiện không vượt quá 25 kg. Không nhận đồ chứa chất lỏng trong vật chứa bằng thủy tinh."
+    },
+    "v700-lr26-p7-07-q3": {
+      "sha": "40e7663b8f91b789f66f0567356e0a451a70c920e7962d48b5a9616709c75c29",
+      "why": "Đưa phiếu xác nhận in cho lễ tân khách sạn để nhân viên nhận biết kiện đồ của mình.",
+      "reasons": [
+        "Không vứt phiếu ngay vì khách sạn cần nhận ra kiện giao.",
+        "Không yêu cầu gắn phiếu vào vé tàu.",
+        "Đúng: Đưa phiếu xác nhận in cho lễ tân khách sạn để nhân viên nhận biết kiện đồ của mình.",
+        "Không gửi bưu điện phiếu cho ga đối tác."
+      ],
+      "evidence": "A printed confirmation slip is issued on payment; give it to your hotel reception so staff can recognize your delivery.",
+      "evidenceVi": "Phiếu xác nhận in được cấp khi thanh toán; đưa phiếu cho lễ tân khách sạn để nhân viên nhận biết kiện giao của bạn."
+    },
+    "v700-lr26-p7-08-q1": {
+      "sha": "305601c4778b2ff0f6bc3455da481eefe43bd0fe38d6a0eabfa0b6ba44b8bf6e",
+      "why": "Ống kính thay thế cần chụp ảnh trong nhà bị giao chậm, dự kiến tới chiều thứ Sáu sau lịch sáng.",
+      "reasons": [
+        "Báo cáo năm chưa bị hủy; ảnh chân dung vẫn cần.",
+        "Không nói văn phòng Elaine đóng cửa thứ Sáu.",
+        "Đúng: Ống kính thay thế cần chụp ảnh trong nhà bị giao chậm, dự kiến tới chiều thứ Sáu sau lịch sáng.",
+        "Không nói nhiếp ảnh gia nghỉ việc, chỉ thiếu ống kính."
+      ],
+      "evidence": "A late shipment has delayed the replacement lens he needs for indoor portraits. … The shipment is due Friday afternoon.",
+      "evidenceVi": "Một chuyến hàng bị trễ đã làm chậm ống kính thay thế cần cho ảnh chân dung trong nhà. Hàng dự kiến tới chiều thứ Sáu."
+    },
+    "v700-lr26-p7-08-q2": {
+      "sha": "c36fd83b6e53f57df42bbef07fd0e0f489206393b1b3b734d5f63f40ee2e478e",
+      "why": "Nhân viên có cuộc họp nhóm bắt đầu lúc trưa thứ Hai, nên đề xuất hoàn thành ảnh 11:30.",
+      "reasons": [
+        "Đúng: Nhân viên có cuộc họp nhóm bắt đầu lúc trưa thứ Hai, nên đề xuất hoàn thành ảnh 11:30.",
+        "Không nói thiếu ánh sáng trong nhà buổi chiều.",
+        "Không có quy định tòa nhà đóng cửa trưa.",
+        "Ống kính dự kiến tới thứ Sáu, không phải lý do phải lấy vào thứ Hai sau buổi chụp."
+      ],
+      "evidence": "Since you mentioned that a team meeting starts at noon on Monday, we could set up at 8:15 and finish the portraits by 11:30.",
+      "evidenceVi": "Vì cô nói cuộc họp nhóm bắt đầu trưa thứ Hai, chúng tôi có thể chuẩn bị lúc 8:15 và hoàn thành ảnh chân dung lúc 11:30."
+    },
+    "v700-lr26-p7-08-q3": {
+      "sha": "98ce00f7b992d09c82581f0c10053bfca3457eed612100afb3f679451c9bb1e0",
+      "why": "Cần số lượng nhân viên được xác nhận chậm nhất thứ Năm để bố trí trình tự chụp.",
+      "reasons": [
+        "Không hỏi mẫu máy ảnh tại văn phòng Elaine.",
+        "Không cần chủ đề cuộc họp nhóm để lên thứ tự ảnh.",
+        "Đúng: Cần số lượng nhân viên được xác nhận chậm nhất thứ Năm để bố trí trình tự chụp.",
+        "Không xin giờ giao báo cáo thường niên."
+      ],
+      "evidence": "Please confirm the number of staff members by Thursday so that we can plan the sequence of photographs.",
+      "evidenceVi": "Vui lòng xác nhận số nhân viên chậm nhất thứ Năm để chúng tôi lên thứ tự chụp."
+    },
+    "v700-lr26-p7-09-q1": {
+      "sha": "1069ed2d0e4622cd9a04cf6f0203fbdd1d40a320fc37be71869d11ecff4e9f57",
+      "why": "Cây bare-root không có đất quanh rễ, phải giữ ẩm và tránh gió để rễ không bị khô.",
+      "reasons": [
+        "Rễ cần được giữ ẩm, không nói thân không chịu nước.",
+        "Không có thông tin cành đã mang quả.",
+        "Không trồng trong chậu thủy tinh, mà cây rễ trần.",
+        "Đúng: Cây bare-root không có đất quanh rễ, phải giữ ẩm và tránh gió để rễ không bị khô."
+      ],
+      "evidence": "Bare-root trees have no soil around the roots and must be kept moist and protected from wind.",
+      "evidenceVi": "Cây rễ trần không có đất bao quanh rễ và phải được giữ ẩm, che chắn khỏi gió."
+    },
+    "v700-lr26-p7-09-q2": {
+      "sha": "f9e1cdd3587c09f5763068cdec446b397ca3b312eef38c69ca1da1aaa82d3b73",
+      "why": "Hướng dẫn trồng cây được cung cấp cùng mọi đơn hàng.",
+      "reasons": [
+        "Đúng: Hướng dẫn trồng cây được cung cấp cùng mọi đơn hàng.",
+        "Khách cần tự mang vật che cây khi vận chuyển.",
+        "Khách không lấy được phải liên hệ bàn giao chuyển phát; không bảo đảm có sẵn.",
+        "Không cung cấp xe đẩy làm vườn miễn phí."
+      ],
+      "evidence": "Planting instructions will be supplied with every order.",
+      "evidenceVi": "Hướng dẫn trồng cây sẽ được cung cấp cùng mọi đơn hàng."
+    },
+    "v700-lr26-p7-09-q3": {
+      "sha": "8009282b24ba875d127fc233198ff0790c7ba4522136ddaf7561db6057103b64",
+      "why": "Vườn ươm không thể giữ lâu hơn 5/3 vì rễ trần có thể khô; đây là hạn lưu giữ.",
+      "reasons": [
+        "Hạn thảo luận chuyển phát là thứ Sáu trước ngày lấy, không phải 5/3.",
+        "Đơn đã đặt trong tháng Một, không bắt đầu 5/3.",
+        "Đúng: Vườn ươm không thể giữ lâu hơn 5/3 vì rễ trần có thể khô; đây là hạn lưu giữ.",
+        "Ngày lấy ban đầu là thứ Bảy 3/3."
+      ],
+      "evidence": "We cannot store reserved trees beyond March 5, as the uncovered roots may begin to dry.",
+      "evidenceVi": "Chúng tôi không thể lưu cây đã đặt quá 5/3 vì rễ không được che có thể bắt đầu khô."
+    },
+    "v700-lr26-p7-10-q1": {
+      "sha": "d647b171f14c9a416ecca4897bd7088f42af45dd908b66ae21680589420f86ec",
+      "why": "Vẫn trả sách qua khe trả bên ngoài trong khi hệ thống nâng cấp cuối tuần 17–18/6.",
+      "reasons": [
+        "Đúng: Vẫn trả sách qua khe trả bên ngoài trong khi hệ thống nâng cấp cuối tuần 17–18/6.",
+        "Ngày hạn trực tuyến không cập nhật cho đến lúc hệ thống hoạt động lại.",
+        "Không mượn sách được cho tới thứ Hai.",
+        "Khu đọc công cộng đóng cửa dù nhân viên ở trong tòa nhà."
+      ],
+      "evidence": "Books can still be returned through the external return hatch, but online due dates will not update until the system is back in service.",
+      "evidenceVi": "Sách vẫn có thể trả qua khe bên ngoài, nhưng hạn trả trực tuyến chưa cập nhật cho tới khi hệ thống hoạt động lại."
+    },
+    "v700-lr26-p7-10-q2": {
+      "sha": "5c68f2911da2ef0e5b5c7c4858012820a85eb8768376251ef1077a1d3aed4eb2",
+      "why": "Bỏ qua thông báo quá hạn tự động trong thời gian nâng cấp vì không phát sinh tiền phạt trong hai ngày.",
+      "reasons": [
+        "Không cần gọi trực tiếp nhà cung cấp phần mềm.",
+        "Đúng: Bỏ qua thông báo quá hạn tự động trong thời gian nâng cấp vì không phát sinh tiền phạt trong hai ngày.",
+        "Không phải trả thêm tiền phạt cuối tuần, vì không có khoản thêm.",
+        "Phòng đọc công cộng đóng, không cần đến tranh chấp phí."
+      ],
+      "evidence": "Members should ignore automatic overdue notices received during the upgrade; no additional fines will be added for those two days.",
+      "evidenceVi": "Hội viên nên bỏ qua thông báo quá hạn tự động khi nâng cấp; không tính thêm tiền phạt trong hai ngày đó."
+    },
+    "v700-lr26-p7-11-q1": {
+      "sha": "779ae14d58d38fabdf854a28b39dd7b008432e58f8e343cca0f7d1a6546f01fa",
+      "why": "Giá công bố chỉ áp dụng giao hàng trong phạm vi Brookvale.",
+      "reasons": [
+        "Không giới hạn nội dung bưu kiện phải là sách.",
+        "Không giới hạn người nhận là trường học.",
+        "Không nói phải yêu cầu giao tận nơi trực tiếp.",
+        "Đúng: Giá công bố chỉ áp dụng giao hàng trong phạm vi Brookvale."
+      ],
+      "evidence": "These rates apply only to deliveries within Brookvale.",
+      "evidenceVi": "Các mức giá này chỉ áp dụng cho giao hàng trong Brookvale."
+    },
+    "v700-lr26-p7-11-q2": {
+      "sha": "3532084d3932936dbd2f18c1f65e7937a63b0c524845ce483cf84ca092ec0255",
+      "why": "Priority nhận tối đa 18 kg mỗi kiện và giao trước 17 giờ ngày làm việc kế tiếp, đáp ứng cả hai kiện và hạn 18 giờ thứ Ba.",
+      "reasons": [
+        "Economy giới hạn 12 kg, không nhận kiện 15 kg và không bảo đảm hạn thứ Ba.",
+        "Rapid giới hạn 10 kg, cả hai kiện 11 và 15 kg quá nặng.",
+        "Đúng: Priority nhận tối đa 18 kg mỗi kiện và giao trước 17 giờ ngày làm việc kế tiếp, đáp ứng cả hai kiện và hạn 18 giờ thứ Ba.",
+        "Rapid không nhận 11 kg và Economy không nhận 15 kg, nên ghép cũng không đáp ứng."
+      ],
+      "evidence": "Economy | 12 kg | Within three business days | $8 … Priority | 18 kg | By 5 P.M. next business day | $14 … Rapid | 10 kg | Same day | $22 … two sealed parcels weighing 11 kg and 15 kg. … The academy needs both parcels by 6 P.M. Tuesday.",
+      "evidenceVi": "Economy tối đa 12 kg, trong ba ngày làm việc, 8 đô la; Priority 18 kg, chậm nhất 17 giờ ngày làm việc tiếp, 14 đô la; Rapid 10 kg giao trong ngày 22 đô la. Hai kiện nặng 11 và 15 kg; học viện cần trước 18 giờ thứ Ba."
+    },
+    "v700-lr26-p7-11-q3": {
+      "sha": "e6a763fb553ab914f4391e368b2af32e6849ac2ad83722d75c7401d3b3f7ac74",
+      "why": "Priority giá 14 đô la mỗi kiện, hai kiện tổng 28 đô la, đáp ứng hạn ngày kế tiếp và tối đa 18 kg.",
+      "reasons": [
+        "16 đô la là Economy cho hai kiện, không đáp ứng cả trọng lượng lẫn hạn.",
+        "Đúng: Priority giá 14 đô la mỗi kiện, hai kiện tổng 28 đô la, đáp ứng hạn ngày kế tiếp và tối đa 18 kg.",
+        "44 đô la là Rapid cho hai kiện nhưng cả hai quá giới hạn 10 kg.",
+        "14 đô la chỉ là chi phí mỗi kiện Priority, không phải tổng hai."
+      ],
+      "evidence": "Priority | 18 kg | By 5 P.M. next business day | $14 … two sealed parcels weighing 11 kg and 15 kg.",
+      "evidenceVi": "Priority tối đa 18 kg, giao chậm nhất 17 giờ ngày làm việc tiếp theo, 14 đô la mỗi kiện. Có hai kiện 11 và 15 kg."
+    },
+    "v700-lr26-p7-11-q4": {
+      "sha": "05b0016cdcf646352dc71e0ecd9cb70488a954d15cd6e3e5137d8e22be375b29",
+      "why": "Học viện chuẩn bị bài kiểm tra xếp lớp sáng thứ Tư và mượn sách để hỗ trợ bài kiểm tra.",
+      "reasons": [
+        "Không nói sách được trả sau sửa chữa.",
+        "Không mua bộ sưu tập thư viện mới; yêu cầu mượn sách dư.",
+        "Không nói Pennant ngừng lớp vĩnh viễn.",
+        "Đúng: Học viện chuẩn bị bài kiểm tra xếp lớp sáng thứ Tư và mượn sách để hỗ trợ bài kiểm tra."
+      ],
+      "evidence": "Brookvale Community Academy is preparing a placement test this Wednesday morning and has asked us to lend it our spare textbooks.",
+      "evidenceVi": "Học viện Brookvale đang chuẩn bị bài kiểm tra xếp lớp sáng thứ Tư và yêu cầu mượn sách giáo khoa dự phòng của chúng ta."
+    },
+    "v700-lr26-p7-11-q5": {
+      "sha": "8c5d67d45a98447ceddde1d6fa1cb39092951e28c5e0416723c6a3b4cd556961",
+      "why": "Lễ tân đóng lúc 14 giờ hôm nay, tài xế phải đến lấy trước đó dù quy tắc Priority nhận yêu cầu tới 15 giờ.",
+      "reasons": [
+        "Hạn giao là 18 giờ thứ Ba, không bắt buộc tối thứ Hai.",
+        "Sách đã được đóng trong hai kiện kín, không yêu cầu tài xế đóng lại.",
+        "Đúng: Lễ tân đóng lúc 14 giờ hôm nay, tài xế phải đến lấy trước đó dù quy tắc Priority nhận yêu cầu tới 15 giờ.",
+        "Không yêu cầu thu tiền mặt tại học viện."
+      ],
+      "evidence": "The reception desk closes at 2 P.M. today, so make sure the driver arrives before then.",
+      "evidenceVi": "Quầy lễ tân đóng lúc 14 giờ hôm nay, vì vậy bảo đảm tài xế tới trước lúc đó."
+    },
+    "v700-lr26-p7-12-q1": {
+      "sha": "45ffe4b2111ec2279b032373a9c6b485c3a07d1c8788a4c8d63fcbf40bfa5324",
+      "why": "Buổi chuẩn 90 phút, buổi nhà kính tối 60 phút, nên buổi tối ngắn hơn.",
+      "reasons": [
+        "Cả hai loại đều có mức giá sinh viên.",
+        "Buổi nhà kính tối chỉ vào thứ Tư và thứ Sáu, không phải mỗi ngày.",
+        "Mọi tour nhóm đều cho trưởng nhóm vé miễn phí.",
+        "Đúng: Buổi chuẩn 90 phút, buổi nhà kính tối 60 phút, nên buổi tối ngắn hơn."
+      ],
+      "evidence": "Standard guided visit (90 minutes): $12 per adult, $7 per student … Evening greenhouse visit (60 minutes): $18 per adult, $12 per student",
+      "evidenceVi": "Tour chuẩn 90 phút, 12 đô la/người lớn, 7 sinh viên; tour nhà kính tối 60 phút, 18 đô la/người lớn, 12 sinh viên."
+    },
+    "v700-lr26-p7-12-q2": {
+      "sha": "ca0ffe372751e392c745e33d24ed74a9406ee736fb2b9790ddad8fe5a214e249",
+      "why": "Yêu cầu thứ Sáu 20/5, đúng ngày có tour nhà kính tối (thứ Tư hoặc Sáu).",
+      "reasons": [
+        "Không nói ngày lễ công cộng miễn phí.",
+        "Không nói chỉ ngày đó tour chuẩn mới diễn ra trong nhà.",
+        "Không dành ngày này riêng cho nhiếp ảnh gia.",
+        "Đúng: Yêu cầu thứ Sáu 20/5, đúng ngày có tour nhà kính tối (thứ Tư hoặc Sáu)."
+      ],
+      "evidence": "Evening greenhouse visits are offered only on Wednesdays and Fridays. … Preferred visit: Evening greenhouse, Friday 20 May",
+      "evidenceVi": "Tour nhà kính tối chỉ có thứ Tư và thứ Sáu. Yêu cầu: nhà kính buổi tối, thứ Sáu 20/5."
+    },
+    "v700-lr26-p7-12-q3": {
+      "sha": "2c0fe5ee2b41df7d06b0f6ad1857d83c8260327fd1bd130a13eacae92f842762",
+      "why": "16 thành viên người lớn trả tiền × 18 = 288, đủ ngưỡng 15 không tính trưởng nhóm; giảm 10% thành 259,20 đô la.",
+      "reasons": [
+        "275,40 đô la tính thêm một trưởng nhóm rồi giảm 10%, trái vé miễn phí của trưởng nhóm.",
+        "Đúng: 16 thành viên người lớn trả tiền × 18 = 288, đủ ngưỡng 15 không tính trưởng nhóm; giảm 10% thành 259,20 đô la.",
+        "172,80 đô la tính theo mức 12 đô la của tour chuẩn người lớn hoặc tour tối sinh viên, không phù hợp nhóm này.",
+        "288 đô la chưa giảm theo nhóm đủ 15 người."
+      ],
+      "evidence": "Evening greenhouse visit (60 minutes): $18 per adult, $12 per student … Groups of 15 or more receive 10 percent off ticket fees. … the group leader receives one free ticket and is not counted toward the minimum group size for discount eligibility. … Visitors (excluding leader): 16 adult members",
+      "evidenceVi": "Tour nhà kính tối 18 đô la/người lớn. Nhóm từ 15 người giảm 10%; trưởng nhóm nhận vé miễn phí và không tính ngưỡng. Có 16 thành viên người lớn không kể trưởng nhóm."
+    },
+    "v700-lr26-p7-12-q4": {
+      "sha": "673c8e8ce1012606018094823cde3442e4c0c999a6d6827a0a4e5677776db0b5",
+      "why": "Tour chuẩn tùy thời tiết ở vườn hoặc trong nhà, không bảo đảm đúng nhà kính như nhóm yêu cầu.",
+      "reasons": [
+        "Không nói tour chuẩn không nhận nhóm trên 15, còn có chiết khấu.",
+        "Nhóm gồm người lớn, không phải sinh viên.",
+        "Nhóm học ảnh cận cảnh và muốn nhà kính, không muốn chuyến dài ngoài trời.",
+        "Đúng: Tour chuẩn tùy thời tiết ở vườn hoặc trong nhà, không bảo đảm đúng nhà kính như nhóm yêu cầu."
+      ],
+      "evidence": "Standard visits may be conducted in the garden or indoors depending on weather conditions. … we specifically wish to work inside the greenhouse.",
+      "evidenceVi": "Tour chuẩn có thể diễn ra trong vườn hoặc trong nhà tùy thời tiết. Chúng tôi đặc biệt muốn hoạt động bên trong nhà kính."
+    },
+    "v700-lr26-p7-12-q5": {
+      "sha": "4390946d00de49862fa695266694403d465cb488992ebf3f6f369416c9d12eb0",
+      "why": "Ms. Sato hỏi liệu cần giấy phép chụp ảnh riêng không, ngoài phí tham quan.",
+      "reasons": [
+        "Không hỏi trưởng nhóm có thể là người lớn không, đã nêu tên.",
+        "Không hỏi thời gian ít hơn một ngày, lịch ghi 60 phút.",
+        "Không hỏi vườn có hướng dẫn viên; mong hướng dẫn viên dành thời gian chụp.",
+        "Đúng: Ms. Sato hỏi liệu cần giấy phép chụp ảnh riêng không, ngoài phí tham quan."
+      ],
+      "evidence": "Could you confirm the fee and whether we need separate photography permits?",
+      "evidenceVi": "Quý vị có thể xác nhận phí và liệu chúng tôi có cần giấy phép chụp ảnh riêng không?"
+    },
+    "v700-lr26-p7-13-q1": {
+      "sha": "3ec053e675f91f6a729bad48086927c92c8ba991ea29e48afcab4375355321a9",
+      "why": "Cửa trượt tự động ở lối chính vẫn mở khi không phát hiện chuyển động, tức không đóng như dự kiến.",
+      "reasons": [
+        "Không nói bệnh nhân không vào được khu cấp cứu, đó là lối riêng vẫn dùng.",
+        "Đúng: Cửa trượt tự động ở lối chính vẫn mở khi không phát hiện chuyển động, tức không đóng như dự kiến.",
+        "Lối giao hàng được dùng để kỹ thuật viên tiếp cận, không nói quá hẹp.",
+        "Không có vấn đề điện tại quầy lễ tân."
+      ],
+      "evidence": "Requested service: repair automatic sliding entrance door … Issue reported: door remains open when no motion is detected",
+      "evidenceVi": "Yêu cầu dịch vụ sửa cửa trượt tự động lối vào. Sự cố: cửa vẫn mở khi không phát hiện chuyển động."
+    },
+    "v700-lr26-p7-13-q2": {
+      "sha": "9e3495108c31bdecbb7c7fbe8ec3e08238cea1cd65eb6e218ad99a6a292722d5",
+      "why": "Kiểm tra sơ bộ nghi lỗi cảm biến chuyển động, thiết bị phát hiện chuyển động, và kỹ thuật viên mang cái thay.",
+      "reasons": [
+        "Không nghi ngờ khóa quầy lễ tân.",
+        "Chìa khóa lối giao hàng không phải nguyên nhân; sẽ do bảo vệ mở.",
+        "Đúng: Kiểm tra sơ bộ nghi lỗi cảm biến chuyển động, thiết bị phát hiện chuyển động, và kỹ thuật viên mang cái thay.",
+        "Lối cấp cứu không phải nơi có cửa bị lỗi được nêu."
+      ],
+      "evidence": "Preliminary testing suggests an issue with the motion sensor, and the technician will bring a compatible replacement.",
+      "evidenceVi": "Kiểm tra sơ bộ cho thấy có vấn đề với cảm biến chuyển động; kỹ thuật viên sẽ mang bộ thay thế tương thích."
+    },
+    "v700-lr26-p7-13-q3": {
+      "sha": "b5f7fa838bfd42ed26334862a7b6267795376eb038ca922346e115c1c6d9871c",
+      "why": "Bảo vệ sẽ mở lối giao hàng lúc 6 giờ, giúp kỹ thuật viên tới 6:15 trước khi tiếp nhận bệnh nhân theo lịch lúc 8 giờ.",
+      "reasons": [
+        "Đúng: Bảo vệ sẽ mở lối giao hàng lúc 6 giờ, giúp kỹ thuật viên tới 6:15 trước khi tiếp nhận bệnh nhân theo lịch lúc 8 giờ.",
+        "Nhân viên ban ngày bắt đầu nhận bệnh nhân 8 giờ, không phải sau 9 giờ.",
+        "Không đóng phòng khám cả ngày, cần xong việc chính trước giờ mở.",
+        "Không giao chìa khóa tối hôm trước; bảo vệ sẽ mở cửa lúc 6 giờ."
+      ],
+      "evidence": "The main entrance must be operational by 8 A.M. … We can send a technician on Thursday at 6:15 A.M. … Our security guard will unlock the delivery entrance at 6 A.M.",
+      "evidenceVi": "Lối chính phải hoạt động chậm nhất 8 giờ. Có thể cử kỹ thuật viên thứ Năm 6:15. Bảo vệ sẽ mở lối giao hàng lúc 6 giờ."
+    },
+    "v700-lr26-p7-13-q4": {
+      "sha": "f528d33541c813a34a868643a12883d976e529945c01abee99f34295b0241c72",
+      "why": "Khung chiều tối dự phòng 19:30–21:00, nên 20 giờ nằm trong thời gian cho phép nếu cần quay lại.",
+      "reasons": [
+        "7 giờ sáng hôm sau không phải khung bảo trì dự phòng được xác nhận.",
+        "Đúng: Khung chiều tối dự phòng 19:30–21:00, nên 20 giờ nằm trong thời gian cho phép nếu cần quay lại.",
+        "21:30 muộn hơn giờ kết thúc 21 giờ.",
+        "19 giờ là giờ hết khám định kỳ, bảo trì chỉ bắt đầu 19:30."
+      ],
+      "evidence": "If you must return in the evening, the clinic's routine consultations finish at 7 P.M., and the maintenance window will be 7:30–9:00 P.M.",
+      "evidenceVi": "Nếu phải quay lại buổi tối, khám định kỳ kết thúc lúc 19 giờ và thời gian bảo trì là 19:30–21:00."
+    },
+    "v700-lr26-p7-13-q5": {
+      "sha": "5035feb46e83512629c2c4ccc39f66060eceb63e4778c5dfbc1e527f6ac8f213",
+      "why": "Lối cấp cứu riêng hoạt động suốt ngày đêm và không được chặn trong mọi lịch bảo trì.",
+      "reasons": [
+        "Đúng: Lối cấp cứu riêng hoạt động suốt ngày đêm và không được chặn trong mọi lịch bảo trì.",
+        "Lối giao hàng có thể dùng trong bảo trì và được bảo vệ mở, nhưng không nêu phải mở 24/7.",
+        "Phòng khám định kỳ kết thúc 19 giờ, không cần dùng suốt đêm.",
+        "Lối chính phải hoạt động lúc 8 giờ; được sửa trong khung bảo trì, không phải luôn mở."
+      ],
+      "evidence": "A separate emergency entrance remains in use around the clock and must not be blocked.",
+      "evidenceVi": "Một lối cấp cứu riêng luôn hoạt động suốt ngày đêm và không được chặn."
+    },
+    "v700-lr26-p7-14-q1": {
+      "sha": "3238c7f484f1efcacd3c0f8ea26d3775b8f3ec3a0297171f9baf20941c12e118",
+      "why": "Mọi lượt thuê đều gồm hộp đựng để mang nhạc cụ.",
+      "reasons": [
+        "Không bao gồm buổi học nhạc riêng trong giá thuê.",
+        "Đúng: Mọi lượt thuê đều gồm hộp đựng để mang nhạc cụ.",
+        "Hư hại vượt hao mòn bình thường có thể ảnh hưởng hoàn cọc; không bao mọi sửa chữa.",
+        "Trường dự định cử người lấy, không có giao tận trường trong giá."
+      ],
+      "evidence": "All rentals include a carrying case.",
+      "evidenceVi": "Mọi lượt thuê đều bao gồm một hộp đựng."
+    },
+    "v700-lr26-p7-14-q2": {
+      "sha": "cc45a0e32bfe1e3ad0cc9b72cbf995a8c705ae2ccb85764cbb74574702cc6136",
+      "why": "Hai viola × 26 × 3 tháng = 156; giảm 10% còn 140,40. Hai cọc 50 = 100, không giảm; tổng 240,40 đô la.",
+      "reasons": [
+        "256 đô la = 2 × 26 × 3 + 2 × 50, bỏ qua giảm 10% tiền thuê.",
+        "230,40 đô la không khớp cách tính giảm tiền thuê và giữ nguyên cọc.",
+        "140,40 đô la chỉ tiền thuê ba tháng của hai đàn sau giảm, thiếu 100 đô la cọc.",
+        "Đúng: Hai viola × 26 × 3 tháng = 156; giảm 10% còn 140,40. Hai cọc 50 = 100, không giảm; tổng 240,40 đô la."
+      ],
+      "evidence": "Student viola | $26 | $50 … Students who pay three months' rent in advance receive a 10% reduction on that rent. … Deposits are never discounted. … Our music teacher needs two student violas for a joint project with another school running from July through September.",
+      "evidenceVi": "Viola học viên giá 26 đô la/tháng, cọc 50. Trả trước ba tháng giảm 10% tiền thuê, không giảm cọc. Giáo viên trường cần hai viola cho dự án từ tháng Bảy đến tháng Chín."
+    },
+    "v700-lr26-p7-14-q3": {
+      "sha": "ca2dbc3007f59c3a37024f51a6ab84e44cfac43c54a110664c96ead4e904c145",
+      "why": "Cho nhận đàn 30/6 trong khi kỳ thuê chính thức bắt đầu 1/7, tức trước kỳ thuê và không thêm tiền thuê.",
+      "reasons": [
+        "Học viện yêu cầu thỏa thuận có chữ ký, không bỏ giấy tờ.",
+        "Đúng: Cho nhận đàn 30/6 trong khi kỳ thuê chính thức bắt đầu 1/7, tức trước kỳ thuê và không thêm tiền thuê.",
+        "Không cho trả tiền sau khi trả đàn; trường muốn thanh toán trước ba tháng.",
+        "Hai viola đều có sẵn, không đổi sang cello."
+      ],
+      "evidence": "We are happy to release them on June 30 with the rental period officially beginning July 1.",
+      "evidenceVi": "Chúng tôi sẵn lòng giao đàn ngày 30/6 trong khi kỳ thuê chính thức bắt đầu ngày 1/7."
+    },
+    "v700-lr26-p7-14-q4": {
+      "sha": "88e699f989ee02832e90fc950f580cf2bf326075f002146c237b7a989d147d3c",
+      "why": "Học viện yêu cầu giấy tờ tùy thân người nhận cùng thỏa thuận thuê có chữ ký cho cả hai nhạc cụ.",
+      "reasons": [
+        "Không yêu cầu chứng nhận biểu diễn hòa nhạc.",
+        "Không cần hóa đơn từ học viện khác.",
+        "Đúng: Học viện yêu cầu giấy tờ tùy thân người nhận cùng thỏa thuận thuê có chữ ký cho cả hai nhạc cụ.",
+        "Không thể chứng minh đã trả đàn tháng Sáu vì nhận 30/6, trả cuối tháng Chín."
+      ],
+      "evidence": "Please send an identification document for the person collecting them, along with the signed rental agreements for both instruments.",
+      "evidenceVi": "Vui lòng gửi giấy tờ tùy thân của người nhận cùng thỏa thuận thuê có chữ ký cho cả hai nhạc cụ."
+    },
+    "v700-lr26-p7-14-q5": {
+      "sha": "3fb0d0e33e6337230aeac47a0aac43132d86879c648c4748a0a0a08a9407b541",
+      "why": "Phải trả cả violas và hộp không hư hỏng ngoài hao mòn thông thường; hộp bị hư có thể khiến cọc không hoàn đủ.",
+      "reasons": [
+        "Đúng: Phải trả cả violas và hộp không hư hỏng ngoài hao mòn thông thường; hộp bị hư có thể khiến cọc không hoàn đủ.",
+        "Dùng đàn trong dự án chung là mục đích đã nêu, không phải yếu tố giảm cọc.",
+        "Trả tiền thuê trước chỉ được giảm phí thuê, không giảm tiền cọc hoàn lại.",
+        "Nhận đàn ngày 30/6 đã được cho phép, không ảnh hưởng cọc."
+      ],
+      "evidence": "To keep the deposit refundable in full, return both violas and their cases by September 30 with no damage beyond ordinary wear.",
+      "evidenceVi": "Để nhận hoàn cọc đầy đủ, trả cả hai viola và hộp của chúng chậm nhất 30/9, không có hư hỏng ngoài hao mòn thông thường."
+    },
+    "v700-lr26-p7-15-q1": {
+      "sha": "075f1a457504418d168385a7e0140926121e757589dde2515cc824b1a7f70fd9",
+      "why": "Hai gói A và một B, mỗi gói phục vụ 12, tổng 36 phần theo định mức.",
+      "reasons": [
+        "Đúng: Hai gói A và một B, mỗi gói phục vụ 12, tổng 36 phần theo định mức.",
+        "39 không đúng vì không có gói C 15 phần trong đơn.",
+        "33 là lượng khách dự kiến, không phải khả năng phục vụ danh nghĩa.",
+        "24 chỉ tính hai gói A, bỏ một gói B."
+      ],
+      "evidence": "A — Savory breakfast | 12 vegetable rolls, 12 cheese pastries | 12 | $84 … B — Morning fruit | 12 fruit cups, 12 oat bars | 12 | $72 … Please deliver two of package A and one of package B",
+      "evidenceVi": "Gói A phục vụ 12 người giá 84 đô la; B phục vụ 12 người giá 72. Xin giao hai gói A và một gói B."
+    },
+    "v700-lr26-p7-15-q2": {
+      "sha": "cfb2e144ccb138c48b921ee650548fe1efebd0058fdd841e8d23b362b7f81887",
+      "why": "2 × 84 + 72 = 240 đô la, trên ngưỡng miễn giao 200 và văn phòng cách hai kilômét (trong phạm vi ba).",
+      "reasons": [
+        "252 đô la không bằng hai gói A cộng một B; có thể do tính nhầm giá gói.",
+        "156 đô la chỉ một gói A và một B, thiếu gói A thứ hai.",
+        "Đúng: 2 × 84 + 72 = 240 đô la, trên ngưỡng miễn giao 200 và văn phòng cách hai kilômét (trong phạm vi ba).",
+        "250 đô la cộng thêm phí giao 10 dù đơn đủ điều kiện miễn giao."
+      ],
+      "evidence": "A — Savory breakfast | 12 vegetable rolls, 12 cheese pastries | 12 | $84 … B — Morning fruit | 12 fruit cups, 12 oat bars | 12 | $72 … Business delivery within three kilometers is $10 and is free if food orders total at least $200 before delivery. … Please deliver two of package A and one of package B … We are located two kilometers from your bakery.",
+      "evidenceVi": "A giá 84, B giá 72. Giao trong 3 km phí 10, miễn nếu tiền hàng ít nhất 200. Đơn hai A và một B, văn phòng cách 2 km."
+    },
+    "v700-lr26-p7-15-q3": {
+      "sha": "103b15a783426f94975513386195313348c3d488ab6fd7890d334c0a04f73b76",
+      "why": "Cần báo thay thế trước 48 giờ; từ thứ Tư 9:30 đến thứ Sáu 8:00 chỉ 46 giờ 30 phút, quá hạn 8 giờ sáng thứ Tư.",
+      "reasons": [
+        "Khoảng cách hai kilômét nằm trong phạm vi ba kilômét.",
+        "Đúng: Cần báo thay thế trước 48 giờ; từ thứ Tư 9:30 đến thứ Sáu 8:00 chỉ 46 giờ 30 phút, quá hạn 8 giờ sáng thứ Tư.",
+        "Cốc trái cây có trong gói B buổi sáng, không chỉ buổi chiều.",
+        "Không nói hết thanh yến mạch; vấn đề là quá hạn thay món."
+      ],
+      "evidence": "We need 48 hours' notice for substitutions. … Sent Wednesday, 9:30 A.M. … at 8 A.M. Friday. … the substitution cutoff for the Friday 8 A.M. slot has passed.",
+      "evidenceVi": "Cần báo trước 48 giờ khi đổi món. Thư gửi thứ Tư 9:30, giao thứ Sáu 8 giờ; hạn thay món cho khung này đã qua."
+    },
+    "v700-lr26-p7-15-q4": {
+      "sha": "99532b273ffeab9e1e2dac7162393e4393e0cf519befc4b8aa64afc3abaf1e24",
+      "why": "Không sử dụng hạt trong cốc trái cây, nhưng không thể cam kết tránh tiếp xúc chéo trong chuẩn bị; không bảo đảm an toàn cho người dị ứng nặng.",
+      "reasons": [
+        "Đúng: Không sử dụng hạt trong cốc trái cây, nhưng không thể cam kết tránh tiếp xúc chéo trong chuẩn bị; không bảo đảm an toàn cho người dị ứng nặng.",
+        "Cốc trái cây có trong cả gói B và C, không bị loại khỏi mọi gói.",
+        "Không có chứng nhận không dính dấu vết hạt dù không cho hạt vào thành phần.",
+        "Không thể suy ra chắc có nguyên liệu hạt bí mật; nguồn chỉ cảnh báo nguy cơ tiếp xúc chéo."
+      ],
+      "evidence": "The bakery does not use nuts in its fruit cups or vegetable rolls, but cannot guarantee products have not come into contact with nuts during preparation. … we cannot certify that any of our products are completely free from traces of nuts.",
+      "evidenceVi": "Tiệm không dùng hạt trong cốc trái cây hoặc bánh cuộn rau nhưng không thể bảo đảm món không tiếp xúc với hạt khi chuẩn bị. Chúng tôi không thể chứng nhận bất kỳ sản phẩm nào hoàn toàn không có dấu vết hạt."
+    },
+    "v700-lr26-p7-15-q5": {
+      "sha": "d4026a5dea2d4dfc5f4b2893c78644563231e6c0d2d7a9d2d453d8610db6431d",
+      "why": "Tiệm giữ chỗ giao hàng cho tới khi Gerda xác nhận chấp nhận thành phần gói tiêu chuẩn mà không thay món.",
+      "reasons": [
+        "Không yêu cầu tên người dị ứng; khuyến nghị sắp xếp riêng nếu cần.",
+        "Không cần giấy chứng nhận nhà cung cấp trái cây, tiệm đã nêu giới hạn bảo đảm.",
+        "Đúng: Tiệm giữ chỗ giao hàng cho tới khi Gerda xác nhận chấp nhận thành phần gói tiêu chuẩn mà không thay món.",
+        "Địa chỉ hiện trong bán kính giao hàng; không xin địa chỉ khác ngoài thành phố."
+      ],
+      "evidence": "We will keep your delivery reservation until we receive confirmation that the standard package contents are acceptable.",
+      "evidenceVi": "Chúng tôi sẽ giữ lịch giao hàng cho tới khi nhận xác nhận rằng thành phần gói tiêu chuẩn được chấp nhận."
+    }
+  }
+}

@@ -70,7 +70,7 @@ def score_sense(s):
     return (4*bool(ex[0] and ex[1])+bool(ex[0])+bool(s.get('ipa'))+bool(s.get('audio'))+bool(s.get('family'))+bool(s.get('coll'))+min(3,direct_lr(s)),bool(s.get('course')),len(s.get('refs',[])))
 # Preserve this exact selected meaning across later additive source reviews;
 # otherwise a later source reference could alter the saved-sense comparison.
-SENSE_PINS={'lockable':('có thể khóa','adj.')}
+SENSE_PINS={'lockable':('có thể khóa','adj.'),'time slot':('khung giờ','n. phrase')}
 def sense(e,hint=''):
     ss=[s for s in e['senses'] if valid(s) and (not hint or cmp_vi(hint) in cmp_vi(s['vi']))]
     if not hint and e['key'] in SENSE_PINS:

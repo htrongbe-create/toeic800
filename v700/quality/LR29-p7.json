@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "exam": "LR29",
+  "part": 7,
+  "reviewed": 54,
+  "rows": {
+    "v700-lr29-p7-01-q1": {
+      "sha": "4827fa83e8be207ed6743ea4c500766934db1ad8af20a1d4ab543c3309921633",
+      "why": "Trạm nước miễn phí cho hành khách và nhân viên làm việc tại trung tâm.",
+      "reasons": [
+        "Không yêu cầu nhân viên phải có thẻ ra vào điện tử để lấy nước.",
+        "Đúng: Trạm nước miễn phí cho hành khách và nhân viên làm việc tại trung tâm.",
+        "Người dùng mang chai của mình, không cần mua chai tại ga.",
+        "Không giới hạn ở người mua vé xe khách trong ngày."
+      ],
+      "evidence": "The new water-filling station next to the coach waiting area is available free of charge to passengers and station workers.",
+      "evidenceVi": "Trạm lấy nước mới cạnh khu chờ xe khách miễn phí cho hành khách và nhân viên ga."
+    },
+    "v700-lr29-p7-01-q2": {
+      "sha": "14729073ef902cdc2671b0a4230f4afeee7d3f7441f3402ed11884d2bb4e09cd",
+      "why": "[2] ngay sau yêu cầu đặt chai dưới vòi rồi ấn nút; câu bổ sung hướng dẫn giữ chai khi nước chảy, trước thông tin dừng tự động.",
+      "reasons": [
+        "[3] sau khi đã nêu hết chu kỳ nước 30 giây, kém tự nhiên về thứ tự hướng dẫn so với trước chu kỳ.",
+        "[4] sau lưu ý tránh lãng phí, không còn trực tiếp sau thao tác đặt chai.",
+        "[1] trước hướng dẫn đặt chai, chưa có hành động để once your bottle is positioned chỉ tới.",
+        "Đúng: [2] ngay sau yêu cầu đặt chai dưới vòi rồi ấn nút; câu bổ sung hướng dẫn giữ chai khi nước chảy, trước thông tin dừng tự động."
+      ],
+      "evidence": "Place your own bottle beneath the outlet before pressing the square button. [2] … The water stops automatically after 30 seconds; if your bottle needs more water, press the button again.",
+      "evidenceVi": "Đặt chai của bạn dưới vòi trước khi ấn nút vuông. [2] Nước tự dừng sau 30 giây; cần thêm thì ấn lại."
+    },
+    "v700-lr29-p7-01-q3": {
+      "sha": "f96b1741570dc40b3295d6446e772ad950c73f4c71db373ddbf431d850954869",
+      "why": "Nếu nước vẫn nhỏ giọt sau khi chu kỳ nước đã dừng, báo cho quầy thông tin ga.",
+      "reasons": [
+        "Không yêu cầu báo cáo mỗi lần sử dụng trạm nước.",
+        "Chai cần thêm nước sau 30 giây chỉ cần ấn nút lại, không phải báo lỗi.",
+        "Không quy định báo thiếu thẻ nhân viên.",
+        "Đúng: Nếu nước vẫn nhỏ giọt sau khi chu kỳ nước đã dừng, báo cho quầy thông tin ga."
+      ],
+      "evidence": "Report any dripping from the outlet after the water has stopped to the station information desk.",
+      "evidenceVi": "Báo cho quầy thông tin ga nếu vòi vẫn nhỏ giọt sau khi nước đã dừng."
+    },
+    "v700-lr29-p7-02-q1": {
+      "sha": "66cdeb0872d8cd2cea0f41befbdf41691b48b2942b4b57fc39bd7e6c7c4e4c97",
+      "why": "Buổi thu của khách ở Studio 3 ban đầu thứ Hai được chuyển thứ Năm theo yêu cầu khách, làm phòng rảnh ngày thứ Hai.",
+      "reasons": [
+        "Đúng: Buổi thu của khách ở Studio 3 ban đầu thứ Hai được chuyển thứ Năm theo yêu cầu khách, làm phòng rảnh ngày thứ Hai.",
+        "Không nói khách duyệt thuê thêm phòng do kịch bản sửa; đổi ngày theo yêu cầu.",
+        "Không có kỹ sư âm thanh nghỉ việc, vẫn có thể làm cả hai phòng.",
+        "Không nói phòng được cải tạo vĩnh viễn thứ Sáu."
+      ],
+      "evidence": "The client recording planned for Studio 3 on Monday has been moved to Thursday at the client's request. … This means Studio 3 is now available throughout Monday.",
+      "evidenceVi": "Buổi thu khách hàng dự kiến thứ Hai tại Studio 3 chuyển sang thứ Năm theo yêu cầu khách. Vì vậy Studio 3 rảnh suốt thứ Hai."
+    },
+    "v700-lr29-p7-02-q2": {
+      "sha": "d17f688757da4f5fb472e877152851aef47702fea30327d163f9abaea27a8eff",
+      "why": "Studio 1 thiếu hệ thống trộn nhiều giọng/loa cần cho kịch bản quảng cáo sửa, Studio 3 được đề xuất vì có khả năng phục vụ nhu cầu.",
+      "reasons": [
+        "Không so sánh phí thuê hai phòng.",
+        "Kịch bản đã sửa, không phải thay phòng để tránh soạn mới.",
+        "Đúng: Studio 1 thiếu hệ thống trộn nhiều giọng/loa cần cho kịch bản quảng cáo sửa, Studio 3 được đề xuất vì có khả năng phục vụ nhu cầu.",
+        "Không nói khách hàng thứ hai tham gia viết quảng cáo."
+      ],
+      "evidence": "Studio 1, which does not have the multi-speaker mixing facility required for the revised script. … Would you consider moving your session to Studio 3?",
+      "evidenceVi": "Studio 1 không có hệ thống hòa trộn nhiều giọng/loa cần cho kịch bản sửa đổi. Cô có cân nhắc chuyển buổi thu sang Studio 3 không?"
+    },
+    "v700-lr29-p7-02-q3": {
+      "sha": "2f1384ac263aac018a8f3bd983c4418d776f156185d2fb2470b31d053ba1739b",
+      "why": "Kỹ sư âm thanh đã được phân công ban đầu có thể làm ở cả hai phòng nên không cần đổi người.",
+      "reasons": [
+        "Nếu chuyển phải nhờ điều phối viên cập nhật lịch trung tâm trước chiều thứ Sáu.",
+        "Đúng: Kỹ sư âm thanh đã được phân công ban đầu có thể làm ở cả hai phòng nên không cần đổi người.",
+        "Năng lực Studio 1 không phải thành phần phân công cần giữ; vấn đề là thiếu tính năng.",
+        "Số phòng sẽ đổi từ 1 sang 3 nếu nhận lời."
+      ],
+      "evidence": "The sound engineer originally assigned to your advertisement will be able to work in either studio.",
+      "evidenceVi": "Kỹ sư âm thanh ban đầu được phân công cho quảng cáo của cô có thể làm ở cả hai studio."
+    },
+    "v700-lr29-p7-03-q1": {
+      "sha": "236727f01bc0f939efc7354cb8f2ce2b641113e276fad1d559b0908f72c75649",
+      "why": "Trước kia chỉ bán buổi sáng tại chợ, nay xe lạnh chung giao tới văn phòng và quán cà phê vào buổi chiều.",
+      "reasons": [
+        "Không nói ngừng bán trực tiếp ở chợ; xe là kênh bổ sung buổi chiều.",
+        "Đúng: Trước kia chỉ bán buổi sáng tại chợ, nay xe lạnh chung giao tới văn phòng và quán cà phê vào buổi chiều.",
+        "Nhóm thuê một đơn vị chuyển phát địa phương, không thuê riêng tài xế từng gian.",
+        "Không có đổi nguồn hoa từ người bán sang khách hàng."
+      ],
+      "evidence": "Traditionally, stallholders at East Quay sold flowers exclusively at the morning market … A group of stallholders recently agreed to share a small refrigerated vehicle that now delivers flowers to offices and cafés in the afternoon.",
+      "evidenceVi": "Trước đây, các chủ gian chỉ bán hoa ở chợ sáng. Gần đây nhóm thỏa thuận dùng chung xe lạnh nhỏ giao hoa đến văn phòng/quán cà phê buổi chiều."
+    },
+    "v700-lr29-p7-03-q2": {
+      "sha": "7ee5ed2512b0018012c94a70e5ec31009aa54614cf1680f92dc14ac14cfb909e",
+      "why": "Xe dùng chung thu xô trưng bày rỗng từ khách thường xuyên rồi đưa về chợ sáng hôm sau, cho phép tái sử dụng.",
+      "reasons": [
+        "Không nói mua bao nhựa dùng một lần mỗi ngày; mục tiêu thu lại xô tái sử dụng.",
+        "Không có phí phạt khi khách từ chối giao.",
+        "Đúng: Xe dùng chung thu xô trưng bày rỗng từ khách thường xuyên rồi đưa về chợ sáng hôm sau, cho phép tái sử dụng.",
+        "Chợ đóng trưa là giới hạn cũ không giải thích việc thu hồi xô."
+      ],
+      "evidence": "The vehicle also collects empty reusable display buckets from regular customers and returns them to the market the next morning.",
+      "evidenceVi": "Xe cũng thu các xô trưng bày rỗng tái sử dụng từ khách quen và đưa về chợ sáng hôm sau."
+    },
+    "v700-lr29-p7-03-q3": {
+      "sha": "a5fbced73ca3dd1573d4a0a8d304905379df6351f7f2334b53dbde66535dffe1",
+      "why": "Tháng thử đầu tiên, lượng hoa phải bỏ giảm 40% so với thời kỳ tương đương năm trước, trực tiếp chỉ ra giảm lãng phí.",
+      "reasons": [
+        "Đúng: Tháng thử đầu tiên, lượng hoa phải bỏ giảm 40% so với thời kỳ tương đương năm trước, trực tiếp chỉ ra giảm lãng phí.",
+        "Không đo quãng đường xe đi xa hơn 40%.",
+        "Không có thông tin giảm phí chuyển phát.",
+        "Không nêu tăng 40% doanh số bó hoa trong buổi sáng."
+      ],
+      "evidence": "A trial analysis showed the group had discarded forty percent fewer flowers during the first month than during the comparable period the previous year.",
+      "evidenceVi": "Phân tích thử nghiệm chỉ ra nhóm đã bỏ đi ít hơn 40% hoa trong tháng đầu so với cùng giai đoạn năm trước."
+    },
+    "v700-lr29-p7-04-q1": {
+      "sha": "74e250c82c4ccbc5b85cbaa7d69d3f3871a880849b377974bb6710755fef8252",
+      "why": "Bốn người trả lời yêu cầu không đưa thông tin nhận dạng vào báo cáo công bố, nên cần xuất dữ liệu ẩn danh.",
+      "reasons": [
+        "Đúng: Bốn người trả lời yêu cầu không đưa thông tin nhận dạng vào báo cáo công bố, nên cần xuất dữ liệu ẩn danh.",
+        "Giám đốc marketing vẫn chờ tệp sáng mai, không hủy nhu cầu.",
+        "Mọi câu trả lời đã nhập, không nói mất bốn cuộc phỏng vấn.",
+        "Không nêu ai bỏ qua câu hỏi; vấn đề là quyền riêng tư."
+      ],
+      "evidence": "four people asked us not to include identifying information in any published report.",
+      "evidenceVi": "Bốn người yêu cầu không đưa thông tin có thể nhận dạng họ vào bất kỳ báo cáo nào được công bố."
+    },
+    "v700-lr29-p7-04-q2": {
+      "sha": "2b02f159cd680266893c022739dd7e6253a5806238e83573be19bc78aa1e07a2",
+      "why": "Good call là lời tán thành kế hoạch Eleni dùng Anonymous Report rồi cho xem trước để đảm bảo xóa nhãn nhận dạng.",
+      "reasons": [
+        "File bảng tính thông thường vẫn có tên, Marco không tán thành dùng loại đó.",
+        "Không hủy phần phụ lục; anh đợi bản xem trước.",
+        "Đúng: Good call là lời tán thành kế hoạch Eleni dùng Anonymous Report rồi cho xem trước để đảm bảo xóa nhãn nhận dạng.",
+        "Không yêu cầu Eleni gọi lại người trả lời."
+      ],
+      "evidence": "I'll use the anonymous option and send the director a preview first, to check that the labels are gone. … Marco 16:12 — Good call.",
+      "evidenceVi": "Tôi sẽ dùng lựa chọn ẩn danh và gửi giám đốc bản xem trước để kiểm tra nhãn đã mất. Marco: Quyết định đúng."
+    },
+    "v700-lr29-p7-04-q3": {
+      "sha": "077483193a89a8618e510494b78b2e62263b029e8f6d8df49df5c34ecb9be7eb",
+      "why": "Marco nói sẽ chờ kiểm tra bản xem trước rồi mới đưa tệp xuất vào phụ lục báo cáo.",
+      "reasons": [
+        "Không định xóa toàn bộ cơ sở dữ liệu.",
+        "Không nói tổ chức cuộc họp với bốn người.",
+        "Mọi câu trả lời đã nhập, không phải hành động Marco chờ.",
+        "Đúng: Marco nói sẽ chờ kiểm tra bản xem trước rồi mới đưa tệp xuất vào phụ lục báo cáo."
+      ],
+      "evidence": "I'll wait for that before adding it to the report appendix.",
+      "evidenceVi": "Tôi sẽ đợi việc đó trước khi đưa nội dung vào phụ lục báo cáo."
+    },
+    "v700-lr29-p7-05-q1": {
+      "sha": "bb7b95941e23213d2791ac3b5adc1d8c1a1129c69870e4e8fc4644212744c219",
+      "why": "Đệm hỗ trợ tài liệu dễ hỏng trong lúc đọc, kết hợp quy định không ép gáy hoặc trang để bảo vệ.",
+      "reasons": [
+        "Đệm dành cho tài liệu dễ hỏng tại bàn, không phải đệm người ngồi nghe giảng.",
+        "Không dùng để phân biệt bàn thảo luận nhóm.",
+        "Đúng: Đệm hỗ trợ tài liệu dễ hỏng trong lúc đọc, kết hợp quy định không ép gáy hoặc trang để bảo vệ.",
+        "Không dùng xác định người trả phí tái sản xuất ảnh."
+      ],
+      "evidence": "Readers consulting fragile documents will be issued a padded support cushion at their assigned desk. … Do not flatten bindings or press open pages with your hands.",
+      "evidenceVi": "Người tra cứu tài liệu dễ hỏng sẽ được cấp đệm hỗ trợ tại bàn được phân. Không ép gáy phẳng hay ấn mở trang bằng tay."
+    },
+    "v700-lr29-p7-05-q2": {
+      "sha": "12b97187086f6b045ba525a632027713a0ff171feefa5d2fff9debdcef16b2b2",
+      "why": "[1] ngay sau câu giới thiệu đệm hỗ trợ; this cushion chỉ đệm được cấp, hướng dẫn dùng suốt lúc đọc trước các quy định khác.",
+      "reasons": [
+        "[3] đứng sau dải vải có trọng lượng, không phải vật mà this cushion chỉ tới.",
+        "Đúng: [1] ngay sau câu giới thiệu đệm hỗ trợ; this cushion chỉ đệm được cấp, hướng dẫn dùng suốt lúc đọc trước các quy định khác.",
+        "[4] đứng sau giải thích dải vải, xa tiền ngữ về đệm và ngay trước chủ đề chụp ảnh.",
+        "[2] sau cấm ép gáy/trang, vẫn nói tới đệm nhưng không liên kết trực tiếp tốt như [1], nơi vừa giới thiệu vật."
+      ],
+      "evidence": "Readers consulting fragile documents will be issued a padded support cushion at their assigned desk. [1]",
+      "evidenceVi": "Người tra cứu tài liệu dễ hỏng sẽ được cấp đệm hỗ trợ tại bàn được phân. [1]"
+    },
+    "v700-lr29-p7-05-q3": {
+      "sha": "964dd00359874707701863a86bf75e0a826eb474bd3e4f65af596f5ea38a1c04",
+      "why": "Yêu cầu tái sản xuất ảnh để bán phải được quản lý bộ sưu tập phê duyệt.",
+      "reasons": [
+        "Xin dải vải với nhân viên phòng không cần quản lý bộ sưu tập duyệt.",
+        "Chụp không đèn flash cho tham khảo được phép theo quy định.",
+        "Sử dụng đệm là biện pháp được cấp để đọc tài liệu, không cần duyệt riêng.",
+        "Đúng: Yêu cầu tái sản xuất ảnh để bán phải được quản lý bộ sưu tập phê duyệt."
+      ],
+      "evidence": "Photographing documents is permitted without flash, but any request to reproduce images for sale must be approved by the collection manager.",
+      "evidenceVi": "Chụp tài liệu không dùng đèn flash được phép, nhưng mọi yêu cầu tái sản xuất hình ảnh để bán phải được quản lý bộ sưu tập phê duyệt."
+    },
+    "v700-lr29-p7-06-q1": {
+      "sha": "54b96a579a86ddcda4feaf9432d3aa5615eae7e7927ccf533fee8f86548f6752",
+      "why": "Phiên dịch buổi thuyết trình chính thức do đơn vị riêng phụ trách; liên lạc viên không phải đảm nhiệm.",
+      "reasons": [
+        "Chuyển thông điệp đơn giản tới đơn vị trưng bày là nhiệm vụ liên lạc viên.",
+        "Đúng: Phiên dịch buổi thuyết trình chính thức do đơn vị riêng phụ trách; liên lạc viên không phải đảm nhiệm.",
+        "Chỉ đường khách tới khách sạn đối tác là công việc được nêu.",
+        "Giúp khách tìm phòng họp là nhiệm vụ liên lạc viên."
+      ],
+      "evidence": "They are not expected to interpret formal presentations or translate technical manuals, which are handled by a separate agency.",
+      "evidenceVi": "Họ không được kỳ vọng phiên dịch các buổi thuyết trình chính thức hay dịch tài liệu kỹ thuật, vì do một đơn vị riêng xử lý."
+    },
+    "v700-lr29-p7-06-q2": {
+      "sha": "df5b2e0bbcdd403cfcc810d8b47de4705dacf74da8ec43d2e6b8f7fa37c6068c",
+      "why": "Ứng viên phải giao tiếp tự tin bằng tiếng Anh và ít nhất một ngôn ngữ bổ sung.",
+      "reasons": [
+        "Không chỉ biết ngôn ngữ nước chủ nhà; yêu cầu tiếng Anh và thêm ít nhất một ngôn ngữ.",
+        "Không yêu cầu trình độ bản ngữ ba ngoại ngữ.",
+        "Không có yêu cầu chứng chỉ dịch thuật kỹ thuật, vì phần đó do đơn vị khác.",
+        "Đúng: Ứng viên phải giao tiếp tự tin bằng tiếng Anh và ít nhất một ngôn ngữ bổ sung."
+      ],
+      "evidence": "Applicants must communicate confidently in English and at least one additional language.",
+      "evidenceVi": "Ứng viên phải giao tiếp tự tin bằng tiếng Anh và ít nhất một ngôn ngữ khác."
+    },
+    "v700-lr29-p7-06-q3": {
+      "sha": "277fb3a28eae2a0afce3003c1ab7e8379885377ed59067433240cb4eaaad65f1",
+      "why": "Người được tuyển sẽ dự buổi phổ biến thông tin hai giờ trước khi hội chợ mở.",
+      "reasons": [
+        "Không có chuyến trao đổi văn hóa nước ngoài.",
+        "Không đưa vào khóa dịch thuật kỹ thuật vì nhiệm vụ này do đơn vị khác.",
+        "Đúng: Người được tuyển sẽ dự buổi phổ biến thông tin hai giờ trước khi hội chợ mở.",
+        "Kinh nghiệm phục vụ khách là lợi thế, không cần đào tạo một năm."
+      ],
+      "evidence": "Selected applicants will attend a two-hour briefing before the fair opens",
+      "evidenceVi": "Ứng viên được chọn sẽ dự buổi hướng dẫn kéo dài hai giờ trước khi hội chợ mở."
+    },
+    "v700-lr29-p7-07-q1": {
+      "sha": "aad05a041d70ad8b861a88f1ed5c92ecfcbf6e4af1c9cf55ec752cff0929e347",
+      "why": "Hủy trước 8 giờ, đã báo nhưng dưới 24 giờ, phí trả trước thành tín dụng không hoàn tiền, dùng cho lần tới trong 60 ngày.",
+      "reasons": [
+        "Tín dụng chỉ dùng trong 60 ngày, không vô thời hạn.",
+        "Không hoàn tiền mặt vì hủy trước dưới 24 giờ.",
+        "Khách đã báo hủy nên vẫn có tín dụng; chỉ không báo và vắng mặt mới không được.",
+        "Đúng: Hủy trước 8 giờ, đã báo nhưng dưới 24 giờ, phí trả trước thành tín dụng không hoàn tiền, dùng cho lần tới trong 60 ngày."
+      ],
+      "evidence": "For appointments canceled with shorter notice, the grooming fee paid in advance becomes a nonrefundable credit that may be applied to a future visit within 60 days. … No credit is issued if the client fails to arrive without contacting us.",
+      "evidenceVi": "Với hủy báo ngắn hơn, phí chăm sóc đã trả thành tín dụng không hoàn, dùng cho lần tới trong 60 ngày. Không cấp tín dụng nếu vắng mặt không liên hệ."
+    },
+    "v700-lr29-p7-07-q2": {
+      "sha": "435ec896040585a333b36bd701c52c36caa4d4e1a82f4a6c6005890d3e9c4e99",
+      "why": "Hội viên gói tháng được chuyển một lịch mỗi tháng sang thú cưng của người cùng hộ gia đình nếu dịch vụ cùng thời lượng.",
+      "reasons": [
+        "Đúng: Hội viên gói tháng được chuyển một lịch mỗi tháng sang thú cưng của người cùng hộ gia đình nếu dịch vụ cùng thời lượng.",
+        "Không yêu cầu thú thay thế lớn hơn về kích cỡ.",
+        "Không được chuyển cho hộ không liên quan, mà người cùng hộ.",
+        "Không kéo dài gấp đôi; thời lượng dịch vụ phải giống nhau."
+      ],
+      "evidence": "may transfer one appointment per month to another household member's pet, provided the replacement animal requires a service of the same duration.",
+      "evidenceVi": "Có thể chuyển một lịch mỗi tháng sang thú cưng của thành viên khác trong cùng hộ, miễn thú thay thế cần dịch vụ cùng thời lượng."
+    },
+    "v700-lr29-p7-07-q3": {
+      "sha": "3f7cef645b2c5b8649b295c32fcbd0fcd07a0dae56a3dc81dc34ca16030cc989",
+      "why": "Sắp xếp việc chuyển với nhóm lễ tân, không qua ứng dụng đặt lịch.",
+      "reasons": [
+        "Không thực hiện chuyển qua app; tạo tài khoản khác không phải quy trình.",
+        "60 ngày là hạn dùng tín dụng hủy muộn, không phải lịch chuyển.",
+        "Phải liên hệ, không tự bỏ đặt chỗ không báo.",
+        "Đúng: Sắp xếp việc chuyển với nhóm lễ tân, không qua ứng dụng đặt lịch."
+      ],
+      "evidence": "Transfers must be arranged with our reception team, not through the booking app.",
+      "evidenceVi": "Việc chuyển phải sắp xếp với nhóm lễ tân của chúng tôi, không qua ứng dụng đặt lịch."
+    },
+    "v700-lr29-p7-08-q1": {
+      "sha": "7e91d1d115c0f20460479fb1dffefdcb886e0e2768b26d98a348a2e8a31bfc7b",
+      "why": "Khách đã check-in trực tuyến có thể lấy chìa khóa ở quầy Express trong sảnh ga.",
+      "reasons": [
+        "Đúng: Khách đã check-in trực tuyến có thể lấy chìa khóa ở quầy Express trong sảnh ga.",
+        "Tài xế thêm phải thuộc đặt chỗ và xuất trình giấy phép; không tự có quyền Express nếu chưa đăng ký.",
+        "Trả xe phải đi khu kiểm tra, không nhận chìa khóa Express.",
+        "Khách phải có bằng lái và thẻ thanh toán để xác minh, không thiếu cả hai."
+      ],
+      "evidence": "Customers who have completed online check-in may collect their car keys at the Express counter in the station concourse.",
+      "evidenceVi": "Khách đã hoàn tất check-in trực tuyến có thể nhận chìa khóa xe ở quầy Express trong sảnh ga."
+    },
+    "v700-lr29-p7-08-q2": {
+      "sha": "65a7eb54e4a9242e52966fa72d6dc23a816c91e0b92d8cfaecd2df3da1e1a77e",
+      "why": "Cả người thuê chính lẫn tài xế thêm đều cần bằng lái, nhưng chỉ người thuê chính cần thẻ đã dùng đặt xe.",
+      "reasons": [
+        "Tài xế thêm phải xuất trình bằng lái của họ, không cần thẻ riêng; phương án đảo ngược.",
+        "Người thuê chính cũng phải có bằng lái, không chỉ tài xế bổ sung.",
+        "Thẻ không thay được bằng lái vì yêu cầu riêng biệt.",
+        "Đúng: Cả người thuê chính lẫn tài xế thêm đều cần bằng lái, nhưng chỉ người thuê chính cần thẻ đã dùng đặt xe."
+      ],
+      "evidence": "Please have both a driving license and the payment card used for the reservation available for verification. … Drivers added to the booking must also present their own licenses, but they do not need to present a separate payment card.",
+      "evidenceVi": "Hãy chuẩn bị bằng lái và thẻ thanh toán dùng đặt xe để xác minh. Tài xế thêm cũng phải trình bằng của mình, nhưng không cần thẻ thanh toán riêng."
+    },
+    "v700-lr29-p7-08-q3": {
+      "sha": "e92e3557934a2641fa4076695daa22ca9faedb5cbbdc321dd37bbc502355060b",
+      "why": "Khi trả xe hãy theo biển tới khu kiểm tra được chỉ định.",
+      "reasons": [
+        "Express là quầy lấy chìa khóa, không phải chỗ đỗ xe trả.",
+        "Quy định nói không đỗ tại bãi hành khách công cộng.",
+        "Đúng: Khi trả xe hãy theo biển tới khu kiểm tra được chỉ định.",
+        "Văn phòng chính cạnh sân ga 6 nhận khách chưa check-in, không phải nơi đỗ trả xe."
+      ],
+      "evidence": "When you return a vehicle, follow the signs to the inspection area; do not park it in the public passenger lot.",
+      "evidenceVi": "Khi trả xe, hãy đi theo biển tới khu kiểm tra; không đỗ tại bãi xe hành khách công cộng."
+    },
+    "v700-lr29-p7-09-q1": {
+      "sha": "603b0a9f791ce18ca0dbfa2e1333bdd6dc44c2fab62b60cbcfd7a0cdb7ecbf76",
+      "why": "Dù bỏ tên, mô tả hoạt động kinh doanh nhận ra được có thể tiết lộ khách nào, nên cần phê duyệt bằng văn bản.",
+      "reasons": [
+        "Không yêu cầu khách tự phân phát tập quảng cáo.",
+        "Không nói lời trích không tên tốn phí in hơn.",
+        "Không có quy định độ dài ba trang; mọi trích dẫn cần duyệt.",
+        "Đúng: Dù bỏ tên, mô tả hoạt động kinh doanh nhận ra được có thể tiết lộ khách nào, nên cần phê duyệt bằng văn bản."
+      ],
+      "evidence": "We need to obtain this approval even when the client's name is not printed, because the quotation may contain a recognizable description of their business activities.",
+      "evidenceVi": "Cần xin phê duyệt cả khi không in tên khách, vì lời trích có thể mô tả hoạt động kinh doanh có thể nhận ra."
+    },
+    "v700-lr29-p7-09-q2": {
+      "sha": "6a1a1b8d9c1725abdcb50d4aa62cf601813315b3604d276ebc51cb50d58b1092",
+      "why": "Nếu chỉnh sửa làm nghĩa thay đổi đáng kể, quản lý marketing phải xem lại văn bản sửa trước khi sử dụng.",
+      "reasons": [
+        "Đúng: Nếu chỉnh sửa làm nghĩa thay đổi đáng kể, quản lý marketing phải xem lại văn bản sửa trước khi sử dụng.",
+        "Không tự động đồng ý mà không đọc; phải review.",
+        "Không đề nghị nhà in bỏ tất cả lời trích.",
+        "Không đổi danh tính sang doanh nghiệp khác; mục tiêu kiểm đúng nội dung."
+      ],
+      "evidence": "If a client requests changes that alter the meaning substantially, ask the marketing manager to review the revised text before using it.",
+      "evidenceVi": "Nếu khách yêu cầu thay đổi làm nghĩa khác đáng kể, hãy nhờ quản lý marketing xem lại văn bản chỉnh sửa trước khi sử dụng."
+    },
+    "v700-lr29-p7-09-q3": {
+      "sha": "b37a12e2c87f00231347965357be903d52b50be6498905bb70e5f67aa9bf8af8",
+      "why": "Agreed in principle nghĩa đồng ý về nguyên tắc nhưng còn cần chốt chi tiết câu chữ và cách ghi nguồn bằng văn bản.",
+      "reasons": [
+        "Chưa có hợp đồng in hoàn tất; cần duyệt chính xác lời trích.",
+        "Đúng: Agreed in principle nghĩa đồng ý về nguyên tắc nhưng còn cần chốt chi tiết câu chữ và cách ghi nguồn bằng văn bản.",
+        "Không phải từ chối, ba khách đã đồng ý về nguyên tắc.",
+        "Không có thông tin thanh toán phí in."
+      ],
+      "evidence": "Three have agreed in principle to let us use brief quotations in our new marketing brochure. … Before any quotation is included, please send the exact wording and the intended attribution to the relevant client for written approval.",
+      "evidenceVi": "Ba khách đồng ý về nguyên tắc cho dùng trích dẫn ngắn trong tập quảng cáo mới. Trước khi đưa vào, gửi chính xác câu chữ và cách ghi nguồn dự kiến để khách duyệt bằng văn bản."
+    },
+    "v700-lr29-p7-10-q1": {
+      "sha": "6a64989f4da7ef7a310fe7d9670ef45440c34dd520c9e3e00abca4dc0361c0cd",
+      "why": "Mẫu yêu cầu thiết bị cần số gian trưng bày và bằng chứng đã đăng ký triển lãm để đặt trước giá.",
+      "reasons": [
+        "Đúng: Mẫu yêu cầu thiết bị cần số gian trưng bày và bằng chứng đã đăng ký triển lãm để đặt trước giá.",
+        "Nhà sản xuất đèn được duyệt chỉ liên quan thuê thiết bị ngoài, không phải thông tin đặt giá gỗ.",
+        "Không yêu cầu liệt kê mọi sản phẩm trưng bày.",
+        "Không yêu cầu địa chỉ khách sạn và hành trình."
+      ],
+      "evidence": "To reserve stands in advance, include your booth number and proof of exhibition registration in the equipment request form.",
+      "evidenceVi": "Để đặt trước giá, ghi số gian và bằng chứng đăng ký triển lãm vào biểu mẫu yêu cầu thiết bị."
+    },
+    "v700-lr29-p7-10-q2": {
+      "sha": "8e0582c3d806ae282da08ba2af0bfc1f92d523254be1a68907428725bc1e1e50",
+      "why": "Chính sách miễn phí không gồm đèn chiếu sáng và dây nối điện, phải thuê từ bên được duyệt.",
+      "reasons": [
+        "Một giá gỗ nhận 8 giờ đúng khung 7–9, nằm trong cho mượn miễn phí.",
+        "Một giá gỗ đã đặt là vật được chính sách cho mượn.",
+        "Giá thứ hai vẫn trong giới hạn hai nếu đủ điều kiện.",
+        "Đúng: Chính sách miễn phí không gồm đèn chiếu sáng và dây nối điện, phải thuê từ bên được duyệt."
+      ],
+      "evidence": "Our loan policy does not cover extension cords or lighting fixtures, which should be rented from an approved supplier.",
+      "evidenceVi": "Chính sách cho mượn không bao gồm dây nối hoặc thiết bị chiếu sáng, cần thuê từ nhà cung cấp được duyệt."
+    },
+    "v700-lr29-p7-11-q1": {
+      "sha": "7fac4cb1c77447e853ef544c7b49e0254dc43f1556eaeb32691d8695bd8067b1",
+      "why": "Các lớp lặp dùng cùng nội dung và tài liệu phát tay mỗi lần.",
+      "reasons": [
+        "Buổi sáng và chiều đều ba giờ, không khác thời lượng.",
+        "Không phải học tất cả lần lặp để hoàn thành; nội dung giống nhau.",
+        "Đúng: Các lớp lặp dùng cùng nội dung và tài liệu phát tay mỗi lần.",
+        "Lịch nêu cùng người dạy cho từng chủ đề lặp."
+      ],
+      "evidence": "The repeated classes cover identical content and use identical handouts.",
+      "evidenceVi": "Các lớp lặp bao gồm nội dung giống nhau và sử dụng tài liệu phát tay giống nhau."
+    },
+    "v700-lr29-p7-11-q2": {
+      "sha": "72e96c4a90bdd42e755fe6bd0e8cf9dab498febc4753ed2159244cf70ebb691d",
+      "why": "Writing clear executive summaries giúp tóm tắt báo cáo quý cho nhóm lãnh đạo.",
+      "reasons": [
+        "Quản lý phiên bản hồ sơ phục vụ theo dõi bản vẽ sửa, không phải tóm tắt lãnh đạo.",
+        "Biểu đồ tiếp cận không thuộc nhiệm vụ của Ms. Belo.",
+        "Đúng: Writing clear executive summaries giúp tóm tắt báo cáo quý cho nhóm lãnh đạo.",
+        "Đi công trường là lịch riêng của Belo, không có lớp kiểm tra công trường."
+      ],
+      "evidence": "Monday afternoon: Writing clear executive summaries (instructor L. Hwang) … I would like to improve how I summarize quarterly reports for our leadership team",
+      "evidenceVi": "Thứ Hai chiều: Viết bản tóm tắt điều hành rõ ràng. Tôi muốn cải thiện cách tóm tắt báo cáo quý cho nhóm lãnh đạo."
+    },
+    "v700-lr29-p7-11-q3": {
+      "sha": "532f149b9687309fd1c117a63112cb300537ec281005fc5d337101216f69ad43",
+      "why": "Thứ Hai chiều có viết tóm tắt, sau khi rời công trường; thứ Ba sáng quản lý phiên bản tài liệu, tránh chiều thứ Ba và sáng thứ Tư.",
+      "reasons": [
+        "Sáng thứ Hai bận công trường tới 13 giờ, sáng thứ Tư bận họp nhóm.",
+        "Đúng: Thứ Hai chiều có viết tóm tắt, sau khi rời công trường; thứ Ba sáng quản lý phiên bản tài liệu, tránh chiều thứ Ba và sáng thứ Tư.",
+        "Sáng thứ Tư không rảnh và lặp chủ đề viết, không có quản lý phiên bản trong cặp.",
+        "Chiều thứ Ba là biểu đồ không cần, trái mong tránh khung đó; chiều thứ Tư chỉ phục vụ quản lý phiên bản."
+      ],
+      "evidence": "Monday afternoon: Writing clear executive summaries (instructor L. Hwang) … Tuesday morning: Managing document versions (instructor F. Esmail) … I will be visiting a project site until 1 P.M. on Monday. … I have a team briefing on Wednesday morning and would prefer not to attend any workshop on Tuesday afternoon.",
+      "evidenceVi": "Thứ Hai chiều viết tóm tắt, thứ Ba sáng quản lý phiên bản. Tôi thăm công trường đến 13 giờ thứ Hai; họp nhóm sáng thứ Tư và muốn tránh lớp chiều thứ Ba."
+    },
+    "v700-lr29-p7-11-q4": {
+      "sha": "32c25dee4bac81666207f6df1c5179a2150b1e3442b5296a35a7afcd260dbafa",
+      "why": "Tamsin nói khả năng tiếp cận biểu đồ không thuộc nhiệm vụ hiện tại.",
+      "reasons": [
+        "Không có thông tin hủy lớp biểu đồ.",
+        "Không nêu yêu cầu kinh nghiệm nghề trước đây chỉ cho lớp biểu đồ.",
+        "Đúng: Tamsin nói khả năng tiếp cận biểu đồ không thuộc nhiệm vụ hiện tại.",
+        "Lớp theo lịch sáng/chiều trực tiếp, không nói chỉ học online."
+      ],
+      "evidence": "The accessibility of charts is not part of my current duties.",
+      "evidenceVi": "Khả năng tiếp cận biểu đồ không nằm trong nhiệm vụ hiện tại của tôi."
+    },
+    "v700-lr29-p7-11-q5": {
+      "sha": "6623dec9ba61f6fe7515c8ad89f7113c2edef2cf2e74f741d7260dd3ded5b0df",
+      "why": "Viết tóm tắt và quản lý phiên bản không phải lớp biểu đồ; cả hai đều không bắt buộc laptop.",
+      "reasons": [
+        "Lớp biểu đồ yêu cầu tự mang laptop và không cấp máy, nên không đúng.",
+        "Chỉ lớp biểu đồ bắt buộc laptop, hai lớp muốn học không yêu cầu.",
+        "Đúng: Viết tóm tắt và quản lý phiên bản không phải lớp biểu đồ; cả hai đều không bắt buộc laptop.",
+        "Không phải mua laptop từ đơn vị đào tạo."
+      ],
+      "evidence": "Laptops are essential only for the accessible charts session; computers are not provided there. … I would like to improve how I summarize quarterly reports for our leadership team, and I am also responsible for keeping track of revised drawing files",
+      "evidenceVi": "Laptop chỉ thiết yếu cho lớp biểu đồ tiếp cận, lớp đó không cung cấp máy. Tôi muốn cải thiện tóm tắt báo cáo cho lãnh đạo và theo dõi tệp bản vẽ đã chỉnh sửa."
+    },
+    "v700-lr29-p7-12-q1": {
+      "sha": "69a345c86a6a32ec2545ce06ceba40f02a20bafeb2e7db068332ee7e43c97ff5",
+      "why": "Xe trung chuyển Business District miễn phí từ sân phía bắc ga Dunhill Central tới Civic Plaza.",
+      "reasons": [
+        "Không có dịch vụ chở thiết bị miễn phí trong bảng.",
+        "Đúng: Xe trung chuyển Business District miễn phí từ sân phía bắc ga Dunhill Central tới Civic Plaza.",
+        "Tàu liên tỉnh được liệt kê giờ, không nói miễn phí ngày thứ Tư.",
+        "Taxi địa phương chỉ nêu thời gian di chuyển, không được nêu miễn phí."
+      ],
+      "evidence": "From Dunhill Central, the free Business District shuttle leaves the north forecourt",
+      "evidenceVi": "Từ Dunhill Central, xe trung chuyển Business District miễn phí khởi hành từ sân phía bắc."
+    },
+    "v700-lr29-p7-12-q2": {
+      "sha": "3f9fac6a4138a52af57f8d5ec9266d81d706dfefca5746b43110e6904bc7d977",
+      "why": "Tàu 208 đi lúc 7:25, trong khi Lionel có cuộc gọi bắt buộc 7:00–8:30, nên không thể lên tàu.",
+      "reasons": [
+        "Tàu 208 tới 9:05, sớm hơn buổi thuyết trình 11:30.",
+        "Đúng: Tàu 208 đi lúc 7:25, trong khi Lionel có cuộc gọi bắt buộc 7:00–8:30, nên không thể lên tàu.",
+        "Tàu 208 có dừng tại ga Dunhill Central.",
+        "Đây là dịch vụ ngày thường, ngày mai thứ Tư phù hợp."
+      ],
+      "evidence": "Service 208 departs Westport 7:25 A.M., arrives Dunhill Central 9:05 A.M. … I have a compulsory online call from 7 to 8:30 A.M., so I cannot board the 7:25 train.",
+      "evidenceVi": "Tàu 208 rời Westport lúc 7:25, tới Dunhill 9:05. Tôi có cuộc gọi trực tuyến bắt buộc 7–8:30 nên không lên tàu 7:25 được."
+    },
+    "v700-lr29-p7-12-q3": {
+      "sha": "3261e5ecf5ae42d44356b664876407f63cf874a190ae5b0039e6bdea833b85fd",
+      "why": "Thuyết trình 11:30, muốn tới trước ít nhất 10 phút nên hạn tới Civic Plaza là 11:20.",
+      "reasons": [
+        "Đúng: Thuyết trình 11:30, muốn tới trước ít nhất 10 phút nên hạn tới Civic Plaza là 11:20.",
+        "10:50 là giờ tàu 216 đến ga, chưa tới địa điểm họp.",
+        "11:45 là sau giờ thuyết trình, không đáp ứng.",
+        "11:30 là giờ bắt đầu, không phải hạn tới sớm mười phút."
+      ],
+      "evidence": "our client has moved the presentation to 11:30 A.M. at Civic Plaza. … reach the venue at least ten minutes before our presentation.",
+      "evidenceVi": "Khách đã chuyển thuyết trình sang 11:30 ở Civic Plaza. Tôi muốn tới địa điểm ít nhất mười phút trước giờ thuyết trình."
+    },
+    "v700-lr29-p7-12-q4": {
+      "sha": "ea68a26aedc98f5bdaf18958bb9431ed1718c62898d5dac7da4db07e6a66ff69",
+      "why": "216 tới 10:50, xe miễn phí kế tiếp 11:20 + 25 = 11:45, quá hạn 11:20. Taxi ngoài giờ cao điểm khoảng 15 phút, dự kiến tới 11:05 nếu đi ngay.",
+      "reasons": [
+        "Đúng: 216 tới 10:50, xe miễn phí kế tiếp 11:20 + 25 = 11:45, quá hạn 11:20. Taxi ngoài giờ cao điểm khoảng 15 phút, dự kiến tới 11:05 nếu đi ngay.",
+        "Đi tàu về Westport không giải quyết đến Civic Plaza.",
+        "Xe 11:20 tới 11:45, thậm chí trễ sau giờ thuyết trình 11:30, không chỉ thiếu giờ chuẩn bị.",
+        "Không thể lên chuyến 10:20 khi tàu mới tới 10:50."
+      ],
+      "evidence": "Service 216 departs Westport 9:10 A.M., arrives Dunhill Central 10:50 A.M. … the free Business District shuttle leaves the north forecourt at 9:20, 10:20, 11:20, 12:20, and 1:20 P.M. … The journey to the last stop, Civic Plaza, takes 25 minutes. … Local taxis usually take fifteen minutes to the plaza, except during the morning rush hour (7–9 A.M.) … our client has moved the presentation to 11:30 A.M. at Civic Plaza.",
+      "evidenceVi": "216 tới 10:50; xe miễn phí rời 9:20, 10:20, 11:20, 12:20, 13:20; tới Civic Plaza 25 phút. Taxi thường 15 phút, trừ cao điểm 7–9 giờ. Thuyết trình 11:30 tại Civic Plaza."
+    },
+    "v700-lr29-p7-12-q5": {
+      "sha": "751ed91ff9830ce13b1edfff56113d51014778d1869d3dc691459545356c7d33",
+      "why": "Thiết bị trình chiếu đã chờ sẵn tại địa điểm, nên Lionel không cần thêm thời gian chuẩn bị.",
+      "reasons": [
+        "Không nói Priya sẽ dời hẹn của khách; Lionel phải tới buổi sáng.",
+        "Lionel vẫn muốn trình bày, không bỏ buổi.",
+        "Đúng: Thiết bị trình chiếu đã chờ sẵn tại địa điểm, nên Lionel không cần thêm thời gian chuẩn bị.",
+        "Civic Plaza là điểm cuối xe trung chuyển, không nằm trong nhà ga."
+      ],
+      "evidence": "My presentation equipment is already waiting at the venue, so I won't need extra setup time.",
+      "evidenceVi": "Thiết bị thuyết trình đã có tại địa điểm nên tôi sẽ không cần thêm thời gian chuẩn bị."
+    },
+    "v700-lr29-p7-13-q1": {
+      "sha": "e7168403916667598bd67171a270350d03f3a3e51c29ac8a731d5e47e4eddd55",
+      "why": "Phí setup hình nhãn riêng là 65 đô la mỗi thiết kế, khác giá vật phẩm tính từng đơn vị.",
+      "reasons": [
+        "Hũ hổ phách tính theo từng chiếc giá 1,40, không theo số thiết kế.",
+        "Đúng: Phí setup hình nhãn riêng là 65 đô la mỗi thiết kế, khác giá vật phẩm tính từng đơn vị.",
+        "Nhãn giấy in tính 0,30 đô la mỗi chiếc, không phải theo số mẫu thiết kế.",
+        "Nắp tính 0,45 mỗi chiếc, không theo mẫu nhãn."
+      ],
+      "evidence": "Setup charge for custom label artwork: $65 per artwork design.",
+      "evidenceVi": "Phí thiết lập thiết kế nhãn riêng: 65 đô la cho mỗi mẫu thiết kế."
+    },
+    "v700-lr29-p7-13-q2": {
+      "sha": "f4439bedb60afdcab6b7dbd72aaf291994f620d74d3e14b68d49b06a8a819a80",
+      "why": "Giảm hũ, nắp và nhãn từ 300 xuống 240, nhưng có hai vị cần hai thiết kế in khác nhau.",
+      "reasons": [
+        "Đúng: Giảm hũ, nắp và nhãn từ 300 xuống 240, nhưng có hai vị cần hai thiết kế in khác nhau.",
+        "Địa chỉ vẫn trong vùng giao đô thị.",
+        "Vẫn cần nhãn giấy in, hai mẫu riêng khá quan trọng.",
+        "Vẫn dùng hũ hổ phách cùng loại và nắp giống nhau."
+      ],
+      "evidence": "We have decided to package our trial range in only 240 jars. … Please reduce the number of jars, lids, and paper labels accordingly. … The product will be sold in two flavors, each requiring a distinct label design; both flavors will use the same amber jars and lids.",
+      "evidenceVi": "Chúng tôi quyết đóng dòng thử chỉ 240 hũ, giảm hũ, nắp, nhãn tương ứng. Hai vị cần mẫu nhãn riêng; cùng dùng hũ hổ phách và nắp giống nhau."
+    },
+    "v700-lr29-p7-13-q3": {
+      "sha": "f58a6bc03473083bc6eef850ccbb575e0a8680782a59fd81d5da2435e1195036",
+      "why": "240 × (1,40 + 0,45 + 0,30) = 516; setup 2 × 65 = 130; giao 28, tổng 674 đô la.",
+      "reasons": [
+        "646 đô la là tổng tiền hàng và setup chưa cộng giao chuẩn 28.",
+        "803 không đúng số lượng sửa còn 240 và hai mẫu.",
+        "Đúng: 240 × (1,40 + 0,45 + 0,30) = 516; setup 2 × 65 = 130; giao 28, tổng 674 đô la.",
+        "609 chỉ tính 516 + 65 một mẫu + 28; thiếu phí thiết kế thứ hai."
+      ],
+      "evidence": "500 ml amber jar | $1.40 | 300 … Matching lid with tamper seal | $0.45 | 300 … Printed paper label | $0.30 | 300 … Setup charge for custom label artwork: $65 per artwork design. … Standard metropolitan delivery is $28. … only 240 jars. … two flavors, each requiring a distinct label design",
+      "evidenceVi": "Hũ 1,40, nắp 0,45, nhãn giấy 0,30 mỗi chiếc; báo giá gốc 300. Setup 65/mẫu, giao đô thị 28. Đơn đổi 240 hũ và hai vị có hai mẫu nhãn."
+    },
+    "v700-lr29-p7-13-q4": {
+      "sha": "968af529dbbe63557a1bcf16a0537416e4cb8d63ac794f3abd3a92ee25ea384b",
+      "why": "Một phần thông tin dinh dưỡng vượt vùng in, thiết kế berry cần chỉnh lề văn bản.",
+      "reasons": [
+        "Không có giới hạn số lượng bị vượt quá, số lượng đã giảm.",
+        "Đúng: Một phần thông tin dinh dưỡng vượt vùng in, thiết kế berry cần chỉnh lề văn bản.",
+        "Hũ hổ phách không được nói là hết hàng.",
+        "Cả hai tệp đã nhận; lemon phù hợp, berry cần sửa."
+      ],
+      "evidence": "Thank you for the two artwork files. … The berry design needs a small adjustment to the text margin because some of the nutritional information extends beyond the printable area.",
+      "evidenceVi": "Cảm ơn hai tệp mẫu. Thiết kế berry cần điều chỉnh nhỏ lề văn bản vì một số thông tin dinh dưỡng nằm ngoài vùng in."
+    },
+    "v700-lr29-p7-13-q5": {
+      "sha": "9fb8fd0b9d71abbc414fa9eaee3d8fd077acc6bbdf026cb006e61ebb97d4d98f",
+      "why": "Chu kỳ 8 ngày làm việc sau duyệt; hai mẫu đợi duyệt chung để toàn bộ đơn vào sản xuất cùng ngày.",
+      "reasons": [
+        "Tệp lemon đạt yêu cầu nhưng vẫn đợi duyệt đồng thời cả hai mẫu.",
+        "Yêu cầu báo giá chưa đủ; thời gian tính sau duyệt thiết kế.",
+        "Không bắt đầu trước khi berry được sửa, trái quy trình.",
+        "Đúng: Chu kỳ 8 ngày làm việc sau duyệt; hai mẫu đợi duyệt chung để toàn bộ đơn vào sản xuất cùng ngày."
+      ],
+      "evidence": "Orders are normally completed within 8 business days after artwork approval. … We will wait to approve both designs together so that your entire order enters production on the same date.",
+      "evidenceVi": "Đơn bình thường hoàn thành trong 8 ngày làm việc sau khi duyệt thiết kế. Chúng tôi sẽ chờ duyệt cả hai thiết kế cùng lúc để toàn bộ đơn vào sản xuất cùng ngày."
+    },
+    "v700-lr29-p7-14-q1": {
+      "sha": "b42a642ab19b2812301d883e0d007d7612bae44af3a32789b4be18b2cc6597e4",
+      "why": "Thú phải được bác sĩ của mạng lưới khám trực tiếp trong 30 ngày lịch trước ngày hẹn từ xa.",
+      "reasons": [
+        "Việc từng dùng cổng không quyết định thú đủ điều kiện.",
+        "Không phụ thuộc chủ nuôi đăng ký bao nhiêu động vật.",
+        "Không có quy định chỉ đặt cuối tuần.",
+        "Đúng: Thú phải được bác sĩ của mạng lưới khám trực tiếp trong 30 ngày lịch trước ngày hẹn từ xa."
+      ],
+      "evidence": "A remote follow-up appointment is available only to clients whose animal has had an in-person examination with one of our veterinarians within the previous 30 calendar days.",
+      "evidenceVi": "Tái khám từ xa chỉ dành cho khách có thú được bác sĩ thú y của chúng tôi khám trực tiếp trong 30 ngày lịch trước đó."
+    },
+    "v700-lr29-p7-14-q2": {
+      "sha": "ad6496747fe685a2ff3c89f3a377b6f262f22c5172bc5e8614cf64142b339f04",
+      "why": "May 6 tới June 3: từ 6/5 tới 31/5 là 25 ngày, thêm 3 ngày tháng Sáu = 28 ngày đã trôi qua.",
+      "reasons": [
+        "Đúng: May 6 tới June 3: từ 6/5 tới 31/5 là 25 ngày, thêm 3 ngày tháng Sáu = 28 ngày đã trôi qua.",
+        "24 thấp hơn khoảng thực tế bốn ngày.",
+        "32 là khoảng từ 6/5 tới 7/6, không phải lịch 3/6.",
+        "35 không khớp hai mốc ghi trong hồ sơ."
+      ],
+      "evidence": "Most recent in-person examination by VetCare: May 6 … Requested remote date: June 3, 3 P.M.",
+      "evidenceVi": "Khám trực tiếp gần nhất tại VetCare ngày 6/5. Hẹn từ xa yêu cầu ngày 3/6 lúc 15 giờ."
+    },
+    "v700-lr29-p7-14-q3": {
+      "sha": "229aec80921e642b1e8344f1131e79dcb7ba047ee8bd7c824f4622d054331b41",
+      "why": "Từ 6/5 tới 7/6 là 32 ngày, vượt ngưỡng 30 ngày tính theo ngày diễn ra video, nên lịch mới không đủ điều kiện.",
+      "reasons": [
+        "Đúng: Từ 6/5 tới 7/6 là 32 ngày, vượt ngưỡng 30 ngày tính theo ngày diễn ra video, nên lịch mới không đủ điều kiện.",
+        "Không có thông tin bác sĩ không làm ngày 7/6; lý do theo chính sách đủ điều kiện.",
+        "Có thể đăng ký qua điện thoại hoặc cổng, không chỉ qua điện thoại.",
+        "7/6 đúng là bốn ngày sau hẹn ban đầu, nhưng lý do từ chối phải tính từ lần khám trực tiếp, không phải khoảng dời hẹn."
+      ],
+      "evidence": "within the previous 30 calendar days. … Most recent in-person examination by VetCare: May 6 … eligibility must be assessed based on the date the video appointment will take place, not the date on which it is reserved. … Is it possible to switch the consultation to June 7",
+      "evidenceVi": "Trong 30 ngày lịch trước đó; lần khám trực tiếp gần nhất 6/5. Điều kiện tính theo ngày tư vấn video diễn ra, không phải ngày đặt. Có thể chuyển tư vấn tới ngày 7/6 không?"
+    },
+    "v700-lr29-p7-14-q4": {
+      "sha": "8006d6dc173845d5fc6b73aee4bb4fe21cc48b50118a0d813b5f4cc4a5878ea5",
+      "why": "Nếu bác sĩ xác định cần khám trực tiếp mới, phí 35 đô la có thể dùng khấu trừ cho lần khám đặt trong vòng bảy ngày.",
+      "reasons": [
+        "Không cho phép vô hạn hẹn video sau khi đã cần khám mới.",
+        "Không cam kết hoàn tiền mặt lập tức.",
+        "Không nói phí tự tăng gấp đôi.",
+        "Đúng: Nếu bác sĩ xác định cần khám trực tiếp mới, phí 35 đô la có thể dùng khấu trừ cho lần khám đặt trong vòng bảy ngày."
+      ],
+      "evidence": "If the treating veterinarian determines that a new physical examination is necessary during the call, the $35 fee may be applied toward an in-person visit booked within seven days",
+      "evidenceVi": "Nếu bác sĩ điều trị xác định cần khám trực tiếp mới trong cuộc gọi, phí 35 đô la có thể được dùng khấu trừ cho lần khám trực tiếp đặt trong vòng bảy ngày."
+    },
+    "v700-lr29-p7-14-q5": {
+      "sha": "a281aa330d28681563d9d6f07a02d68ab467cc5b4ba6be59569188e33b933f49",
+      "why": "Devon trả lời sẽ giữ giờ hôm nay, nghĩa giữ cuộc hẹn gốc 15 giờ ngày 3/6.",
+      "reasons": [
+        "Không hủy toàn bộ điều trị của Basil.",
+        "Đúng: Devon trả lời sẽ giữ giờ hôm nay, nghĩa giữ cuộc hẹn gốc 15 giờ ngày 3/6.",
+        "Không xin hoàn phí cổng với lễ tân.",
+        "Cổng đã từ chối ngày 7/6 và Devon không đặt lại."
+      ],
+      "evidence": "2:14 P.M. Devon: Understood. I will keep today's time.",
+      "evidenceVi": "14:14 Devon: Hiểu rồi. Tôi sẽ giữ giờ hôm nay."
+    },
+    "v700-lr29-p7-15-q1": {
+      "sha": "19ff493c627c984008805087871a01fc1f123e8a841d78a36783caa6beb0c439",
+      "why": "Tính mức giảm dựa trên kWh tiêu thụ giữa hai quý, không phải số tiền.",
+      "reasons": [
+        "Không dùng số nhân viên để quyết định giảm năng lượng.",
+        "Không dùng tiền hóa đơn, dù tiền tăng do biểu giá.",
+        "Đúng: Tính mức giảm dựa trên kWh tiêu thụ giữa hai quý, không phải số tiền.",
+        "Tiền thuê hàng năm không liên quan tiêu chí đủ điều kiện."
+      ],
+      "evidence": "Reductions are calculated using kilowatt-hours (kWh), not monetary charges.",
+      "evidenceVi": "Mức giảm được tính bằng kilowatt-giờ (kWh), không phải số tiền phải trả."
+    },
+    "v700-lr29-p7-15-q2": {
+      "sha": "1220581acef72eb0ce29796b77c0f954f7429e17ede3b318a02cb29c6d743c35",
+      "why": "Từ 2.000 xuống 1.760 kWh, giảm 240/2.000 = 12%.",
+      "reasons": [
+        "Đúng: Từ 2.000 xuống 1.760 kWh, giảm 240/2.000 = 12%.",
+        "10% là ngưỡng giảm tối thiểu, không phải mức thực tế.",
+        "15% là tỷ lệ hưởng tín dụng cho hóa đơn, không phải lượng giảm.",
+        "5% không đúng dữ liệu chênh lệch 240 kWh."
+      ],
+      "evidence": "Usage: 2,000 kWh … Usage: 1,760 kWh",
+      "evidenceVi": "Mức dùng quý trước 2.000 kWh; quý hiện tại 1.760 kWh."
+    },
+    "v700-lr29-p7-15-q3": {
+      "sha": "fc8bd0f63fd7e3bdbdbdfa1c14ea6417e81a167414cfc5457a0e57d37037cf12",
+      "why": "Giảm 12% đủ ngưỡng 10%; 15% hóa đơn hiện tại 610 = 91,50, nhưng tín dụng tối đa 80 đô la nên nhận 80 nếu đủ điều kiện.",
+      "reasons": [
+        "87 đô la là 15% hóa đơn trước 580, sai kỳ và vượt trần.",
+        "Đúng: Giảm 12% đủ ngưỡng 10%; 15% hóa đơn hiện tại 610 = 91,50, nhưng tín dụng tối đa 80 đô la nên nhận 80 nếu đủ điều kiện.",
+        "0 không đúng nếu các điều kiện khác đáp ứng; hóa đơn tiền tăng không loại vì lượng kWh giảm đủ.",
+        "91,50 là số tính chưa áp trần 80 đô la."
+      ],
+      "evidence": "receive a credit of 15% of their current quarter’s electricity bill if they reduce their usage by at least 10% … The maximum credit is $80 per tenant per quarter. … Usage: 2,000 kWh … Usage: 1,760 kWh … Total electricity charge: $610",
+      "evidenceVi": "Nhận tín dụng 15% hóa đơn quý hiện nếu giảm ít nhất 10%; tối đa 80 đô la mỗi quý. Dùng điện giảm 2.000 xuống 1.760 kWh; tiền điện hiện 610 đô la."
+    },
+    "v700-lr29-p7-15-q4": {
+      "sha": "621afa9b37751ef1cdd9912659f7b210ab4441875be4661db391ba6c48fa773a",
+      "why": "Sáng thứ Ba tới cửa hàng đóng để đào tạo nhân viên, không phục vụ khách nên thuận tiện kiểm tra thiết bị.",
+      "reasons": [
+        "Không nói biểu giá hạ lúc đào tạo, chỉ hóa đơn hiện tăng.",
+        "Đúng: Sáng thứ Ba tới cửa hàng đóng để đào tạo nhân viên, không phục vụ khách nên thuận tiện kiểm tra thiết bị.",
+        "Không có quy định thanh tra chỉ làm thứ Ba.",
+        "Không đề nghị lùi hạn sang tháng sau, hạn nộp hóa đơn 15/10."
+      ],
+      "evidence": "Our shop will be closed for staff training next Tuesday morning, which would be a convenient opportunity for the requested equipment check.",
+      "evidenceVi": "Cửa hàng chúng tôi sẽ đóng vào sáng thứ Ba tới để đào tạo nhân viên, thuận tiện cho việc kiểm tra thiết bị được yêu cầu."
+    },
+    "v700-lr29-p7-15-q5": {
+      "sha": "8b11bd8c02faadbe24fdd86b24072f9150e953f3a0957ef789891af9c884e6e3",
+      "why": "Tín dụng áp dụng trừ vào hóa đơn quý kế tiếp, không trả tiền mặt.",
+      "reasons": [
+        "Đúng: Tín dụng áp dụng trừ vào hóa đơn quý kế tiếp, không trả tiền mặt.",
+        "Không miễn tiền thuê tự động cho năm sau, khuyến khích liên quan điện.",
+        "Nguồn loại trừ thanh toán tiền mặt.",
+        "Không giảm vĩnh viễn biểu giá khu vực, chỉ tín dụng riêng cho quý đủ điều kiện."
+      ],
+      "evidence": "The credit is applied toward the next quarterly invoice; cash payment is not offered.",
+      "evidenceVi": "Khoản tín dụng được khấu trừ vào hóa đơn quý tiếp theo; không thanh toán bằng tiền mặt."
+    }
+  }
+}

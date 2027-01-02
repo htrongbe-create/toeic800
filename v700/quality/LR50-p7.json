@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "exam": "LR50",
+  "part": 7,
+  "reviewed": 29,
+  "rows": {
+    "v700-lr50-p7-01-q1": {
+      "sha": "25c3aa9989730c85a02ec5009f2d45b614cf334f72baff3d2b1c0d57f69f1ed4",
+      "why": "Điểm lấy nước ở lối vào phía bắc tạm ngừng để được thay bộ lọc.",
+      "reasons": [
+        "Không thông báo di chuyển toàn bộ lối vào phía bắc.",
+        "Mái che xe đạp là địa điểm thay thế hiện có, không đang xây.",
+        "Đúng: Điểm lấy nước ở lối vào phía bắc tạm ngừng để được thay bộ lọc.",
+        "Không liên quan lịch vệ sinh xe đạp hằng tuần."
+      ],
+      "evidence": "The refill point at the north entrance is temporarily unavailable while its filter is replaced.",
+      "evidenceVi": "Điểm lấy nước ở lối vào phía bắc tạm thời không sử dụng được trong khi thay bộ lọc."
+    },
+    "v700-lr50-p7-01-q2": {
+      "sha": "486b134e702245cd21818669f23cd032bc05a882e107552084821685b80e6a3d",
+      "why": "Khách được chỉ dẫn sử dụng điểm lấy nước cạnh mái che xe đạp để thay thế.",
+      "reasons": [
+        "Không thể dùng điểm lấy nước ở lối vào đang sửa.",
+        "Không hướng dẫn khách vào văn phòng quản lý cơ sở.",
+        "Điểm phía bắc đang ngừng hoạt động nên không dùng được.",
+        "Đúng: Khách được chỉ dẫn sử dụng điểm lấy nước cạnh mái che xe đạp để thay thế."
+      ],
+      "evidence": "Visitors should use the refill point beside the bicycle shelter instead.",
+      "evidenceVi": "Thay vào đó, khách nên dùng điểm lấy nước cạnh mái che xe đạp."
+    },
+    "v700-lr50-p7-01-q3": {
+      "sha": "773c4a460da549bceba3f0e720a08f9c803c7c309fe472693d7b02635996aa0e",
+      "why": "Nước ở cả hai trạm thường được đội quản lý cơ sở kiểm tra mỗi tuần một lần.",
+      "reasons": [
+        "Không chỉ kiểm tra nước sau khi sửa xong.",
+        "Thông báo nêu kiểm tra theo tuần, không phải tháng.",
+        "Đúng: Nước ở cả hai trạm thường được đội quản lý cơ sở kiểm tra mỗi tuần một lần.",
+        "Kiểm tra hằng năm thưa hơn tần suất công bố."
+      ],
+      "evidence": "Water from both stations is normally tested every week by the facilities team.",
+      "evidenceVi": "Nước từ cả hai trạm thường được đội quản lý cơ sở kiểm tra mỗi tuần."
+    },
+    "v700-lr50-p7-02-q1": {
+      "sha": "9ac65b6fd48679d4b24b1f23954fa0f094ef6ee294387c529aefead7f87467f8",
+      "why": "Các vách ngăn bảo vệ cốc gốm khi đóng gói, thay việc bọc riêng từng cốc trong giấy.",
+      "reasons": [
+        "Vách ngăn dùng cho cốc gốm, không phải tài liệu giấy.",
+        "Không dùng vách ngăn để trưng bày cốc tại showroom.",
+        "Đúng: Các vách ngăn bảo vệ cốc gốm khi đóng gói, thay việc bọc riêng từng cốc trong giấy.",
+        "Không có mục đích thay đổi hoặc cải thiện màu cốc."
+      ],
+      "evidence": "Please use them when packing the ceramic mugs rather than wrapping each mug separately in paper.",
+      "evidenceVi": "Hãy sử dụng các vách ngăn khi đóng gói cốc gốm thay cho việc bọc riêng từng cốc trong giấy."
+    },
+    "v700-lr50-p7-02-q2": {
+      "sha": "ed0b4a8b66d1e2931558a56f515a3c54cf49f5ff8077b1ccad3702c8357e8eb2",
+      "why": "Vách ngăn có kích thước vừa với thùng vận chuyển tiêu chuẩn chứa sáu món hàng.",
+      "reasons": [
+        "Không thiết kế vách ngăn cho tủ trưng bày gỗ.",
+        "Đúng: Vách ngăn có kích thước vừa với thùng vận chuyển tiêu chuẩn chứa sáu món hàng.",
+        "Vách ngăn dùng trong thùng, không phải lớp bọc cho một cốc.",
+        "Các thùng lớn hơn vẫn cần bọc từng cốc riêng."
+      ],
+      "evidence": "They are made to fit our standard six-item shipping boxes.",
+      "evidenceVi": "Chúng được chế tạo để vừa thùng vận chuyển tiêu chuẩn chứa sáu món hàng."
+    },
+    "v700-lr50-p7-02-q3": {
+      "sha": "67947475f4f06f4522b39f2d828efe966340eb19b41f3135a29359a712a9737c",
+      "why": "Do vách ngăn mới chỉ vừa thùng sáu món, thùng lớn hơn vẫn yêu cầu bọc bảo vệ riêng từng cốc.",
+      "reasons": [
+        "Thùng lớn không thể chỉ dùng các vách ngăn mới.",
+        "Không hướng dẫn cắt thùng lớn xuống kích thước nhỏ hơn.",
+        "Đúng: Do vách ngăn mới chỉ vừa thùng sáu món, thùng lớn hơn vẫn yêu cầu bọc bảo vệ riêng từng cốc.",
+        "Không có lý do hoặc yêu cầu vứt bỏ cốc."
+      ],
+      "evidence": "Larger boxes still require individual wrapping.",
+      "evidenceVi": "Các thùng lớn hơn vẫn cần bọc riêng từng món."
+    },
+    "v700-lr50-p7-03-q1": {
+      "sha": "1c2aa4ff3a0c1e4cd22605cc0a370481d09d6f630f64f08dc48b3fedf4c1b745",
+      "why": "Thành viên muốn đề xuất sách chưa có trong bộ sưu tập cần điền phiếu góp ý tại quầy.",
+      "reasons": [
+        "Không yêu cầu thành viên mua sách trước rồi đòi hoàn tiền.",
+        "Không hướng dẫn liên hệ trực tiếp nhà xuất bản.",
+        "Thành viên được đề xuất thêm sách, không phải loại bỏ sách hiện có.",
+        "Đúng: Thành viên muốn đề xuất sách chưa có trong bộ sưu tập cần điền phiếu góp ý tại quầy."
+      ],
+      "evidence": "Members are welcome to request books not currently in the collection. Please complete a suggestion card at the desk.",
+      "evidenceVi": "Thành viên được hoan nghênh đề xuất sách chưa có trong bộ sưu tập. Vui lòng điền phiếu góp ý tại quầy."
+    },
+    "v700-lr50-p7-03-q2": {
+      "sha": "44431d928c8775e32dc0f478ab436676b6e823aeba24ffc7c9ed99efd78e3c97",
+      "why": "Thủ thư xem xét tất cả các yêu cầu bổ sung sách vào cuối mỗi tháng.",
+      "reasons": [
+        "Đúng: Thủ thư xem xét tất cả các yêu cầu bổ sung sách vào cuối mỗi tháng.",
+        "Không chờ tới cuối năm mới xem xét.",
+        "Không có lịch xem xét mỗi sáng.",
+        "Không phản hồi từng phiếu ngay khi được gửi."
+      ],
+      "evidence": "The librarian reviews all requests at the end of each month",
+      "evidenceVi": "Thủ thư xem xét mọi yêu cầu vào cuối mỗi tháng."
+    },
+    "v700-lr50-p7-03-q3": {
+      "sha": "32049db044b7517f052bde56eb686dda65ecb915b52630bc5963505407b30802",
+      "why": "Thủ thư cân nhắc cả nhu cầu và ngân sách mua sách hiện có trước khi quyết định bổ sung.",
+      "reasons": [
+        "Không xem tuổi thành viên là tiêu chí mua sách.",
+        "Màu sắc bìa sách không được nêu làm tiêu chí.",
+        "Kiểu chữ trên phiếu không ảnh hưởng quyết định mua theo thông báo.",
+        "Đúng: Thủ thư cân nhắc cả nhu cầu và ngân sách mua sách hiện có trước khi quyết định bổ sung."
+      ],
+      "evidence": "taking account of demand and the available purchasing budget.",
+      "evidenceVi": "Có cân nhắc nhu cầu và ngân sách mua sách hiện có."
+    },
+    "v700-lr50-p7-04-q1": {
+      "sha": "0aca7fca89ca538e41b6fe091768a6b254e43e41f14dccf78bc814e9e5a64727",
+      "why": "Miro nhờ Elva đặt các thẻ ghi tên người tham dự lên bàn theo sơ đồ có sẵn.",
+      "reasons": [
+        "Sơ đồ chỗ ngồi đã được Miro chuẩn bị xong.",
+        "Không yêu cầu sắp xếp phần mềm đăng ký mới.",
+        "Đúng: Miro nhờ Elva đặt các thẻ ghi tên người tham dự lên bàn theo sơ đồ có sẵn.",
+        "Không yêu cầu Elva chuẩn bị thực đơn buổi trưa."
+      ],
+      "evidence": "The workshop seating chart is ready. Can you put the name cards on the tables?",
+      "evidenceVi": "Sơ đồ chỗ ngồi hội thảo đã sẵn sàng. Bạn có thể đặt thẻ tên trên bàn không?"
+    },
+    "v700-lr50-p7-04-q2": {
+      "sha": "d34597d2e26c5992de80bcd624c6ce6972386fe522de4c83a3e138030c08ff0d",
+      "why": "Elva chỉ đặt thẻ tên sau khi bộ phận đăng ký gửi danh sách người tham dự cuối cùng.",
+      "reasons": [
+        "Không đợi thông tin về chủ đề hội thảo.",
+        "Đúng: Elva chỉ đặt thẻ tên sau khi bộ phận đăng ký gửi danh sách người tham dự cuối cùng.",
+        "Không có báo giá cần xem trước khi đặt thẻ.",
+        "Không đợi đơn đặt bữa trưa để sắp chỗ."
+      ],
+      "evidence": "I can do that after the registration desk sends the final attendee list.",
+      "evidenceVi": "Tôi có thể làm việc đó sau khi bộ phận đăng ký gửi danh sách người tham dự cuối cùng."
+    },
+    "v700-lr50-p7-04-q3": {
+      "sha": "546e7a688b6569ae277bd7114d9c7fd1a597b9316c49d443b8b9f541156ea71c",
+      "why": "Công việc chuẩn bị bàn phải hoàn tất trước giờ ăn trưa; 11:00 là thời hạn dự kiến gửi danh sách.",
+      "reasons": [
+        "Đúng: Công việc chuẩn bị bàn phải hoàn tất trước giờ ăn trưa; 11:00 là thời hạn dự kiến gửi danh sách.",
+        "Không có hạn hai ngày sau cho việc chuẩn bị.",
+        "Không thể hoàn thành sắp chỗ sau khi hội thảo kết thúc.",
+        "Không nêu phải hoàn thành tối hôm trước."
+      ],
+      "evidence": "They expect to send it by 11:00. Setup needs to be finished before lunch.",
+      "evidenceVi": "Họ dự kiến gửi danh sách chậm nhất 11:00. Việc chuẩn bị phải xong trước bữa trưa."
+    },
+    "v700-lr50-p7-05-q1": {
+      "sha": "b7805ac35c3f3bc0bd0a850dd99e8c101194686b5c5c22b1f596cb9430dfcc82",
+      "why": "Chỗ đậu gần xưởng được dành riêng cho xe đang chờ kiểm định vào sáng thứ Sáu.",
+      "reasons": [
+        "Chỗ gần xưởng không dành chung cho mọi xe khách sáng thứ Sáu.",
+        "Đúng: Chỗ đậu gần xưởng được dành riêng cho xe đang chờ kiểm định vào sáng thứ Sáu.",
+        "Xe nhân viên hành chính không được nêu là nhóm ưu tiên.",
+        "Không có chỗ ưu tiên cho xe đạp giao hàng."
+      ],
+      "evidence": "The customer parking spaces closest to the workshop will be reserved for vehicles awaiting inspection on Friday morning.",
+      "evidenceVi": "Các chỗ đậu xe khách gần xưởng nhất được dành cho xe đang chờ kiểm định sáng thứ Sáu."
+    },
+    "v700-lr50-p7-05-q2": {
+      "sha": "1858e0382e04f1beb32f6898903d36ab5cc8a77226b15de5a71aad5482eca1e4",
+      "why": "Những khách hàng khác có thể đậu tại bãi xe nằm phía sau tòa nhà hành chính sáng hôm đó.",
+      "reasons": [
+        "Lối vào chỉ là nơi có biển chỉ hướng.",
+        "Chỗ ngay trước xưởng dành cho xe chờ kiểm định.",
+        "Không hướng dẫn khách đậu trên đường chính.",
+        "Đúng: Những khách hàng khác có thể đậu tại bãi xe nằm phía sau tòa nhà hành chính sáng hôm đó."
+      ],
+      "evidence": "Other customers may park in the lot behind the administrative building.",
+      "evidenceVi": "Những khách hàng khác có thể đậu ở bãi xe phía sau tòa nhà hành chính."
+    },
+    "v700-lr50-p7-05-q3": {
+      "sha": "048bc7ca930b7bda7de0dd2dfddde917e21c6cca3e56bbdbd689b5c9beeac1ba",
+      "why": "Các mũi tên chỉ hướng tạm tại lối xe vào giúp khách tìm đến khu đậu được chỉ định.",
+      "reasons": [
+        "Đúng: Các mũi tên chỉ hướng tạm tại lối xe vào giúp khách tìm đến khu đậu được chỉ định.",
+        "Không nói gửi bản đồ trực tuyến đến toàn bộ khách.",
+        "Không đóng cổng cố định để chỉ dẫn khu đậu.",
+        "Không hướng dẫn nghe điện thoại ghi âm."
+      ],
+      "evidence": "Follow the temporary arrows at the driveway entrance.",
+      "evidenceVi": "Hãy đi theo các mũi tên tạm thời ở lối xe vào."
+    },
+    "v700-lr50-p7-06-q1": {
+      "sha": "e3d140fb69ed0f4461d7249c9f31f74cbf8ebdc60dc15b41ee0a7df504185d53",
+      "why": "Các nhóm thủ công địa phương có thể nhận miễn phí phần da vụn còn lại từ xưởng.",
+      "reasons": [
+        "Không có thông báo mở lớp đào tạo thu phí.",
+        "Đúng: Các nhóm thủ công địa phương có thể nhận miễn phí phần da vụn còn lại từ xưởng.",
+        "Không tặng túi da thành phẩm cho các nhóm.",
+        "Không đề nghị cho nhận máy móc gia công da."
+      ],
+      "evidence": "Our leather offcuts are now available for local craft groups to collect at no charge.",
+      "evidenceVi": "Phần da vụn của chúng tôi hiện dành cho các nhóm thủ công địa phương đến nhận miễn phí."
+    },
+    "v700-lr50-p7-06-q2": {
+      "sha": "e00f0c28cc429f5bbd67bca57191e8f1047e0cb3e0053abeac578ce89291a8a6",
+      "why": "Nhóm đến nhận cần tự mang theo túi để đựng các mảnh da khác kích thước và màu sắc.",
+      "reasons": [
+        "Đúng: Nhóm đến nhận cần tự mang theo túi để đựng các mảnh da khác kích thước và màu sắc.",
+        "Không yêu cầu họ tự chuẩn bị thẻ nhận diện của xưởng.",
+        "Không yêu cầu đem thuốc nhuộm da tới.",
+        "Không nêu việc thu gom cần có bàn cắt."
+      ],
+      "evidence": "The pieces vary in size and color, and collectors should bring their own bags.",
+      "evidenceVi": "Các mảnh có kích thước và màu sắc khác nhau, người đến nhận nên tự mang túi."
+    },
+    "v700-lr50-p7-06-q3": {
+      "sha": "a149d394e5c539c4b5d0689fdb730efb3738ef52aef70f74d3b1b49c42aded64",
+      "why": "Liên lạc trước giúp xưởng dành sẵn một lượng vật liệu cho nhóm khi tới thu gom.",
+      "reasons": [
+        "Xưởng cho tới nhận, không nói giao từng túi tận nơi.",
+        "Da vụn được nhận miễn phí, không cần trả phí trước.",
+        "Đúng: Liên lạc trước giúp xưởng dành sẵn một lượng vật liệu cho nhóm khi tới thu gom.",
+        "Kích thước mảnh da vốn khác nhau, không cần làm bằng nhau."
+      ],
+      "evidence": "Please contact the workshop in advance so material can be set aside for your group.",
+      "evidenceVi": "Vui lòng liên hệ xưởng trước để vật liệu có thể được dành sẵn cho nhóm của bạn."
+    },
+    "v700-lr50-p7-07-q1": {
+      "sha": "a49c3f1a94511196071d66b9c66e8fec62bea207eead980139626da9a206cfde",
+      "why": "Mỗi mô hình thu nhỏ có một thẻ in nhỏ mô tả tỷ lệ và vật liệu chế tạo.",
+      "reasons": [
+        "Không có phiếu giảm giá đi kèm mô hình.",
+        "Đúng: Mỗi mô hình thu nhỏ có một thẻ in nhỏ mô tả tỷ lệ và vật liệu chế tạo.",
+        "Không kèm một bản sao mô hình kích thước lớn hơn.",
+        "Không nêu màn hình điện tử thay thẻ in."
+      ],
+      "evidence": "Each model will be accompanied by a small printed card describing its scale and materials.",
+      "evidenceVi": "Mỗi mô hình sẽ kèm thẻ in nhỏ mô tả tỷ lệ và vật liệu của nó."
+    },
+    "v700-lr50-p7-07-q2": {
+      "sha": "009b484714c195681d2077b0bc865bd938b367912d611226106911ee9daabac9",
+      "why": "Trước khi mở triển lãm cần kiểm tra xem mọi thẻ mô tả đều có thể nhìn và đọc rõ.",
+      "reasons": [
+        "Không yêu cầu kiểm tra khóa tủ vĩnh viễn.",
+        "Không liên quan đến phí vận chuyển các tủ.",
+        "Đúng: Trước khi mở triển lãm cần kiểm tra xem mọi thẻ mô tả đều có thể nhìn và đọc rõ.",
+        "Không nói kiểm tra khả năng bán các mô hình triển lãm."
+      ],
+      "evidence": "Please test the visibility of all cards before the exhibition opens.",
+      "evidenceVi": "Vui lòng kiểm tra khả năng nhìn thấy tất cả thẻ trước khi triển lãm mở cửa."
+    },
+    "v700-lr50-p7-07-q3": {
+      "sha": "4271e1e2af8b7f3a31827d81507957dd99e20341057f72f4a99829a1b4f3d16e",
+      "why": "[2] ngay sau câu giới thiệu printed card, These cards dẫn chiếu trực tiếp và giải thích cách bố trí nhãn ở câu kế.",
+      "reasons": [
+        "[3] sau chỉ dẫn đặt nhãn đọc được mà không mở tủ cũng có thể diễn giải lý do; tuy nhiên câu chuyển trực tiếp từ cards sang labels ít chặt hơn phương án [2].",
+        "[1] trước khi giới thiệu thẻ mô tả, These cards chưa có tiền ngữ phù hợp.",
+        "[4] đã kết thúc chỉ dẫn kiểm tra khả năng nhìn thấy, không phù hợp bằng đặt quy định trước khi kiểm tra.",
+        "Đúng: [2] ngay sau câu giới thiệu printed card, These cards dẫn chiếu trực tiếp và giải thích cách bố trí nhãn ở câu kế."
+      ],
+      "evidence": "Each model will be accompanied by a small printed card describing its scale and materials. [2] The labels should be positioned so they can be read without opening the cases.",
+      "evidenceVi": "Mỗi mô hình kèm thẻ in nhỏ mô tả tỷ lệ và vật liệu. [2] Nhãn cần được đặt sao cho đọc được mà không mở tủ."
+    },
+    "v700-lr50-p7-08-q1": {
+      "sha": "fe0052093a2a07ac2c1891711b834c478082f89130127d45272198b00b41ded2",
+      "why": "Sự kiện ngày mai sử dụng quầy cà phê chuyển tới sảnh lối vào thay vị trí hành lang cũ.",
+      "reasons": [
+        "Hành lang tuần trước sẽ được giữ thông thoáng, không đặt quầy cà phê.",
+        "Không di chuyển quầy ra bên ngoài địa điểm tổ chức.",
+        "Không đặt cà phê trong từng phòng họp.",
+        "Đúng: Sự kiện ngày mai sử dụng quầy cà phê chuyển tới sảnh lối vào thay vị trí hành lang cũ."
+      ],
+      "evidence": "The coffee station will be relocated to the entrance foyer for tomorrow’s event.",
+      "evidenceVi": "Quầy cà phê sẽ được chuyển đến sảnh lối vào cho sự kiện ngày mai."
+    },
+    "v700-lr50-p7-08-q2": {
+      "sha": "20253716b7d309ce509922e50a27d990ddf4e909a6efd2d60c400e61a7d6ed29",
+      "why": "Giữ hành lang thông thoáng nhằm bảo đảm lối đi tới các phòng họp không bị cản trở.",
+      "reasons": [
+        "Đúng: Giữ hành lang thông thoáng nhằm bảo đảm lối đi tới các phòng họp không bị cản trở.",
+        "Không nói đại biểu có thể ở hành lang cả ngày.",
+        "Không phục vụ cà phê tại mọi cửa phòng.",
+        "Không đề xuất xây dựng thêm phòng họp mới."
+      ],
+      "evidence": "The corridor will remain clear for access to the meeting rooms.",
+      "evidenceVi": "Hành lang sẽ được giữ thông thoáng để đi đến các phòng họp."
+    },
+    "v700-lr50-p7-08-q3": {
+      "sha": "1d872181363aa22eda492166ff47aa0218e023f248fddbe51e50de9c46b21420",
+      "why": "[2] ngay sau thông tin sảnh rộng hơn hành lang, therefore hợp lý khi giải thích sức chứa nhiều hàng chờ.",
+      "reasons": [
+        "[4] đứng sau câu về hành lang cũ nên đại từ It dễ bị hiểu là hành lang, không phải sảnh mới.",
+        "Đúng: [2] ngay sau thông tin sảnh rộng hơn hành lang, therefore hợp lý khi giải thích sức chứa nhiều hàng chờ.",
+        "[1] mới giới thiệu sảnh, chưa nêu khu vực này rộng hơn để làm căn cứ therefore.",
+        "[3] sau hướng dẫn nhận đồ giải khát; quan hệ nguyên nhân với chiều rộng không trực tiếp bằng [2]."
+      ],
+      "evidence": "This area is considerably wider than the corridor used last week. [2]",
+      "evidenceVi": "Khu vực này rộng hơn đáng kể so với hành lang được sử dụng tuần trước. [2]"
+    },
+    "v700-lr50-p7-09-q1": {
+      "sha": "9a68a4a8f6287a9b9b22c4770114f9147b39ddcb9759d0429faf40678a0b1c6c",
+      "why": "Cửa hàng nhận kiểm tra an toàn không cần hẹn trước từ 08:00 đến 09:00 vào ngày thường.",
+      "reasons": [
+        "Không cung cấp dịch vụ kiểm tra xe đạp lúc nửa đêm.",
+        "Không giới hạn việc kiểm tra sau 17:00.",
+        "Đúng: Cửa hàng nhận kiểm tra an toàn không cần hẹn trước từ 08:00 đến 09:00 vào ngày thường.",
+        "Không thông báo kiểm tra không hẹn vào mọi giờ cuối tuần."
+      ],
+      "evidence": "The workshop now offers safety checks without prior appointments between 08:00 and 09:00 on weekdays.",
+      "evidenceVi": "Xưởng hiện cung cấp kiểm tra an toàn không cần hẹn trước từ 08:00 đến 09:00 vào ngày thường."
+    },
+    "v700-lr50-p7-09-q2": {
+      "sha": "4348e6789620dd1aa645a402f11393d33174b96ed0801699a9541431299252ba",
+      "why": "Công việc sửa chữa phát hiện qua kiểm tra phải được khách đặt lịch riêng, không thuộc lượt kiểm tra.",
+      "reasons": [
+        "Không yêu cầu bỏ xe khi phát hiện lỗi.",
+        "Kiểm tra không hẹn không có nghĩa sửa ngay.",
+        "Đúng: Công việc sửa chữa phát hiện qua kiểm tra phải được khách đặt lịch riêng, không thuộc lượt kiểm tra.",
+        "Không yêu cầu kiểm tra lần hai trước khi đặt sửa."
+      ],
+      "evidence": "Repairs identified during a check must still be booked separately.",
+      "evidenceVi": "Việc sửa chữa xác định trong lúc kiểm tra vẫn phải được đặt lịch riêng."
+    },
+    "v700-lr50-p7-09-q3": {
+      "sha": "9d459a825b797769c71c4a470cc30ca4ed4c2b315e4c6375b2bc97902a5ec766",
+      "why": "Sau kiểm tra, khách nhận biên bản tóm tắt bằng văn bản những lỗi đã được phát hiện.",
+      "reasons": [
+        "Không cấp giấy phép lái xe cho khách.",
+        "Đúng: Sau kiểm tra, khách nhận biên bản tóm tắt bằng văn bản những lỗi đã được phát hiện.",
+        "Không có bản đồ đường bộ được cấp.",
+        "Kiểm tra xe không phải giao dịch mua xe mới."
+      ],
+      "evidence": "Customers will receive a written summary of any faults found.",
+      "evidenceVi": "Khách sẽ nhận bản tóm tắt bằng văn bản về mọi lỗi được phát hiện."
+    },
+    "v700-lr50-p7-10-q1": {
+      "sha": "baf526182fadcf3f5e1560a5c02dfab74a0b8e684c60230bd8f04879572d1565",
+      "why": "Đồng phục đặt trước thứ Tư sẽ có thể đến nhận vào thứ Hai tuần tới.",
+      "reasons": [
+        "Không nói đã sẵn sàng tối thứ Tư.",
+        "Không thông báo có thể nhận đồng phục thứ Sáu.",
+        "Đúng: Đồng phục đặt trước thứ Tư sẽ có thể đến nhận vào thứ Hai tuần tới.",
+        "14 ngày là thời hạn đổi đồ kể từ nhận, không phải thời gian chờ."
+      ],
+      "evidence": "Staff uniforms ordered before Wednesday will be available for collection next Monday.",
+      "evidenceVi": "Đồng phục nhân viên đặt trước thứ Tư sẽ sẵn sàng để nhận vào thứ Hai tới."
+    },
+    "v700-lr50-p7-10-q2": {
+      "sha": "6a18e01960fc33ba9183cee2ff24a6149aee35152b3bef38fb01497bf5e2cbf3",
+      "why": "Đồng phục vẫn chưa mặc và còn gắn nhãn ban đầu mới đủ điều kiện đổi trong 14 ngày sau khi nhận.",
+      "reasons": [
+        "Giặt nhiều lần không phải điều kiện được đổi.",
+        "Thời hạn đổi chỉ 14 ngày kể từ nhận, không phải hơn một tháng.",
+        "Đúng: Đồng phục vẫn chưa mặc và còn gắn nhãn ban đầu mới đủ điều kiện đổi trong 14 ngày sau khi nhận.",
+        "Tháo nhãn trái điều kiện phải còn nhãn gốc."
+      ],
+      "evidence": "Unworn uniforms with original labels still attached may be exchanged within 14 days of collection.",
+      "evidenceVi": "Đồng phục chưa mặc còn gắn nhãn gốc có thể đổi trong vòng 14 ngày kể từ khi nhận."
+    }
+  }
+}

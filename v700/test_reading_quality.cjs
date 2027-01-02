@@ -15,7 +15,7 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
  }
  assert.ok(view.versions('LR12').includes('r3'));assert.ok(view.versions('LR10').includes('r2'));assert.ok(view.versions('LR14').includes('r2'));
  const old=bank.find(g=>g.id==='v89-lr07-p5-30').questions[0];assert.ok(context.window.EC700Quality.view(old).options.every(o=>o.why?.length>20));
- const report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));assert.equal(report.parts['5'].withOptionReasons,1500);assert.equal(report.activeReadingRevisions,17);assert.equal(report.historicalReviewedCount,50+(m.readingDeepRevisions?.preservedArchivedQualityRows.length||0)+(m.readingDeepBatchRevisions?.preservedArchivedQualityRows.length||0)+(m.readingFollowupRevisions?.preservedArchivedQualityRows.length||0));
+ const report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));assert.equal(report.parts['5'].withOptionReasons,1500);assert.equal(report.activeReadingRevisions,17);assert.equal(report.historicalReviewedCount,50+(m.readingDeepRevisions?.preservedArchivedQualityRows.length||0)+(m.readingDeepBatchRevisions?.preservedArchivedQualityRows.length||0)+(m.readingFollowupRevisions?.preservedArchivedQualityRows.length||0)+(m.readingP7CompletionRevisions?.preservedArchivedQualityRows.length||0)+(m.readingGrammarCompletionRevisions?.preservedArchivedQualityRows.length||0));
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;let browser;
  try{
   browser=await chromium.launch({headless:true});const page=await browser.newPage({viewport:{width:390,height:844}});const errors=[];page.on('pageerror',e=>errors.push(e.message));

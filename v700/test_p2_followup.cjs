@@ -6,7 +6,7 @@ const label=(text,correct)=>String(text).replace(correct?/^\s*Đúng:\s*/i:/^\s*
  const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons,ctx=vm.createContext({window:{}});
  for(const f of ['v86/exam-v86-core.js','v700/revision-data.js','v700/revision-core.js','v700/part2-option-reasons.js','v700/quality-reviewed.js','v700/quality-engine.js'])vm.runInContext(await fs.readFile(path.join(root,f),'utf8'),ctx);
  const v=ctx.ECRevisionBank.build(bank,ctx.window.EC700Revisions),rich=q=>ctx.window.EC700Quality.view(q),report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));
- assert.equal(report.optionReasonsCount,10000);assert.equal(report.newlyReviewedCount,6481);assert.equal(report.historicalReviewedCount,88);assert.equal(report.parts['2'].newlyReviewed,552);assert.equal(report.parts['2'].withOptionReasons,1250);assert.equal(report.part2ReasonsSharedAcrossReviewRoutes,645);
+ assert.equal(report.optionReasonsCount,10000);assert.equal(report.newlyReviewedCount,8169);assert.equal(report.historicalReviewedCount,103);assert.equal(report.parts['2'].newlyReviewed,552);assert.equal(report.parts['2'].withOptionReasons,1250);assert.equal(report.part2ReasonsSharedAcrossReviewRoutes,645);
  const cohort=[];let corrected=0;
  for(const n of [2,3,4,5,15,16,17,18,19,20,21,22,23,24,27]){
   const exam='LR'+String(n).padStart(2,'0'),groups=v.resolve(exam).filter(g=>g.part===2),s=JSON.parse(await fs.readFile(path.join(__dirname,'quality',exam+'-p2.json'),'utf8'));
