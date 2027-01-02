@@ -72,7 +72,7 @@ function renderAnswers(){
 }
 async function showPage(n){
  if(!active||!isInt(n,1,active.m.pageCount))return;
- const a=active,seq=++pageSerial;pg=n;const p=a.m.pages[n-1],c=chapterOf(n);
+ const a=active,seq=++pageSerial;pg=n;try{localStorage.setItem(DB+':resume:'+a.m.id,String(n))}catch{}const p=a.m.pages[n-1],c=chapterOf(n);
  $('page').value=n;$('total').textContent=' / '+a.m.pageCount;$('page').max=a.m.pageCount;$('prev').disabled=n===1;$('next').disabled=n===a.m.pageCount;
  $('printed').textContent=p.label?'Trang in: '+p.label:'';$('chapter').value=c?String(c.start):'';$('chapter-note').textContent=c?('Trang PDF '+c.start+'–'+c.end):'';
  if(imgURL)URL.revokeObjectURL(imgURL);imgURL='';$('page-image').removeAttribute('src');$('ocr-text').textContent='Đang mở…';$('sheet').scrollTop=0;
@@ -82,7 +82,7 @@ async function showPage(n){
  if(seq!==pageSerial)return;
  state=sanitize(saved);lockPage(false);$('notes').value=state.notes;$('written').value=state.written;renderAnswers();
  try{let [image,ocr]=await Promise.all([a.z.read(p.image),a.z.read(p.ocr)]);if(seq!==pageSerial)return;imgURL=objectURL(image,'image/jpeg');$('page-image').src=imgURL;$('page-image').style.width=zoom+'%';$('ocr-text').textContent=encoder.decode(ocr)||'Không nhận dạng được chữ ở trang này.'}catch(e){if(seq===pageSerial){$('ocr-text').textContent='Không mở được trang: '+e.message;status(e.message)}}
- if(seq!==pageSerial)return;try{localStorage.setItem(DB+':resume:'+a.m.id,String(n))}catch{}
+ if(seq!==pageSerial)return;
  updateTracks(p,c);
 }
 function updateTracks(p,c){
