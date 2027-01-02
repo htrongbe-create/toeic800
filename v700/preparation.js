@@ -1,0 +1,124 @@
+'use strict';
+/* Private pack format: ZIP stored entries only, manifest describes local content.
+ * No network reads/writes. All archive content rendered as text or checked image/audio blob.
+ */
+const $=id=>document.getElementById(id);
+const MAX=512*1024*1024, encoder=new TextDecoder('utf-8',{fatal:true});
+const crcTable=Uint32Array.from({length:256},(_,x)=>{for(let k=0;k<8;k++)x=x&1?0xedb88320^(x>>>1):x>>>1;return x>>>0});
+function crc(bytes){let c=0xffffffff;for(const b of bytes)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0}
+async function slice(file,a,b){if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||a<0||b<a||b>file.size)throw Error('Vị trí tệp không hợp lệ');return new Uint8Array(await file.slice(a,b).arrayBuffer())}
+function view(b){return new DataView(b.buffer,b.byteOffset,b.byteLength)}
+async function openZip(file){
+ if(file.size<22||file.size>MAX)throw Error('Kích thước gói không hợp lệ (tối đa 512 MB).');
+ const start=Math.max(0,file.size-65557),tail=await slice(file,start,file.size),v=view(tail);let e=-1;
+ for(let i=tail.length-22;i>=0;i--)if(v.getUint32(i,true)===0x06054b50&&i+22+v.getUint16(i+20,true)===tail.length){e=i;break}
+ if(e<0||v.getUint16(e+4,true)||v.getUint16(e+6,true))throw Error('Không tìm thấy ZIP một phần.');
+ const n=v.getUint16(e+10,true),size=v.getUint32(e+12,true),off=v.getUint32(e+16,true);
+ if(!n||n>1000||n!==v.getUint16(e+8,true)||size>2e6||off+size>start+e)throw Error('Danh mục ZIP không hợp lệ.');
+ const raw=await slice(file,off,off+size),d=view(raw),entries=new Map();let p=0;
+ for(let k=0;k<n;k++){
+  if(p+46>raw.length||d.getUint32(p,true)!==0x02014b50)throw Error('Danh mục bị hỏng.');
+  const flags=d.getUint16(p+8,true),method=d.getUint16(p+10,true),checksum=d.getUint32(p+16,true),compressed=d.getUint32(p+20,true),len=d.getUint32(p+24,true),nm=d.getUint16(p+28,true),ex=d.getUint16(p+30,true),cm=d.getUint16(p+32,true),local=d.getUint32(p+42,true),end=p+46+nm+ex+cm;
+  if(end>raw.length||flags&1||method!==0||len!==compressed||local+30>off||len>32e6)throw Error('Gói không đúng định dạng cá nhân (ZIP stored).');
+  const name=encoder.decode(raw.slice(p+46,p+46+nm));
+  if(!/^(manifest\.json|pages\/\d{3}\.jpg|tracks\/\d{2}-\d{2}\.mp3|ocr\/\d{3}\.txt)$/.test(name)||entries.has(name))throw Error('Tên tệp không hợp lệ trong gói.');
+  entries.set(name,{local,len,checksum});p=end;
+ }
+ if(p!==raw.length)throw Error('Danh mục ZIP có dữ liệu thừa.');
+ return {file,entries,async read(name){
+  const z=entries.get(name);if(!z)throw Error('Thiếu tệp: '+name);
+  const h=await slice(file,z.local,z.local+30),q=view(h);
+  if(q.getUint32(0,true)!==0x04034b50||q.getUint16(8,true)!==0)throw Error('Tệp ZIP bị hỏng.');
+  const nn=q.getUint16(26,true),ee=q.getUint16(28,true),a=z.local+30+nn+ee;
+  if(a+z.len>off||encoder.decode(await slice(file,z.local+30,z.local+30+nn))!==name)throw Error('Tên hoặc vị trí tệp bị hỏng.');
+  const bytes=await slice(file,a,a+z.len);if(crc(bytes)!==z.checksum)throw Error('CRC sai: '+name);return bytes;
+ }};
+}
+const isInt=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
+function checkManifest(m,z){
+ if(m?.format!=='toeic-personal-v1'||!/^prep-[a-f0-9]{16}$/.test(m.id)||typeof m.title!=='string'||m.title.length>100||!isInt(m.pageCount,1,600)||!Array.isArray(m.pages)||m.pages.length!==m.pageCount||!Array.isArray(m.chapters)||!Array.isArray(m.tracks)||!Array.isArray(m.keyPages))throw Error('Manifest gói không hợp lệ.');
+ const seen=new Set(),trackSet=new Set();
+ for(let i=0;i<m.pages.length;i++){let p=m.pages[i], stem=String(i+1).padStart(3,'0');if(p.num!==i+1||p.image!=='pages/'+stem+'.jpg'||!z.entries.has(p.image)||p.ocr!=='ocr/'+stem+'.txt'||!z.entries.has(p.ocr)||typeof p.label!=='string'||p.label.length>30||!Array.isArray(p.tracks))throw Error('Trang không hợp lệ: '+(i+1))}
+ for(const t of m.tracks){if(!/^\d{2}-\d{2}$/.test(t.id)||t.path!=='tracks/'+t.id+'.mp3'||!z.entries.has(t.path)||trackSet.has(t.id))throw Error('Track không hợp lệ.');trackSet.add(t.id)}
+ for(const p of m.pages)if(p.tracks.some(t=>!trackSet.has(t)))throw Error('Trang chứa track không có trong gói.');
+ for(const c of m.chapters){if(typeof c.title!=='string'||c.title.length>150||!isInt(c.start,1,m.pageCount)||!isInt(c.end,c.start,m.pageCount)||seen.has(c.start)||!['listening','reading','other','answers'].includes(c.kind)||!isInt(c.unit,0,12))throw Error('Bài học không hợp lệ.');seen.add(c.start)}
+ if(m.chapters.some((c,i)=>i>0&&c.start<=m.chapters[i-1].end)||m.keyPages.some(n=>!isInt(n,1,m.pageCount))||new Set(m.keyPages).size!==m.keyPages.length)throw Error('Khoảng trang không hợp lệ.');
+ return m;
+}
+async function loadPack(file){const z=await openZip(file),m=checkManifest(JSON.parse(encoder.decode(await z.read('manifest.json'))),z);return {z,m}}
+const DB='toeic-personal-preparation-v1';
+let db;
+async function getDB(){
+ if(db)return db;return new Promise((ok,no)=>{let r=indexedDB.open(DB,1);r.onupgradeneeded=()=>{r.result.createObjectStore('packs',{keyPath:'id'});r.result.createObjectStore('work',{keyPath:'id'})};r.onerror=()=>no(r.error);r.onsuccess=()=>{db=r.result;ok(db)}})
+}
+async function idb(store,mode,fn){let d=await getDB();return new Promise((ok,no)=>{let t=d.transaction(store,mode),req=fn(t.objectStore(store));t.oncomplete=()=>ok(req.result);t.onerror=()=>no(t.error);t.onabort=()=>no(t.error||Error('Lưu bị hủy'))})}
+const packs=new Map(),work=new Map();let active=null,pg=1,zoom=100,pageSerial=0,audioSerial=0,keySerial=0,imgURL='',audioURL='',keyURL='',state,searchSerial=0,trackID='',pageReady=false;
+const status=t=>{$('status').textContent=t};
+function opt(text,value){let o=document.createElement('option');o.textContent=text;o.value=value;return o}
+function objectURL(bytes,type){return URL.createObjectURL(new Blob([bytes],{type}))}
+function refreshVolumes(){let s=$('volume');s.replaceChildren();for(const [id,p] of packs)s.append(opt(p.m.title,id));s.disabled=packs.size===0;$('forget').disabled=!packs.size;if(active)s.value=active.m.id}
+function chapterOf(p){return active.m.chapters.find(c=>p>=c.start&&p<=c.end)}
+const keyFor=(a,p)=>a.m.id+':'+p;
+function fresh(){return {count:10,answers:{},notes:'',written:''}}
+function sanitize(s){return {count:isInt(s?.count,1,50)?s.count:10,answers:Object.fromEntries(Object.entries(s?.answers||{}).filter(([k,v])=>/^\d{1,2}$/.test(k)&&isInt(+k,1,50)&&['A','B','C','D'].includes(v))),notes:typeof s?.notes==='string'?s.notes.slice(0,20000):'',written:typeof s?.written==='string'?s.written.slice(0,20000):''}}
+async function rememberPage(a,p,s){const id=keyFor(a,p),saved=sanitize(s);work.set(id,saved);try{await idb('work','readwrite',st=>st.put({id,...saved}));if(active===a&&pg===p)$('saved').textContent='Đã lưu bài làm trên thiết bị.'}catch{if(active===a&&pg===p)$('saved').textContent='Bài làm chỉ lưu trong phiên này (không ghi được vào thiết bị).'}}
+function lockPage(locked){pageReady=!locked;for(const id of ['count','set-count','notes','written'])$(id).disabled=locked;for(const b of $('answers').querySelectorAll('button'))b.disabled=locked}
+function renderAnswers(){
+ $('count').value=state.count;$('answers').replaceChildren();
+ for(let i=1;i<=state.count;i++){const row=document.createElement('div');row.className='answer';const n=document.createElement('span');n.textContent=i+'.';row.append(n);
+  for(let v of ['A','B','C','D']){let b=document.createElement('button');b.textContent=v;b.setAttribute('aria-label','Câu '+i+', '+v);b.setAttribute('aria-pressed',String(state.answers[i]===v));b.disabled=!pageReady;b.onclick=()=>{if(!pageReady)return;state.answers[i]===v?delete state.answers[i]:state.answers[i]=v;renderAnswers();rememberPage(active,pg,state)};row.append(b)}
+  $('answers').append(row);
+ }
+}
+async function showPage(n){
+ if(!active||!isInt(n,1,active.m.pageCount))return;
+ const a=active,seq=++pageSerial;pg=n;const p=a.m.pages[n-1],c=chapterOf(n);
+ $('page').value=n;$('total').textContent=' / '+a.m.pageCount;$('page').max=a.m.pageCount;$('prev').disabled=n===1;$('next').disabled=n===a.m.pageCount;
+ $('printed').textContent=p.label?'Trang in: '+p.label:'';$('chapter').value=c?String(c.start):'';$('chapter-note').textContent=c?('Trang PDF '+c.start+'–'+c.end):'';
+ if(imgURL)URL.revokeObjectURL(imgURL);imgURL='';$('page-image').removeAttribute('src');$('ocr-text').textContent='Đang mở…';$('sheet').scrollTop=0;
+ state=fresh();lockPage(true);$('notes').value='';$('written').value='';renderAnswers();$('saved').textContent='';
+ const mem=work.get(keyFor(a,n));let saved=mem;
+ if(!saved)try{saved=await idb('work','readonly',st=>st.get(keyFor(a,n)))}catch{}
+ if(seq!==pageSerial)return;
+ state=sanitize(saved);lockPage(false);$('notes').value=state.notes;$('written').value=state.written;renderAnswers();
+ try{let [image,ocr]=await Promise.all([a.z.read(p.image),a.z.read(p.ocr)]);if(seq!==pageSerial)return;imgURL=objectURL(image,'image/jpeg');$('page-image').src=imgURL;$('page-image').style.width=zoom+'%';$('ocr-text').textContent=encoder.decode(ocr)||'Không nhận dạng được chữ ở trang này.'}catch(e){if(seq===pageSerial){$('ocr-text').textContent='Không mở được trang: '+e.message;status(e.message)}}
+ if(seq!==pageSerial)return;try{localStorage.setItem(DB+':resume:'+a.m.id,String(n))}catch{}
+ updateTracks(p,c);
+}
+function updateTracks(p,c){
+ let s=$('track');s.replaceChildren(opt('Chọn bản ghi…',''));const linked=p.tracks;
+ if(linked.length){const g=document.createElement('optgroup');g.label='Track nhận dạng từ trang (đối chiếu nhãn)';for(const id of linked)g.append(opt(id,id));s.append(g)}
+ const unit=c?.kind==='listening'?String(c.unit).padStart(2,'0')+'-':null;
+ if(unit){const g=document.createElement('optgroup');g.label='Các track khác trong bài';for(const t of active.m.tracks.filter(t=>t.id.startsWith(unit)&&!linked.includes(t.id)))g.append(opt(t.id,t.id));if(g.children.length)s.append(g)}
+ const g=document.createElement('optgroup');g.label='Tất cả audio của tập';for(const t of active.m.tracks.filter(t=>!linked.includes(t.id)&&(!unit||!t.id.startsWith(unit))))g.append(opt(t.id,t.id));if(g.children.length)s.append(g);
+ s.value=trackID;$('track-note').textContent=linked.length?'Track được nhận dạng từ bản scan; vui lòng đối chiếu nhãn MP3 gốc.':unit?'Chưa xác nhận track cụ thể trên trang; chọn theo nhãn MP3 trong bài.':'Có thể mở bất kỳ track của tập.';
+}
+async function selectTrack(id){
+ const a=active,seq=++audioSerial,t=a?.m.tracks.find(x=>x.id===id);trackID=id;
+ $('audio').pause();$('audio').removeAttribute('src');$('audio').load();if(audioURL)URL.revokeObjectURL(audioURL);audioURL='';
+ if(!t)return;
+ try{let bytes=await a.z.read(t.path);if(seq!==audioSerial)return;audioURL=objectURL(bytes,'audio/mpeg');$('audio').src=audioURL;$('audio').playbackRate=+$('speed').value;$('track-note').textContent='Track '+id+' đã mở. Bấm phát để nghe audio gốc.'}catch(e){if(seq===audioSerial)$('track-note').textContent='Không mở được track: '+e.message}
+}
+function hideKey(){++keySerial;$('key-preview').hidden=true;$('key-image').removeAttribute('src');if(keyURL)URL.revokeObjectURL(keyURL);keyURL=''}
+async function switchPack(id){
+ const a=packs.get(id);if(!a)return;active=a;trackID='';++searchSerial;++pageSerial;lockPage(true);await selectTrack('');if(active!==a)return;hideKey();refreshVolumes();$('study').hidden=false;$('chapter').replaceChildren();
+ for(const c of a.m.chapters)$('chapter').append(opt(c.title,c.start));
+ $('key-control').hidden=!a.m.keyPages.length;$('keypage').replaceChildren(...a.m.keyPages.map(n=>opt('Trang PDF '+n,n)));
+ $('key-note').textContent=a.m.keyPages.length?'Các trang đáp án gốc có trong tài liệu. Mở trang tương ứng để tự đối chiếu; không sử dụng đáp án OCR chưa xác minh.':'PDF này chưa xác nhận có đáp án in kèm. Ghi bài làm riêng; không tự chấm hoặc suy đoán khóa đáp án.';
+ let n=1;try{n=+localStorage.getItem(DB+':resume:'+id)||1}catch{}
+ zoom=100;$('hits').replaceChildren();$('search').value='';await showPage(isInt(n,1,a.m.pageCount)?n:1);
+}
+$('open').onclick=async()=>{let list=[...$('pack').files];if(!list.length){status('Hãy chọn gói trước.');return}$('open').disabled=true;let results=[];
+ for(const f of list){try{let a=await loadPack(f);packs.set(a.m.id,a);let msg=a.m.title+': '+a.m.pageCount+' trang, '+a.m.tracks.length+' track';if($('remember').checked){try{await idb('packs','readwrite',st=>st.put({id:a.m.id,file:f}));msg+=' (đã lưu trên thiết bị)'}catch{msg+=' (chỉ mở phiên này; bộ nhớ không đủ hoặc bị chặn)'}}results.push(msg);if(!active)await switchPack(a.m.id)}catch(e){results.push(f.name+': '+e.message)}}
+ refreshVolumes();status(results.join(' • '));$('open').disabled=false;$('pack').value='';
+};
+$('volume').onchange=()=>switchPack($('volume').value);
+$('forget').onclick=async()=>{if(!active||!confirm('Bỏ bản tệp đã lưu trên thiết bị? Bài làm và ghi chú vẫn được giữ.'))return;let id=active.m.id;try{await idb('packs','readwrite',s=>s.delete(id));status('Đã bỏ bản tệp lưu; vẫn có thể học trong phiên này.')}catch(e){status('Không xóa được bản tệp lưu: '+e.message)}};
+$('prev').onclick=()=>showPage(pg-1);$('next').onclick=()=>showPage(pg+1);$('page').onchange=()=>{let n=+$('page').value;if(isInt(n,1,active.m.pageCount))showPage(n);else $('page').value=pg};$('chapter').onchange=()=>showPage(+$('chapter').value);
+$('minus').onclick=()=>{$('page-image').style.width=(zoom=Math.max(80,zoom-20))+'%'};$('plus').onclick=()=>{$('page-image').style.width=(zoom=Math.min(260,zoom+20))+'%'};
+$('track').onchange=()=>selectTrack($('track').value);$('rewind').onclick=()=>{$('audio').currentTime=Math.max(0,$('audio').currentTime-5)};$('speed').onchange=()=>{$('audio').playbackRate=+$('speed').value};
+$('set-count').onclick=()=>{if(!pageReady)return;let n=+$('count').value;if(!isInt(n,1,50))return;state.count=n;renderAnswers();rememberPage(active,pg,state)};
+for(const [id,k] of [['notes','notes'],['written','written']])$(id).oninput=()=>{if(!state||!pageReady)return;state[k]=$(id).value;rememberPage(active,pg,state)};
+$('show-key').onclick=async()=>{const a=active,n=+$('keypage').value;if(!a?.m.keyPages.includes(n))return;hideKey();const seq=++keySerial;try{let b=await a.z.read(a.m.pages[n-1].image);if(seq!==keySerial)return;keyURL=objectURL(b,'image/jpeg');$('key-image').src=keyURL;$('key-preview').hidden=false}catch(e){status(e.message)}};$('hide-key').onclick=hideKey;
+$('find').onclick=async()=>{const a=active,q=$('search').value.trim().toLowerCase(),seq=++searchSerial;let hits=$('hits');hits.replaceChildren();if(!q||!a)return;hits.textContent='Đang tìm…';let matches=[];for(const p of a.m.pages){if(seq!==searchSerial||a!==active)return;try{let t=encoder.decode(await a.z.read(p.ocr));if(t.toLowerCase().includes(q))matches.push(p.num)}catch{}}if(seq!==searchSerial||a!==active)return;hits.replaceChildren();let label=document.createElement('p');label.textContent=matches.length+' trang có kết quả OCR';hits.append(label);for(let n of matches){let b=document.createElement('button');b.textContent='Trang '+n;b.onclick=()=>showPage(n);hits.append(b)}};
+(async()=>{try{let rows=await idb('packs','readonly',st=>st.getAll());for(let row of rows){try{const a=await loadPack(row.file);packs.set(a.m.id,a)}catch{}}refreshVolumes();if(packs.size&&!active){await switchPack(packs.keys().next().value);status('Đã mở '+packs.size+' tài liệu lưu trên thiết bị.')}}catch{status('Trình duyệt không cho lưu tự động. Anh vẫn có thể mở gói trong phiên này.')}})();
