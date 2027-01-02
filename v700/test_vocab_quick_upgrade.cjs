@@ -52,7 +52,10 @@ const snapshot=page=>page.evaluate(ks=>Object.fromEntries(ks.map(k=>[k,localStor
   const option=desk.getByRole('radio',{name:'D. feasibility'});await option.check();assert.equal(await option.isChecked(),true);assert.equal(await desk.locator('#ec700-quick:not([hidden])').count(),0);
   const phone=await browser.newPage({viewport:{width:320,height:740},isMobile:true,hasTouch:true,deviceScaleFactor:2});monitor(phone);
   await phone.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=5&mode=questions&group=1');
-  const h2=phone.getByRole('heading',{name:/workshop/i}).first();await h2.waitFor({timeout:45000});r=await wordRect(h2,'workshop');await phone.touchscreen.tap(r.x,r.y);const q=await checkQuick(phone,'workshop','hội thảo thực hành',r);
+  const h2=phone.getByRole('heading',{name:/workshop/i}).first();await h2.waitFor({timeout:45000});await h2.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest'}));r=await wordRect(h2,'workshop');
+  await phone.evaluate(()=>{window.__tapTrace=[];for(const name of ['pointerdown','pointerup','touchstart','touchend','click'])document.addEventListener(name,e=>{const t=e.changedTouches?.[0]||e;const target=e.target;window.__tapTrace.push({name,x:t.clientX,y:t.clientY,detail:e.detail,button:e.button,target:target?.outerHTML?.slice(0,300),sel:getSelection()?.toString()});},true)});
+  console.log('Mobile tap geometry',JSON.stringify(await phone.evaluate(r=>({r,hit:document.elementFromPoint(r.x,r.y)?.outerHTML?.slice(0,300),view:{w:innerWidth,h:innerHeight,scrollY,visual:visualViewport?.height}}),r)));
+  await phone.touchscreen.tap(r.x,r.y);let q;try{q=await checkQuick(phone,'workshop','hội thảo thực hành',r)}catch(err){console.error('Mobile tap trace',JSON.stringify(await phone.evaluate(()=>({events:window.__tapTrace,quick:document.querySelector('#ec700-quick')?.outerHTML?.slice(0,500)}))));throw err}
   const targets=await q.locator('#ec700q-close,#ec700q-more,#ec700q-actions>.ec700vs-actions button').evaluateAll(xs=>xs.map(x=>x.getBoundingClientRect().height));assert.ok(targets.every(h=>h>=43));await phone.locator('#ec700q-close').click();
   assert.equal(await phone.locator('input[type=radio]:checked').count(),0);
   assert.equal(await phone.locator('#ec700-quick:not([hidden])').count(),0);

@@ -410,7 +410,7 @@ async function open({term='',ensure,legacyLookup,browse=false}={}){
  $('ec700vs-status').textContent='Đang tải kho từ vựng…';$('ec700vs-original').hidden=true;$('ec700vs-action-status').textContent='';$('ec700vs-input').focus();
  try{await load();if(gen!==openGeneration||!d.open)return;fillScope();render();if($('ec700vs-input').value!==String(term||'').slice(0,120))scheduleSuggestions()}catch(e){if(gen!==openGeneration)return;$('ec700vs-list').textContent='';$('ec700vs-status').textContent=e.message;$('ec700vs-original').hidden=!legacy}
 }
-let quickPanel=null,quickGeneration=0,quickEntry=null,quickAnchor=null,quickTerm='';
+let quickPanel=null,quickGeneration=0,quickEntry=null,quickAnchor=null,quickTerm='',quickScrollX=0,quickScrollY=0;
 function ensureCss(){if(document.querySelector('link[data-ec700-vocab-css]'))return;const link=document.createElement('link');link.rel='stylesheet';link.dataset.ec700VocabCss='1';link.href=new URL('v700/vocab-search.css?v=__CSS_HASH__',root);document.head.append(link)}
 function dismissQuick(){quickGeneration++;if(quickPanel)quickPanel.hidden=true;quickEntry=null;if(ownPronunciation){window.EC240Dictionary?.stop?.();ownPronunciation=false}}
 function positionQuick(){
@@ -458,7 +458,7 @@ function makeQuick(){
   }catch(e){status.textContent=e.message}finally{b.disabled=false}
  });
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!quickPanel.hidden)dismissQuick()});
- window.addEventListener('resize',positionQuick);window.visualViewport?.addEventListener('resize',positionQuick);window.addEventListener('scroll',()=>{if(quickPanel&&!quickPanel.hidden)dismissQuick()},{passive:true});
+ window.addEventListener('resize',positionQuick);window.visualViewport?.addEventListener('resize',positionQuick);window.addEventListener('scroll',()=>{if(quickPanel&&!quickPanel.hidden&&Math.max(Math.abs(scrollX-quickScrollX),Math.abs(scrollY-quickScrollY))>30)dismissQuick()},{passive:true});
  return quickPanel;
 }
 function quickChoices(term,rows){
@@ -469,7 +469,7 @@ function quickChoices(term,rows){
 }
 async function quick({term='',rect,ensure,legacyLookup}={}){
  const t=String(term).trim().slice(0,120);if(!t||dialog?.open)return;
- helper=ensure||helper;legacy=legacyLookup||legacy;quickTerm=t;quickAnchor=rect||quickAnchor;const panel=makeQuick(),gen=++quickGeneration;quickEntry=null;
+ helper=ensure||helper;legacy=legacyLookup||legacy;quickTerm=t;quickAnchor=rect||quickAnchor;quickScrollX=scrollX;quickScrollY=scrollY;const panel=makeQuick(),gen=++quickGeneration;quickEntry=null;
  $('ec700q-title').textContent=t;$('ec700q-body').textContent='Đang tra nghĩa trong kho…';$('ec700q-status').textContent='';panel.hidden=false;positionQuick();
  try{
   await load();if(gen!==quickGeneration||panel.hidden)return;

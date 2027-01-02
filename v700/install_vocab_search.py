@@ -64,31 +64,54 @@ function fullLookup(w){
 """
 SELECTION='// ec700-selection-quick: only visible, selected study text; no strict/guided exam.\nlet selectionTimer=null,selectionSerial=0,pointerActive=false,selectionSignature=\'\';\nconst blockedSelector=\'input,textarea,select,[contenteditable]:not([contenteditable=false]),button:not([data-ec240-word]),a,nav,header,footer,dialog,#ec700-quick,[aria-hidden=true],[hidden],.ec700vs-dialog\';\nfunction selectionInfo(){\n const sel=window.getSelection?.();if(!sel||sel.isCollapsed||!sel.rangeCount)return null;\n const range=sel.getRangeAt(0),el=n=>n.nodeType===1?n:n.parentElement;\n const a=el(range.startContainer),z=el(range.endContainer);if(!a||!z||a.closest(blockedSelector)||z.closest(blockedSelector))return null;\n const region=\'main,article,[data-ec240-en],[lang=en],.v28-caption,.v28-row\';\n if(!a.closest(region)||!z.closest(region)||!a.getClientRects().length||!z.getClientRects().length)return null;\n const term=sel.toString().replace(/\\s+/g,\' \').trim().replace(/^[\\s“”"\'‘’(\\[]+|[\\s.,;:!?“”"\'‘’)\\]]+$/g,\'\');\n if(!valid(term)||term.split(\' \').length>14)return null;\n const rect=range.getBoundingClientRect();if(!rect.width||!rect.height)return null;\n return {term,rect:{left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom}};\n}\nasync function quick(w,rect){\n const gen=++selectionSerial;\n try{\n  if(!window.EC700VocabSearch){\n   if(!fullPending)fullPending=load(\'v700/vocab-search.js?v=__JS_HASH__\').catch(e=>{fullPending=null;throw e});\n   await fullPending;\n  }\n  if(gen!==selectionSerial)return;\n  return window.EC700VocabSearch.quick({term:w,rect,ensure,legacyLookup});\n }catch{if(gen===selectionSerial)lookup(w)}\n}\nfunction queueSelection(){\n clearTimeout(selectionTimer);\n selectionTimer=setTimeout(()=>{\n  const info=selectionInfo();\n  if(!info){selectionSignature=\'\';return}\n  const signature=info.term+\'|\'+Math.round(info.rect.top)+\'|\'+Math.round(info.rect.left);\n  if(signature===selectionSignature)return;\n  selectionSignature=signature;quick(info.term,info.rect);\n },pointerActive?550:320);\n}\ndocument.addEventListener(\'pointerdown\',e=>{\n if(e.target.closest?.(\'#ec700-quick,.ec700vs-dialog\'))return;\n pointerActive=e.pointerType!=="touch";clearTimeout(selectionTimer);selectionSerial++;selectionSignature="";window.EC700VocabSearch?.dismissQuick?.();\n},true);\ndocument.addEventListener(\'pointerup\',()=>{pointerActive=false;queueSelection()},true);\ndocument.addEventListener(\'mouseup\',()=>{pointerActive=false;queueSelection()},true);\ndocument.addEventListener(\'pointercancel\',()=>{pointerActive=false;queueSelection()},true);\ndocument.addEventListener(\'selectionchange\',queueSelection);\ndocument.addEventListener(\'keyup\',e=>{if(e.shiftKey||e.key===\'Shift\')queueSelection()});\ndocument.addEventListener(\'click\',e=>{const b=e.target.closest?.(\'[data-full-vocab]\');if(b){e.preventDefault();lookup(\'\',true)}},true);\n'
 ONE_TAP=r"""// ec700-one-tap-study: only explicit study text, always preserve normal answer/input taps.
+const tapRegions='main .question h3,#practice .question,[data-vocab-tap],[data-ec240-en],[lang=en],.source-passage>p:first-of-type';
+const tapBlocked=blockedSelector+',label,[data-ec240-word],[role=button],[role=radio]';
 function studyTapWord(e){
- if(e.button!==0||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.detail>1)return null;
- const target=e.target;if(!target?.closest||target.closest(blockedSelector+',label,[data-ec240-word],[role=button],[role=radio]'))return null;
- const region=target.closest('main .question h3,#practice .question,[data-vocab-tap],[data-ec240-en],[lang=en],.source-passage>p:first-of-type');
- if(!region||region.closest('label,button,a,dialog,#ec700-quick,.ec700vs-dialog'))return null;
+ if((e.button!==undefined&&e.button!==0)||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.detail>1)return null;
+ const target=e.target;if(!target?.closest||target.closest(tapBlocked))return null;
  const selected=window.getSelection?.();if(selected&&!selected.isCollapsed&&selected.toString().trim())return null;
- let node,offset;
- if(document.caretPositionFromPoint){const pos=document.caretPositionFromPoint(e.clientX,e.clientY);node=pos?.offsetNode;offset=pos?.offset}
- if(!node&&document.caretRangeFromPoint){const r=document.caretRangeFromPoint(e.clientX,e.clientY);node=r?.startContainer;offset=r?.startOffset}
- if(!node||node.nodeType!==3||!region.contains(node)||!Number.isInteger(offset))return null;
- const raw=node.textContent||'';
- for(const m of raw.matchAll(/[A-Za-z]+(?:['’\-][A-Za-z]+)*/g)){
-  const start=m.index,end=start+m[0].length;
-  if(offset<start||offset>end)continue;
-  const range=document.createRange();range.setStart(node,start);range.setEnd(node,end);
-  const rect=range.getBoundingClientRect();
-  if(!rect.width||!rect.height||e.clientX<rect.left-2||e.clientX>rect.right+2||e.clientY<rect.top-2||e.clientY>rect.bottom+2)continue;
-  if(!valid(m[0]))return null;
-  return {term:m[0],rect:{left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom}};
+ const x=e.clientX,y=e.clientY;
+ let region=target.closest(tapRegions);
+ if(!region){region=[...document.querySelectorAll(tapRegions)].find(el=>{const a=el.getBoundingClientRect();return x>=a.left&&x<=a.right&&y>=a.top&&y<=a.bottom})}
+ if(!region||region.closest('label,button,a,dialog,#ec700-quick,.ec700vs-dialog'))return null;
+ function find(node,offset=null){
+  if(!node||node.nodeType!==3||!region.contains(node)||node.parentElement?.closest(tapBlocked))return null;
+  const raw=node.textContent||'';
+  for(const m of raw.matchAll(/[A-Za-z]+(?:['’\-][A-Za-z]+)*/g)){
+   const start=m.index,end=start+m[0].length;
+   if(offset!==null&&(offset<start||offset>end))continue;
+   const range=document.createRange();range.setStart(node,start);range.setEnd(node,end);
+   const rect=range.getBoundingClientRect();
+   if(!rect.width||!rect.height||x<rect.left-2||x>rect.right+2||y<rect.top-2||y>rect.bottom+2)continue;
+   if(!valid(m[0]))return null;
+   return {term:m[0],rect:{left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom}};
+  }
+  return null;
  }
+ let node,offset;
+ if(document.caretPositionFromPoint){const pos=document.caretPositionFromPoint(x,y);node=pos?.offsetNode;offset=pos?.offset}
+ if(!node&&document.caretRangeFromPoint){const r=document.caretRangeFromPoint(x,y);node=r?.startContainer;offset=r?.startOffset}
+ const viaCaret=find(node,Number.isInteger(offset)?offset:null);if(viaCaret)return viaCaret;
+ // Touch Chromium/Safari may expose an element rather than the text caret.
+ // Search only the already visible tapped study region, not the whole page.
+ const walker=document.createTreeWalker(region,NodeFilter.SHOW_TEXT);let t,n=0;
+ while((t=walker.nextNode())&&n++<80){const hit=find(t);if(hit)return hit}
  return null;
 }
+function openStudyTap(hit){if(!hit)return;clearTimeout(selectionTimer);selectionSignature='';quick(hit.term,hit.rect)}
+let touchStart=null,lastTouch=null;
+document.addEventListener('touchstart',e=>{const t=e.changedTouches?.[0];touchStart=t&&e.touches.length===1?{x:t.clientX,y:t.clientY,at:Date.now(),target:e.target}:null},{capture:true,passive:true});
+document.addEventListener('touchcancel',()=>{touchStart=null},{capture:true,passive:true});
+document.addEventListener('touchend',e=>{
+ const a=touchStart,t=e.changedTouches?.[0];touchStart=null;
+ if(!a||!t||Date.now()-a.at>450||Math.hypot(a.x-t.clientX,a.y-t.clientY)>10)return;
+ const target=document.elementFromPoint(t.clientX,t.clientY)||a.target;
+ const hit=studyTapWord({target,clientX:t.clientX,clientY:t.clientY});
+ if(hit){lastTouch={x:t.clientX,y:t.clientY,at:Date.now()};openStudyTap(hit)}
+},{capture:true,passive:true});
 document.addEventListener('click',e=>{
- const hit=studyTapWord(e);if(!hit)return;
- clearTimeout(selectionTimer);selectionSignature='';quick(hit.term,hit.rect);
+ if(lastTouch&&Date.now()-lastTouch.at<700&&Math.hypot(lastTouch.x-e.clientX,lastTouch.y-e.clientY)<12)return;
+ openStudyTap(studyTapWord(e));
 },true);
 """
 def patch_assist(s,js,dic):
