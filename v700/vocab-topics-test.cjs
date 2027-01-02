@@ -32,19 +32,22 @@ for(const family of reg.families.keys()){
 const seed={'ec-v27-state':{version:27,cards:old,settings:{minutes:60},events:[{kind:'srs',id:'old only',time:now,date:'2026-12-31'}],plans:{custom:{done:true}}},'ec-v700-dict-words-v1':oldBasket,'ec-v700-dashboard-1':{target:800,minutes:45,days:{x:true}},'unrelated-test-key':{keep:42}};
 async function unitAndVm(){
  const vm=require('node:vm'),html=fs.readFileSync(path.join(site,'v700/vocab-topics.html'),'utf8'),script=fs.readFileSync(path.join(site,'v700/vocab-topics.js'),'utf8');
- const elements=Object.fromEntries([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],{innerHTML:'',textContent:'',value:'',hidden:m[1]==='content',scrollIntoView(){},querySelectorAll(){return []}}]));
+ const stub=init=>({innerHTML:'',textContent:'',value:'',hidden:false,children:[],dataset:{},scrollIntoView(){},focus(){},getBoundingClientRect(){return {top:10,bottom:210}},append(...x){this.children.push(...x)},replaceChildren(...x){this.children=x},querySelectorAll(sel){return sel==='[data-vocab-mode]'?this.children.filter(x=>x.dataset?.vocabMode):[]},setAttribute(k,v){this[k]=v},dispatchEvent(e){if(e.type==='change')this.onchange?.(e)},...init});
+ const elements=Object.fromEntries([...html.matchAll(/\bid="([^"]+)"/g)].map(m=>[m[1],stub({hidden:m[1]==='content'})]));
+ const modeHTML=html.match(/<select id="mode">([\s\S]*?)<\/select>/)?.[1]||'';
+ elements.mode.options=[...modeHTML.matchAll(/<option value="([^"]+)">([^<]+)<\/option>/g)].map(m=>({value:m[1],textContent:m[2]}));
  for(const [k,v] of Object.entries({scope:'all',order:'az',letter:'all',detailFilter:'all',quantity:'20',direction:'en',mode:'flash'}))elements[k].value=v;
  const storage=new Map(Object.entries(seed).map(([k,v])=>[k,JSON.stringify(v)]));
  const u={getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)};
  const listeners={},docListeners={},dynamic={};let markup='';
- Object.defineProperty(elements.practice,'innerHTML',{get:()=>markup,set:v=>{markup=v;for(const k of Object.keys(dynamic))delete dynamic[k];for(const m of v.matchAll(/\bid="([^"]+)"/g))dynamic[m[1]]={disabled:false}}});
+ Object.defineProperty(elements.practice,'innerHTML',{get:()=>markup,set:v=>{markup=v;for(const k of Object.keys(dynamic))delete dynamic[k];for(const m of v.matchAll(/\bid="([^"]+)"/g))dynamic[m[1]]=stub({disabled:false})}});
  const timers=new Map();let timerId=0,audios=[],utterances=[],voices=[],deviceCalls=0;
  class FakeAudio{constructor(url){this.url=url;audios.push(this)}play(){return Promise.resolve()}pause(){this.paused=true}}
  class FakeUtterance{constructor(text){this.text=text;utterances.push(this)}}
  const math=Object.create(Math);math.random=()=>.417;
- const context={document:{getElementById:k=>elements[k]||dynamic[k]||null,documentElement:{dataset:{}},addEventListener:(k,v)=>docListeners[k]=v},localStorage:u,URL,URLSearchParams,Math:math,location:{search:'',hash:'',origin:'http://localhost',href:'http://localhost/v700/vocab-topics.html',reload(){throw Error('Unexpected reload')}},addEventListener:(k,v)=>listeners[k]=v,fetch:async()=>({ok:true,json:async()=>data}),console,setTimeout:(f)=>{timers.set(++timerId,f);return timerId},clearTimeout:id=>timers.delete(id),Audio:FakeAudio,SpeechSynthesisUtterance:FakeUtterance,speechSynthesis:{getVoices:()=>voices,speak(){deviceCalls++},cancel(){}}};
+ const context={document:{getElementById:k=>elements[k]||dynamic[k]||null,querySelector:()=>null,createElement:()=>stub({}),head:stub({}),documentElement:{dataset:{}},addEventListener:(k,v)=>docListeners[k]=v},innerHeight:740,Event,localStorage:u,URL,URLSearchParams,Math:math,location:{search:'',hash:'',origin:'http://localhost',href:'http://localhost/v700/vocab-topics.html',reload(){throw Error('Unexpected reload')}},addEventListener:(k,v)=>listeners[k]=v,fetch:async()=>({ok:true,json:async()=>data}),console,setTimeout:(f)=>{timers.set(++timerId,f);return timerId},clearTimeout:id=>timers.delete(id),Audio:FakeAudio,SpeechSynthesisUtterance:FakeUtterance,speechSynthesis:{getVoices:()=>voices,speak(){deviceCalls++},cancel(){}}};
  context.window=context;vm.createContext(context);
- vm.runInContext(fs.readFileSync(path.join(site,'compass-v27-core.js'),'utf8'),context);vm.runInContext(script,context);
+ vm.runInContext(fs.readFileSync(path.join(site,'compass-v27-core.js'),'utf8'),context);const helper=path.join(site,'v700/vocab-drills.js');if(fs.existsSync(helper))vm.runInContext(fs.readFileSync(helper,'utf8'),context);vm.runInContext(script,context);
  await new Promise(r=>setImmediate(r));assert.equal(elements.content.hidden,false);assert.equal(elements.loading.hidden,true);assert.match(elements.selection.textContent,/3[.]420/);
  assert.equal(elements.list.innerHTML.match(/class="word"/g).length,20);
  elements.family.value='finance';elements.family.onchange();assert.match(elements.selection.textContent,/Tài chính/);elements.search.value='hoa don';elements.search.oninput();assert.match(elements.list.innerHTML,/invoice/);

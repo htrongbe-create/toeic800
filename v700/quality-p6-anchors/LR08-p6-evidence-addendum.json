@@ -1,0 +1,76 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR08",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v90-lr08-p6-01-q1": {
+      "groupId": "v90-lr08-p6-01",
+      "correct": 1,
+      "sha": "c3d907b130e231ca45d3eae7b9608f78344aa3e382bd20e8bc394455b8de2f77",
+      "previousRuntimeSidecarSha256": "94e3fffd2f5e5a00e6ed851c40ac33ffe8ba6b9698a9110a298ff05279bebaef",
+      "evidence": "Beginning on May 12, residents may [1] domestic tools for up to three days at a time.",
+      "evidenceVi": "Từ 12/5, cư dân có thể [1] dụng cụ gia đình tối đa ba ngày mỗi lần."
+    },
+    "v90-lr08-p6-01-q2": {
+      "groupId": "v90-lr08-p6-01",
+      "correct": 2,
+      "sha": "43df2555a1a5c86a1d45a7a72da7654c364db21eece2e730908e7fa02e502b69",
+      "previousRuntimeSidecarSha256": "ab26b59db7380bb8adee88235f2d055079f35d0ef6d419b2f3f0216d334b54df",
+      "evidence": "Each item must be checked by a volunteer before it is taken out. … [2] Users will be responsible for any damage not recorded at the time of collection.",
+      "evidenceVi": "Tình nguyện viên kiểm đồ trước khi lấy. … [2] Người dùng chịu trách nhiệm hỏng không ghi lúc nhận."
+    },
+    "v90-lr08-p6-01-q3": {
+      "groupId": "v90-lr08-p6-01",
+      "correct": 3,
+      "sha": "551d272f4eb6b5949ff91936a7a930b416e3a3940b25c33ecc804c384150ba5d",
+      "previousRuntimeSidecarSha256": "398dc34b397414c1f162bffbbdf364263664f59ae02ad1346c0e83f3046b0559",
+      "evidence": "Members should make reservations online, particularly [3] weekends, when demand is highest.",
+      "evidenceVi": "Đặt online, đặc biệt [3] cuối tuần khi nhu cầu cao nhất."
+    },
+    "v90-lr08-p6-01-q4": {
+      "groupId": "v90-lr08-p6-01",
+      "correct": 3,
+      "sha": "08131e3fd7d7e9940352a341ab9a0796e6f2daec3a5d985d4234736f64a7bae5",
+      "previousRuntimeSidecarSha256": "f7913153c904888a7501b2ac08934423fcc0306250fb7bb69b730c1b3df9caa9",
+      "evidence": "The association hopes that the scheme will encourage neighbors to share resources more [4].",
+      "evidenceVi": "Hiệp hội mong khuyến khích hàng xóm chia sẻ tài nguyên [4] hơn."
+    },
+    "v90-lr08-p6-02-q1": {
+      "groupId": "v90-lr08-p6-02",
+      "correct": 3,
+      "sha": "8dfb89bd57679df1256c5ebc7704cf9734fe11fe4b1ce171cc810fcde02fa600",
+      "previousRuntimeSidecarSha256": "48509659a5c5d76026d3574dc21595070d569dc01ea4890b1404479868914f1b",
+      "evidence": "We are pleased to confirm our [1] of the sample.",
+      "evidenceVi": "Xác nhận [1] mẫu."
+    },
+    "v90-lr08-p6-02-q2": {
+      "groupId": "v90-lr08-p6-02",
+      "correct": 1,
+      "sha": "9c09063c10f20f2d7c94f8f878487f19855bdcc1d5751b6b84a536f5970f0b74",
+      "previousRuntimeSidecarSha256": "c2b8b75dc84ebf1ec693969ffd4256d22df7dc2148648718a3c3b98a2e2d62fb",
+      "evidence": "Before production begins, however, could you provide a quotation for the same design in two additional sizes? … [2] The quantities required for each size are attached to this message.",
+      "evidenceVi": "Tuy nhiên trước sản xuất xin báo giá cùng mẫu hai cỡ nữa? … [2] Số lượng từng cỡ đính kèm."
+    },
+    "v90-lr08-p6-02-q3": {
+      "groupId": "v90-lr08-p6-02",
+      "correct": 2,
+      "sha": "3b2b52b0591fc3b85fdc36fa4b148dbc6c0ec29365dfcb24db6f6b8df50afa28",
+      "previousRuntimeSidecarSha256": "b57af9bd771ab9944e2d50d91394282fa1248ddc811eeb7ef033cd9acccf8d1f",
+      "evidence": "We would appreciate a response by Thursday [3] we can finalize the order at Friday's meeting.",
+      "evidenceVi": "Mong phản hồi thứ Năm [3] chốt đơn họp thứ Sáu."
+    },
+    "v90-lr08-p6-02-q4": {
+      "groupId": "v90-lr08-p6-02",
+      "correct": 3,
+      "sha": "9c4d21b98fc7782b3ea1b12b7c96ca27963b49f12d403f8c8dd109dc9b018480",
+      "previousRuntimeSidecarSha256": "bed8b6cc2ede76d3030a41e888504da61d421dfb13dd9f0b472ed464ebfdcee6",
+      "evidence": "Please retain the approved sample for future quality [4].",
+      "evidenceVi": "Giữ mẫu đã duyệt để [4] chất lượng sau."
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR01",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v86-to-r01-p6-a-q1": {
+      "groupId": "v86-to-r01-p6-a",
+      "correct": 1,
+      "sha": "78b593d0c85e46cca293ea92c8ef00a167770fa029af6a2bda727a1cea917781",
+      "previousRuntimeSidecarSha256": "8d956acfaecafe88ba830754391fcab147d9edfa0b3b814708adccccd7657c07",
+      "evidence": "To keep the shelves tidy, please check each donated item [1] placing it on display.",
+      "evidenceVi": "Để kệ gọn gàng, vui lòng kiểm tra từng món được tặng [1] đặt lên kệ."
+    },
+    "v86-to-r01-p6-a-q2": {
+      "groupId": "v86-to-r01-p6-a",
+      "correct": 3,
+      "sha": "6d05a3a8e285739f2ddc161f3c6fbb3b60786cdf47b169c5366f6e76ff29b844",
+      "previousRuntimeSidecarSha256": "5b5b32100c0e0eb0adccee757fea19a3f6af95660cce105322e7388670f7856b",
+      "evidence": "We have prepared a simple checklist to help you determine [2] a book can be accepted.",
+      "evidenceVi": "Chúng tôi chuẩn bị danh sách kiểm tra để giúp xác định [2] có thể nhận một cuốn sách hay không."
+    },
+    "v86-to-r01-p6-a-q3": {
+      "groupId": "v86-to-r01-p6-a",
+      "correct": 3,
+      "sha": "29f2f8b9fa0b72784b4409f5b1d76f966e5f8adf07caa5369d7d3ac8479c952b",
+      "previousRuntimeSidecarSha256": "437719a3adf5686e83e8162cea5b937c09ab90d469b49f4098b45bfc14e63f03",
+      "evidence": "We have prepared a simple checklist to help you determine [2] a book can be accepted. … [3] The checklist will be available at the entrance.",
+      "evidenceVi": "Chúng tôi chuẩn bị danh sách kiểm tra để giúp xác định [2] có thể nhận một cuốn sách hay không. … [3] Danh sách sẽ có ở lối vào."
+    },
+    "v86-to-r01-p6-a-q4": {
+      "groupId": "v86-to-r01-p6-a",
+      "correct": 2,
+      "sha": "a7850401c2d70e224f6cad708bd2f839d04df3c75f8ea077f9a25400fe823a6f",
+      "previousRuntimeSidecarSha256": "3845661df16ac5bbbe76798684fb27ac6c7ddad4fee4f752419b2d23d1306d4b",
+      "evidence": "If any item is unsuitable, explain our policy [4] and offer the donor another option.",
+      "evidenceVi": "Nếu món nào không phù hợp, giải thích chính sách [4] và đưa ra phương án khác cho người tặng."
+    },
+    "v86-to-r01-p6-b-q1": {
+      "groupId": "v86-to-r01-p6-b",
+      "correct": 1,
+      "sha": "869c0cc081398a14dfa4c0aa6c3136cdc1fbcdc4a9a91929834c624833b3baae",
+      "previousRuntimeSidecarSha256": "ead64d17bb6cf3473381cbe27df043669232e8811cd014e77be4bd57cf9f5ad1",
+      "evidence": "Residents are asked to keep the corridors [1] throughout the morning.",
+      "evidenceVi": "Đề nghị cư dân giữ hành lang [1] suốt buổi sáng."
+    },
+    "v86-to-r01-p6-b-q2": {
+      "groupId": "v86-to-r01-p6-b",
+      "correct": 3,
+      "sha": "5a9dbd18c91e85f36cd9063d60ed2ab7589c0713ae98a0a54fe0ae43fbacd6ae",
+      "previousRuntimeSidecarSha256": "131e5ca92ac185d57bd1e6ea8deb2ed3228e095e29d4ce590ef2575787bcfa16",
+      "evidence": "The work is expected to be [2] by lunchtime.",
+      "evidenceVi": "Công việc dự kiến được [2] trước giờ trưa."
+    },
+    "v86-to-r01-p6-b-q3": {
+      "groupId": "v86-to-r01-p6-b",
+      "correct": 1,
+      "sha": "244354f75bc0582aa3fa65cd1acf21911b4030a245629759572025bcdd36f2be",
+      "previousRuntimeSidecarSha256": "e37b8287647ea14cda3cfdac13681fd4a83f0b42926645c2aeaf113bc201ec25",
+      "evidence": "The work is expected to be [2] by lunchtime. … [3] If an unexpected problem is identified, a follow-up visit will be arranged.",
+      "evidenceVi": "Công việc dự kiến được [2] trước giờ trưa. … [3] Nếu phát hiện vấn đề bất ngờ, sẽ sắp xếp kiểm tra tiếp."
+    },
+    "v86-to-r01-p6-b-q4": {
+      "groupId": "v86-to-r01-p6-b",
+      "correct": 0,
+      "sha": "20ca2142a4173b9d5a6fecee801cc34a167f1e3dfe0328861265b9b6f929eea6",
+      "previousRuntimeSidecarSha256": "6318c91c4a41152e7d2bb798a71fdfd396ca727bb91bf2838bb648c3c2a30a3c",
+      "evidence": "Thank you for your [4] with this important procedure.",
+      "evidenceVi": "Cảm ơn sự [4] của quý vị với quy trình quan trọng này."
+    }
+  }
+}

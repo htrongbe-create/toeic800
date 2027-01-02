@@ -443,6 +443,9 @@ jobs:
           node v700/test_reading_followup.cjs plan/site --static
           node v700/test_reading_p7_completion.cjs plan/site --static
           node v700/test_reading_grammar_completion.cjs plan/site --static
+          node v700/test_p6_evidence_addendum.cjs plan/site --static
+          node v700/test_vocab_quick_upgrade.cjs plan/site --static
+          node v700/test_adaptive_fresh_retest.cjs plan/site --static
           node v700/test_p2_followup.cjs plan/site --static
           node v700/test_topic_audio_reuse.cjs plan/site --static-only
           echo "Fresh full-source assembly passed without rebuilding original media."
@@ -863,7 +866,7 @@ jobs:
       - uses: actions/deploy-pages@v4
         id: deployment
   assemble_quality:
-    name: Test all remaining 814 Part 5/6 questions and full 10,000-question coverage
+    name: Verify final bilingual evidence and integrated study interface
     needs: smoke
     if: github.event_name == 'push' && contains(github.event.head_commit.message, '[quality-maintenance]') && (github.ref == 'refs/heads/v700-study-hub' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[deploy-v700]')))
     runs-on: ubuntu-24.04
@@ -889,24 +892,24 @@ jobs:
         run: |
           python - <<'PY'
           import json, os, subprocess
-          base='1fce0fcada57a28921331b9ea9a2cb100eadef0f'
-          allowed=set(['.github/workflows/v700-release.yml', 'v700/apply_reading_grammar_completion.py', 'v700/install_ec50.py', 'v700/install_quality.py', 'v700/install_reading_grammar_completion.py', 'v700/quality/LR15-p5.json', 'v700/quality/LR15-p6.json', 'v700/quality/LR16-p5.json', 'v700/quality/LR16-p6.json', 'v700/quality/LR17-p5.json', 'v700/quality/LR17-p6.json', 'v700/quality/LR18-p5.json', 'v700/quality/LR18-p6.json', 'v700/quality/LR19-p5.json', 'v700/quality/LR19-p6.json', 'v700/quality/LR20-p5.json', 'v700/quality/LR20-p6.json', 'v700/quality/LR21-p5.json', 'v700/quality/LR21-p6.json', 'v700/quality/LR22-p5.json', 'v700/quality/LR22-p6.json', 'v700/quality/LR23-p5.json', 'v700/quality/LR23-p6.json', 'v700/quality/LR24-p5.json', 'v700/quality/LR24-p6.json', 'v700/quality/LR25-p5.json', 'v700/quality/LR25-p6.json', 'v700/quality/LR26-p5.json', 'v700/quality/LR26-p6.json', 'v700/quality/LR27-p5.json', 'v700/quality/LR27-p6.json', 'v700/quality/LR28-p5.json', 'v700/quality/LR28-p6.json', 'v700/quality/LR29-p5.json', 'v700/quality/LR29-p6.json', 'v700/quality/LR30-p5.json', 'v700/quality/LR30-p6.json', 'v700/quality/LR31-p5.json', 'v700/quality/LR31-p6.json', 'v700/quality/LR32-p5.json', 'v700/quality/LR32-p6.json', 'v700/reading-grammar-completion/candidates.json', 'v700/reading-grammar-completion/manifest.json', 'v700/reading-grammar-completion/published-proof.json', 'v700/reading-grammar-completion/qa.json', 'v700/test_p2_followup.cjs', 'v700/test_quality.cjs', 'v700/test_reading_bounded.cjs', 'v700/test_reading_followup.cjs', 'v700/test_reading_grammar_completion.cjs', 'v700/test_reading_p5p6_next.cjs', 'v700/test_reading_p7_completion.cjs', 'v700/test_reading_p7_next.cjs', 'v700/test_release_preflight.cjs'])
+          base='54baecbd65579192f1dd9e7ae8617dbd5490cb96'
+          allowed=set([".github/workflows/v700-release.yml","v700/adaptive-study.html","v700/adaptive-study.js","v700/apply_p6_evidence_addendum.py","v700/apply_practice_finder.py","v700/apply_question_navigation.py","v700/apply_sw_drills.py","v700/apply_timed_practice.py","v700/apply_vocab_flip.py","v700/apply_vocab_quick_upgrade.py","v700/install_p6_evidence_addendum.py","v700/install_quality.py","v700/install_vocab_search.py","v700/install_vocab_topics.py","v700/practice-finder.css","v700/practice-finder.html","v700/practice-finder.js","v700/quality-p6-anchors/LR01-p6-evidence-addendum.json","v700/quality-p6-anchors/LR02-p6-evidence-addendum.json","v700/quality-p6-anchors/LR03-p6-evidence-addendum.json","v700/quality-p6-anchors/LR04-p6-evidence-addendum.json","v700/quality-p6-anchors/LR05-p6-evidence-addendum.json","v700/quality-p6-anchors/LR06-p6-evidence-addendum.json","v700/quality-p6-anchors/LR07-p6-evidence-addendum.json","v700/quality-p6-anchors/LR08-p6-evidence-addendum.json","v700/quality-p6-anchors/LR09-p6-evidence-addendum.json","v700/quality-p6-anchors/LR10-p6-evidence-addendum.json","v700/quality-p6-anchors/LR12-p6-evidence-addendum.json","v700/quality-p6-anchors/manifest.json","v700/quality-p6-anchors/published-proof.json","v700/smoke.cjs","v700/study-upgrade-test.cjs","v700/sw-guide.css","v700/sw-guide.js","v700/test_adaptive_fresh_retest.cjs","v700/test_p6_evidence_addendum.cjs","v700/test_practice_finder.cjs","v700/test_question_navigation.cjs","v700/test_sw_drills.cjs","v700/test_timed_practice.cjs","v700/test_vocab_flip.cjs","v700/test_vocab_index.py","v700/test_vocab_quick_upgrade.cjs","v700/test_vocab_search.cjs","v700/test_vocab_topics.py","v700/timed-practice.css","v700/timed-practice.html","v700/timed-practice.js","v700/vocab-drills.js","v700/vocab-flip-study.js","v700/vocab-flip-topics.js","v700/vocab-search.css","v700/vocab-search.js","v700/vocab-study.js","v700/vocab-topics-test.cjs","v700/vocab-topics.css","v700/vocab-topics.html","v700/vocab-topics.js"])
           changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
           assert changed==allowed,(changed-allowed,allowed-changed)
           repo=os.environ['GITHUB_REPOSITORY']
-          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53232201461'],text=True))
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53247725689'],text=True))
           assert run['conclusion']=='success' and run['head_sha']==base
-          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18440114731'],text=True))
-          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53232201461
-          assert art['digest']=='sha256:26f454a1ac6799c6f8031271a632dc3c7d4ef90bc564d1932c30c5aef7f546b3'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18449256706'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53247725689
+          assert art['digest']=='sha256:01bb7095237565ae987296f18de42527d97f03574289d0d6319b4c869e452c85'
           PY
       - uses: actions/download-artifact@v4
         with:
           name: github-pages
-          run-id: 53232201461
+          run-id: 53247725689
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/base-pages
-      - name: Preserve all 50 exams, dictionaries, MP3 and score keys; complete Part 5/6
+      - name: Preserve all question keys, data and media; final bilingual anchors and verified interface
         run: |
           python - <<'PY'
           import os,tarfile
@@ -916,11 +919,25 @@ jobs:
               for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
               t.extractall(site,filter='data')
           PY
-          python v700/apply_reading_grammar_completion.py "$RUNNER_TEMP/site"
+          python v700/apply_p6_evidence_addendum.py "$RUNNER_TEMP/site"
+          python v700/apply_vocab_quick_upgrade.py "$RUNNER_TEMP/site"
+          python v700/apply_sw_drills.py "$RUNNER_TEMP/site"
+          python v700/apply_practice_finder.py "$RUNNER_TEMP/site"
+          python v700/apply_timed_practice.py "$RUNNER_TEMP/site"
+          python v700/apply_vocab_flip.py "$RUNNER_TEMP/site"
+          python v700/apply_question_navigation.py "$RUNNER_TEMP/site"
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_vocab_flip.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_sw_drills.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_practice_finder.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_timed_practice.cjs "$RUNNER_TEMP/site" --static
           node v700/test_completed_reading.cjs "$RUNNER_TEMP/site" --static-only
           node v700/test_reading_followup.cjs "$RUNNER_TEMP/site" --static
           node v700/test_reading_p7_completion.cjs "$RUNNER_TEMP/site" --static
           node v700/test_reading_grammar_completion.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_p6_evidence_addendum.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_adaptive_fresh_retest.cjs "$RUNNER_TEMP/site" --static
           node v700/test_p2_followup.cjs "$RUNNER_TEMP/site" --static
           node v700/test_reading_p5p6_next.cjs "$RUNNER_TEMP/site" --static
           node v700/test_reading_p7_next.cjs "$RUNNER_TEMP/site" --static
@@ -937,6 +954,28 @@ jobs:
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
           if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg; fi
+          node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site"
+          node v700/test_sw_drills.cjs "$RUNNER_TEMP/site"
+          node v700/test_practice_finder.cjs "$RUNNER_TEMP/site"
+          node v700/test_timed_practice.cjs "$RUNNER_TEMP/site"
+          node v700/test_vocab_flip.cjs "$RUNNER_TEMP/site"
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site"
+          node v700/test_adaptive_fresh_retest.cjs "$RUNNER_TEMP/site"
+          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
+          node v700/smoke.cjs "$RUNNER_TEMP/site"
+          node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
+          node v700/integration.cjs "$RUNNER_TEMP/site"
+          node v700/shadowing-test.cjs "$RUNNER_TEMP/site"
+          node v700/dictation-test.cjs "$RUNNER_TEMP/site"
+          node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
+          node v700/sentence-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR26 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          EC50_TEST_EXAM=LR06 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
+          node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
+          node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
+          node v700/test_backup.cjs "$RUNNER_TEMP/site"
+          node v700/adaptive-test.cjs "$RUNNER_TEMP/site"
           node v700/test_topic_audio_reuse.cjs "$RUNNER_TEMP/site"
           node v700/test_completed_reading.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_bounded.cjs "$RUNNER_TEMP/site" --static
@@ -963,25 +1002,11 @@ jobs:
           node v700/test_reading_followup.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_p7_completion.cjs "$RUNNER_TEMP/site"
           node v700/test_reading_grammar_completion.cjs "$RUNNER_TEMP/site"
+          node v700/test_p6_evidence_addendum.cjs "$RUNNER_TEMP/site"
           node v700/test_p2_followup.cjs "$RUNNER_TEMP/site"
           node v700/revisions/revision-test.cjs "$RUNNER_TEMP/site"
           node v700/test_listening_metadata.cjs "$RUNNER_TEMP/site"
           node v700/test_lr06_part2_quality.cjs "$RUNNER_TEMP/site"
-          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
-          node v700/smoke.cjs "$RUNNER_TEMP/site"
-          node v700/sw-course-smoke.cjs "$RUNNER_TEMP/site"
-          node v700/integration.cjs "$RUNNER_TEMP/site"
-          node v700/shadowing-test.cjs "$RUNNER_TEMP/site"
-          node v700/dictation-test.cjs "$RUNNER_TEMP/site"
-          node v700/study-upgrade-test.cjs "$RUNNER_TEMP/site"
-          node v700/sentence-test.cjs "$RUNNER_TEMP/site"
-          EC50_TEST_EXAM=LR26 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
-          EC50_TEST_EXAM=LR50 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
-          EC50_TEST_EXAM=LR06 node v700/ec50-test.cjs "$RUNNER_TEMP/site"
-          node v700/listening-catalog-test.cjs "$RUNNER_TEMP/site"
-          node v700/listening-visual-test.cjs "$RUNNER_TEMP/site"
-          node v700/test_backup.cjs "$RUNNER_TEMP/site"
-          node v700/adaptive-test.cjs "$RUNNER_TEMP/site"
       - uses: actions/configure-pages@v5
         if: github.ref == 'refs/heads/main'
       - uses: actions/upload-pages-artifact@v4
@@ -990,7 +1015,7 @@ jobs:
           path: ${{ runner.temp }}/site
           retention-days: 30
   deploy_quality:
-    name: Publish reviewed TOEIC explanations
+    name: Publish verified final evidence and integrated learning features
     needs: assemble_quality
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04

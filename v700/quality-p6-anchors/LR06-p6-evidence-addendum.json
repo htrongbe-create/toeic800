@@ -1,0 +1,108 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR06",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v88-lr06-p6-02-q1": {
+      "groupId": "v88-lr06-p6-02",
+      "correct": 2,
+      "sha": "fd6a71b7e75ddf036914483dcee8fb8531ebd07bec5ab1cc248a0fcaea9db8cd",
+      "previousRuntimeSidecarSha256": "52da2d4b1cc6c167c556f9185595811e2c6fca683258ab0e3a4a2c67f7b06d88",
+      "evidence": "Our selection committee was particularly impressed [1] your series about urban gardens.",
+      "evidenceVi": "Hội đồng tuyển chọn đặc biệt ấn tượng [1] loạt ảnh về vườn đô thị."
+    },
+    "v88-lr06-p6-02-q2": {
+      "groupId": "v88-lr06-p6-02",
+      "correct": 0,
+      "sha": "92337dd5b1f66701f93a57bf65566323b031d83818da158f9c73c1110b17fb71",
+      "previousRuntimeSidecarSha256": "48f5863f218b6e8ee3b803e90b3e118d27d3a22fff435844963113e4a15f09f3",
+      "evidence": "The framed prints must be delivered by 10 September so that our staff can install them before the opening. … [2] Please confirm that the proposed dates are [3] for you.",
+      "evidenceVi": "Ảnh đóng khung phải được giao trước 10/9 để nhân viên lắp đặt trước khai mạc. … [2] Xin xác nhận các ngày đề xuất [3] với bà."
+    },
+    "v88-lr06-p6-02-q3": {
+      "groupId": "v88-lr06-p6-02",
+      "correct": 0,
+      "sha": "019470bf4f0844205f7722947c0e22566bdedf100cba3ba9dc045a7e87fc32e9",
+      "previousRuntimeSidecarSha256": "da4191446de11ab748165b8f1f0cee1107120d3417d9b49a82620d0634084285",
+      "evidence": "[2] Please confirm that the proposed dates are [3] for you.",
+      "evidenceVi": "[2] Xin xác nhận các ngày đề xuất [3] với bà."
+    },
+    "v88-lr06-p6-02-q4": {
+      "groupId": "v88-lr06-p6-02",
+      "correct": 2,
+      "sha": "fe4134d6d90b8f0358e8bfa4fc858a8310801b74a030977af94c623bb53fce70",
+      "previousRuntimeSidecarSha256": "104837515a2e131f28837beb055a444f11f9f1f1a1ba21d2fe53b323a7f613c9",
+      "evidence": "If you have questions about insurance or delivery, feel free to contact me [4].",
+      "evidenceVi": "Nếu có thắc mắc về bảo hiểm hoặc giao hàng, xin liên hệ tôi [4]."
+    },
+    "v88-lr06-p6-03-q1": {
+      "groupId": "v88-lr06-p6-03",
+      "correct": 3,
+      "sha": "c47d6de95eda721e29cf3b05d65018016ebafbcdb07cbeaf652f0f271cc417f9",
+      "previousRuntimeSidecarSha256": "2f302d2e2b20571a980305e6c698a57249bf96f90b5bf3a23bd009f7cc02cd7f",
+      "evidence": "Although previous supervisory experience is [1], it is not a requirement.",
+      "evidenceVi": "Dù kinh nghiệm giám sát trước đây là [1], đó không phải yêu cầu bắt buộc."
+    },
+    "v88-lr06-p6-03-q2": {
+      "groupId": "v88-lr06-p6-03",
+      "correct": 1,
+      "sha": "616f47684e65f8395abe604cb1b0a77781f57f4681904865696b9fd63e85518b",
+      "previousRuntimeSidecarSha256": "4046a28f142682c6e901e2c5fac4f81f463c4b25594aced073befcfc93409357",
+      "evidence": "Successful applicants will receive housing assistance for the [2] of their assignment.",
+      "evidenceVi": "Người trúng tuyển được hỗ trợ nhà ở trong [2] nhiệm vụ."
+    },
+    "v88-lr06-p6-03-q3": {
+      "groupId": "v88-lr06-p6-03",
+      "correct": 0,
+      "sha": "f7d597dfc1dc5bcee7f49a6422dbc798f75675da1071d21ad75619e456a91bca",
+      "previousRuntimeSidecarSha256": "ab185eb5d8a1856418efc539fc386f6002f160ae692503a57074a22393ef7c2d",
+      "evidence": "Successful applicants will receive housing assistance for the [2] of their assignment. … [3] To be considered, submit a brief statement outlining your relevant skills by Friday.",
+      "evidenceVi": "Người trúng tuyển được hỗ trợ nhà ở trong [2] nhiệm vụ. … [3] Để được xét, nộp bản trình bày ngắn về kỹ năng liên quan trước thứ Sáu."
+    },
+    "v88-lr06-p6-03-q4": {
+      "groupId": "v88-lr06-p6-03",
+      "correct": 0,
+      "sha": "468865cec2709cfde7d687e57ff6cfa1441973c6413777808911ebe7f364ff5b",
+      "previousRuntimeSidecarSha256": "ec41967b0cba706284fb363206b12f9892230fc1e5e8bff94c9cbc0f0470c748",
+      "evidence": "Applications received after the deadline will not be [4].",
+      "evidenceVi": "Hồ sơ sau hạn sẽ không được [4]."
+    },
+    "v88-lr06-p6-04-q1": {
+      "groupId": "v88-lr06-p6-04",
+      "correct": 1,
+      "sha": "3407875bd3d4c80ec99724f31007f65405685b1d845dc00fb23acfe19bfed4cf",
+      "previousRuntimeSidecarSha256": "ccb4a964070812e704059c13614a35a748f3991b93a2d8ced7655c718583a809",
+      "evidence": "We have since [1] the map and made the updated version available on our Web site.",
+      "evidenceVi": "Từ đó chúng tôi đã [1] bản đồ và đăng bản cập nhật lên trang web."
+    },
+    "v88-lr06-p6-04-q2": {
+      "groupId": "v88-lr06-p6-04",
+      "correct": 2,
+      "sha": "b7d09bce6a9d6dc0b61f2a0df11c8bd3e87d9a3aedf13c167c40d061002a0a45",
+      "previousRuntimeSidecarSha256": "23d98186e59f708aaaa2a83044969cf81597986b3e9de2b0237ff0aed6c05e23",
+      "evidence": "Those who purchased a printed copy can obtain a replacement map [2] charge at our office.",
+      "evidenceVi": "Người mua bản in có thể lấy bản đồ thay thế [2] phí tại văn phòng."
+    },
+    "v88-lr06-p6-04-q3": {
+      "groupId": "v88-lr06-p6-04",
+      "correct": 1,
+      "sha": "ae18c40d5ceb434e0b4df7ce72c49962bb7dba6f0ed19b62472092b315ac5cd9",
+      "previousRuntimeSidecarSha256": "cf9d3c6189a952a39385b8fa81c1ced48ca69da8fd9d75d7f12efa5ca56bf6d3",
+      "evidence": "Those who purchased a printed copy can obtain a replacement map [2] charge at our office. … [3] We regret the error and will be working more closely with local park authorities to ensure that future maps are [4].",
+      "evidenceVi": "Người mua bản in có thể lấy bản đồ thay thế [2] phí tại văn phòng. … [3] Chúng tôi tiếc vì sai sót và sẽ phối hợp chặt với cơ quan công viên địa phương để đảm bảo bản đồ tương lai [4]."
+    },
+    "v88-lr06-p6-04-q4": {
+      "groupId": "v88-lr06-p6-04",
+      "correct": 2,
+      "sha": "e0d81d370526573eb379d8f603689f240ac7a5b9c5d16005e635c6d7d3d3c685",
+      "previousRuntimeSidecarSha256": "2f027f3b0dc704cf4b37a50c99fa648a55935bfef9fc2b060613e3d4dc259ba1",
+      "evidence": "[3] We regret the error and will be working more closely with local park authorities to ensure that future maps are [4].",
+      "evidenceVi": "[3] Chúng tôi tiếc vì sai sót và sẽ phối hợp chặt với cơ quan công viên địa phương để đảm bảo bản đồ tương lai [4]."
+    }
+  }
+}

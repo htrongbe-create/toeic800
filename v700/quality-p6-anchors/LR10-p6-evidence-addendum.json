@@ -1,0 +1,140 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR10",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v90-lr10-p6-01-q1": {
+      "groupId": "v90-lr10-p6-01",
+      "correct": 2,
+      "sha": "7a4894045bda05df2c30bb2c336b185ea8d271ec3467e192b5a24f7b22594c21",
+      "previousRuntimeSidecarSha256": "955652febaf9bf6a77a8e7e9ca55f3c20aba66308acddaade235c1438c6d4744",
+      "evidence": "The trial will last two weeks, [1] which time participants may use the organizer without charge.",
+      "evidenceVi": "Thử hai tuần, [1] thời gian đó dùng miễn phí."
+    },
+    "v90-lr10-p6-01-q2": {
+      "groupId": "v90-lr10-p6-01",
+      "correct": 1,
+      "sha": "360d709792947764f6965f139e6e200d29580efe0d78b3ce8e1a3ab06d088091",
+      "previousRuntimeSidecarSha256": "d86d27952e7b736ef0e52b4ca260b36a329d73c42a1cccf85c4259d566e27ddc",
+      "evidence": "The trial will last two weeks, [1] which time participants may use the organizer without charge. … [2] At the end of the trial, a prepaid label will be provided for its return.",
+      "evidenceVi": "Thử hai tuần, [1] thời gian đó dùng miễn phí. … [2] Cuối thử có nhãn trả trước để gửi lại."
+    },
+    "v90-lr10-p6-01-q3": {
+      "groupId": "v90-lr10-p6-01",
+      "correct": 3,
+      "sha": "a7c76d3332d9b39992bc33f3f12f960f34ae5e0c455eeb39dc4d373969aae811",
+      "previousRuntimeSidecarSha256": "a8d2abcebc1d529a94922926bd496ec8d37ac24b55357e0f30c94dce457cf9b5",
+      "evidence": "Please reply by Tuesday if you are [3] to participate.",
+      "evidenceVi": "Phản hồi trước thứ Ba nếu [3] tham gia."
+    },
+    "v90-lr10-p6-01-q4": {
+      "groupId": "v90-lr10-p6-01",
+      "correct": 2,
+      "sha": "e92b3ef721f2fb73a175389c84284a4158505b3e488a3630055161e44dedb4f3",
+      "previousRuntimeSidecarSha256": "da0c25d49d3c16d929d3f0cae768ec8c7adb54945e37e1d97271cc756182a9d3",
+      "evidence": "We will then send a short questionnaire and arrange [4] of the sample.",
+      "evidenceVi": "Sau gửi khảo sát và bố trí [4] mẫu."
+    },
+    "v90-lr10-p6-02-q1": {
+      "groupId": "v90-lr10-p6-02",
+      "correct": 1,
+      "sha": "78a212feeff75062bb5a3583176e011d51e9827ebdc97394d6e0ade30e1efca6",
+      "previousRuntimeSidecarSha256": "30f07568e80df6055e2f2d7cbbb0fe09b41f7373acddf2cd108caa1beac8cd1f",
+      "evidence": "The work is expected to [1] approximately four hours, beginning at six in the morning.",
+      "evidenceVi": "Dự [1] bốn giờ, từ sáu sáng."
+    },
+    "v90-lr10-p6-02-q2": {
+      "groupId": "v90-lr10-p6-02",
+      "correct": 2,
+      "sha": "d37642803dd8867ec5c9c91c7b33fba2e9869065e74eea64579b80c4910e4615",
+      "previousRuntimeSidecarSha256": "7d78505b6e80a5727a383ba7fbcb1e6e0eac6ca1ede55985134545da3a7dbc25",
+      "evidence": "During this period, employees will not be able to submit leave requests or access electronic payslips. … [2] Managers should therefore approve any urgent requests before close of business on Friday.",
+      "evidenceVi": "Không nộp nghỉ hay truy cập lương. … [2] Quản lý nên duyệt gấp trước hết giờ thứ Sáu."
+    },
+    "v90-lr10-p6-02-q3": {
+      "groupId": "v90-lr10-p6-02",
+      "correct": 1,
+      "sha": "861331fc2ee31d2fed2943a8064b20abccc13e48ee70431a1dd495ed77375ce0",
+      "previousRuntimeSidecarSha256": "83a112c5d5970d499a469929f4abb44cb01aa6a691b260ae6356eb4f70bd84ea",
+      "evidence": "Once the update is [3], the portal will reopen automatically.",
+      "evidenceVi": "Khi cập nhật [3], cổng tự mở."
+    },
+    "v90-lr10-p6-02-q4": {
+      "groupId": "v90-lr10-p6-02",
+      "correct": 0,
+      "sha": "93caebecbf169e2f140851e7e8892aa3e1551386c989d321c3f0d98c1e649636",
+      "previousRuntimeSidecarSha256": "893a446d75d08117ad841f8ea734e44155e183ee5bf8b78e965c06c7695528a6",
+      "evidence": "Please report any unexpected errors using the technical support address listed [4] the staff handbook.",
+      "evidenceVi": "Báo lỗi qua địa chỉ hỗ trợ ghi [4] sổ nhân viên."
+    },
+    "v90-lr10-p6-03-q1": {
+      "groupId": "v90-lr10-p6-03",
+      "correct": 0,
+      "sha": "b5ae1d75e2c624020ed4803e00b93c35a529346d4076a5b174e027f1cc7659c7",
+      "previousRuntimeSidecarSha256": "cfed133f121e2d1eadde5802fe215bf4ad154f3a6bf02ce2e4e5f8c9fee4dded",
+      "evidence": "Grants of up to $800 will cover part of the cost of repairing or [1] street-facing signs.",
+      "evidenceVi": "Tối đa 800 đô bù phần sửa hoặc [1] biển hướng phố."
+    },
+    "v90-lr10-p6-03-q2": {
+      "groupId": "v90-lr10-p6-03",
+      "correct": 2,
+      "sha": "2c0e2733ba9bb2bfeb78d008da1a68cc2179a7c4b0524e742a3a5a7fd66010e1",
+      "previousRuntimeSidecarSha256": "8075a16f898176edb4847341ea2ca5af576a603acf343e4a80b64e3f7fea4ded",
+      "evidence": "Applicants must obtain at least one written estimate from a contractor. … [2] Work that is already complete is therefore not eligible.",
+      "evidenceVi": "Cần ít nhất một báo giá viết. … [2] Do vậy việc đã xong không đủ điều kiện."
+    },
+    "v90-lr10-p6-03-q3": {
+      "groupId": "v90-lr10-p6-03",
+      "correct": 1,
+      "sha": "6f33ab30c295cbab32061e115768274e9fba4c92ce18354f3cc72fd11bd3705e",
+      "previousRuntimeSidecarSha256": "b509f23f4275581feec1e2a280c7f58bd835fe77a9edd8d3b3d28c004a60deda",
+      "evidence": "Applicants will be notified [3] writing within three weeks.",
+      "evidenceVi": "Thông báo [3] văn bản trong ba tuần."
+    },
+    "v90-lr10-p6-03-q4": {
+      "groupId": "v90-lr10-p6-03",
+      "correct": 0,
+      "sha": "4455876ffd29432747efe4895664b63a6b66f6348e043c261e2f705f66836b9f",
+      "previousRuntimeSidecarSha256": "2e7276d96a632404b7df10db9615b69111521b782fae54c891547b8a6c5aae52",
+      "evidence": "Decisions cannot be [4] over the telephone.",
+      "evidenceVi": "Quyết định không thể [4] qua điện thoại."
+    },
+    "v90-lr10-p6-04-q1": {
+      "groupId": "v90-lr10-p6-04",
+      "correct": 1,
+      "sha": "a04620ae253fb6f642bfe62b8f7f903dda61a9fcbdc99a3f0c55078db9719edf",
+      "previousRuntimeSidecarSha256": "a2dc67d959d45462e09bab290fabdcf8d1344b6f762580dc042d414959b05a0d",
+      "evidence": "Items previously due after seven days may now be kept for fourteen, [1] there is no outstanding reservation for the title.",
+      "evidenceVi": "Sách hạn bảy ngày giữ 14, [1] không có đặt chờ."
+    },
+    "v90-lr10-p6-04-q2": {
+      "groupId": "v90-lr10-p6-04",
+      "correct": 1,
+      "sha": "8592b12afe1a5eb1ad5898ef564b1d80fbf8eceb1ed821d825ad79bfe5303056",
+      "previousRuntimeSidecarSha256": "3f9ad22a9280cd8c037499abcfc350ac205a195a12ef240756f56005b1c03e9d",
+      "evidence": "Patrons can check loan status in their online accounts. … [2] A reminder will also be sent three days before each due date.",
+      "evidenceVi": "Xem trạng thái tài khoản. … [2] Nhắc gửi ba ngày trước hạn."
+    },
+    "v90-lr10-p6-04-q3": {
+      "groupId": "v90-lr10-p6-04",
+      "correct": 3,
+      "sha": "af16b770166fda258e74ce4b5a1984000ba8ca8cddefb961006134f6d0e7b9a2",
+      "previousRuntimeSidecarSha256": "c28a3bf92c0a4656429754806aa5302164f1fdce357c5e9ee4ae332f812f15fd",
+      "evidence": "The maximum of five reference books per borrower remains [3].",
+      "evidenceVi": "Tối đa năm sách mỗi người vẫn [3]."
+    },
+    "v90-lr10-p6-04-q4": {
+      "groupId": "v90-lr10-p6-04",
+      "correct": 3,
+      "sha": "7f776cb848e087e9e2f8ed3218ec98d8122f0e2f30c7d1fec8144ac80ad047d6",
+      "previousRuntimeSidecarSha256": "4f6ed6ff96df23b55092d65542815ac6af059d908ab4358ac417266e47d6eb05",
+      "evidence": "The new policy is intended to make materials more accessible to readers who cannot visit the library [4].",
+      "evidenceVi": "Chính sách muốn dễ tiếp cận cho người không đến [4]."
+    }
+  }
+}

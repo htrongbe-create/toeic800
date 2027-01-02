@@ -1,0 +1,108 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR04",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v86-to-lr04-ocean-p6-g33-q1": {
+      "groupId": "v86-to-lr04-ocean-p6-g33",
+      "correct": 2,
+      "sha": "104da6eba42016be482e3a97755d565d16ea524ccc10f5feb92911fdaa916c61",
+      "previousRuntimeSidecarSha256": "698188386d8ff5d6c7147169ee6e57610b941bbfa945c43cb6b1ef7f1a810fa7",
+      "evidence": "SERVICE CONTINUITY UPDATE\n\nFollowing a review of last month's payment outage, the operations team has [1] a revised recovery procedure.",
+      "evidenceVi": "CẬP NHẬT DUY TRÌ DỊCH VỤ\n\nSau khi xem xét sự cố thanh toán tháng trước, nhóm vận hành đã [1] một quy trình khôi phục được sửa đổi."
+    },
+    "v86-to-lr04-ocean-p6-g33-q2": {
+      "groupId": "v86-to-lr04-ocean-p6-g33",
+      "correct": 2,
+      "sha": "afbab98e3b4cdda34ce15ad51a09ee361ac3660775671c91dabefbf565b84375",
+      "previousRuntimeSidecarSha256": "c38a4b391cc0631e0dcef804a75e0c5910e304e0b86d19e05320c9c7ac839256",
+      "evidence": "The backup environment will now be tested every Wednesday [2] transaction volume is normally lower at that time.",
+      "evidenceVi": "Môi trường dự phòng sẽ được kiểm tra mỗi thứ Tư [2] lượng giao dịch thường thấp hơn vào thời điểm đó."
+    },
+    "v86-to-lr04-ocean-p6-g33-q3": {
+      "groupId": "v86-to-lr04-ocean-p6-g33",
+      "correct": 2,
+      "sha": "3eb8db42a6da7fd1c7fcce05a2feb8afc44ea1a66f69a768fedf024ca75adbd2",
+      "previousRuntimeSidecarSha256": "0272888c1865fe8bf2bb10aa723d68e5e311b18566b65665c424be7d75166310",
+      "evidence": "The backup environment will now be tested every Wednesday [2] transaction volume is normally lower at that time. … [3] Before each test begins, store managers will receive a notice identifying which reports may be delayed.",
+      "evidenceVi": "Môi trường dự phòng sẽ được kiểm tra mỗi thứ Tư [2] lượng giao dịch thường thấp hơn vào thời điểm đó. … [3] Trước mỗi lần kiểm tra, quản lý cửa hàng sẽ nhận thông báo nêu các báo cáo có thể bị chậm."
+    },
+    "v86-to-lr04-ocean-p6-g33-q4": {
+      "groupId": "v86-to-lr04-ocean-p6-g33",
+      "correct": 0,
+      "sha": "c0da6ef41fd953ea7e05c05e9b4906fd8aceb5fc263ac5da499e74c5772337cc",
+      "previousRuntimeSidecarSha256": "553f228c1e3ed354a854e22e46647553e8259054085448ece17d46bcff1daf5f",
+      "evidence": "Managers should download any urgent reports [4] the maintenance window opens.",
+      "evidenceVi": "Các quản lý nên tải những báo cáo khẩn cấp [4] khung giờ bảo trì bắt đầu."
+    },
+    "v86-to-lr04-ocean-p6-g34-q1": {
+      "groupId": "v86-to-lr04-ocean-p6-g34",
+      "correct": 0,
+      "sha": "f427dc76392a8e7ce3cd67bc09e1b795c0a926dd19dcd76e6dd150d7a6cd0c2c",
+      "previousRuntimeSidecarSha256": "cb0f5f251b1e0a447101ac28cc712e4a05ba2d065d22f627b70efff5039616fe",
+      "evidence": "To: Procurement Team\nFrom: Contract Compliance\nSubject: Supplier Renewal Checks\n\nBefore extending any supplier agreement, procurement staff must verify that the vendor has [1] all required insurance certificates.",
+      "evidenceVi": "Đến: Nhóm Mua hàng\nTừ: Bộ phận Tuân thủ Hợp đồng\nChủ đề: Kiểm tra gia hạn nhà cung cấp\n\nTrước khi gia hạn hợp đồng với bất kỳ nhà cung cấp nào, nhân viên mua hàng phải xác minh rằng bên bán đã [1] tất cả giấy chứng nhận bảo hiểm được yêu cầu."
+    },
+    "v86-to-lr04-ocean-p6-g34-q2": {
+      "groupId": "v86-to-lr04-ocean-p6-g34",
+      "correct": 0,
+      "sha": "12e3c08cff7775ca41952c931c634bf65f72127c0a1713eccb467f5267003a57",
+      "previousRuntimeSidecarSha256": "f4dfef888cf17858bb272c9768cea5b57bfd6aa647cebffb71dbdd205d4910a9",
+      "evidence": "If a certificate is due to expire within sixty days, the vendor should submit an updated copy [2] the renewal is approved.",
+      "evidenceVi": "Nếu giấy chứng nhận sẽ hết hạn trong vòng sáu mươi ngày, bên bán cần nộp bản cập nhật [2] việc gia hạn được duyệt."
+    },
+    "v86-to-lr04-ocean-p6-g34-q3": {
+      "groupId": "v86-to-lr04-ocean-p6-g34",
+      "correct": 3,
+      "sha": "fa1b1aa3860ee4d3d41e718bc248a0bd92fc0330dc0d54da6bdcd60aab13d438",
+      "previousRuntimeSidecarSha256": "e57447b3c193539704645aac74ec1327b11302dec9cfb00744124b4e04e742cb",
+      "evidence": "If a certificate is due to expire within sixty days, the vendor should submit an updated copy [2] the renewal is approved. … [3] This additional review prevents a contract from being extended while essential coverage is inactive.",
+      "evidenceVi": "Nếu giấy chứng nhận sẽ hết hạn trong vòng sáu mươi ngày, bên bán cần nộp bản cập nhật [2] việc gia hạn được duyệt. … [3] Việc rà soát bổ sung này giúp tránh gia hạn hợp đồng khi bảo hiểm thiết yếu không còn hiệu lực."
+    },
+    "v86-to-lr04-ocean-p6-g34-q4": {
+      "groupId": "v86-to-lr04-ocean-p6-g34",
+      "correct": 3,
+      "sha": "3e6375b78f145b4a9664dfc3f1695ad1c22188d68aa7da4899520b4f4c5cd731",
+      "previousRuntimeSidecarSha256": "d95a49c4cd7139bcf1f023facb4e5b647467e1813778303559b00560442db6c2",
+      "evidence": "Staff members who identify a discrepancy should record it in the contract portal and [4] the legal team immediately.",
+      "evidenceVi": "Nhân viên phát hiện sai lệch cần ghi lại trên cổng hợp đồng và [4] nhóm pháp lý ngay lập tức."
+    },
+    "v86-to-lr04-ocean-p6-g35-q1": {
+      "groupId": "v86-to-lr04-ocean-p6-g35",
+      "correct": 0,
+      "sha": "227186895b3b9dc462121f7db113739165ec24c3a357a6c3e5d1701450b45fc4",
+      "previousRuntimeSidecarSha256": "9c8726e621de930b4ffc5cb36532647d5d1642088a2776e065f4db06429a94b0",
+      "evidence": "The unit will be temporarily [1] on Thursday evening so that its sensors can be inspected.",
+      "evidenceVi": "Thiết bị sẽ được tạm [1] vào tối thứ Năm để kiểm tra cảm biến."
+    },
+    "v86-to-lr04-ocean-p6-g35-q2": {
+      "groupId": "v86-to-lr04-ocean-p6-g35",
+      "correct": 1,
+      "sha": "9e66afaca6cad371b6122ac9871485707bf961d21d92942accea8001d193cfa0",
+      "previousRuntimeSidecarSha256": "ba727cfede280180405784e8da691f27041933e5dc9854ee5685a68814e3b585",
+      "evidence": "Although the backup unit can support the current workload, engineers recommend moving nonurgent batch jobs to after midnight, [2] demand is normally lowest.",
+      "evidenceVi": "Mặc dù thiết bị dự phòng có thể đáp ứng khối lượng công việc hiện tại, kỹ sư khuyến nghị chuyển các tác vụ xử lý theo lô không khẩn cấp sang sau nửa đêm, [2] nhu cầu thường thấp nhất."
+    },
+    "v86-to-lr04-ocean-p6-g35-q3": {
+      "groupId": "v86-to-lr04-ocean-p6-g35",
+      "correct": 1,
+      "sha": "56378d661a0cf636fcc7d226209afdaaf37594eb1d163be2987014d2d606f29d",
+      "previousRuntimeSidecarSha256": "e0bd0ef6c3f1de4df52dec285bfcfee163d1c98856edcbe4a0d7eba451874b31",
+      "evidence": "Although the backup unit can support the current workload, engineers recommend moving nonurgent batch jobs to after midnight, [2] demand is normally lowest. … [3] Supervisors should therefore confirm that every team has [4] the revised processing schedule before 3:00 P.M. on Thursday.",
+      "evidenceVi": "Mặc dù thiết bị dự phòng có thể đáp ứng khối lượng công việc hiện tại, kỹ sư khuyến nghị chuyển các tác vụ xử lý theo lô không khẩn cấp sang sau nửa đêm, [2] nhu cầu thường thấp nhất. … [3] Do đó, giám sát viên nên xác nhận rằng mỗi nhóm đã [4] lịch xử lý sửa đổi trước 3 giờ chiều thứ Năm."
+    },
+    "v86-to-lr04-ocean-p6-g35-q4": {
+      "groupId": "v86-to-lr04-ocean-p6-g35",
+      "correct": 3,
+      "sha": "88f214dd4d36636e0fe4f3ab0b164c7808454b8be7246028d096ad053509ce9a",
+      "previousRuntimeSidecarSha256": "ba1989e5272431ce28419189e32f0d5dadb24ed12a2e61689ddad629b385bb19",
+      "evidence": "[3] Supervisors should therefore confirm that every team has [4] the revised processing schedule before 3:00 P.M. on Thursday.",
+      "evidenceVi": "[3] Do đó, giám sát viên nên xác nhận rằng mỗi nhóm đã [4] lịch xử lý sửa đổi trước 3 giờ chiều thứ Năm."
+    }
+  }
+}

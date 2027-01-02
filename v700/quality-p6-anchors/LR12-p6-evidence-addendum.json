@@ -1,0 +1,76 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR12",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v150-lr12-p6-02-q1": {
+      "groupId": "v150-lr12-p6-02",
+      "correct": 0,
+      "sha": "4ad47e3552978625057559c95ebc80a429e0850dbf413eb60d69e3e1b6224235",
+      "previousRuntimeSidecarSha256": "be7a099de9030bb37e8cea4cb017b27a2d05b780c8f595136a420fb9207313c0",
+      "evidence": "To prevent unauthorized access, users will be asked to [1] their passwords upon signing in for the first time.",
+      "evidenceVi": "Để tránh truy cập trái phép, người dùng được yêu cầu [1] mật khẩu khi đăng nhập lần đầu."
+    },
+    "v150-lr12-p6-02-q2": {
+      "groupId": "v150-lr12-p6-02",
+      "correct": 3,
+      "sha": "c37ec2141af30859698f662c4a575092150cdf2b15cd8e4a1102c7939c21580d",
+      "previousRuntimeSidecarSha256": "666cb94ca5b067bf171c8bb01591e609dc1590d12e99d9abe26d4f781804452e",
+      "evidence": "The portal will display outstanding invoices and recent payments. … [2] If you have questions about specific transactions, contact the finance team through the secure messaging feature.",
+      "evidenceVi": "Cổng hiển thị hóa đơn chưa thanh toán và khoản trả gần đây. … [2] Nếu có câu hỏi về giao dịch, liên hệ tài chính qua nhắn tin bảo mật."
+    },
+    "v150-lr12-p6-02-q3": {
+      "groupId": "v150-lr12-p6-02",
+      "correct": 2,
+      "sha": "b677b55451bffc26b883cd91dd5e23a83893250605faa6eb5c32e8fba682ad8f",
+      "previousRuntimeSidecarSha256": "141fe061b3544f08e93cdfcd49e92db080474149976d1e307c49f5f18d459427",
+      "evidence": "The telephone support line will remain [3] during the transition.",
+      "evidenceVi": "Đường dây hỗ trợ vẫn [3] trong chuyển tiếp."
+    },
+    "v150-lr12-p6-02-q4": {
+      "groupId": "v150-lr12-p6-02",
+      "correct": 3,
+      "sha": "1f8853a8e1bb83e8e6155de2de958442b05cbc5a8732a82ab99d5a03da3e1702",
+      "previousRuntimeSidecarSha256": "a276b7d6b36449fbeb83654726bb41e2870c1c7fd1e657dbb675e879b707fcda",
+      "evidence": "We appreciate your [4] while we complete the migration.",
+      "evidenceVi": "Cảm ơn sự [4] trong lúc hoàn tất chuyển đổi."
+    },
+    "v150-lr12-p6-03-q1": {
+      "groupId": "v150-lr12-p6-03",
+      "correct": 0,
+      "sha": "7fdc0adf4f41bd0422204815c0c778ec88e70e513a682929ca74e7f7712834e7",
+      "previousRuntimeSidecarSha256": "168406eb959cbb587ed5eb884d0bfe9a1679d2d8c1b8ab4ba1389768e48b4461",
+      "evidence": "Volunteers must be [1] to spend approximately ninety minutes at the museum on a weekday.",
+      "evidenceVi": "Tình nguyện viên phải [1] dành khoảng 90 phút ngày thường."
+    },
+    "v150-lr12-p6-03-q2": {
+      "groupId": "v150-lr12-p6-03",
+      "correct": 2,
+      "sha": "dfe85b36718be8fd5a7a3309e1c2a6bf2efdf27408a20f8353ab8c05c1e5caf0",
+      "previousRuntimeSidecarSha256": "b556f8214f27a096a53e9ed6f13c7aa40710b2a30fc4317012afd4b01fc5dedb",
+      "evidence": "No previous experience with digital guides is required. … [2], participants should bring their own smartphones and headphones.",
+      "evidenceVi": "Không cần kinh nghiệm hướng dẫn số. … [2], người tham gia nên mang điện thoại và tai nghe riêng."
+    },
+    "v150-lr12-p6-03-q3": {
+      "groupId": "v150-lr12-p6-03",
+      "correct": 0,
+      "sha": "d4ae90574c536caf03087fe2e0e0378c2cfc72f15f3058e29f90e34093cfa2d7",
+      "previousRuntimeSidecarSha256": "d6ec3e7f2b4607731b6bd742b7c7b6525ecffadd68e00875473e5c8dc79a9cdf",
+      "evidence": "[2], participants should bring their own smartphones and headphones. … [3] Their comments will help the development team improve navigation and audio clarity.",
+      "evidenceVi": "[2], người tham gia nên mang điện thoại và tai nghe riêng. … [3] Ý kiến giúp đội phát triển cải thiện điều hướng và độ rõ âm thanh."
+    },
+    "v150-lr12-p6-03-q4": {
+      "groupId": "v150-lr12-p6-03",
+      "correct": 1,
+      "sha": "edf74362f66d135ebb5a0066d462a35f06f2e8fd8dd5461b2c01ae0026420729",
+      "previousRuntimeSidecarSha256": "77463e8d51317ba1ed54cdf56719976fcfbd31795fb4ed696f96db4442634219",
+      "evidence": "Those interested can sign up online until the [4] of May.",
+      "evidenceVi": "Đăng ký trực tuyến tới [4] tháng Năm."
+    }
+  }
+}

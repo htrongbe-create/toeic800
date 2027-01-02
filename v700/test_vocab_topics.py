@@ -33,7 +33,13 @@ for k,m in audited.items():
 assert artifact['stats']['audio']==356
 
 for x in ['app.js','vocab-study.html']:assert (folder/x).read_text().count('data-topic-vocab-link')==1
-assert 'app.js?v=topics-' in (folder/'index.html').read_text()
+hub=(folder/'index.html').read_text()
+if (folder/'timed-practice.html').is_file():
+    # Later integrated timed/finder overlay repins the same hub to its actual bytes.
+    hub_sha=hashlib.sha256((folder/'app.js').read_bytes()).hexdigest()[:12]
+    assert hub.count('app.js?v=timed-'+hub_sha+'"')==1
+else:
+    assert 'app.js?v=topics-' in hub
 data_sha=hashlib.sha256((folder/'vocab-topics-data.json').read_bytes()).hexdigest()
 js_sha=hashlib.sha256((folder/'vocab-topics.js').read_bytes()).hexdigest()
 assert "fetch('vocab-topics-data.json?v="+data_sha[:12]+"',{cache:'no-cache'})" in (folder/'vocab-topics.js').read_text()

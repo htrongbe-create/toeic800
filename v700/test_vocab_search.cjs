@@ -111,12 +111,17 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
   await page.locator('#ec700q-body').getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
   await page.locator('#ec700q-body').getByText('sản xuất',{exact:false}).first().waitFor({timeout:45000});
   assert.ok(await page.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
-  await page.locator('#ec700q-detail > .ec700vs-actions [data-vocab-basket="0"]').waitFor({timeout:45000});
-  await page.locator('#ec700q-detail > .ec700vs-actions [data-vocab-basket="0"]').click();
+  const sense=page.locator('#ec700q-sense');await sense.waitFor({timeout:45000});
+  assert.equal(await page.locator('#ec700q-actions [data-vocab-basket]').count(),0,'Ambiguous word must not silently pick sense zero');
+  const noun=await sense.locator('option').filter({hasText:/rau quả/}).first().getAttribute('value');
+  await sense.selectOption(noun);await page.locator('#ec700q-actions [data-vocab-basket="'+noun+'"]').click();
   await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('Đã thêm vào giỏ'));
-  assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')).produce.term),'produce');
-  await page.locator('#ec700q-detail > .ec700vs-actions [data-vocab-basket="0"]').click();
-  await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('Không ghi đè'));
+  const savedNoun=await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')).produce);
+  assert.equal(savedNoun.term,'produce');assert.match(savedNoun.pos,/^n/i);assert.match(savedNoun.vi,/rau quả/);
+  const verb=await sense.locator('option').filter({hasText:/sản xuất/}).first().getAttribute('value');
+  await sense.selectOption(verb);await page.locator('#ec700q-actions [data-vocab-basket="'+verb+'"]').click();
+  await page.waitForFunction(()=>document.querySelector('#ec700q-status').textContent.includes('nghĩa khác')&&document.querySelector('#ec700q-status').textContent.includes('Không ghi đè'));
+  assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')).produce),savedNoun);
   await page.locator('#ec700q-more').click();
   await page.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});await page.locator('#ec700vs-list .ec700vs-entry').first().getByText('rau quả',{exact:false}).first().waitFor({timeout:45000});
   assert.equal(await inp.inputValue(),'produce');assert.ok(await noOverflow());assert.deepEqual(await stored(),seeds);console.log('PASS inline actual LR01 reading word opens full indexed senses');
@@ -194,7 +199,9 @@ const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.
    assert.equal(await phone.locator('#ec700q-title').innerText(),'workshop');
    assert.ok(await phone.locator('#ec700-quick').evaluate(e=>{const b=e.getBoundingClientRect();return b.x>=0&&b.right<=innerWidth+1&&b.bottom<=innerHeight+1}));
    assert.equal(await phone.locator('#ec700-vocab-search[open]').count(),0);
-   await phone.locator('#ec700q-detail > .ec700vs-actions [data-vocab-say="en-US"]').click();
+   await phone.locator('#ec700q-actions').waitFor({timeout:45000});
+   if(await phone.locator('#ec700q-sense').count()){const value=await phone.locator('#ec700q-sense option').filter({hasText:/hội thảo thực hành/}).first().getAttribute('value');await phone.locator('#ec700q-sense').selectOption(value)}
+   await phone.locator('#ec700q-actions > .ec700vs-actions [data-vocab-say="en-US"]').click();
    await phone.waitForFunction(()=>/Giọng thiết bị|Đang phát MP3/.test(document.querySelector('#ec700q-status')?.textContent||''),{},{timeout:45000});
    await phone.locator('#ec700q-close').click();assert.equal(await phone.locator('#ec700-quick:not([hidden])').count(),0);
    await phone.evaluate(()=>{

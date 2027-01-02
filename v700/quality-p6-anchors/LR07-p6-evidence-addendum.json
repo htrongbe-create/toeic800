@@ -1,0 +1,76 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR07",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v89-lr07-p6-02-q1": {
+      "groupId": "v89-lr07-p6-02",
+      "correct": 3,
+      "sha": "2d0bf5199dc91cc1f6c267156bd68bc448a633e1e4c78a4fb96f1128c3f443f2",
+      "previousRuntimeSidecarSha256": "39ae2a245304ab87e95c75a4f8e17f9460f9a2c7f1173961a8d40683281ada9f",
+      "evidence": "Members whose current passwords do not meet this requirement will be [1] to create a new one when they next sign in.",
+      "evidenceVi": "Ai có mật khẩu không đáp ứng sẽ được [1] tạo cái mới khi đăng nhập tiếp."
+    },
+    "v89-lr07-p6-02-q2": {
+      "groupId": "v89-lr07-p6-02",
+      "correct": 3,
+      "sha": "01491fa7b8c38efce485d0d9525bcf2d3e62561c3619bc46f522eddf4277fe2d",
+      "previousRuntimeSidecarSha256": "7afd0d72089d620c32b31ba730a80ec3683575699c68f12e192a1dcc027f21d8",
+      "evidence": "Members whose current passwords do not meet this requirement will be [1] to create a new one when they next sign in. … [2] For your protection, our staff will never ask you to disclose your password by phone or email.",
+      "evidenceVi": "Ai có mật khẩu không đáp ứng sẽ được [1] tạo cái mới khi đăng nhập tiếp. … [2] Để bảo vệ bạn, nhân viên không yêu cầu tiết lộ mật khẩu qua điện thoại/email."
+    },
+    "v89-lr07-p6-02-q3": {
+      "groupId": "v89-lr07-p6-02",
+      "correct": 3,
+      "sha": "0f6792dc67ea4befa6892f891d6ce94a44ed5d17813f4b01a6e0c446cedc6f25",
+      "previousRuntimeSidecarSha256": "d9e81e4bfe356669217e527c7f65350f53d46d5b470fe29a9874b26314ece492",
+      "evidence": "If you encounter difficulties [3] your password, contact the support team.",
+      "evidenceVi": "Nếu gặp khó [3] mật khẩu, liên hệ hỗ trợ."
+    },
+    "v89-lr07-p6-02-q4": {
+      "groupId": "v89-lr07-p6-02",
+      "correct": 3,
+      "sha": "3c0ec868c4780c1bf475673878d685a420959e8172d1d11317773343af1740b2",
+      "previousRuntimeSidecarSha256": "396cf3e7ad2babda46cfdad5e82b0ef7a398ca30d9156b63aa54272b3c5b6397",
+      "evidence": "We apologize for any [4] this change may cause.",
+      "evidenceVi": "Xin lỗi mọi [4] do thay đổi."
+    },
+    "v89-lr07-p6-04-q1": {
+      "groupId": "v89-lr07-p6-04",
+      "correct": 0,
+      "sha": "26bf79eb6d83916cccef65ae15a5de64393d47cf5b3203310ad1ee92a6cd60d8",
+      "previousRuntimeSidecarSha256": "7397c5777d212632356c28d60b8dbae7a318bf0f27ed5bf39e225b6945e9ce1c",
+      "evidence": "The service will be located in the central courtyard, [1] residents usually park their bicycles.",
+      "evidenceVi": "Dịch vụ ở sân trung tâm, [1] cư dân thường đỗ xe."
+    },
+    "v89-lr07-p6-04-q2": {
+      "groupId": "v89-lr07-p6-04",
+      "correct": 2,
+      "sha": "400614b244f1bb64346a10679713169d7c7384f20aefc7d7b6022d1e7b0edb7f",
+      "previousRuntimeSidecarSha256": "a118935e1f1dc46e5d34d21975ea22363866d6c1e2d3a00c2d9a35af22ec7987",
+      "evidence": "Appointments are recommended but not [2].",
+      "evidenceVi": "Khuyến nghị đặt hẹn nhưng không [2]."
+    },
+    "v89-lr07-p6-04-q3": {
+      "groupId": "v89-lr07-p6-04",
+      "correct": 1,
+      "sha": "156533f0c392da4483a0c5cd9ed720a32127d79bb03681e936ebce941ebe4ac8",
+      "previousRuntimeSidecarSha256": "850e38a3ecc6f3df7203b5d8cee0cdfa98f712c844d64d05b4b086e1ef5df0b6",
+      "evidence": "Appointments are recommended but not [2]. … [3] Residents who have their bicycles repaired will be asked to pay the mechanic directly.",
+      "evidenceVi": "Khuyến nghị đặt hẹn nhưng không [2]. … [3] Ai sửa xe thanh toán thợ trực tiếp."
+    },
+    "v89-lr07-p6-04-q4": {
+      "groupId": "v89-lr07-p6-04",
+      "correct": 3,
+      "sha": "36a47810b19ed29b820670cf4c3afb0154ffa9a15ab2b21cbfcf2fd511a95f80",
+      "previousRuntimeSidecarSha256": "2eea1c8647ada43a24eeaabb27e7e9e0df5b7678c8c46c0c65dee38f8811b077",
+      "evidence": "The association is providing the space free of charge and will collect feedback afterward to determine [4] the service should return later in the year.",
+      "evidenceVi": "Hiệp hội cấp chỗ miễn phí và thu phản hồi sau để xác định [4] có nên mời dịch vụ trở lại trong năm."
+    }
+  }
+}

@@ -219,6 +219,9 @@ def install(site,root=ROOT):
         m=[q.get('en'),q.get('vi'),q['correct'],q.get('why'),[[o['en'],o.get('vi')] for o in q['options']]]
         if row.get('match')!=m or len(row.get('reasons',[]))!=3:continue
         assert all(isinstance(t,str) and t.strip() for t in row['reasons']);synced.add(qid)
+    if (root/'quality-p6-anchors/manifest.json').is_file():
+        from install_p6_evidence_addendum import apply as evidence_addendum
+        evidence_addendum(site,root,generated,active,orig,fingerprint)
     (site/DATA).write_text('window.EC700QualityRows='+compact(generated)+';\n',encoding='utf-8')
     (site/ENGINE).write_bytes((root/'quality-engine.js').read_bytes())
     assert historical==archived_allowed

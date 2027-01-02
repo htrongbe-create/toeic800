@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,sys,hashlib,collections
+import json,sys,hashlib,collections,re
 from build_vocab_search import build,clean_term,norm,normpos
 from install_vocab_search import outputs,EXTRA,MODIFIED
 site=Path(sys.argv[1]);baseline=Path(sys.argv[2]) if len(sys.argv)>2 else None
@@ -42,7 +42,22 @@ assist=patch_assist((site/'v260/assist.js').read_text(),js,dh).encode();assert a
 ah=hashlib.sha256(assist).hexdigest()[:12]
 assert patch_hub((site/'v700/app.js').read_text()).encode()==(site/'v700/app.js').read_bytes()
 for rel in sorted(MODIFIED-{'v240/dictionary.js','v260/assist.js','v700/app.js'}):
- assert patch_html(rel,(site/rel).read_text(),ah,dh).encode()==(site/rel).read_bytes(),rel
+ actual=(site/rel).read_text()
+ regenerated=patch_html(rel,actual,ah,dh)
+ # Subsequent overlays replace only these legacy cache pins with exact content digests.
+ # Require the exact new pin, then normalize regenerated HTML for the original
+ # byte-for-byte dictionary-assist/hub checks; all other bytes must still match.
+ if rel=='v700/index.html' and (site/'v700/timed-practice.html').is_file():
+  digest=hashlib.sha256((site/'v700/app.js').read_bytes()).hexdigest()[:12]
+  pin='app.js?v=timed-'+digest+'"'
+  assert actual.count(pin)==1,rel
+  regenerated,n=re.subn(r'app\.js\?v=wordforms-1"',pin,regenerated);assert n==1,rel
+ if rel=='v700/vocab-study.html' and (site/'v700/vocab-drills.js').is_file():
+  digest=hashlib.sha256((site/'v700/vocab-study.js').read_bytes()).hexdigest()[:12]
+  pin='vocab-study.js?v='+digest+'"'
+  assert actual.count(pin)==1,rel
+  regenerated,n=re.subn(r'vocab-study\.js\?v=wordforms-sense-2"',pin,regenerated);assert n==1,rel
+ assert regenerated.encode()==(site/rel).read_bytes(),rel
 print('PASS deterministic vocabulary UI/cache anchors after existing release installers')
 print('PASS generated search/shard byte reproducibility, no duplicate sense keys, exact references & translations across all existing direct LR glossary rows, distinct produce noun/verb, swing and carton, course 120 days, skill associations')
 # Optional whole-fixture delta proof when baseline is the same release without dictionary.

@@ -1,0 +1,140 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR02",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v86-to-lr02-p6-a-q1": {
+      "groupId": "v86-to-lr02-p6-a",
+      "correct": 3,
+      "sha": "8734f6abab12d5fe9dd517f911c0d849d88d52b5bd9e29a4a9aa6ce4d9547237",
+      "previousRuntimeSidecarSha256": "0c837eae23628e26c89c7dd220f9690d64935d3abfd54e1e857ff8d0bdd78c2c",
+      "evidence": "This service is offered at no additional charge, [1] payment is completed online before arrival.",
+      "evidenceVi": "Dịch vụ không mất thêm phí, [1] thanh toán hoàn tất trực tuyến trước khi tới."
+    },
+    "v86-to-lr02-p6-a-q2": {
+      "groupId": "v86-to-lr02-p6-a",
+      "correct": 2,
+      "sha": "bf2399f95a080fb051defe8efb6a20750dfeda52a906300e4d74635274a419e2",
+      "previousRuntimeSidecarSha256": "23f4b0588e724cc2f3d049b7f160b5b3d8b192e2d6280a29cfe3392b04db1300",
+      "evidence": "Please keep this number [2] when visiting the store.",
+      "evidenceVi": "Vui lòng giữ mã này [2] khi đến cửa hàng."
+    },
+    "v86-to-lr02-p6-a-q3": {
+      "groupId": "v86-to-lr02-p6-a",
+      "correct": 2,
+      "sha": "203c6c0c475591e17a9e37b8a7d14d8c02a8d5294f21d59a687ed2876e363f33",
+      "previousRuntimeSidecarSha256": "aadc8d1eea6aceeed422d1e09ac924965b1addb3e707df7873d0b09a02b45564",
+      "evidence": "Please keep this number [2] when visiting the store. … [3] Our staff will compare it with the number on the package.",
+      "evidenceVi": "Vui lòng giữ mã này [2] khi đến cửa hàng. … [3] Nhân viên sẽ đối chiếu mã với số trên gói hàng."
+    },
+    "v86-to-lr02-p6-a-q4": {
+      "groupId": "v86-to-lr02-p6-a",
+      "correct": 0,
+      "sha": "70995e55905a22018d8ccbc8a16e1c6e3589cf942790e10df44a658b65432ec5",
+      "previousRuntimeSidecarSha256": "462971024a33ebafc77f0193c000f89ae9ce51558de9f3f873a68035476b6808",
+      "evidence": "Orders not collected within seven days will be returned to stock and the payment will be [4] to the original payment method.",
+      "evidenceVi": "Đơn không lấy trong bảy ngày sẽ nhập lại kho và khoản thanh toán được [4] về phương thức thanh toán ban đầu."
+    },
+    "v86-to-lr02-p6-b-q1": {
+      "groupId": "v86-to-lr02-p6-b",
+      "correct": 2,
+      "sha": "d541bb2d0ac61c7a94e634bdfa5ddab67658b8347bcb366c8056675d51b5fc19",
+      "previousRuntimeSidecarSha256": "ad668e217ed5687ffbcfc3c642a315d171c0d4ef7725d4d2fd5dfc74c86bcfef",
+      "evidence": "It is particularly suitable for employees [1] duties involve preparing regular reports.",
+      "evidenceVi": "Đặc biệt phù hợp với nhân viên [1] công việc liên quan lập báo cáo định kỳ."
+    },
+    "v86-to-lr02-p6-b-q2": {
+      "groupId": "v86-to-lr02-p6-b",
+      "correct": 1,
+      "sha": "4481c551cbfc34e45e3adbd9c722c40ba65aca1a3582841ef73478f6a08b0f71",
+      "previousRuntimeSidecarSha256": "914b76aecb5bcec80d2ba7a3a1ad78126ec4a3ba8157d2f9bb7de441063b9f06",
+      "evidence": "Space in the computer lab is [2], so participants must register before September 6.",
+      "evidenceVi": "Chỗ trong phòng máy [2], vì thế người tham dự phải đăng ký trước 6/9."
+    },
+    "v86-to-lr02-p6-b-q3": {
+      "groupId": "v86-to-lr02-p6-b",
+      "correct": 1,
+      "sha": "f21f3e0c4e19005d98463179a0a4e9861da71d50351398499a81ea671b9819e7",
+      "previousRuntimeSidecarSha256": "854eb4b9d816dca1fd3ec21c91522ba1f24fec24f3beb5f8f3dc0db7490856da",
+      "evidence": "Space in the computer lab is [2], so participants must register before September 6. … [3] … If you are unable to attend after signing up, inform the training office as soon as possible so that your place can be offered to another employee [4] the waiting list.",
+      "evidenceVi": "Chỗ trong phòng máy [2], vì thế người tham dự phải đăng ký trước 6/9. … [3] … Nếu không thể tham dự sau khi đăng ký, báo phòng đào tạo sớm nhất để chỗ được chuyển cho nhân viên khác [4] danh sách chờ."
+    },
+    "v86-to-lr02-p6-b-q4": {
+      "groupId": "v86-to-lr02-p6-b",
+      "correct": 3,
+      "sha": "51a85b74f7e996207a56bd9c60cd19a36bf107c4c7e66722a822ce47e24bd916",
+      "previousRuntimeSidecarSha256": "41809b6394b317e11e84e9db74ce0fb16d34df33d3f8429af076ed356c65541c",
+      "evidence": "If you are unable to attend after signing up, inform the training office as soon as possible so that your place can be offered to another employee [4] the waiting list.",
+      "evidenceVi": "Nếu không thể tham dự sau khi đăng ký, báo phòng đào tạo sớm nhất để chỗ được chuyển cho nhân viên khác [4] danh sách chờ."
+    },
+    "v86-to-lr02-p6-c-q1": {
+      "groupId": "v86-to-lr02-p6-c",
+      "correct": 0,
+      "sha": "9666e820401d032507664440f684c938ab0c0ed7700a4a9a941e786c5fcff872",
+      "previousRuntimeSidecarSha256": "0e1bc5a1f11db1befb7d32936ba59890fb22e194df75575acaac5c8ac8972cf4",
+      "evidence": "Many of our customers bring in equipment [1] simply needs a minor adjustment rather than a complete replacement.",
+      "evidenceVi": "Nhiều khách mang thiết bị [1] chỉ cần điều chỉnh nhỏ thay vì thay hoàn toàn."
+    },
+    "v86-to-lr02-p6-c-q2": {
+      "groupId": "v86-to-lr02-p6-c",
+      "correct": 2,
+      "sha": "48a1650eb51dffeb0a2bccde66acb6f473d7b9389eaaba2234258b5b714b353b",
+      "previousRuntimeSidecarSha256": "27c85421ccde3fd491fda2724801a5c1aa3e08ffbb9f57998a521896a61c97e8",
+      "evidence": "However, they cannot work on an item until its owner has signed a consent form. … [2] … To help the team work [3], please bring any instruction booklet that came with your appliance.",
+      "evidenceVi": "Tuy nhiên, họ không thể sửa món đồ cho tới khi chủ ký biểu mẫu đồng ý. … [2] … Để nhóm làm việc [3], vui lòng mang sách hướng dẫn kèm thiết bị."
+    },
+    "v86-to-lr02-p6-c-q3": {
+      "groupId": "v86-to-lr02-p6-c",
+      "correct": 1,
+      "sha": "6f6d25c4eaeb6ed01a7ef2555ba3161fef75a89016e44b00def41516be0977b1",
+      "previousRuntimeSidecarSha256": "d24a23b2adc9a7a0fe20a498198a9fd5b3819856815f642c4213f6d113c07ad2",
+      "evidence": "To help the team work [3], please bring any instruction booklet that came with your appliance.",
+      "evidenceVi": "Để nhóm làm việc [3], vui lòng mang sách hướng dẫn kèm thiết bị."
+    },
+    "v86-to-lr02-p6-c-q4": {
+      "groupId": "v86-to-lr02-p6-c",
+      "correct": 0,
+      "sha": "f209a15566311e2fbae8042fbbf9fc5faa268f3a24818ed8a953bb9bc42cc0df",
+      "previousRuntimeSidecarSha256": "34a98dc0defee4df636714cce59ccef6b9046867c19e256b61ba860b9403d8c4",
+      "evidence": "We cannot guarantee that every item will be repaired, but we aim to offer a useful [4] of the available options.",
+      "evidenceVi": "Chúng tôi không đảm bảo sửa mọi món, nhưng cố gắng đưa ra [4] hữu ích về các phương án."
+    },
+    "v86-to-lr02-p6-d-q1": {
+      "groupId": "v86-to-lr02-p6-d",
+      "correct": 3,
+      "sha": "806945f85cbdfc5d191a8089c8245f9ddf25461bd2a7282cdaca65415f44ae2b",
+      "previousRuntimeSidecarSha256": "f6270e31709e644459a94271c2e68659caca869c2b4291e7527690c84b10a4dd",
+      "evidence": "We will open at 1 P.M. [1] our usual time of 9 A.M.",
+      "evidenceVi": "Chúng tôi mở lúc 1 giờ chiều [1] giờ thường lệ 9 giờ sáng."
+    },
+    "v86-to-lr02-p6-d-q2": {
+      "groupId": "v86-to-lr02-p6-d",
+      "correct": 0,
+      "sha": "d7e8bf8fb9f55961b7a221fd4fb6d0f418268f4707a3afbcc43c807112edab93",
+      "previousRuntimeSidecarSha256": "45f09226a3b232248743f373bfa181d508f41baa79a664eed713ffaa8eb22952",
+      "evidence": "We understand that this change may be [2] for you.",
+      "evidenceVi": "Chúng tôi hiểu thay đổi này có thể [2] cho bà."
+    },
+    "v86-to-lr02-p6-d-q3": {
+      "groupId": "v86-to-lr02-p6-d",
+      "correct": 3,
+      "sha": "06764075c8e6c8ed603430b01d57a40f759bef6a89c57c3b9f0f6fcbaffa6e78",
+      "previousRuntimeSidecarSha256": "3d56c7a4e20e1c5b020f75803de6431c2fc32e9173538b56307bd2a9937b11c5",
+      "evidence": "We understand that this change may be [2] for you. … [3] Alternatively, I can arrange a virtual appointment with one of our product specialists on Tuesday.",
+      "evidenceVi": "Chúng tôi hiểu thay đổi này có thể [2] cho bà. … [3] Hoặc tôi có thể sắp cuộc hẹn trực tuyến với chuyên viên sản phẩm vào thứ Ba."
+    },
+    "v86-to-lr02-p6-d-q4": {
+      "groupId": "v86-to-lr02-p6-d",
+      "correct": 1,
+      "sha": "d60e6e75ba2adad3ddf362670c487d3828c7a84661c0713cc90041f97273e16f",
+      "previousRuntimeSidecarSha256": "5b0c8caff16aca32007f24e2dd27ef881a67f47962b07939d54a11ada4c37bf7",
+      "evidence": "Please reply by Monday so that we can make the necessary [4].",
+      "evidenceVi": "Vui lòng trả lời trước thứ Hai để chúng tôi có thể thực hiện các [4] cần thiết."
+    }
+  }
+}

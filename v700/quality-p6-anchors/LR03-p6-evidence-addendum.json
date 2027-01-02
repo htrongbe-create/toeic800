@@ -1,0 +1,140 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR03",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v86-to-lr03-p6-a-q1": {
+      "groupId": "v86-to-lr03-p6-a",
+      "correct": 0,
+      "sha": "cdd079757caebc4f92d8098ea7fd9a1aa6b0662bbc3c4e1ccd3ea6138e71dbee",
+      "previousRuntimeSidecarSha256": "8a2a03d339c342bb0068f1d75c09ac9edf2419b97f4a3423b79fbc93e3406b02",
+      "evidence": "This is a temporary change [1] a revised distribution schedule while the sorting facility is being refurbished.",
+      "evidenceVi": "Đây là thay đổi tạm thời [1] lịch phân phối điều chỉnh trong khi cơ sở phân loại cải tạo."
+    },
+    "v86-to-lr03-p6-a-q2": {
+      "groupId": "v86-to-lr03-p6-a",
+      "correct": 0,
+      "sha": "9e2d3d989b79d12526a58f5e402ba3aa7762ec312f7446f85c5f31642e3970d9",
+      "previousRuntimeSidecarSha256": "205728953a38cbb434bb2b1b32bd2b4a3fedbcf2b201c53d4d93c6433d1c7869",
+      "evidence": "We expect to return to the normal schedule in June. … [2] Subscribers who receive the electronic edition will be unaffected by the change.",
+      "evidenceVi": "Dự kiến trở về lịch thường tháng Sáu. … [2] Người nhận bản điện tử không bị ảnh hưởng."
+    },
+    "v86-to-lr03-p6-a-q3": {
+      "groupId": "v86-to-lr03-p6-a",
+      "correct": 1,
+      "sha": "20f60c4a42452fe53d55f855905f656cd35573e97ba0b086216646f6a7e0f33e",
+      "previousRuntimeSidecarSha256": "6f23080fc614e440e143c9f04512418969d5d7114d2371086471b90ee4506aae",
+      "evidence": "We apologize for any inconvenience and appreciate your [3].",
+      "evidenceVi": "Xin lỗi bất tiện và cảm ơn sự [3]."
+    },
+    "v86-to-lr03-p6-a-q4": {
+      "groupId": "v86-to-lr03-p6-a",
+      "correct": 3,
+      "sha": "75554ac8e0fd901b47db470810be5d32b51e5a85f531893de5dc32a079941a1e",
+      "previousRuntimeSidecarSha256": "9670d81b1b7d6ae150da123df7034c6bd4e42bd5d46bb5cad7cf86ed5e15cc01",
+      "evidence": "If your newspaper has not arrived by 11 A.M., contact our customer service desk, which will [4] the matter promptly.",
+      "evidenceVi": "Nếu báo chưa tới 11 giờ, liên hệ bộ phận CSKH, nơi sẽ [4] vấn đề nhanh chóng."
+    },
+    "v86-to-lr03-p6-b-q1": {
+      "groupId": "v86-to-lr03-p6-b",
+      "correct": 3,
+      "sha": "4a9834306f5aa380b54405d9ad6b67b912f1f49b9dc9f9d9e863427c1b2a6567",
+      "previousRuntimeSidecarSha256": "4beb475c5c6dcb65a1a91e484dd7d429951fd7abd8d1d9f7052064e81cdf0b0c",
+      "evidence": "Our workshop can make the dishes to the dimensions you specified, but we will need to confirm your choice of glaze before we [1] production.",
+      "evidenceVi": "Xưởng làm theo kích thước ông nêu nhưng cần xác nhận men trước khi [1] sản xuất."
+    },
+    "v86-to-lr03-p6-b-q2": {
+      "groupId": "v86-to-lr03-p6-b",
+      "correct": 3,
+      "sha": "3834a9a3813196a61ebdabe625c9f954bb2b4e167054651d91b61691812f28d8",
+      "previousRuntimeSidecarSha256": "1a731665a76f3e80308a840799291b4455965555debf23c8562b77a5ced5429b",
+      "evidence": "We have enclosed photographs of three finishes currently [2].",
+      "evidenceVi": "Chúng tôi gửi ảnh ba bề mặt hiện [2]."
+    },
+    "v86-to-lr03-p6-b-q3": {
+      "groupId": "v86-to-lr03-p6-b",
+      "correct": 2,
+      "sha": "6978f86a3c51ba23821e190cb03112b6973976bba002e5adb25d1954b253ae6e",
+      "previousRuntimeSidecarSha256": "dc6e52cd8683992354fe308f14d13e5f937ea7eff853f7a02231fc05096c6103",
+      "evidence": "Please note that the actual color may vary slightly from the images. … [3] … Once you confirm your selection, we will send you a final price and an estimated completion date.",
+      "evidenceVi": "Màu thực có thể hơi khác ảnh. … [3] … Khi ông xác nhận, gửi giá cuối và ngày xong ước tính."
+    },
+    "v86-to-lr03-p6-b-q4": {
+      "groupId": "v86-to-lr03-p6-b",
+      "correct": 0,
+      "sha": "3b5af74902cb5842c9e00e1cf449e438a738e6b4e47bb7fabc83fd4dd7067a33",
+      "previousRuntimeSidecarSha256": "e9484183398e1bf87e0a01b731c76352db9ccc14cb7bf06f3b669b5eaf175707",
+      "evidence": "A deposit will be required [4] we can begin work.",
+      "evidenceVi": "Cần đặt cọc [4] có thể bắt đầu."
+    },
+    "v86-to-lr03-p6-c-q1": {
+      "groupId": "v86-to-lr03-p6-c",
+      "correct": 1,
+      "sha": "beea13871f95c0a80818930d4d5351605510fc9585de08fd35b2ce47b62f337b",
+      "previousRuntimeSidecarSha256": "2b926eed98fb7b2e22c9ee31a456e21a98c2b6adbf67bf1378bff7442bea0e9d",
+      "evidence": "The new route has been designed [1] passengers living beyond the current service area can reach the city without changing buses.",
+      "evidenceVi": "Tuyến mới thiết kế [1] khách ngoài khu phục vụ hiện tại tới thành phố không đổi xe."
+    },
+    "v86-to-lr03-p6-c-q2": {
+      "groupId": "v86-to-lr03-p6-c",
+      "correct": 1,
+      "sha": "4bcc5cf7a1f4d7b5e1808685dd31998e9a9e9af265f0ae40172af743d19aca61",
+      "previousRuntimeSidecarSha256": "4df6ed96e6ff3e97cba9852b5d9598e0d62b61ccbdeace31e25e89ae1733a603",
+      "evidence": "Initially, the route will operate only on weekdays. … [2] The office will use passenger counts and feedback from this period to determine whether a weekend service is feasible.",
+      "evidenceVi": "Ban đầu tuyến chỉ chạy ngày thường. … [2] Phòng dùng số khách và phản hồi giai đoạn này để xác định khả thi cuối tuần."
+    },
+    "v86-to-lr03-p6-c-q3": {
+      "groupId": "v86-to-lr03-p6-c",
+      "correct": 1,
+      "sha": "5db1dc61892c6a108a7e39567bfbada0ec12bcdb17133fc08225f17688628eca",
+      "previousRuntimeSidecarSha256": "91c35763bc3077485fead637837f7109cbf0289e1cb195520b869c9f28f00fb6",
+      "evidence": "Passengers are encouraged to share their [3] through our online feedback form.",
+      "evidenceVi": "Khách được khuyến khích chia sẻ [3] qua form."
+    },
+    "v86-to-lr03-p6-c-q4": {
+      "groupId": "v86-to-lr03-p6-c",
+      "correct": 2,
+      "sha": "a58e77276d2eacb7f6abf376f13241aabd6921d7dd3aec440fd74c06eb24f64e",
+      "previousRuntimeSidecarSha256": "9846a3376594a3827e62fae0b5346df9e6358322330d6892c4c7b294b221a661",
+      "evidence": "We will publish an evaluation of the service [4] the end of the trial.",
+      "evidenceVi": "Công bố đánh giá [4] cuối đợt thử."
+    },
+    "v86-to-lr03-p6-d-q1": {
+      "groupId": "v86-to-lr03-p6-d",
+      "correct": 0,
+      "sha": "8e6271fd87aa09272a73cfa0c34675efc6e69bdfcb185178d4364107a0e77ed3",
+      "previousRuntimeSidecarSha256": "915735a52690f34f366623a217ef438b37eca4e07f093caea5a92e04eef2be2d",
+      "evidence": "Unlabeled items may be removed [1] notice during the weekly cleaning.",
+      "evidenceVi": "Món không nhãn có thể bị bỏ [1] thông báo khi vệ sinh tuần."
+    },
+    "v86-to-lr03-p6-d-q2": {
+      "groupId": "v86-to-lr03-p6-d",
+      "correct": 2,
+      "sha": "97762f6f6b9d836af03356357fb4f8c3d767d3b94f076fb5bfe09e8c89ffea1e",
+      "previousRuntimeSidecarSha256": "711efaf3fac1fb835dfd576be2d55d925d0db4bbc25e529f01c80dd433d6d23d",
+      "evidence": "Please use the reusable containers provided, as they occupy less space than the large disposable bags some employees have been using. … [2] If you require more than one container, take only what is [3] for your meal.",
+      "evidenceVi": "Dùng hộp tái sử dụng có sẵn vì ít chỗ hơn túi dùng một lần lớn. … [2] Nếu cần nhiều hơn một hộp, chỉ lấy số [3] cho bữa ăn."
+    },
+    "v86-to-lr03-p6-d-q3": {
+      "groupId": "v86-to-lr03-p6-d",
+      "correct": 3,
+      "sha": "d05b8d70d62dd5a6f47002c06830358515903b165ee66f4ead12a611cafcd70f",
+      "previousRuntimeSidecarSha256": "72fb09639d45d3ce89db30177197801c1889737bbb14a95680a3699a323abff7",
+      "evidence": "[2] If you require more than one container, take only what is [3] for your meal.",
+      "evidenceVi": "[2] Nếu cần nhiều hơn một hộp, chỉ lấy số [3] cho bữa ăn."
+    },
+    "v86-to-lr03-p6-d-q4": {
+      "groupId": "v86-to-lr03-p6-d",
+      "correct": 2,
+      "sha": "b4c2eac37cad3718fb3995e3af68b684b536c2394c8d4c4e06c9dd0158920b3e",
+      "previousRuntimeSidecarSha256": "c1c17d92eaa76d65f9adaf7f8242b2a06135131fe4ce0170b1ed32168205dd8e",
+      "evidence": "The new arrangement will be reviewed in a month, when we will consider any further [4] suggested by staff.",
+      "evidenceVi": "Cách mới được xem xét sau tháng, khi cân nhắc mọi [4] tiếp theo do nhân viên đề xuất."
+    }
+  }
+}

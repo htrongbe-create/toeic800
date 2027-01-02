@@ -1,0 +1,140 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR05",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v86-to-lr05-sup-p6-a-q1": {
+      "groupId": "v86-to-lr05-sup-p6-a",
+      "correct": 1,
+      "sha": "ad96b6c5ce1d41d6f7af534911a19f77ac297d24824db58eeb4d454e09e7a929",
+      "previousRuntimeSidecarSha256": "20299955e0476cf455422fdc28724e9b9f9fa7843f834c62a9aa6b4fecd24962",
+      "evidence": "Anyone interested in leading a demonstration should submit a brief [1] of the techniques they intend to show.",
+      "evidenceVi": "Ai quan tâm chủ trì buổi trình diễn nên nộp một [1] ngắn về kỹ thuật định giới thiệu."
+    },
+    "v86-to-lr05-sup-p6-a-q2": {
+      "groupId": "v86-to-lr05-sup-p6-a",
+      "correct": 0,
+      "sha": "4040396a4b7fc4f1cc86ef45eeb7b8a790566b5732954b0ce24724a795287cb5",
+      "previousRuntimeSidecarSha256": "e847bdcc3a7545abcdedb6090763d674bbbaecf3e68813f34401b8800ac19a1f",
+      "evidence": "Because the hall has limited storage, exhibitors cannot leave materials there overnight. … [2] We have arranged a collection point beside the main entrance where exhibitors may unload their supplies from 7:30 A.M. The fair committee will finalize the demonstration schedule [3] it has reviewed every application.",
+      "evidenceVi": "Vì hội trường có chỗ lưu trữ hạn chế, người trưng bày không được để vật liệu qua đêm. … [2] Chúng tôi đã bố trí điểm tập kết cạnh lối vào chính để người trưng bày có thể dỡ vật dụng từ 7 giờ 30 sáng."
+    },
+    "v86-to-lr05-sup-p6-a-q3": {
+      "groupId": "v86-to-lr05-sup-p6-a",
+      "correct": 3,
+      "sha": "56c8c893ebda3948202d942f06a5cd37f9595a52d958f65772417b31df35719c",
+      "previousRuntimeSidecarSha256": "a45c9146763df087205dc2a1ebf64535446bb3fe7692259fcb03d74799307e3e",
+      "evidence": "[2] We have arranged a collection point beside the main entrance where exhibitors may unload their supplies from 7:30 A.M. The fair committee will finalize the demonstration schedule [3] it has reviewed every application.",
+      "evidenceVi": "Ban tổ chức sẽ chốt lịch trình diễn [3] xem xét mọi đơn đăng ký."
+    },
+    "v86-to-lr05-sup-p6-a-q4": {
+      "groupId": "v86-to-lr05-sup-p6-a",
+      "correct": 0,
+      "sha": "aba73c159ac3d20bda89b176e42473d6d611e201eaae952a19fcd6512b90027d",
+      "previousRuntimeSidecarSha256": "6abb2361db337157f3eedb62424c598e90068f957dc17416dbf2d75181635396",
+      "evidence": "Successful applicants will receive their assigned time slot and a list of [4] safety requirements by e-mail.",
+      "evidenceVi": "Người được chấp thuận sẽ nhận khung giờ và danh sách yêu cầu an toàn [4] qua email."
+    },
+    "v86-to-lr05-ocean-p6-g37-q1": {
+      "groupId": "v86-to-lr05-ocean-p6-g37",
+      "correct": 1,
+      "sha": "e83c027bf4bd728a5ccea90f5bcf26f30abb8c34a4e1de8201fa5356190699d9",
+      "previousRuntimeSidecarSha256": "08a1b44bd04baa7cc8da46f15fb3aebc88d95c58438ba23022764c0302ee4075",
+      "evidence": "Containers must be [1] within seven days so that they can be cleaned and used again.",
+      "evidenceVi": "Thùng phải được [1] trong bảy ngày để làm sạch và dùng lại."
+    },
+    "v86-to-lr05-ocean-p6-g37-q2": {
+      "groupId": "v86-to-lr05-ocean-p6-g37",
+      "correct": 3,
+      "sha": "8a08f62b4af99c3186c09dd506cd85b781d1aeaa0eed68218ba2bd674864ae3e",
+      "previousRuntimeSidecarSha256": "740bf8e6de4e48008e1a7c0777b05799b2e2beb1149b4382166a5f430164e7bd",
+      "evidence": "Containers must be [1] within seven days so that they can be cleaned and used again. … [2], a replacement fee may be added to the customer's next invoice.",
+      "evidenceVi": "Thùng phải được [1] trong bảy ngày để làm sạch và dùng lại. … [2], phí thay thế có thể cộng vào hóa đơn sau."
+    },
+    "v86-to-lr05-ocean-p6-g37-q3": {
+      "groupId": "v86-to-lr05-ocean-p6-g37",
+      "correct": 2,
+      "sha": "e8544a19c91667ad3ab50e142cba70251a5e4fe6df549b1c4cd46342773d2d80",
+      "previousRuntimeSidecarSha256": "d54c26703c6e3bff45c9edbbc101892a46113affc4a5a4e686b77e875b6cc74a",
+      "evidence": "[2], a replacement fee may be added to the customer's next invoice. … [3] Customers can scan the code on the container to see the next scheduled collection time.",
+      "evidenceVi": "[2], phí thay thế có thể cộng vào hóa đơn sau. … [3] Khách quét mã trên thùng để xem giờ thu gom tiếp theo."
+    },
+    "v86-to-lr05-ocean-p6-g37-q4": {
+      "groupId": "v86-to-lr05-ocean-p6-g37",
+      "correct": 3,
+      "sha": "e7bc8cb661d6c1ae932e063be653fe74eafba29449fc30633509f5f2b0040d9b",
+      "previousRuntimeSidecarSha256": "38b20f194b70c414bce7305a55eb027b5f2f38dd0a92f4a17884a1b513518b42",
+      "evidence": "Questions about a missed pickup should be reported [4] through the support portal.",
+      "evidenceVi": "Câu hỏi về lượt thu gom bị bỏ lỡ cần báo [4] qua cổng hỗ trợ."
+    },
+    "v86-to-lr05-ocean-p6-g36-q1": {
+      "groupId": "v86-to-lr05-ocean-p6-g36",
+      "correct": 2,
+      "sha": "9f71d4a6c3be9f9a7a8875fa905d095f3d938f734fc870ae50d38353266bf955",
+      "previousRuntimeSidecarSha256": "adab0c2066215422ccaace1c1c4336933a012530461b21a1ae38f749279307fc",
+      "evidence": "The pilot is intended to [1] whether the tool can reduce routine administrative work without omitting important decisions.",
+      "evidenceVi": "Mục đích là [1] liệu công cụ giảm việc hành chính thường lệ mà không bỏ sót quyết định quan trọng."
+    },
+    "v86-to-lr05-ocean-p6-g36-q2": {
+      "groupId": "v86-to-lr05-ocean-p6-g36",
+      "correct": 0,
+      "sha": "b4382922d69c9b0ab47847ebc07338a3815ef25dfcaa764b7bfa2831fae42b9e",
+      "previousRuntimeSidecarSha256": "8bb51a27c8a8930a384a010ee0763561ce80961a0d9b275b42a7e51960d4ab2e",
+      "evidence": "Team leaders must review every draft [2] it is shared with participants.",
+      "evidenceVi": "Trưởng nhóm phải xem mọi bản thảo [2] bản được chia sẻ với người dự."
+    },
+    "v86-to-lr05-ocean-p6-g36-q3": {
+      "groupId": "v86-to-lr05-ocean-p6-g36",
+      "correct": 2,
+      "sha": "4e216a6388c1a91a067750762a855a44b7384a750ec7c83955e4a9233ea0e66a",
+      "previousRuntimeSidecarSha256": "9ecd93f06e2ed0b563a84d85201b11f48ecfc9297bf9e03234867e08933f20cf",
+      "evidence": "Team leaders must review every draft [2] it is shared with participants. … [3] For that reason, confidential client names should not be entered during the trial.",
+      "evidenceVi": "Trưởng nhóm phải xem mọi bản thảo [2] bản được chia sẻ với người dự. … [3] Vì lý do đó, không nhập tên khách bảo mật trong đợt thử."
+    },
+    "v86-to-lr05-ocean-p6-g36-q4": {
+      "groupId": "v86-to-lr05-ocean-p6-g36",
+      "correct": 1,
+      "sha": "5a5513a41fffe453de47ba9d86f1a9b8edc5b59fe2f2aa5912add1942a70a7ce",
+      "previousRuntimeSidecarSha256": "7dfd1b118d005aab373464de001c21ddb9232ef79b1ae7bc365f4b0fe0f808b9",
+      "evidence": "At the end of each week, participants will complete a short survey and provide [4] on any corrections they made.",
+      "evidenceVi": "Cuối mỗi tuần, người tham gia làm khảo sát ngắn và cung cấp [4] về các chỉnh sửa đã thực hiện."
+    },
+    "v86-to-lr05-ocean-p6-g38-q1": {
+      "groupId": "v86-to-lr05-ocean-p6-g38",
+      "correct": 1,
+      "sha": "e38afa4db9f863dc42c3231fea1b836e74d5ae822402b6f76d5ac4f2bee5d163",
+      "previousRuntimeSidecarSha256": "72207adf2d68ec75f180da28fd716ba8aa97a4f65a0398bc9caeeabb796a6e9e",
+      "evidence": "To serve customers more [1], the support center will begin an early shift on Monday.",
+      "evidenceVi": "Để phục vụ khách [1] hơn, trung tâm sẽ mở ca sớm thứ Hai."
+    },
+    "v86-to-lr05-ocean-p6-g38-q2": {
+      "groupId": "v86-to-lr05-ocean-p6-g38",
+      "correct": 3,
+      "sha": "05c4576717d0298d43535b3be271af20f8b0329700724926ba8e9ddd614e90a0",
+      "previousRuntimeSidecarSha256": "cb25596cc0eb65144cae4a4fc5fea0d94d6f788c7016c4bf6296e65cf6e14eda",
+      "evidence": "The change is temporary [2] management needs four weeks of call data before approving a permanent schedule.",
+      "evidenceVi": "Thay đổi là tạm thời [2] quản lý cần bốn tuần dữ liệu trước khi duyệt lịch cố định."
+    },
+    "v86-to-lr05-ocean-p6-g38-q3": {
+      "groupId": "v86-to-lr05-ocean-p6-g38",
+      "correct": 2,
+      "sha": "8201a955c480712a4129eedc3339cdd9ad97a4971c19aa906679ad4fd17a2665",
+      "previousRuntimeSidecarSha256": "6246fe48184ff3b6305725a4c3b081a35c0c131f7c5d739b9a1eb945ee8e34c4",
+      "evidence": "The change is temporary [2] management needs four weeks of call data before approving a permanent schedule. … [3] Employees assigned to the early shift will finish at 3:30 P.M. rather than 5:30 P.M. Anyone who cannot work the revised hours should [4] a scheduling request by Wednesday.",
+      "evidenceVi": "Thay đổi là tạm thời [2] quản lý cần bốn tuần dữ liệu trước khi duyệt lịch cố định. … [3] Nhân viên ca sớm kết thúc lúc 15:30 thay vì 17:30."
+    },
+    "v86-to-lr05-ocean-p6-g38-q4": {
+      "groupId": "v86-to-lr05-ocean-p6-g38",
+      "correct": 0,
+      "sha": "4b6ace6f5a58fc0c8175f4f72fea473be2c1749a037a90f6853b702fd4195865",
+      "previousRuntimeSidecarSha256": "e1e431245ba6a1bceae5bee511614b534cd7f1e03ab1e8d6491790a1d114c6d5",
+      "evidence": "[3] Employees assigned to the early shift will finish at 3:30 P.M. rather than 5:30 P.M. Anyone who cannot work the revised hours should [4] a scheduling request by Wednesday.",
+      "evidenceVi": "Ai không làm được giờ mới cần [4] yêu cầu điều chỉnh lịch chậm nhất thứ Tư."
+    }
+  }
+}

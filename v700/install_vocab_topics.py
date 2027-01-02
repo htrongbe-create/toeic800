@@ -317,7 +317,11 @@ def install(site):
     js=js.replace('__TOPIC_DATA_HASH__',data_hash[:12])
     js_hash=hashlib.sha256(js.encode()).hexdigest()
     topic_html=(SRC/'vocab-topics.html').read_text()
+    assert topic_html.count('__ASSIST_HASH__')==1
+    topic_html=topic_html.replace('__ASSIST_HASH__',hashes(site/'v260/assist.js')[:12])
     topic_html,n=re.subn(r'(<script defer src="vocab-topics\.js)(?:\?v=[A-Za-z0-9_-]+)?("></script>)',lambda m:m[1]+'?v='+js_hash[:12]+m[2],topic_html)
+    assert n==1
+    topic_html,n=re.subn(r'(<link rel="stylesheet" href="vocab-topics\.css)(?:\?v=[A-Za-z0-9_-]+)?(">)',lambda m:m[1]+'?v='+hashes(SRC/'vocab-topics.css')[:12]+m[2],topic_html)
     assert n==1
     shutil.copyfile(SRC/'vocab-topics.css',folder/'vocab-topics.css')
     (folder/'vocab-topics.js').write_text(js)

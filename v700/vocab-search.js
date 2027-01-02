@@ -204,7 +204,7 @@ function renderSense(e,s,i){
 }
 function srsRow(e,s){
  const path=x=>Array.isArray(x)&&x[0]?'../'+x[0]:undefined;
- return {term:e.display,pos:s.pos,vi:s.vi,ipa:s.ipa?.[0],ipaUS:s.ipaUS?.[0],en:s.examples?.[0]?.[0],exampleVi:s.examples?.[0]?.[1],coll:s.coll,syn:s.syn,ant:s.ant,family:s.family,audioUS:path(s.audio?.audioUS)||path(s.audio?.audio),audioUK:path(s.audio?.audioUK)};
+ return {term:e.display,pos:s.pos,vi:s.vi,ipa:s.ipa?.[0],ipaUS:s.ipaUS?.[0],ipaUK:s.ipaUK?.[0],en:s.examples?.[0]?.[0],exampleVi:s.examples?.[0]?.[1],coll:s.coll,syn:s.syn,ant:s.ant,family:s.family,audioUS:path(s.audio?.audioUS)||path(s.audio?.audio),audioUK:path(s.audio?.audioUK)};
 }
 function saveBasket(e,s){
  const key='ec-v700-dict-words-v1',v=srsRow(e,s);if(!v.vi)return false;
@@ -214,6 +214,16 @@ function saveBasket(e,s){
  raw[k]={...v,exam,part,lineId:'tra-nhanh'};localStorage.setItem(key,JSON.stringify(raw));return true
  }catch{return false}
 }
+function sameSavedSense(old,v){const pos=x=>fold(x||'').replace(/\./g,'').replace(/\s+/g,'').trim();return fold(old?.vi||old?.meaning||'')===fold(v.vi)&&pos(old?.pos)===pos(v.pos)}
+function existingSenseNotice(v,where){
+ try{const raw=JSON.parse(localStorage.getItem(where==='basket'?'ec-v700-dict-words-v1':'ec-v27-state')||'{}');const cards=where==='basket'?raw:raw.cards;
+  if(!cards||typeof cards!=='object'||Array.isArray(cards))return '';
+  const hit=Object.entries(cards).find(([k,o])=>norm(o?.term||k)===norm(v.term)||norm(k)===norm(v.term));if(!hit)return '';
+  return sameSavedSense(hit[1],v)?(where==='basket'?'Từ này đã có trong giỏ. Không ghi đè.':'Từ này đã có trong SRS. Không ghi đè lịch ôn.'):(where==='basket'?'Giỏ đã có nghĩa khác của từ này. Không ghi đè.':'SRS đã có nghĩa khác của từ này. Không ghi đè lịch ôn.');
+ }catch{return ''}
+}
+function basketNotice(e,s){return existingSenseNotice(srsRow(e,s),'basket')||(saveBasket(e,s)?'Đã thêm vào giỏ từ.':'Chưa lưu được. Không ghi đè.')}
+function srsNotice(d,v){return existingSenseNotice(v,'srs')||(d.save(v)?'Đã lưu từ để ôn SRS.':'Chưa lưu được. Không ghi đè lịch ôn.')}
 async function lib(){
  if(helper)return await helper();
  if(window.EC240Dictionary)return window.EC240Dictionary;
@@ -358,7 +368,7 @@ function create(){
  if(dialog)return dialog;
  ensureCss();
  dialog=document.createElement('dialog');dialog.id='ec700-vocab-search';dialog.className='ec700vs-dialog';dialog.setAttribute('aria-labelledby','ec700vs-title');
- dialog.innerHTML='<div class="ec700vs-head"><h2 id="ec700vs-title">Tra từ tiếng Anh</h2><button type="button" id="ec700vs-close" aria-label="Đóng tra từ">✕</button></div><div class="ec700vs-tabs" role="tablist" aria-label="Chế độ tra từ"><button type="button" role="tab" aria-selected="true" aria-controls="ec700vs-panel" data-vocab-tab="search">Tra từ</button><button type="button" role="tab" aria-selected="false" aria-controls="ec700vs-panel" tabindex="-1" data-vocab-tab="browse">Từ vựng</button></div><section id="ec700vs-panel" role="tabpanel"><label for="ec700vs-input">Tìm từ, cụm từ hoặc nghĩa tiếng Việt</label><div class="ec700vs-combo"><input id="ec700vs-input" type="search" role="combobox" aria-autocomplete="list" aria-controls="ec700vs-suggestions" aria-expanded="false" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="Ví dụ: hello, apple, workshop, produce"><div id="ec700vs-suggestions" role="listbox" aria-label="Gợi ý từ vựng" hidden></div></div><label for="ec700vs-scope">Kho từ</label><select id="ec700vs-scope"><option value="all">Tất cả (ưu tiên từ đơn chính xác)</option></select><label for="ec700vs-pos">Từ loại</label><select id="ec700vs-pos"><option value="all">Tất cả từ loại</option><option value="n">Danh từ</option><option value="v">Động từ</option><option value="adj">Tính từ</option><option value="adv">Trạng từ</option><option value="prep">Giới từ</option><option value="conj">Liên từ</option><option value="pron">Đại từ</option><option value="det">Từ hạn định</option><option value="part">Phân từ</option><option value="intj">Thán từ</option><option value="art">Mạo từ</option><option value="num">Số từ</option><option value="phrase">Cụm từ</option><option value="other">Khác</option><option value="unknown">Chưa xác định từ loại</option></select><p id="ec700vs-status" role="status" aria-live="polite">Đang tải kho từ vựng…</p><div id="ec700vs-list"></div><div class="ec700vs-pages"><button id="ec700vs-prev" type="button" disabled>← Trước</button><span id="ec700vs-page"></span><button id="ec700vs-next" type="button" disabled>Tiếp →</button></div><p id="ec700vs-action-status" class="ec700vs-muted" aria-live="polite"></p><p class="ec700vs-muted">Kho TOEIC biên soạn + tra từ đơn Anh–Việt mở. Không dùng trợ giúp khi thi. <a href="' +E(new URL('ATTRIBUTION.html',singleRoot).href)+ '" target="_blank" rel="noopener noreferrer">Nguồn từ điển mở</a>.</p><p class="ec700vs-muted"><a href="https://dauenglish.com/tai-lieu-toeic/tu-vung-toeic-2027" target="_blank" rel="noopener noreferrer">Tham khảo bộ từ TOEIC của Đậu English (mở tab riêng) ↗</a></p><button type="button" id="ec700vs-original" hidden>Tra theo từ điển cũ</button></section>';
+ dialog.innerHTML='<div class="ec700vs-head"><h2 id="ec700vs-title">Tra từ tiếng Anh</h2><button type="button" id="ec700vs-close" aria-label="Đóng tra từ">✕</button></div><div class="ec700vs-tabs" role="tablist" aria-label="Chế độ tra từ"><button type="button" role="tab" aria-selected="true" aria-controls="ec700vs-panel" data-vocab-tab="search">Tra từ</button><button type="button" role="tab" aria-selected="false" aria-controls="ec700vs-panel" tabindex="-1" data-vocab-tab="browse">Từ vựng</button></div><section id="ec700vs-panel" role="tabpanel"><label for="ec700vs-input">Tìm từ, cụm từ hoặc nghĩa tiếng Việt</label><div class="ec700vs-combo"><input id="ec700vs-input" type="search" role="combobox" aria-autocomplete="list" aria-controls="ec700vs-suggestions" aria-expanded="false" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="120" placeholder="Ví dụ: hello, apple, workshop, produce"><div id="ec700vs-suggestions" role="listbox" aria-label="Gợi ý từ vựng" hidden></div></div><label for="ec700vs-scope">Kho từ</label><select id="ec700vs-scope"><option value="all">Tất cả (ưu tiên từ đơn chính xác)</option></select><label for="ec700vs-pos">Từ loại</label><select id="ec700vs-pos"><option value="all">Tất cả từ loại</option><option value="n">Danh từ</option><option value="v">Động từ</option><option value="adj">Tính từ</option><option value="adv">Trạng từ</option><option value="prep">Giới từ</option><option value="conj">Liên từ</option><option value="pron">Đại từ</option><option value="det">Từ hạn định</option><option value="part">Phân từ</option><option value="intj">Thán từ</option><option value="art">Mạo từ</option><option value="num">Số từ</option><option value="phrase">Cụm từ</option><option value="other">Khác</option><option value="unknown">Chưa xác định từ loại</option></select><p id="ec700vs-status" role="status" aria-live="polite">Đang tải kho từ vựng…</p><div id="ec700vs-list"></div><div class="ec700vs-pages"><button id="ec700vs-prev" type="button" disabled>← Trước</button><span id="ec700vs-page"></span><button id="ec700vs-next" type="button" disabled>Tiếp →</button></div><p id="ec700vs-action-status" class="ec700vs-muted" aria-live="polite"></p><p class="ec700vs-muted">Kho TOEIC biên soạn + tra từ đơn Anh–Việt mở. Không dùng trợ giúp khi thi. <a href="' +E(new URL('ATTRIBUTION.html',singleRoot).href)+ '" target="_blank" rel="noopener noreferrer">Nguồn từ điển mở</a>.</p><p class="ec700vs-muted"><a href="https://dauenglish.com/tai-lieu-toeic/tu-vung-toeic-2027" target="_blank" rel="noopener noreferrer">Tham khảo từ TOEIC Đậu English ↗</a> · <a href="https://dauenglish.com/vocabulary/hoc" target="_blank" rel="noopener noreferrer">Mở phòng từ vựng Đậu English ↗</a> (tab riêng, không đồng bộ dữ liệu).</p><button type="button" id="ec700vs-original" hidden>Tra theo từ điển cũ</button></section>';
  document.body.append(dialog);
  $('ec700vs-close').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{renderSerial++;clearTimeout(inputTimer);clearSuggestions();if(ownPronunciation){window.EC240Dictionary?.stop?.();ownPronunciation=false}priorFocus?.focus?.()});
  dialog.querySelectorAll('[data-vocab-tab]').forEach(b=>{b.onclick=()=>switchTab(b.dataset.vocabTab);b.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();switchTab(mode==='search'?'browse':'search');dialog.querySelector('[aria-selected=true]').focus()}}});
@@ -382,7 +392,7 @@ function create(){
  $('ec700vs-list').addEventListener('toggle',e=>{const item=e.target;if(item.matches?.('.ec700vs-entry')&&item.open){const r=rows[+item.dataset.row];if(r)openDetail(item,r.e)}},true);
  $('ec700vs-list').addEventListener('click',async e=>{
   const single=e.target.closest('[data-single-open]');if(single){$('ec700vs-input').value=single.dataset.singleOpen;$('ec700vs-scope').value='single';$('ec700vs-pos').value='all';page=0;render();return}const rel=e.target.closest('[data-related-term]');if(rel){$('ec700vs-input').value=rel.dataset.relatedTerm;$('ec700vs-scope').value='all';$('ec700vs-pos').value='all';page=0;render();return}const b=e.target.closest('[data-vocab-say],[data-vocab-save],[data-vocab-basket]');if(!b)return;const entry=b.closest('[data-row]'),r=entry._full;if(!r)return;const i=+(b.dataset.sense??b.dataset.vocabSave??b.dataset.vocabBasket),s=r.senses[i],status=$('ec700vs-action-status');if(!s)return;
-  b.disabled=true;try{if(b.dataset.vocabBasket!==undefined){status.textContent=saveBasket(r,s)?'Đã thêm vào giỏ từ.':'Từ đã có hoặc chưa lưu được. Không ghi đè.';return}const d=await lib(),v=srsRow(r,s);if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else{status.textContent=d.save(v)?'Đã lưu từ để ôn SRS.':'Từ này đã có hoặc chưa lưu được. Không ghi đè lịch ôn.'}}catch(err){status.textContent=err.message}finally{b.disabled=false}
+  b.disabled=true;try{if(b.dataset.vocabBasket!==undefined){status.textContent=basketNotice(r,s);return}const d=await lib(),v=srsRow(r,s);if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else{status.textContent=srsNotice(d,v)}}catch(err){status.textContent=err.message}finally{b.disabled=false}
  });
  return dialog;
 }
@@ -400,23 +410,41 @@ async function open({term='',ensure,legacyLookup,browse=false}={}){
  $('ec700vs-status').textContent='Đang tải kho từ vựng…';$('ec700vs-original').hidden=true;$('ec700vs-action-status').textContent='';$('ec700vs-input').focus();
  try{await load();if(gen!==openGeneration||!d.open)return;fillScope();render();if($('ec700vs-input').value!==String(term||'').slice(0,120))scheduleSuggestions()}catch(e){if(gen!==openGeneration)return;$('ec700vs-list').textContent='';$('ec700vs-status').textContent=e.message;$('ec700vs-original').hidden=!legacy}
 }
-let quickPanel=null,quickGeneration=0,quickEntry=null,quickAnchor=null,quickTerm='';
+let quickPanel=null,quickGeneration=0,quickEntry=null,quickAnchor=null,quickTerm='',quickScrollX=0,quickScrollY=0;
 function ensureCss(){if(document.querySelector('link[data-ec700-vocab-css]'))return;const link=document.createElement('link');link.rel='stylesheet';link.dataset.ec700VocabCss='1';link.href=new URL('v700/vocab-search.css?v=__CSS_HASH__',root);document.head.append(link)}
 function dismissQuick(){quickGeneration++;if(quickPanel)quickPanel.hidden=true;quickEntry=null;if(ownPronunciation){window.EC240Dictionary?.stop?.();ownPronunciation=false}}
 function positionQuick(){
  if(!quickPanel||quickPanel.hidden)return;
- if(innerWidth<=600){quickPanel.style.left='';quickPanel.style.top='';return}
- const r=quickAnchor||{left:innerWidth/2,bottom:innerHeight/2,top:innerHeight/2};
- let x=Math.max(8,Math.min(r.left,innerWidth-quickPanel.offsetWidth-8)),y=r.bottom+12;
- if(y+quickPanel.offsetHeight>innerHeight-8)y=Math.max(8,Math.min(r.top-quickPanel.offsetHeight-12,innerHeight-quickPanel.offsetHeight-8));
- quickPanel.style.left=x+'px';quickPanel.style.top=y+'px';
+ const vv=window.visualViewport, vx=vv?.offsetLeft||0,vy=vv?.offsetTop||0,vw=vv?.width||innerWidth,vh=vv?.height||innerHeight;
+ const right=vx+vw,bottom=vy+vh,pad=8,gap=9;
+ const r=quickAnchor||{left:vx+vw/2,right:vx+vw/2,top:vy+vh/2,bottom:vy+vh/2};
+ const above=Math.max(0,r.top-vy-gap-pad),below=Math.max(0,bottom-r.bottom-gap-pad);
+ quickPanel.style.width=Math.min(304,Math.max(160,vw-pad*2))+'px';
+ quickPanel.style.maxHeight=Math.max(120,Math.min(vh*.66,Math.max(above,below)))+'px';
+ const h=quickPanel.offsetHeight,w=quickPanel.offsetWidth;
+ const center=(r.left+r.right)/2;
+ const x=Math.max(vx+pad,Math.min(center-w/2,right-w-pad));
+ const y=above>=h||above>=below?r.top-gap-h:r.bottom+gap;
+ quickPanel.style.left=x+'px';quickPanel.style.top=Math.max(vy+pad,Math.min(y,bottom-h-pad))+'px';
+}
+function quickSenseActions(full,i){
+ const s=Number.isInteger(i)?full.senses[i]:null;
+ if(!s)return '<p class="ec700q-note ec700vs-muted">Chọn nghĩa rồi nghe hoặc lưu đúng nghĩa đó.</p>';
+ const ipa=[...(s.ipa||[]),...(s.ipaUS||[]).map(x=>'US '+x),...(s.ipaUK||[]).map(x=>'UK '+x)].join(' · '),audio=s.audio||{};
+ return (ipa?'<p class="ec700q-ipa">'+E(ipa)+'</p>':'')+'<div class="ec700vs-actions"><button type="button" data-vocab-say="en-US" data-sense="'+i+'">🔊 US'+(audio.audioUS?.length?' · MP3':'')+'</button><button type="button" data-vocab-say="en-GB" data-sense="'+i+'">🔊 UK'+(audio.audioUK?.length?' · MP3':'')+'</button><button type="button" data-vocab-save="'+i+'">+ Lưu SRS</button><button type="button" data-vocab-basket="'+i+'">+ Giỏ từ</button></div>'+(!audio.audioUS?.length&&!audio.audioUK?.length&&!audio.audio?.length&&full.senses.length>1?'<p class="ec700q-note ec700vs-muted">Giọng thiết bị có thể không phân biệt âm theo nghĩa.</p>':'');
+}
+function selectQuickSense(i){
+ if(!quickEntry)return;
+ const host=$('ec700q-actions');if(!host)return;
+ host.innerHTML=quickSenseActions(quickEntry,i);$('ec700q-status').textContent='';positionQuick();
 }
 function makeQuick(){
  if(quickPanel)return quickPanel;ensureCss();quickPanel=document.createElement('section');quickPanel.id='ec700-quick';quickPanel.hidden=true;quickPanel.setAttribute('role','region');quickPanel.setAttribute('aria-label','Tra nghĩa nhanh');
- quickPanel.innerHTML='<div class="ec700q-head"><div><small>TRA NGHĨA NHANH · EN–VI</small><h2 id="ec700q-title"></h2></div><button type="button" id="ec700q-close" aria-label="Đóng tra nhanh">✕</button></div><div id="ec700q-body" aria-live="polite"></div><div class="ec700q-foot"><button type="button" id="ec700q-more">Tra toàn bộ từ điển →</button><span id="ec700q-status" aria-live="polite"></span></div>';
- document.body.append(quickPanel);
+ quickPanel.innerHTML='<div class="ec700q-head"><div><small>TRA NHANH · EN–VI</small><h2 id="ec700q-title"></h2></div><button type="button" id="ec700q-close" aria-label="Đóng tra nhanh">✕</button></div><div id="ec700q-body" aria-live="polite"></div><div class="ec700q-foot"><button type="button" id="ec700q-more">Tra đầy đủ · thêm từ →</button><span id="ec700q-status" aria-live="polite"></span></div>';
+ document.body.append(quickPanel);quickPanel.addEventListener('toggle',e=>{if(e.target.id==='ec700q-details')positionQuick()},true);
  $('ec700q-close').onclick=dismissQuick;
  $('ec700q-more').onclick=()=>open({term:quickTerm});
+ quickPanel.addEventListener('change',e=>{if(e.target.id==='ec700q-sense')selectQuickSense(e.target.value===''?null:Number(e.target.value))});
  quickPanel.addEventListener('click',async ev=>{
   const b=ev.target.closest('button');if(!b)return;
   const related=b.dataset.relatedTerm||b.dataset.quickTerm;
@@ -425,12 +453,12 @@ function makeQuick(){
   if(b.dataset.quickDetails!==undefined){const det=$('ec700q-details');if(det)det.open=!det.open;return}
   if(!b.matches('[data-vocab-save],[data-vocab-say],[data-vocab-basket]'))return;
   const i=+(b.dataset.sense??b.dataset.vocabSave??b.dataset.vocabBasket),s=quickEntry.senses[i];if(!s)return;
-  const status=$('ec700q-status');b.disabled=true;try{if(b.dataset.vocabBasket!==undefined){status.textContent=saveBasket(quickEntry,s)?'Đã thêm vào giỏ từ.':'Từ đã có hoặc chưa lưu được. Không ghi đè.';return}const d=await lib(),v=srsRow(quickEntry,s);
-   if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else status.textContent=d.save(v)?'Đã lưu từ để ôn SRS.':'Từ đã có hoặc chưa lưu được. Không ghi đè lịch ôn.';
+  const status=$('ec700q-status');b.disabled=true;try{if(b.dataset.vocabBasket!==undefined){status.textContent=basketNotice(quickEntry,s);return}const d=await lib(),v=srsRow(quickEntry,s);
+   if(b.dataset.vocabSay){ownPronunciation=true;d.say(v,b.dataset.vocabSay,status)}else status.textContent=srsNotice(d,v);
   }catch(e){status.textContent=e.message}finally{b.disabled=false}
  });
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!quickPanel.hidden)dismissQuick()});
- window.addEventListener('resize',positionQuick);window.visualViewport?.addEventListener('resize',positionQuick);
+ window.addEventListener('resize',positionQuick);window.visualViewport?.addEventListener('resize',positionQuick);window.addEventListener('scroll',()=>{if(quickPanel&&!quickPanel.hidden&&Math.max(Math.abs(scrollX-quickScrollX),Math.abs(scrollY-quickScrollY))>30)dismissQuick()},{passive:true});
  return quickPanel;
 }
 function quickChoices(term,rows){
@@ -441,7 +469,7 @@ function quickChoices(term,rows){
 }
 async function quick({term='',rect,ensure,legacyLookup}={}){
  const t=String(term).trim().slice(0,120);if(!t||dialog?.open)return;
- helper=ensure||helper;legacy=legacyLookup||legacy;quickTerm=t;quickAnchor=rect||quickAnchor;const panel=makeQuick(),gen=++quickGeneration;quickEntry=null;
+ helper=ensure||helper;legacy=legacyLookup||legacy;quickTerm=t;quickAnchor=rect||quickAnchor;quickScrollX=scrollX;quickScrollY=scrollY;const panel=makeQuick(),gen=++quickGeneration;quickEntry=null;
  $('ec700q-title').textContent=t;$('ec700q-body').textContent='Đang tra nghĩa trong kho…';$('ec700q-status').textContent='';panel.hidden=false;positionQuick();
  try{
   await load();if(gen!==quickGeneration||panel.hidden)return;
@@ -450,12 +478,12 @@ async function quick({term='',rect,ensure,legacyLookup}={}){
   if(!hit||hit.rank>2){$('ec700q-body').innerHTML=quickChoices(t,matches);positionQuick();return}
   const entry=hit.e;
   const shown=entry.general?entry.senses.filter((s,i,a)=>a.findIndex(x=>x.pos===s.pos)===i).slice(0,7):entry.senses;const summary=shown.map((s,i)=>'<div class="ec700q-meaning"><span>'+E(posName(s.pos))+(s.pos?' · '+E(s.pos):'')+'</span><b>'+E(s.vi)+'</b></div>').join('');
-  $('ec700q-body').innerHTML=(hit.alias?'<p class="ec700q-base">Dạng gốc: <strong>'+E(entry.display)+'</strong></p>':'')+summary+(entry.general?basicSource(entry):'<p class="ec700vs-muted">Nghĩa từ điển; chọn nghĩa phù hợp với câu.</p>')+'<div id="ec700q-detail"></div>';
+  $('ec700q-body').innerHTML=(hit.alias?'<p class="ec700q-base">Dạng gốc: <strong>'+E(entry.display)+'</strong></p>':'')+summary+(entry.general?basicSource(entry):'<p class="ec700vs-muted ec700q-note">Chọn nghĩa hợp ngữ cảnh.</p>')+'<div id="ec700q-detail"></div>';
   positionQuick();
   const full=await loadDetail(entry);if(gen!==quickGeneration||panel.hidden)return;quickEntry=full;
-  const detail=$('ec700q-detail'),s=full.senses[0],ipa=[...(s.ipa||[]),...(s.ipaUS||[]).map(x=>'US '+x),...(s.ipaUK||[]).map(x=>'UK '+x)].join(' · ');
-  const audio=s.audio||{};
-  detail.innerHTML=(ipa?'<p class="ec700q-ipa">'+E(ipa)+'</p>':'')+'<div class="ec700vs-actions"><button type="button" data-vocab-say="en-US" data-sense="0">🔊 US'+(audio.audioUS?.length?' · MP3':'')+'</button><button type="button" data-vocab-say="en-GB" data-sense="0">🔊 UK'+(audio.audioUK?.length?' · MP3':'')+'</button><button type="button" data-vocab-save="0">+ Lưu SRS</button><button type="button" data-vocab-basket="0">+ Giỏ từ</button></div><details id="ec700q-details"><summary>Xem ví dụ, cụm từ, họ từ và chọn nghĩa để lưu</summary>'+full.senses.map((s,i)=>renderSense(full,s,i)).join('')+'</details>';
+  const detail=$('ec700q-detail');
+  const picker=full.senses.length>1?'<label class="ec700q-select" for="ec700q-sense">Chọn nghĩa để nghe và lưu</label><select id="ec700q-sense"><option value="" selected disabled>Chọn một nghĩa</option>'+full.senses.map((s,i)=>'<option value="'+i+'">'+E(posName(s.pos)+' · '+s.vi)+'</option>').join('')+'</select>':'';
+  detail.innerHTML=picker+'<div id="ec700q-actions">'+quickSenseActions(full,full.senses.length===1?0:null)+'</div><details id="ec700q-details"><summary>Ví dụ · cụm từ · họ từ (chọn nghĩa)</summary>'+full.senses.map((s,i)=>renderSense(full,s,i)).join('')+'</details>';
   positionQuick();
  }catch(e){if(gen===quickGeneration&&!panel.hidden){$('ec700q-status').textContent=e.message;positionQuick()}}
 }

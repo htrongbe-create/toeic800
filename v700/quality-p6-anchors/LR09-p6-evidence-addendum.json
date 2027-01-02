@@ -1,0 +1,108 @@
+{
+  "schema": "toeic-p6-evidence-addendum-v1",
+  "exam": "LR09",
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "rows": {
+    "v90-lr09-p6-01-q1": {
+      "groupId": "v90-lr09-p6-01",
+      "correct": 2,
+      "sha": "eb164a3dde28bd4acc81d82c8564c2d261709ce9585b5b40710c4d1f4ced7d1a",
+      "previousRuntimeSidecarSha256": "4ff8ae51837f5869183493dc08e70439d516d4e5904aa4c1c1dfb87180fb37f4",
+      "evidence": "Our showroom will be closed that week for a lighting upgrade, so there will be no employee [1] to receive the furniture.",
+      "evidenceVi": "Showroom đóng tuần đó nâng cấp đèn nên không có nhân viên [1] nhận đồ."
+    },
+    "v90-lr09-p6-01-q2": {
+      "groupId": "v90-lr09-p6-01",
+      "correct": 1,
+      "sha": "955f5d66c5fea004cd32f3fb7861ad63108043c6c7d4237e59fe1e7dfb4e495e",
+      "previousRuntimeSidecarSha256": "61fb3aa421cfb3519e3925c321d5ff80eb6ea3675535866fccc2ff3657ddfaef",
+      "evidence": "Could the shipment be held at your depot [2] August 20?",
+      "evidenceVi": "Giữ tại kho [2] 20/8 được không?"
+    },
+    "v90-lr09-p6-01-q3": {
+      "groupId": "v90-lr09-p6-01",
+      "correct": 0,
+      "sha": "73443205b4f34c9b1479a26984f99976bbc0a8f780390c3c6d2b829b553710a6",
+      "previousRuntimeSidecarSha256": "9242987542655950786ef7fc9d3afcaf315b660ecdcd3a69133b7ff32135fc2d",
+      "evidence": "Could the shipment be held at your depot [2] August 20? … [3] We will be able to accept delivery at any time after nine on that day.",
+      "evidenceVi": "Giữ tại kho [2] 20/8 được không? … [3] Ngày đó nhận bất cứ lúc nào sau 9."
+    },
+    "v90-lr09-p6-01-q4": {
+      "groupId": "v90-lr09-p6-01",
+      "correct": 2,
+      "sha": "01c042154a685fe8b93144a8b45410c83ca99e53d9afa1d875ea2d6b22176a3e",
+      "previousRuntimeSidecarSha256": "0a0a5ee986dc89e60010bfe3b368aa2b651fc87bbf2d02b01098aa7b6ff23e50",
+      "evidence": "If holding the order involves an additional charge, please let me know the amount before making the [4].",
+      "evidenceVi": "Nếu giữ thêm phí, báo số trước khi [4]."
+    },
+    "v90-lr09-p6-03-q1": {
+      "groupId": "v90-lr09-p6-03",
+      "correct": 1,
+      "sha": "509e8c262319685c18d1ac43807b282b4a8501fcc3e8179a172043534342f1b6",
+      "previousRuntimeSidecarSha256": "06cb7d2162f9e4aa7105cded3e8de793143ea33bc8b508386c4042507795d7f1",
+      "evidence": "Anyone who has been issued an access card must return it before [1] the building on Friday.",
+      "evidenceVi": "Ai được cấp thẻ trả trước khi [1] tòa thứ Sáu."
+    },
+    "v90-lr09-p6-03-q2": {
+      "groupId": "v90-lr09-p6-03",
+      "correct": 1,
+      "sha": "027f163a3b917a25045120eed7819eea5b92c275e7b4f0996aa29d05e0b4f74e",
+      "previousRuntimeSidecarSha256": "b7fa781d09c13db1bf5ef6f704d540a9500d973a724859d1ae408561a2bb792c",
+      "evidence": "A labeled collection box will be placed at the reception desk. … [2] Please do not leave cards unattended on desks or ask other employees to return them on your behalf.",
+      "evidenceVi": "Hộp thu có nhãn tại lễ tân. … [2] Không bỏ thẻ trên bàn hoặc nhờ trả hộ."
+    },
+    "v90-lr09-p6-03-q3": {
+      "groupId": "v90-lr09-p6-03",
+      "correct": 2,
+      "sha": "15e936a902ddc9edc496cd153963bb02f21f386422195294310e612d1c9f1341",
+      "previousRuntimeSidecarSha256": "d3808be468b416de64918834c5e19af913ab5af40797e3177e961994c8cd8e3c",
+      "evidence": "If a card has been lost, notify your supervisor [3] so that the building operator can deactivate it.",
+      "evidenceVi": "Nếu mất báo quản lý [3] để bên nhà vô hiệu."
+    },
+    "v90-lr09-p6-03-q4": {
+      "groupId": "v90-lr09-p6-03",
+      "correct": 0,
+      "sha": "a0059b37ab13b1872f7d1a9ff96f4a7d1d8fa807478cb74e0bbc3651b8a29131",
+      "previousRuntimeSidecarSha256": "9139d34121258c83febb123a160f2f8efe2df2e4ae6d31772ae2c7d7c5d524b5",
+      "evidence": "We appreciate your [4] during the relocation.",
+      "evidenceVi": "Cảm ơn sự [4] khi chuyển."
+    },
+    "v90-lr09-p6-04-q1": {
+      "groupId": "v90-lr09-p6-04",
+      "correct": 1,
+      "sha": "a86f1e2bcfd4a86036612bc6d8f567cc770eb7ef4abae59e0cb8fe7823430140",
+      "previousRuntimeSidecarSha256": "291e9749353eebdadc28f675c4c72f131bbaab50dd55a9339e667f81dabbfa71",
+      "evidence": "Orders received before eleven on a working day will be [1] on the same afternoon within the city limits.",
+      "evidenceVi": "Đơn nhận trước 11 ngày làm sẽ được [1] chiều cùng ngày trong thành phố."
+    },
+    "v90-lr09-p6-04-q2": {
+      "groupId": "v90-lr09-p6-04",
+      "correct": 2,
+      "sha": "8067a36123be682389b7c9e733e2ed3ec17d30f35e0663f48a18928098c800ba",
+      "previousRuntimeSidecarSha256": "d7269821e4787b21fc7272adad7431a4160a317a3212a3417f5bf518c12206b8",
+      "evidence": "To use this service, select priority at checkout. … [2] Delivery staff cannot carry bulky orders up staircases without advance arrangements.",
+      "evidenceVi": "Chọn priority khi thanh toán. … [2] Nhân viên không mang đồ cồng kềnh lên thang nếu chưa sắp trước."
+    },
+    "v90-lr09-p6-04-q3": {
+      "groupId": "v90-lr09-p6-04",
+      "correct": 3,
+      "sha": "04400b81e7ba27c48c577236a4711447566e501ce11c033d11b837fcda8c45c0",
+      "previousRuntimeSidecarSha256": "efb9a202708174ba4e2dc10a3c0921c64b3d8c59f952815380c17f9ad1a0e749",
+      "evidence": "Customers with restricted access should contact us [3] placing their order.",
+      "evidenceVi": "Ai lối hạn chế liên hệ [3] đặt."
+    },
+    "v90-lr09-p6-04-q4": {
+      "groupId": "v90-lr09-p6-04",
+      "correct": 3,
+      "sha": "34de002c7bd80a03c26177ff3d9a5048b865ccb408ac25c5b86f2c647d127050",
+      "previousRuntimeSidecarSha256": "6319aab5885eb69160144b1ef2a2a58fa41c73bc43cfe3535a4c50ac141ac296",
+      "evidence": "Although standard delivery remains available without charge for purchases above $60, priority delivery carries a flat [4] of $9.",
+      "evidenceVi": "Giao thường vẫn miễn trên 60 đô, ưu tiên có [4] cố định 9 đô."
+    }
+  }
+}

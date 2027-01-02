@@ -1,0 +1,94 @@
+{
+  "baselineHashes": {
+    "v86/v86-toeic.json": "0f882a1f68447671cb2dbd531e8bb3cc618dd0238390b997b01616d5a0eecce3",
+    "v700/revision-data.js": "6f4a267bbb1654dbee049878ac469801cad3b635213d70733ab57c9a498b5e9d",
+    "v700/quality-reviewed.js": "f9e3e440093438f8d72c4d04290d6ad473da99844d9b79db247cdf1f683bcabf",
+    "v700/part2-option-reasons.js": "5f66f907a68a0050328eec24e94363b01581893e4f6c8e631975b2edc03b9074"
+  },
+  "counts": {
+    "P6Active": 800,
+    "previousExact": 668,
+    "newOriginal": 132,
+    "inlineMissing": 0,
+    "simulatedExact": 800
+  },
+  "files": [
+    {
+      "file": "LR01-p6-evidence-addendum.json",
+      "count": 8,
+      "sha256": "bea0c8d7d17becfea7aa2047c4517b335ee69900b45edb41f7513a81e104e557",
+      "gitBlob": "f8e8f0b58b5de0d757fe8f41625e975db8f29a64",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR02-p6-evidence-addendum.json",
+      "count": 16,
+      "sha256": "4b0c4f0f05cbc4f9bafefe0c31d4d243a9b97a12d2f96685e8f046bdc8f94a3a",
+      "gitBlob": "56afe88b3b387c4246bee22707a5c809726d9695",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR03-p6-evidence-addendum.json",
+      "count": 16,
+      "sha256": "46216f48942fba624a5b954bd3a6008f0560552e726465cb6867f0ed26038312",
+      "gitBlob": "ad710a084b692273ef465779efd9155ca200df9d",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR04-p6-evidence-addendum.json",
+      "count": 12,
+      "sha256": "3f9acae063c63465e9bf50325328e9b690a2fce6984063004f05314e6733a860",
+      "gitBlob": "feda1551748b9452ca899efebe8920dc27eb4366",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR05-p6-evidence-addendum.json",
+      "count": 16,
+      "sha256": "d42837bfeb792292cf731f0a659ce1b16725d57ebd1312be39ec5d54e9e4332c",
+      "gitBlob": "e31d1df52584ade1893cb3c182519699cf1e8549",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR06-p6-evidence-addendum.json",
+      "count": 12,
+      "sha256": "c03bc620e3451d83aee1d8b8e093a77796a11a47268144e5f1feda481b325f2a",
+      "gitBlob": "078f484769f3499978222a5a7020397907d99928",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR07-p6-evidence-addendum.json",
+      "count": 8,
+      "sha256": "7f4612c715028c5633e0f5064450c9e14d1db5485cfc2c74839173221742fceb",
+      "gitBlob": "670ce33227fa9133a5dc128c65ecb23b06f3d217",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR08-p6-evidence-addendum.json",
+      "count": 8,
+      "sha256": "23af6c77d80c9f5e0a7e52d13eefde186216769885e3c0c9d721c32448a30525",
+      "gitBlob": "46b7fc1f2822a3d97d0e402c14253a1b529bd03e",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR09-p6-evidence-addendum.json",
+      "count": 12,
+      "sha256": "1d83d2b5a283beb2e2e1e9ce6cb3e7e23d366cfeaa78e8f80eb18315f3b76194",
+      "gitBlob": "3fad50d623f90449eccc76d1a84daeb22c72b040",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR10-p6-evidence-addendum.json",
+      "count": 16,
+      "sha256": "7b28fdfc6079d4241d98955c292db5f7b7903c78c245f12c988f18ddc925c2fb",
+      "gitBlob": "ac7ffb82dfdcfd3923619fcaa8ac85bd7da43084",
+      "remoteVerified": true
+    },
+    {
+      "file": "LR12-p6-evidence-addendum.json",
+      "count": 8,
+      "sha256": "6eebd535d6fbab4a8b2d24a13a647700e1bcff99276b249dcc809e1b73491470",
+      "gitBlob": "bb6c1036d8042a3047a5a6e8f1ea92c08f47da38",
+      "remoteVerified": true
+    }
+  ]
+}
