@@ -9,7 +9,7 @@ jobs:
   verify:
     name: Verify compact lookup, sense selection, spelling and retest
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
@@ -56,6 +56,8 @@ jobs:
           python v700/apply_practice_finder.py "$RUNNER_TEMP/site"
           python v700/apply_timed_practice.py "$RUNNER_TEMP/site"
           python v700/apply_vocab_flip.py "$RUNNER_TEMP/site"
+          python v700/apply_question_navigation.py "$RUNNER_TEMP/site"
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site" --static
           node v700/test_vocab_flip.cjs "$RUNNER_TEMP/site" --static
           node v700/test_timed_practice.cjs "$RUNNER_TEMP/site" --static
           node v700/test_practice_finder.cjs "$RUNNER_TEMP/site" --static
@@ -67,6 +69,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site"
           node v700/test_sw_drills.cjs "$RUNNER_TEMP/site"
           node v700/test_practice_finder.cjs "$RUNNER_TEMP/site"
