@@ -114,6 +114,86 @@ document.addEventListener('click',e=>{
  openStudyTap(studyTapWord(e));
 },true);
 """
+RECOMMEND=r'''
+// ec700-study-recommendations: use only the lesson's already revealed glossary.
+(()=> {
+ if(!['v201/v700.html','v700/grammar-practice.html'].includes(rel))return;
+ const key='ec-v700-dict-words-v1';
+ const clean=s=>String(s||'').normalize('NFKC').replace(/\s+/g,' ').trim();
+ const norm=s=>clean(s).toLowerCase();
+ const node=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e};
+ const button=(txt,action)=>{const e=node('button',txt);e.type='button';e.onclick=action;return e};
+ const storeRows=rows=>{
+  let raw;try{raw=JSON.parse(localStorage.getItem(key)||'{}');if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error('basket');}catch{return {error:true}}
+  let added=0,existing=0;
+  const q=new URLSearchParams(location.search),exam=/^LR\d{2}$/.test(q.get('exam')||'')?q.get('exam'):'Ngữ pháp',part=Number(q.get('part'))||5;
+  for(const row of rows){
+   const k=norm(row.term);
+   if(Object.entries(raw).some(([name,value])=>norm(value?.term||name)===k||norm(name)===k)){existing++;continue}
+   raw[k]={...row,exam,part,lineId:'goi-y-theo-bai'};added++;
+  }
+  try{if(added)localStorage.setItem(key,JSON.stringify(raw));return {added,existing}}catch{return {error:true}}
+ };
+ const message=r=>r.error?'Chưa lưu được giỏ từ. Dữ liệu cũ không bị ghi đè.':(r.added?'Đã thêm '+r.added+' từ. ':'')+(r.existing?r.existing+' từ đã có; giữ nguyên nghĩa cũ.':'');
+ const tableRows=table=>[...table.querySelectorAll('tbody tr')].map(tr=>{
+  const h=tr.querySelector('.glossary-head'),cells=tr.querySelectorAll('td'),meta=[...tr.querySelectorAll('th .glossary-meta')].map(e=>clean(e.textContent));
+  const first=cells[0],term=clean(h?.textContent),vi=clean(first?.querySelector('b')?.textContent);
+  const row={term,vi,pos:meta[0]||'',ipa:meta[1]||'',en:clean(first?.querySelector('p[lang=en]')?.textContent),exampleVi:clean(first?.querySelector('.glossary-vi')?.textContent)};
+  return {row,anchor:h,source:tr}
+ }).filter(x=>x.row.term&&x.row.vi);
+ function grammarRows(heading){
+  const items=[];for(let e=heading.nextElementSibling;e?.matches('.list-item');e=e.nextElementSibling){
+   const h=e.querySelector(':scope > b'),v=clean(e.querySelector(':scope > span')?.textContent),parts=v.split(' · ');
+   if(h&&parts[0])items.push({row:{term:clean(h.textContent),vi:parts[0],pos:parts[1]||''},anchor:h,source:e});
+  }return items;
+ }
+ function mount(host,anchor,items,table){
+  if(!items.length)return;
+  const panel=node('section','','ec700-recommend');panel.setAttribute('aria-label','Từ vựng nên học theo bài');panel.dataset.ec700Recommend='1';
+  panel.append(node('h3','Từ vựng nên học · theo bài'));
+  const status=node('p','','ec700-rec-status');status.setAttribute('role','status');
+  const top=node('div','','ec700-rec-actions');
+  const all=button('Thêm tất cả ('+items.length+')',()=>{status.textContent=message(storeRows(items.map(x=>x.row)));refresh()});
+  const go=node('a','Ôn giỏ từ');go.href='../v700/vocab-study.html?scope=basket';top.append(all,go);panel.append(top);
+  const list=node('div','','ec700-rec-grid'),handles=[];
+  for(const item of items){
+   const row=item.row,card=node('article','','ec700-rec-card'),title=node('b',row.term);title.lang='en';card.append(title);
+   if(row.pos||row.ipa)card.append(node('small',[row.pos,row.ipa].filter(Boolean).join(' · ')));
+   card.append(node('div',row.vi));
+   const actions=node('div','','ec700-rec-actions');
+   const detail=button('Chi tiết',ev=>{const b=ev.currentTarget.getBoundingClientRect();if(window.EC260Assist?.quick)window.EC260Assist.quick(row.term,{left:b.left,right:b.right,top:b.top,bottom:b.bottom});else item.source.scrollIntoView({block:'center'})});
+   const add=button('＋ Giỏ từ',()=>{status.textContent=message(storeRows([row]));refresh()});add.dataset.ec700Add=norm(row.term);
+   const say=item.source.querySelector('[data-ec-say]');
+   if(say)actions.append(button('🔊 Nghe',()=>say.click()));
+   actions.append(detail,add);card.append(actions);list.append(card);handles.push([row,add]);
+  }
+  function refresh(){
+   let bag={};try{bag=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{}
+   const entries=Object.entries(bag);
+   for(const [r,b] of handles){const hit=entries.find(([k,x])=>norm(k)===norm(r.term)||norm(x?.term)===norm(r.term));b.textContent=hit?'✓ Đã có':'＋ Giỏ từ';b.disabled=!!hit}
+   all.disabled=handles.every(([,b])=>b.disabled);
+  }
+  panel.append(list,status);
+  if(table){const link=button('Xem ví dụ, cụm từ và họ từ trong bảng',()=>table.scrollIntoView({block:'start',behavior:'smooth'}));panel.append(link)}
+  host.insertBefore(panel,anchor);refresh();
+ }
+ function scan(){
+  if(rel==='v201/v700.html'){
+   for(const table of document.querySelectorAll('main .ec-glossary table[data-v700-vocab-enhanced="1"]')){
+    const host=table.closest('.ec-glossary');if(!host?.isConnected||!table.getClientRects().length||host.querySelector(':scope > .ec700-recommend'))continue;
+    const anchor=table.closest('.glossary-wrap')||table;if(anchor.parentNode!==host)continue;mount(host,anchor,tableRows(table),table);
+   }
+  }else{
+   const practice=document.querySelector('#practice');if(!practice||practice.querySelector('.ec700-recommend')||!practice.querySelector('.feedback'))return;
+   const heading=[...practice.querySelectorAll('h3')].find(x=>clean(x.textContent)==='Từ vựng nên học');
+   if(heading)mount(heading.parentElement,heading,grammarRows(heading),null);
+  }
+ }
+ const style=node('style');style.textContent='.ec700-recommend{background:var(--surface,transparent);color:inherit;border:1px solid #8b9cae;border-radius:14px;padding:12px;margin:12px 0;max-width:100%;box-sizing:border-box}.ec700-recommend h3{margin:0 0 10px}.ec700-rec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:9px}.ec700-rec-card{border:1px solid #9aa9b8;border-radius:10px;padding:10px;min-width:0;overflow-wrap:break-word}.ec700-rec-card b,.ec700-rec-card small{display:block}.ec700-rec-card small{opacity:.8;margin:3px 0}.ec700-rec-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}.ec700-recommend button,.ec700-recommend a{min-height:44px;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}.ec700-rec-status{min-height:1em}.ec700-rec-status:empty{display:none}';document.head.append(style);
+ let timer;const queue=()=>{clearTimeout(timer);timer=setTimeout(scan,80)};
+ new MutationObserver(queue).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-v700-vocab-enhanced','hidden']});queue();
+})();
+'''
 def patch_assist(s,js,dic):
     if 'ec700-full-vocab-search' not in s:
         old="const exam=(rel==='v120/index.html'&&query.get('tab')==='exams')||(/^pro-v\\d+\\.html$/.test(rel)&&query.get('page')==='exam')||((rel==='program-v86.html'||rel==='v86/program-v86.html')&&query.get('skill')==='exams');"
@@ -129,6 +209,8 @@ def patch_assist(s,js,dic):
         s=replace(s,'window.EC260Assist={lookup,ensure};','window.EC260Assist={lookup,ensure,quick};')
     if 'ec700-one-tap-study' not in s:
         s=replace(s,'window.EC260Assist={lookup,ensure,quick};',ONE_TAP+'window.EC260Assist={lookup,ensure,quick};')
+    if 'ec700-study-recommendations' not in s:
+        s=replace(s,'window.EC260Assist={lookup,ensure,quick};',RECOMMEND+'window.EC260Assist={lookup,ensure,quick};')
     s,n=re.subn(r'v700/vocab-search\.js\?v=(?:__JS_HASH__|[a-f0-9]{12})','v700/vocab-search.js?v='+js,s);check(n==2,'Bad search loader anchors')
     s,n=re.subn(r"load\('v240/dictionary\.js(?:\?v=[a-f0-9]{12})?'\)", "load('v240/dictionary.js?v="+dic+"')",s);check(n==1,'Bad dictionary loader anchor')
     return s

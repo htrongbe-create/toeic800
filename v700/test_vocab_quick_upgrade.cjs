@@ -50,6 +50,19 @@ const snapshot=page=>page.evaluate(ks=>Object.fromEntries(ks.map(k=>[k,localStor
   await desk.locator('#ec700q-more').click();await desk.locator('#ec700-vocab-search[open]').waitFor({timeout:45000});assert.equal(await desk.locator('#ec700vs-input').inputValue(),'committee');
   await desk.locator('#ec700vs-close').click();assert.deepEqual(await snapshot(desk),initial);
   const option=desk.getByRole('radio',{name:'D. feasibility'});await option.check();assert.equal(await option.isChecked(),true);assert.equal(await desk.locator('#ec700-quick:not([hidden])').count(),0);
+
+  assert.equal(await desk.locator('.ec700-recommend').count(),0,'Suggested words should not appear before checking');
+  await desk.getByRole('button',{name:/Kiểm tra/}).first().click();
+  const rec=desk.locator('.ec700-recommend').first();await rec.waitFor({timeout:45000});
+  const fe=rec.locator('[data-ec700-add="feasibility"]');await fe.waitFor();await fe.click();
+  const saved=await desk.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')).feasibility);
+  assert.match(saved.vi,/khả thi/);assert.match(saved.pos,/n/i);assert.equal(saved.exam,'LR33');assert.equal(saved.part,5);
+  const n=await rec.locator('[data-ec700-add]').count();assert.ok(n>1);
+  await rec.getByRole('button',{name:/Thêm tất cả/}).click();
+  const basket=await desk.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')));
+  assert.equal(Object.keys(basket).length,n);assert.deepEqual(basket.feasibility,saved);assert.ok(await rec.getByRole('button',{name:/Thêm tất cả/}).isDisabled());
+  await rec.getByRole('button',{name:'Chi tiết',exact:true}).first().click();await desk.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});await desk.locator('#ec700q-close').click();
+  console.log('PASS after-grade recommended vocabulary, one/bulk exact-sense saves, no overwrite and details');
   const phone=await browser.newPage({viewport:{width:320,height:740},isMobile:true,hasTouch:true,deviceScaleFactor:2});monitor(phone);
   await phone.goto(base+'/v201/v700.html?skill=reading&exam=LR01&part=5&mode=questions&group=1');
   const h2=phone.getByRole('heading',{name:/workshop/i}).first();await h2.waitFor({timeout:45000});await h2.evaluate(e=>e.scrollIntoView({block:'center',inline:'nearest'}));r=await wordRect(h2,'workshop');
@@ -59,6 +72,22 @@ const snapshot=page=>page.evaluate(ks=>Object.fromEntries(ks.map(k=>[k,localStor
   const targets=await q.locator('#ec700q-close,#ec700q-more,#ec700q-actions>.ec700vs-actions button').evaluateAll(xs=>xs.map(x=>x.getBoundingClientRect().height));assert.ok(targets.every(h=>h>=43));await phone.locator('#ec700q-close').click();
   assert.equal(await phone.locator('input[type=radio]:checked').count(),0);
   assert.equal(await phone.locator('#ec700-quick:not([hidden])').count(),0);
+
+  const extra=await browser.newPage({viewport:{width:390,height:844}});monitor(extra);
+  await extra.goto(base+'/v700/grammar-practice.html');
+  await extra.waitForFunction(()=>!document.querySelector('#start-round').disabled&&document.querySelector('#stat-total').textContent!=='—',{},{timeout:45000});
+  await extra.locator('#start-round').click();await extra.locator('#practice .question').waitFor({timeout:45000});
+  assert.equal(await extra.locator('.ec700-recommend').count(),0);
+  await extra.locator('#practice [data-answer]').first().click();
+  const gr=extra.locator('.ec700-recommend');await gr.waitFor({timeout:45000});await gr.getByRole('button',{name:/Thêm tất cả/}).click();
+  assert.match(await gr.locator('.ec700-rec-status').innerText(),/Đã thêm/);
+  await extra.goto(base+'/v201/v700.html?skill=listening&exam=LR50&part=4&mode=full&group=1');
+  await extra.locator('main [data-ec240-word="contractors"]').first().waitFor({timeout:45000});
+  await extra.locator('.ec700-recommend').first().waitFor({timeout:45000});
+  await extra.locator('.ec700-recommend [data-ec700-add]:not([disabled])').first().click();
+  assert.match(await extra.locator('.ec700-rec-status').first().innerText(),/Đã thêm/);
+  console.log('PASS grammar recommendations unlock after answer and full-listening recommendations save');
+  await extra.close();
   // Explicit noun/verb choice, conflict without overwriting a due card, and
   // saved-sense audio dispatch into basket study (synthetic path, never fetched).
   const sp=await browser.newPage({viewport:{width:390,height:844}});monitor(sp);
