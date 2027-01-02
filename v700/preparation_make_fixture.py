@@ -2,6 +2,7 @@ from PIL import Image,ImageDraw
 import io,zipfile,json,subprocess,tempfile
 for idx in (1,2):
  m={'format':'toeic-personal-v1','id':'prep-'+str(idx)*16,'title':f'Test tài liệu {idx}','pageCount':3,'pages':[],'chapters':[{'title':'Test 1','start':1,'end':2,'kind':'listening','unit':1},{'title':'Đáp án mẫu','start':3,'end':3,'kind':'answers','unit':0}],'tracks':[{'id':'01-01','path':'tracks/01-01.mp3'}],'keyPages':[3]}
+ if idx==2:m['questionSets']=[{'id':'T01','title':'Synthetic Test 1','items':[{'q':1,'part':1,'page':1,'track':'01-01','choices':4,'key':'B','keyPage':3},{'q':2,'part':1,'page':2,'track':'01-01','choices':4}]}]
  with zipfile.ZipFile(f'fixture{idx}.zip','w',compression=zipfile.ZIP_STORED) as z:
   for n in range(1,4):
    p={'num':n,'image':f'pages/{n:03}.jpg','ocr':f'ocr/{n:03}.txt','label':str(n),'tracks':['01-01'] if n==1 else []};m['pages'].append(p)
