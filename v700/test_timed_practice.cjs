@@ -39,7 +39,7 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  await p.locator('#restart').click();await p.locator('#clear').click();const g=bank.lessons.find(g=>g.exam==='LR50'&&g.graphic);assert.ok(g);
  await p.locator('#parts input[value="'+g.part+'"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled,{},{timeout:45000});await p.locator('#start').click();
  const gs=bank.lessons.filter(z=>z.exam==='LR50'&&z.part===g.part),which=gs.findIndex(z=>z.id===g.id);
- await p.locator('#run details summary').click();await p.locator('#nav button').nth(which).click();await p.locator('.graphic-wrap caption').waitFor();assert.equal(await p.locator('.graphic-wrap caption').innerText(),g.graphic.title);assert.deepEqual(await p.locator('.graphic-wrap tbody tr').allTextContents(),g.graphic.rows.map(row=>row.join('')));assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ if(!await p.locator('#run details').evaluate(e=>e.open))await p.locator('#run details summary').click();await p.locator('#nav button').nth(which).click();await p.locator('.graphic-wrap caption').waitFor();assert.equal(await p.locator('.graphic-wrap caption').innerText(),g.graphic.title);assert.deepEqual(await p.locator('.graphic-wrap tbody tr').allTextContents(),g.graphic.rows.map(row=>row.join('')));assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.equal(await p.locator('#group .review-source').count(),0);assert.equal(await p.locator('#group .passage').count(),0);
  await p.locator('#submit').click();assert.ok(await p.locator('#result').isVisible());
  await p.locator('#wrong').click();const result=p.locator('[data-review-group="'+g.id+'"]');await result.locator('summary').click();
@@ -52,7 +52,7 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  assert.deepEqual(await snapshot(p),initial);
  await p.locator('#restart').click();await p.locator('#clear').click();await p.locator('#parts input[value="7"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled);
  await p.locator('#start').click();const triple=bank.lessons.filter(x=>x.exam==='LR50'&&x.part===7)[12];assert.equal(triple.documentCount,3);
- await p.locator('#run details summary').click();await p.locator('#nav button').nth(12).click();assert.equal(await p.locator('#group').getAttribute('data-group-id'),triple.id);assert.equal(await p.locator('#group .passage').count(),3);
+ if(!await p.locator('#run details').evaluate(e=>e.open))await p.locator('#run details summary').click();await p.locator('#nav button').nth(12).click();assert.equal(await p.locator('#group').getAttribute('data-group-id'),triple.id);assert.equal(await p.locator('#group .passage').count(),3);
  assert.equal(await p.locator('#group [lang=vi],#group .review-source').count(),0);
  await p.locator('#submit').click();await p.locator('#wrong').click();const tri=p.locator('[data-review-group="'+triple.id+'"]');await tri.locator('summary').click();assert.equal(await tri.locator('.review-source .passage').count(),3);
  assert.deepEqual(await tri.locator('.review-source p[lang=en]').allTextContents(),triple.source.map(x=>x.en));assert.deepEqual(await tri.locator('.review-source p[lang=vi]').allTextContents(),triple.source.filter(x=>x.vi).map(x=>x.vi));
@@ -61,6 +61,6 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
   const before=await snapshot(p);await b.click();assert.deepEqual(await snapshot(p),before);
   const after=await snapshot(p);delete after['ec-v700-dict-words-v1'];assert.deepEqual(after,initial);
  }else assert.deepEqual(await snapshot(p),initial);
- assert.deepEqual(errors,[]);console.log('PASS actual timed Reading/Listening/Part selection, exact answer grade, MP3 once, post-submit original transcript/chart/triple passage replay and basket, no old history writes');
+ assert.deepEqual(errors,[]);console.log('PASS actual timed Reading/Listening/Part selection, exact answer grade, MP3 once, early-submit warning, no old history writes');
  }finally{await browser.close();server.close()}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1});

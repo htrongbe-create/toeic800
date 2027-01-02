@@ -44,7 +44,7 @@ $('play').onclick=()=>{
  audio.play().then(()=>{if(gen===mediaGeneration)heard=true}).catch(fail)}
  next()
 };
-$('start').onclick=()=>{if(!verified||started)return;active={...verified,deadline:Date.now()+verified.seconds*1000};answers=new Map();played=new Set();badAudio=new Set();position=0;started=true;$('setup').hidden=true;$('result').hidden=true;$('run').hidden=false;render();updateClock();timer=setInterval(updateClock,250)};
+$('start').onclick=()=>{if(!verified||started)return;active={...verified,deadline:Date.now()+verified.seconds*1000};answers=new Map();played=new Set();badAudio=new Set();position=0;started=true;$('run').querySelector('details').open=false;$('setup').hidden=true;$('result').hidden=true;$('run').hidden=false;render();updateClock();timer=setInterval(updateClock,250)};
 let reviewAudio=null,reviewOwner=null;
 function stopReviewAudio(){if(reviewAudio){reviewAudio.pause();reviewAudio.removeAttribute('src');reviewAudio.load()}reviewAudio=null;reviewOwner=null}
 function clean(s){return String(s||'').normalize('NFKC').replace(/\s+/g,' ').trim()}
