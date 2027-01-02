@@ -1,0 +1,67 @@
+name: TOEIC vocabulary UI preflight (no deployment)
+on:
+  push:
+    branches: [v700-vocab-ui-preview-20270102]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    name: Verify compact lookup, sense selection, spelling and retest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v700
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact existing production artifact without modifying main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          repo=os.environ['GITHUB_REPOSITORY']
+          base='16dad76cdaab762bab69c802ce70a821f982b402'
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53215760729'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']==base
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18433547963'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base
+          assert art['digest']=='sha256:cd0607aadb473a1c7c195983527e972df3c628b7c9b40fb73813687ccaeb3831'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53215760729
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Apply only interface assets and preserve all data bytes
+        run: |
+          python - <<'PY'
+          import os,tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers():assert m.isfile() or m.isdir(),m.name
+              t.extractall(site,filter='data')
+          PY
+          python v700/apply_vocab_quick_upgrade.py "$RUNNER_TEMP/site"
+          node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_adaptive_fresh_retest.cjs "$RUNNER_TEMP/site" --static
+      - name: Chromium desktop and phone viewport tests
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site"
+          node v700/test_adaptive_fresh_retest.cjs "$RUNNER_TEMP/site"
+          node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
+          node v700/vocab-topics-test.cjs "$RUNNER_TEMP/site"
+          node v700/adaptive-test.cjs "$RUNNER_TEMP/site"
+          node v700/test_single_words.cjs "$RUNNER_TEMP/site"

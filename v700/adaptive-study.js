@@ -120,11 +120,44 @@ const groupLink=(g,kind='question',line=1)=>query('../v201/v700.html',{skill:g.p
 const strictLink=(g,rev)=>query('../v600/strict.html',{exam:g.exam,reviewRevision:rev});
 const guidedLink=(g,rev)=>query('../v120/v700.html',{tab:'exams',exam:g.exam,revision:rev});
 const reviewLink=p=>query('../v201/v700.html',{skill:p<=4?'listening':'reading',part:p,review:1});
-function makePlan(stats,prefs){
+// Retest never uses the capped diagnostic sample to decide what is unseen.
+// Match all stored answer evidence (including archived group identities)
+// to stable exam/part/group slots; submitted whole exams are conservatively seen.
+const slot=g=>g.exam+'|'+g.part+'|'+g.group;
+function seenGroups(reg,stores={}){
+ const groupIds=new Map(),questionIds=new Map(),sourceIds=new Map(),seen=new Set();
+ for(const ex of reg.exams.values())for(const gs of ex.versions.values())for(const g of gs){
+  const k=slot(g);groupIds.set(g.id,k);for(const q of g.qs)questionIds.set(q.id,k);for(const id of g.source)sourceIds.set(id,k);
+ }
+ const mark=(k)=>{if(k)seen.add(k)};
+ const answers=(r)=>{for(const id of Object.keys(obj(r)))mark(questionIds.get(id))};
+ for(const [id,v] of Object.entries(obj(obj(stores.practice).groups))){
+  const r=obj(v);if(r.done||Object.keys(obj(r.answers)).length)mark(groupIds.get(id));
+  answers(r.answers);
+ }
+ const whole=(data)=>{
+  for(const [exam,v] of Object.entries(obj(data))){
+   const r=obj(v);if(!reg.exams.has(exam))continue;
+   if(r.submitted||r.done===true){for(const g of reg.exams.get(exam).versions.get('base'))mark(slot(g))}
+   answers(r.answers);
+  }
+ };
+ whole(stores.strict);for(const v of Object.values(obj(stores.revisions)))whole(v);
+ const guided=obj(stores.guided);whole(guided.exams);for(const v of Object.values(obj(guided.examRevisions)))whole(v);
+ for(const v of Object.values(obj(stores.review))){const r=obj(v);mark(questionIds.get(r.id)||sourceIds.get(r.id))}
+ for(const v of Object.values(obj(stores.cue))){const r=obj(v);mark(sourceIds.get(r.sourceId))}
+ return seen;
+}
+function freshGroup(reg,stores,part,grammar){
+ if(!reg)return null;const done=seenGroups(reg,stores);
+ return [...reg.currentGroups.values()].filter(g=>g.part===part&&(!grammar||g.topic===grammar)&&!done.has(slot(g))).sort((a,b)=>a.exam.localeCompare(b.exam)||a.group-b.group)[0]||null;
+}
+function makePlan(stats,prefs,reg=null,stores={}){
  const actualPriority=stats.priority[0],part=actualPriority?.part,secondary=stats.priority[1]?.part,grammar=part===5?stats.grammar[0]?.topic:undefined;
  const focusLabel=part?'Part '+part+' · '+PARTS[part]+(grammar?' / '+grammar:''):'Luyện cân bằng nghe – đọc';
  const focusUrl=part===5?grammarLink(grammar):part?partLink(part):partLink(2);
  const next=secondary||(part&&part<=4?5:3),nextUrl=next===5?grammarLink(undefined):partLink(next);
+ const retest=freshGroup(reg,stores,part||2,grammar);
  const mins=MINUTES.includes(prefs.minutes)?prefs.minutes:60,target=TARGETS.includes(prefs.target)?prefs.target:750;
  // Higher targets use more timed work, never a suggested official TOEIC score.
  const main=Math.floor(mins*(target>=900?.6:.5)/5)*5,review=Math.max(5,Math.floor(mins*.25/5)*5),course=mins-main-review;
@@ -137,10 +170,10 @@ function makePlan(stats,prefs){
   task('Listening · nghe lại có mục tiêu',partLink(part&&part<=4?part:3),'Làm trước, nghe lại câu sai, so transcript và phát âm.'),
   task('Reading · đọc tìm căn cứ',partLink(part&&part>=6?part:7),'Tìm câu căn cứ rồi chữa, không học thuộc đáp án.'),
   task(target>=900?'Tăng tốc · bài luyện có giới hạn thời gian':'Bài luyện tổng hợp có bấm giờ',partLink(part||5),'Dùng đồng hồ ngoài bài luyện, giữ độ chính xác; nếu đủ 120 phút, thử một đề đầy đủ ở phòng thi.'),
-  task('Kiểm tra lại & chọn điểm yếu mới',focusUrl,'Làm câu chưa làm cùng dạng, so số đúng trên mẫu mới; quay lại trang phân tích để cập nhật.'),
+  retest?task('Kiểm tra lại · nhóm chưa có đáp án lưu',groupLink(retest),'Mở '+retest.exam+' · Part '+retest.part+' · nhóm '+retest.group+(grammar?' · '+grammar:'')+'. Trên thiết bị này chưa ghi nhận lượt làm nhóm; không xem đáp án trước. So lại với nhóm cùng dạng, rồi quay lại trang phân tích.'):task('Ôn lại cùng dạng',focusUrl,'Chưa tìm được nhóm chưa có dữ liệu làm bài cùng dạng trên thiết bị này. Luyện lại, chữa lỗi và ghi nhận kết quả; không coi là mẫu hoàn toàn mới.'),
  ],target,mins};
 }
-const API={registry,practiceEvidence,strictEvidence,reviewEvidence,summary,makePlan,KEYS};
+const API={registry,practiceEvidence,strictEvidence,reviewEvidence,summary,makePlan,seenGroups,freshGroup,KEYS};
 if(typeof module!=='undefined'&&module.exports){module.exports=API;return}
 const $=id=>root.document.getElementById(id);
 let reg=null,source='practice',sourceChosen=false,limit=12,pickedPart='all';
@@ -171,7 +204,7 @@ function render(){
  $('errorCount').textContent=errors.length+' câu sai/bỏ trống trong mẫu';$('more').hidden=errors.length<=visible.length;
  $('reviewCount').textContent=review.wrong+' mục đang sai · '+review.marked+' mục đánh dấu (có thể trùng) · '+review.cueRows+' câu tách nghe. Không dùng dấu sao hay câu chép để tính độ chính xác câu trắc nghiệm.';
  $('reviewList').innerHTML=review.rows.length?review.rows.slice(0,10).map(x=>'<article class="topic"><div><b>'+E(x.g.exam+' · Part '+x.g.part+' · Nhóm '+x.g.group+(x.q?' · Câu '+x.q.number:x.kind==='cue'?' · Nghe câu tách':' · Đoạn '+x.line))+'</b><small>'+E([x.wrong?'Cần ôn':'',x.marked?'Đã đánh dấu':''].filter(Boolean).join(' · '))+'</small></div>'+link(x.kind==='cue'?reviewLink(x.g.part):groupLink(x.g,x.kind,x.line),'Ôn lại','textlink')+'</article>').join(''):'<p class="muted">Chưa có mục cần ôn hoặc đánh dấu trong kho hiện hành.</p>';
- const plan=makePlan(stats,pf);
+ const plan=makePlan(stats,pf,reg,{practice:read(KEYS.practice),strict:read(KEYS.strict),revisions:read(KEYS.revisions),guided,review:read(KEYS.review),cue:read(KEYS.cue)});
  $('planTitle').textContent='Mục tiêu '+plan.target+' · '+plan.mins+' phút/ngày';
  $('planPriority').textContent=plan.note+' Đây là mục tiêu tự chọn, không phải dự đoán điểm ETS. '+(plan.target>=900?'Tăng thời gian luyện bấm giờ khi chất lượng đã ổn.':'');
  $('planDays').innerHTML=plan.days.map((d,i)=>'<article class="day"><small>NGÀY '+(i+1)+'</small><h3>'+E(d.title)+'</h3><p>'+E(d.detail)+'</p><div class="links">'+link(d.url,'Bài chính · '+d.main+' phút','primary')+link(d.reviewUrl,'Ôn lỗi · '+d.review+' phút')+link('course.html','Giáo trình · '+d.course+' phút')+'</div></article>').join('');

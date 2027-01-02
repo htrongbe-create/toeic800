@@ -43,7 +43,10 @@ function filter(reg,f,cards={},basket={},now=Date.now()){
  return [...list].sort(f.order==='frequent'?(a,b)=>b.frequency-a.frequency||a.term.localeCompare(b.term,'en'):(a,b)=>a.term.localeCompare(b.term,'en'));
 }
 function shuffled(a,rand=Math.random){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(rand()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function makeRound(rows,n,dir,rand=Math.random,mode='flash'){return {items:shuffled(rows,rand).slice(0,[10,20,30].includes(n)?n:20),direction:dir==='vi'?'vi':'en',mode:mode==='quiz'?'quiz':'flash',index:0,revealed:false,correct:0,total:0,wrong:[],rated:new Set(),options:null,choice:null}}
+function roundPool(rows,mode){return mode==='listen'?rows.filter(r=>r.audioUS||r.audioUK):rows}
+function typedKey(s){return String(s||'').normalize('NFKC').toLowerCase().replace(/[’‘]/g,"'").replace(/[‐‑–—]/g,'-').replace(/\s+/g,' ').trim()}
+function gradeTyped(r,value){return !!typedKey(value)&&typedKey(value)===typedKey(r.term)}
+function makeRound(rows,n,dir,rand=Math.random,mode='flash'){const selected=['flash','quiz','type','listen'].includes(mode)?mode:'flash';return {items:shuffled(roundPool(rows,selected),rand).slice(0,[10,20,30].includes(n)?n:20),direction:selected==='type'||selected==='listen'?'vi':dir==='vi'?'vi':'en',mode:selected,index:0,revealed:false,correct:0,total:0,wrong:[],rated:new Set(),options:null,choice:null}}
 function scoreRound(round,ok){
  if(!round||!round.revealed||round.index>=round.items.length)return false;
  if(ok)round.correct++;else round.wrong.push(round.items[round.index]);
@@ -73,7 +76,7 @@ function addBasket(old,r){
  const id=basketKey(r.term);if(!id||['constructor','prototype','__proto__'].includes(id))return null;
  return {...old,[id]:basketRow(r)};
 }
-const API={registry,filter,statusFor,makeRound,scoreRound,quizOptions,cardRow,basketRow,addBasket,norm};
+const API={registry,filter,statusFor,makeRound,scoreRound,quizOptions,cardRow,basketRow,addBasket,norm,gradeTyped,roundPool};
 if(typeof module!=='undefined'&&module.exports){module.exports=API;return}
 const $=id=>root.document.getElementById(id),C=root.EC27;
 const read=(k,f)=>{try{return JSON.parse(root.localStorage.getItem(k))??f}catch{return f}};
@@ -165,7 +168,7 @@ function topicLabel(r){return reg.topics.get(r.topic)?.label||'Từ chung'}
 function tag(t){return '<span class="tag">'+E(t)+'</span>'}
 const longExample=r=>String(r.example||'').length>500||String(r.exampleVi||'').length>500;
 function detail(r){
- const exampleBody=r.example?'<div class="source-passage"><p>'+E(r.example)+'</p><p class="muted">'+E(r.exampleVi||'Nguồn chưa có bản dịch cho ví dụ này.')+'</p><button type="button" data-action="example" data-key="'+E(r.key)+'">Thử đọc ví dụ · giọng thiết bị</button></div>':'';
+ const exampleBody=r.example?'<div class="source-passage"><p lang="en" data-vocab-tap>'+E(r.example)+'</p><p class="muted">'+E(r.exampleVi||'Nguồn chưa có bản dịch cho ví dụ này.')+'</p><button type="button" data-action="example" data-key="'+E(r.key)+'">Thử đọc ví dụ · giọng thiết bị</button></div>':'';
  const exampleText=r.example?(longExample(r)?'<details class="long-example"><summary>Mở toàn bộ đoạn nguồn Anh–Việt</summary>'+exampleBody+'</details>':'<h3>Ví dụ từ kho học liệu</h3>'+exampleBody):'<p class="muted">Nguồn chưa có ví dụ cho nghĩa này.</p>';
  const list=items=>'<ul>'+items.map(x=>'<li><b>'+E(x[0])+'</b>'+(x[1]?' · '+E(x[1]):'')+'</li>').join('')+'</ul>';
  return '<div class="details"><p><b>Từ loại:</b> '+E(r.pos)+'</p><p><b>IPA:</b> '+E([r.ipa,r.ipaUS&&r.ipaUS!==r.ipa?'US '+r.ipaUS:''].filter(Boolean).join(' · ')||'Chưa có IPA trong kho')+'</p>'+
@@ -187,19 +190,21 @@ function renderList(){
 }
 function activeRound(){return !!round&&round.index<round.items.length}
 function updateRoundControls(){
- $('start').disabled=activeRound()||!pool.length;
- $('roundStatus').hidden=!round;
- $('roundStatus').textContent=activeRound()?'Lượt hiện tại giữ nguyên bộ từ và tiến độ. Bộ lọc & chế độ mới áp dụng cho lượt tiếp theo. Kết thúc lượt để bắt đầu lại.':round?'Kết quả và mục chưa nhớ vẫn được giữ đến khi chọn lượt mới, luyện lại hoặc đóng kết quả.':'';
+ $('start').disabled=activeRound()||!roundPool(pool,$('mode').value).length;
+ const emptyAudio=!round&&$('mode').value==='listen'&&!roundPool(pool,'listen').length;
+ $('roundStatus').hidden=!round&&!emptyAudio;
+ $('roundStatus').textContent=emptyAudio?'Chưa có từ có MP3 trong bộ lọc này. Chọn bộ lọc khác hoặc chế độ gõ từ.':activeRound()?'Lượt hiện tại giữ nguyên bộ từ và tiến độ. Bộ lọc & chế độ mới áp dụng cho lượt tiếp theo. Kết thúc lượt để bắt đầu lại.':round?'Kết quả và mục chưa nhớ vẫn được giữ đến khi chọn lượt mới, luyện lại hoặc đóng kết quả.':'';
 }
 function finishRound(){stopSpeech();round=null;refresh(false)}
 function renderPractice(){
  const host=$('practice');$('listSection').hidden=activeRound();updateRoundControls();
  if(!round){host.innerHTML='<p class="muted">Chọn bộ lọc phù hợp rồi bắt đầu lượt luyện.</p>';return}
  if(round.index>=round.items.length){
-  host.innerHTML='<div class="cardface"><h3>Đã hoàn thành lượt luyện</h3><strong>'+round.correct+'/'+round.total+(round.mode==='quiz'?' câu đúng':' tự nhớ đúng')+'</strong><p>'+round.wrong.length+' mục cần ôn lại trong lượt này.</p><div class="actions"><button type="button" id="retry-wrong" '+(!round.wrong.length?'disabled':'')+'>Luyện lại mục chưa nhớ</button><button type="button" id="new-round">Lượt mới</button><button type="button" id="cancel-round">Đóng kết quả</button><a class="btn" href="vocab-study.html?scope=due">Ôn SRS đến hạn</a></div></div>';
+  host.innerHTML='<div class="cardface"><h3>Đã hoàn thành lượt luyện</h3><strong>'+round.correct+'/'+round.total+(round.mode==='flash'?' tự nhớ đúng':' câu đúng')+'</strong><p>'+round.wrong.length+' mục cần ôn lại trong lượt này.</p><div class="actions"><button type="button" id="retry-wrong" '+(!round.wrong.length?'disabled':'')+'>Luyện lại mục chưa nhớ</button><button type="button" id="new-round">Lượt mới</button><button type="button" id="cancel-round">Đóng kết quả</button><a class="btn" href="vocab-study.html?scope=due">Ôn SRS đến hạn</a></div></div>';
   $('new-round').onclick=start;$('new-round').disabled=!pool.length;$('cancel-round').onclick=finishRound;$('retry-wrong').onclick=()=>{const items=shuffled(round.wrong);round={items,direction:round.direction,mode:round.mode,index:0,revealed:false,correct:0,total:0,wrong:[],rated:new Set(),options:null,choice:null};renderPractice()};return;
  }
  const r=round.items[round.index];
+ if(round.mode==='type'||round.mode==='listen'){renderTyped(r);return}
  if(round.mode==='quiz'){
   if(round.options===null)round.options=quizOptions(r,[...pool,...reg.rows]);
   if(round.options.length) {renderQuiz(r);return}
@@ -212,6 +217,16 @@ function renderPractice(){
  if($('wrong')){$('wrong').onclick=()=>{stopSpeech();scoreRound(round,false);renderPractice()};$('right').onclick=()=>{stopSpeech();scoreRound(round,true);renderPractice()}}
  $('cancel-round').onclick=finishRound;
 }
+function renderTyped(r){
+ const host=$('practice'),done=round.choice!==null,correct=done&&gradeTyped(r,round.choice),listen=round.mode==='listen';
+ const prompt=listen?'<p>Nghe bản ghi trong kho rồi gõ đúng từ hoặc cụm từ.</p><div class="actions">'+(r.audioUS?soundButton(r,'en-US'):'')+(r.audioUK?soundButton(r,'en-GB'):'')+'</div>':'<div class="meaning">'+E(r.vi)+'</div><p class="muted">'+E(r.pos)+' · Bắt đầu bằng '+E(r.term.trim()[0]||'')+' · '+r.term.trim().split(/\s+/).length+' từ</p>';
+ host.innerHTML='<div class="score">Câu '+(round.index+1)+'/'+round.items.length+' · '+round.correct+'/'+round.total+' đúng</div><progress value="'+round.index+'" max="'+round.items.length+'" aria-label="Tiến độ gõ từ"></progress><div class="cardface">'+tag(topicLabel(r))+prompt+
+ (done?'<div class="quiz-feedback '+(correct?'':'wrong')+'"><b>'+(correct?'Chính xác!':'Chưa khớp mục từ')+'</b><p>Đã gõ: '+E(round.choice||'(chưa nhớ)')+'</p><p><strong>'+E(r.term)+'</strong> · '+E(r.vi)+'</p></div>':'<form id="typing-form"><label for="typed-word">Gõ chính xác từ tiếng Anh</label><input type="text" id="typed-word" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="160" placeholder="Gõ từ hoặc cụm từ"><div class="actions"><button class="primary" type="submit">Kiểm tra từ</button><button id="typing-skip" type="button">Chưa nhớ · hiện từ</button></div></form>')+'</div>'+
+ (done?detail(r)+actions(r,true)+'<button id="typing-next" class="primary" type="button">Câu tiếp theo →</button>':'')+'<p><button id="cancel-round" type="button">Kết thúc lượt</button></p>';
+ if($('typing-form')){$('typing-form').onsubmit=e=>{e.preventDefault();const x=$('typed-word').value;if(!x.trim()||round.choice!==null)return;round.choice=x;round.revealed=true;stopSpeech();renderPractice()};$('typing-skip').onclick=()=>{if(round.choice!==null)return;round.choice='';round.revealed=true;stopSpeech();renderPractice()}}
+ if($('typing-next'))$('typing-next').onclick=()=>{stopSpeech();scoreRound(round,correct);renderPractice()};
+ $('cancel-round').onclick=finishRound;
+}
 function renderQuiz(r){
  const host=$('practice'),done=round.choice!==null,good=round.choice===r.vi;
  host.innerHTML='<div class="score">Câu '+(round.index+1)+'/'+round.items.length+' · '+round.correct+'/'+round.total+' đúng</div><progress value="'+round.index+'" max="'+round.items.length+'" aria-label="Tiến độ trắc nghiệm"></progress><div class="cardface">'+tag(topicLabel(r))+'<p class="muted">'+E(r.pos)+'</p><strong>'+E(r.term)+'</strong><p>Chọn nghĩa được biên soạn trong bộ từ này.</p>'+(r.example&&!longExample(r)?'<p class="muted">'+E(r.example)+'</p>':'')+'</div><div class="quiz-options">'+round.options.map((v,i)=>'<button type="button" data-quiz="'+i+'" class="'+(done&&v===r.vi?'correct':done&&round.choice===v?'wrong':'')+'" '+(done?'disabled':'')+'><b>'+String.fromCharCode(65+i)+'.</b> '+E(v)+'</button>').join('')+'</div>'+
@@ -222,7 +237,7 @@ function renderQuiz(r){
  $('cancel-round').onclick=finishRound;
 }
 function learnOne(r){if(activeRound())return;stopSpeech();round=makeRound([r],10,$('direction').value,Math.random,'flash');renderPractice();$('practice').scrollIntoView({block:'nearest'})}
-function start(){if(activeRound())return;if(!pool.length){notice('Bộ lọc chưa có từ phù hợp.');return}stopSpeech();round=makeRound(pool,+$('quantity').value,$('direction').value,Math.random,$('mode').value);renderPractice();$('practice').scrollIntoView({block:'nearest'})}
+function start(){if(activeRound())return;if(!roundPool(pool,$('mode').value).length){notice('Bộ lọc chưa có từ phù hợp với chế độ này.');return}stopSpeech();round=makeRound(pool,+$('quantity').value,$('direction').value,Math.random,$('mode').value);renderPractice();$('practice').scrollIntoView({block:'nearest'})}
 function renderMetrics(){
  const rows=reg.rows,now=Date.now(),c=cards(),b=new Set();
  let saved=0,due=0;for(const r of rows){const s=statusFor(r,c,b,now);saved+=Number(s.saved);due+=Number(s.due)}
@@ -253,7 +268,7 @@ async function boot(){
   $('search').oninput=()=>refresh(true,true);
   $('topicCards').onclick=e=>{const b=e.target.closest?.('[data-family]');if(b){setFamily(b.dataset.family);refresh(true,true)}};
   $('prev').onclick=()=>{page--;renderList()};$('next').onclick=()=>{page++;renderList()};
-  $('start').onclick=start;$('mode').onchange=()=>{$('direction').disabled=$('mode').value==='quiz'};
+  $('start').onclick=start;$('mode').onchange=()=>{$('direction').disabled=$('mode').value!=='flash';updateRoundControls()};
   root.document.addEventListener('click',e=>{
    const b=e.target.closest?.('[data-action],[data-rating]');if(!b||b.disabled||!reg)return;const r=reg.byKey.get(b.dataset.key);if(!r)return;
    if(b.dataset.rating){rate(r,b.dataset.rating);return}

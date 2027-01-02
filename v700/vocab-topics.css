@@ -6,3 +6,6 @@ html[data-theme=dark]{color-scheme:dark;--bg:#13241e;--card:#1d3028;--ink:#e1efe
 .quiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}.quiz-options button{justify-content:flex-start;text-align:left;min-width:0;gap:8px}.quiz-options button.correct{background:#d9f2e4;border-color:#2b8b62;color:#155744;opacity:1}.quiz-options button.wrong{background:#fbe4dd;border-color:#bd624c;color:#7b3527;opacity:1}.quiz-feedback{background:#e2f4e9;color:#155744;padding:12px;border-radius:9px;margin:10px 0}.quiz-feedback.wrong{background:#fbe4dd;color:#793b2b}@media(max-width:700px){.quiz-options{grid-template-columns:minmax(0,1fr)}}
 
 .long-example{border-top:1px solid var(--line);padding-top:6px;margin-top:7px}.long-example summary{color:var(--accent);font-weight:750;cursor:pointer;min-height:36px}.source-passage{white-space:pre-line;overflow-wrap:anywhere;max-width:100%;font-size:.96rem}.source-passage p{margin:.45rem 0}
+
+/* Typing and word lookup use existing topic data; no new progress store. */
+#typing-form{margin:12px auto 0;max-width:560px;text-align:left}#typing-form label{display:block;font-weight:700;font-size:.9rem}#typing-form input{min-height:48px;font-size:16px}#typing-form .actions button{flex:1 1 140px}.word [data-vocab-tap]{cursor:text;text-decoration-color:var(--accent);user-select:text;-webkit-user-select:text}

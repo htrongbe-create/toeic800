@@ -70,7 +70,7 @@ def score_sense(s):
     return (4*bool(ex[0] and ex[1])+bool(ex[0])+bool(s.get('ipa'))+bool(s.get('audio'))+bool(s.get('family'))+bool(s.get('coll'))+min(3,direct_lr(s)),bool(s.get('course')),len(s.get('refs',[])))
 # Preserve this exact selected meaning across later additive source reviews;
 # otherwise a later source reference could alter the saved-sense comparison.
-SENSE_PINS={'lockable':('có thể khóa','adj.')}
+SENSE_PINS={'lockable':('có thể khóa','adj.'),'time slot':('khung giờ','n. phrase')}
 def sense(e,hint=''):
     ss=[s for s in e['senses'] if valid(s) and (not hint or cmp_vi(hint) in cmp_vi(s['vi']))]
     if not hint and e['key'] in SENSE_PINS:
@@ -317,7 +317,11 @@ def install(site):
     js=js.replace('__TOPIC_DATA_HASH__',data_hash[:12])
     js_hash=hashlib.sha256(js.encode()).hexdigest()
     topic_html=(SRC/'vocab-topics.html').read_text()
+    assert topic_html.count('__ASSIST_HASH__')==1
+    topic_html=topic_html.replace('__ASSIST_HASH__',hashes(site/'v260/assist.js')[:12])
     topic_html,n=re.subn(r'(<script defer src="vocab-topics\.js)(?:\?v=[A-Za-z0-9_-]+)?("></script>)',lambda m:m[1]+'?v='+js_hash[:12]+m[2],topic_html)
+    assert n==1
+    topic_html,n=re.subn(r'(<link rel="stylesheet" href="vocab-topics\.css)(?:\?v=[A-Za-z0-9_-]+)?(">)',lambda m:m[1]+'?v='+hashes(SRC/'vocab-topics.css')[:12]+m[2],topic_html)
     assert n==1
     shutil.copyfile(SRC/'vocab-topics.css',folder/'vocab-topics.css')
     (folder/'vocab-topics.js').write_text(js)

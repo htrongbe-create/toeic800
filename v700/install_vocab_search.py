@@ -63,6 +63,34 @@ function fullLookup(w){
 }
 """
 SELECTION='// ec700-selection-quick: only visible, selected study text; no strict/guided exam.\nlet selectionTimer=null,selectionSerial=0,pointerActive=false,selectionSignature=\'\';\nconst blockedSelector=\'input,textarea,select,[contenteditable]:not([contenteditable=false]),button:not([data-ec240-word]),a,nav,header,footer,dialog,#ec700-quick,[aria-hidden=true],[hidden],.ec700vs-dialog\';\nfunction selectionInfo(){\n const sel=window.getSelection?.();if(!sel||sel.isCollapsed||!sel.rangeCount)return null;\n const range=sel.getRangeAt(0),el=n=>n.nodeType===1?n:n.parentElement;\n const a=el(range.startContainer),z=el(range.endContainer);if(!a||!z||a.closest(blockedSelector)||z.closest(blockedSelector))return null;\n const region=\'main,article,[data-ec240-en],[lang=en],.v28-caption,.v28-row\';\n if(!a.closest(region)||!z.closest(region)||!a.getClientRects().length||!z.getClientRects().length)return null;\n const term=sel.toString().replace(/\\s+/g,\' \').trim().replace(/^[\\s“”"\'‘’(\\[]+|[\\s.,;:!?“”"\'‘’)\\]]+$/g,\'\');\n if(!valid(term)||term.split(\' \').length>14)return null;\n const rect=range.getBoundingClientRect();if(!rect.width||!rect.height)return null;\n return {term,rect:{left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom}};\n}\nasync function quick(w,rect){\n const gen=++selectionSerial;\n try{\n  if(!window.EC700VocabSearch){\n   if(!fullPending)fullPending=load(\'v700/vocab-search.js?v=__JS_HASH__\').catch(e=>{fullPending=null;throw e});\n   await fullPending;\n  }\n  if(gen!==selectionSerial)return;\n  return window.EC700VocabSearch.quick({term:w,rect,ensure,legacyLookup});\n }catch{if(gen===selectionSerial)lookup(w)}\n}\nfunction queueSelection(){\n clearTimeout(selectionTimer);\n selectionTimer=setTimeout(()=>{\n  const info=selectionInfo();\n  if(!info){selectionSignature=\'\';return}\n  const signature=info.term+\'|\'+Math.round(info.rect.top)+\'|\'+Math.round(info.rect.left);\n  if(signature===selectionSignature)return;\n  selectionSignature=signature;quick(info.term,info.rect);\n },pointerActive?550:320);\n}\ndocument.addEventListener(\'pointerdown\',e=>{\n if(e.target.closest?.(\'#ec700-quick,.ec700vs-dialog\'))return;\n pointerActive=e.pointerType!=="touch";clearTimeout(selectionTimer);selectionSerial++;selectionSignature="";window.EC700VocabSearch?.dismissQuick?.();\n},true);\ndocument.addEventListener(\'pointerup\',()=>{pointerActive=false;queueSelection()},true);\ndocument.addEventListener(\'mouseup\',()=>{pointerActive=false;queueSelection()},true);\ndocument.addEventListener(\'pointercancel\',()=>{pointerActive=false;queueSelection()},true);\ndocument.addEventListener(\'selectionchange\',queueSelection);\ndocument.addEventListener(\'keyup\',e=>{if(e.shiftKey||e.key===\'Shift\')queueSelection()});\ndocument.addEventListener(\'click\',e=>{const b=e.target.closest?.(\'[data-full-vocab]\');if(b){e.preventDefault();lookup(\'\',true)}},true);\n'
+ONE_TAP=r"""// ec700-one-tap-study: only explicit study text, always preserve normal answer/input taps.
+function studyTapWord(e){
+ if(e.button!==0||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey||e.detail>1)return null;
+ const target=e.target;if(!target?.closest||target.closest(blockedSelector+',label,[data-ec240-word],[role=button],[role=radio]'))return null;
+ const region=target.closest('main .question h3,#practice .question,[data-vocab-tap],[data-ec240-en],[lang=en],.source-passage>p:first-of-type');
+ if(!region||region.closest('label,button,a,dialog,#ec700-quick,.ec700vs-dialog'))return null;
+ const selected=window.getSelection?.();if(selected&&!selected.isCollapsed&&selected.toString().trim())return null;
+ let node,offset;
+ if(document.caretPositionFromPoint){const pos=document.caretPositionFromPoint(e.clientX,e.clientY);node=pos?.offsetNode;offset=pos?.offset}
+ if(!node&&document.caretRangeFromPoint){const r=document.caretRangeFromPoint(e.clientX,e.clientY);node=r?.startContainer;offset=r?.startOffset}
+ if(!node||node.nodeType!==3||!region.contains(node)||!Number.isInteger(offset))return null;
+ const raw=node.textContent||'';
+ for(const m of raw.matchAll(/[A-Za-z]+(?:['’\-][A-Za-z]+)*/g)){
+  const start=m.index,end=start+m[0].length;
+  if(offset<start||offset>end)continue;
+  const range=document.createRange();range.setStart(node,start);range.setEnd(node,end);
+  const rect=range.getBoundingClientRect();
+  if(!rect.width||!rect.height||e.clientX<rect.left-2||e.clientX>rect.right+2||e.clientY<rect.top-2||e.clientY>rect.bottom+2)continue;
+  if(!valid(m[0]))return null;
+  return {term:m[0],rect:{left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom}};
+ }
+ return null;
+}
+document.addEventListener('click',e=>{
+ const hit=studyTapWord(e);if(!hit)return;
+ clearTimeout(selectionTimer);selectionSignature='';quick(hit.term,hit.rect);
+},true);
+"""
 def patch_assist(s,js,dic):
     if 'ec700-full-vocab-search' not in s:
         old="const exam=(rel==='v120/index.html'&&query.get('tab')==='exams')||(/^pro-v\\d+\\.html$/.test(rel)&&query.get('page')==='exam')||((rel==='program-v86.html'||rel==='v86/program-v86.html')&&query.get('skill')==='exams');"
@@ -76,6 +104,8 @@ def patch_assist(s,js,dic):
     if 'ec700-selection-quick' not in s:
         s=replace(s,"document.querySelectorAll('[data-full-vocab]').forEach(b=>b.onclick=()=>lookup('',true));",SELECTION.rstrip())
         s=replace(s,'window.EC260Assist={lookup,ensure};','window.EC260Assist={lookup,ensure,quick};')
+    if 'ec700-one-tap-study' not in s:
+        s=replace(s,'window.EC260Assist={lookup,ensure,quick};',ONE_TAP+'window.EC260Assist={lookup,ensure,quick};')
     s,n=re.subn(r'v700/vocab-search\.js\?v=(?:__JS_HASH__|[a-f0-9]{12})','v700/vocab-search.js?v='+js,s);check(n==2,'Bad search loader anchors')
     s,n=re.subn(r"load\('v240/dictionary\.js(?:\?v=[a-f0-9]{12})?'\)", "load('v240/dictionary.js?v="+dic+"')",s);check(n==1,'Bad dictionary loader anchor')
     return s
@@ -123,7 +153,7 @@ def patch_html(rel,s,assist,dic):
         if not re.search(r'<script defer src="app\.js\?v=(?:adaptive|topics)-[0-9a-f]{12}"></script>',s):
             s,n=re.subn(r'(<script defer src="app\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing app script')
     if rel=='v700/vocab-study.html':
-        s,n=re.subn(r'(<script defer src="vocab-study\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-1\2',s);check(n==1,'Missing practice script')
+        s,n=re.subn(r'(<script defer src="vocab-study\.js)(?:\?v=[A-Za-z0-9-]+)?("></script>)',r'\g<1>?v=wordforms-sense-2\2',s);check(n==1,'Missing practice script')
         s=s.replace('Tìm từ hoặc nghĩa<input','Tìm trong kho đang học<input')
     return s
 def patch_hub(s):
