@@ -215,10 +215,10 @@ function renderPractice(){
  }
  const task=D.task(r,round.mode),front=round.direction==='en'?task.front:task.back,back=round.direction==='en'?task.back:task.front;
  const score='Thẻ '+(round.index+1)+'/'+round.items.length+' · '+round.correct+'/'+round.total+' tự nhớ đúng';
- host.innerHTML='<div class="score">'+score+'</div><progress value="'+round.index+'" max="'+round.items.length+'" aria-label="Tiến độ lượt thẻ"></progress>'+D.arrows(D.flip(front,back,round.revealed,{meta:topicLabel(r)+' · '+r.pos,revealLabel:'Hiện đáp án'}),'card-prev','card-next',round.index===0,false,(round.index+1)+' / '+round.items.length)+
+ host.innerHTML='<div class="score">'+score+'</div><progress value="'+round.index+'" max="'+round.items.length+'" aria-label="Tiến độ lượt thẻ"></progress>'+D.arrows(D.flip(front,back,round.revealed,{meta:topicLabel(r)+' · '+r.pos,revealLabel:'Hiện đáp án'}),'card-prev','card-next',round.index===0,round.index===round.items.length-1,(round.index+1)+' / '+round.items.length)+
  (round.revealed?'<div class="actions" style="margin-top:6px"><button id="wrong" type="button">Chưa nhớ</button><button id="right" class="primary" type="button">Nhớ đúng →</button></div>'+actions(r,true)+'<details class="ec-vocab-extra"><summary>Ví dụ, cụm từ & họ từ</summary>'+detail(r)+'</details>':round.direction==='en'?'<div class="actions">'+soundButton(r,'en-US')+(r.audioUS?soundButton(r,'en-US',true):'')+'</div>':'')+
  '<p><button id="cancel-round" type="button">Kết thúc lượt</button></p>';
- function go(n){stopSpeech();D.stopRecord();round.index=Math.max(0,Math.min(round.items.length,n));round.revealed=false;round.choice=null;round.options=null;renderPractice();D.focusCard()}
+ function go(n){stopSpeech();D.stopRecord();round.index=Math.max(0,Math.min(round.items.length-1,n));round.revealed=false;round.choice=null;round.options=null;renderPractice();D.focusCard()}
  $('reveal').onclick=()=>{round.revealed=!round.revealed;renderPractice();D.focusCard()};
  $('reveal').onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(round.index+(e.key==='ArrowRight'?1:-1))}};
  $('card-prev').onclick=()=>go(round.index-1);$('card-next').onclick=()=>go(round.index+1);
