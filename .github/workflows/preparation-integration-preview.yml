@@ -1,0 +1,87 @@
+name: Personal reader - integrated preview
+on:
+  push:
+    branches: [preparation-integration-preview]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  test-integrated:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: v700
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check exact verified baseline and bounded changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import subprocess,json,os
+          base='93a61af43a32a42da03198c78eead87e1feca793'
+          assert subprocess.check_output(['git','rev-parse','HEAD^'],text=True).strip()==base
+          allowed={'.github/workflows/preparation-integration-preview.yml','v700/preparation.html','v700/preparation.js','v700/preparation_make_fixture.py','v700/preparation_test_pack.cjs','v700/preparation_test_reader.cjs','v700/apply_private_reader.py','v700/preparation_test_overlay.cjs'}
+          changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
+          assert changed==allowed,(changed-allowed,allowed-changed)
+          repo=os.environ['GITHUB_REPOSITORY']
+          old='54baecbd65579192f1dd9e7ae8617dbd5490cb96'
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53247725689'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']==old
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18449256706'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==old and art['workflow_run']['id']==53247725689
+          assert art['digest']=='sha256:01bb7095237565ae987296f18de42527d97f03574289d0d6319b4c869e452c85'
+          preview=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53266885075'],text=True))
+          assert preview['conclusion']=='success' and preview['head_sha']==base
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53247725689
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Replay exact integrated overlays and add private reader only
+        run: |
+          python - <<'PY'
+          import os,tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
+              t.extractall(site,filter='data')
+          PY
+          python v700/apply_p6_evidence_addendum.py "$RUNNER_TEMP/site"
+          python v700/apply_vocab_quick_upgrade.py "$RUNNER_TEMP/site"
+          python v700/apply_sw_drills.py "$RUNNER_TEMP/site"
+          python v700/apply_practice_finder.py "$RUNNER_TEMP/site"
+          python v700/apply_timed_practice.py "$RUNNER_TEMP/site"
+          python v700/apply_vocab_flip.py "$RUNNER_TEMP/site"
+          python v700/apply_question_navigation.py "$RUNNER_TEMP/site"
+          python v700/apply_private_reader.py "$RUNNER_TEMP/site"
+          node v700/preparation_test_overlay.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_vocab_flip.cjs "$RUNNER_TEMP/site" --static
+          python v700/test_vocab_topics.py "$RUNNER_TEMP/site"
+          python v700/test_vocab_index.py "$RUNNER_TEMP/site"
+          node v700/test_release_preflight.cjs "$RUNNER_TEMP/site"
+      - name: Verify hub and local reader using synthetic fixtures (no private source material)
+        run: |
+          python -m pip install Pillow
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg; fi
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/preparation_test_overlay.cjs "$RUNNER_TEMP/site"
+          node v700/smoke.cjs "$RUNNER_TEMP/site"
+          cd v700
+          python preparation_make_fixture.py
+          node preparation_test_pack.cjs
+          node preparation_test_reader.cjs
