@@ -54,7 +54,7 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  await p.locator('#start').click();const triple=resolved.resolve('LR50').filter(x=>x.part===7)[12];assert.equal(triple.documentCount,3);
  if(!await p.locator('#run details').evaluate(e=>e.open))await p.locator('#run details summary').click();await p.locator('#nav button').nth(12).click();assert.equal(await p.locator('#group').getAttribute('data-group-id'),triple.id);assert.equal(await p.locator('#group .passage').count(),3);
  assert.equal(await p.locator('#group [lang=vi],#group .review-source').count(),0);
- await p.locator('#submit').click();await p.locator('#wrong').click();const tri=p.locator('[data-review-group="'+triple.id+'"]');await tri.locator('summary').click();assert.equal(await tri.locator('.review-source .passage').count(),3);
+ await p.locator('#submit').click();await p.locator('#wrong').click();const tri=p.locator('[data-review-group="'+triple.id+'"]');await tri.locator('summary').click();await tri.locator('.review-source .passage').first().waitFor({state:'visible',timeout:10000});assert.equal(await tri.locator('.review-source .passage').count(),3);
  assert.deepEqual(await tri.locator('.review-source p[lang=en]').allTextContents(),triple.source.map(x=>x.en));assert.deepEqual(await tri.locator('.review-source p[lang=vi]').allTextContents(),triple.source.filter(x=>x.vi).map(x=>x.vi));
  if(triple.vocab?.length){const v=triple.vocab.find(x=>x.en&&x.vi);assert.ok(v);const b=tri.locator('[data-timed-basket-term]').first();const term=await b.getAttribute('data-timed-basket-term');await b.click();
   const saved=await p.evaluate(term=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1'))[term],term);assert.ok(saved.vi&&saved.exam==='LR50'&&saved.part===7);
