@@ -1,0 +1,55 @@
+name: TOEIC active bank realism audit (no deploy)
+on:
+  push:
+    branches: [v700-realism-audit-20270102]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v700
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Confirm verified main artifact identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os,json,subprocess
+          repo=os.environ['GITHUB_REPOSITORY']
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53247725689'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']=='54baecbd65579192f1dd9e7ae8617dbd5490cb96'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18449256706'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']=='54baecbd65579192f1dd9e7ae8617dbd5490cb96'
+          assert art['digest']=='sha256:01bb7095237565ae987296f18de42527d97f03574289d0d6319b4c869e452c85'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53247725689
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Analyze actual active question bank and original Part 2 audio durations
+        run: |
+          if ! command -v ffprobe >/dev/null; then sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg; fi
+          python - <<'PY'
+          import os,tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
+              t.extractall(site,filter='data')
+          PY
+          node v700/audit_active_realism.cjs "$RUNNER_TEMP/site"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: toeic-realism-audit
+          path: toeic-realism-audit.json
+          retention-days: 14
