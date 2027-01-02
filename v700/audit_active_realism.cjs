@@ -40,8 +40,9 @@ const collisions=m=>[...m.values()].filter(v=>v.length>1);
  assert.equal(ids.size,10000);assert.equal(Object.keys(byExam).length,50);assert.ok(Object.values(byExam).every(x=>x.n===200&&x.p2Count===25));assert.equal(p2rows.length,1250);
  const cache=new Map();
  async function duration(ref){
-  if(typeof ref!=='string'||/[:?#\\]/.test(ref))throw Error('invalid audio ref');
-  const p=path.resolve(root,'v86',ref);assert.ok(p.startsWith(path.join(root,'v86')+path.sep));
+  if(typeof ref!=='string'||!/^[-A-Za-z0-9_./]+\.mp3$/i.test(ref))throw Error('invalid audio ref');
+  // Match production resolver: some original LR07–24 clips are sibling v89/v90/etc paths. Always remain inside verified site.
+  const p=path.resolve(root,'v86',ref);assert.ok(p.startsWith(root+path.sep));
   if(!cache.has(p))cache.set(p,(async()=>{const s=await fs.stat(p);assert.ok(s.size>0);const {stdout}=await exec('ffprobe',['-v','error','-show_entries','format=duration','-of','default=noprint_wrappers=1:nokey=1',p],{timeout:15000});const v=Number(stdout.trim());assert.ok(Number.isFinite(v)&&v>0,p);return v})());
   return cache.get(p);
  }
@@ -50,5 +51,6 @@ const collisions=m=>[...m.values()].filter(v=>v.length>1);
  const dupQuestions=collisions(qFinger),dupGroups=collisions(groupFinger),dupP2Prompt=collisions(p2Prompts);
  const report={bank:'Stage61 active revision view',examCount:Object.keys(byExam).length,total:ids.size,groupCount:groups.length,partMetrics:Object.fromEntries(Object.entries(byPart).map(([p,x])=>[p,{questions:x.questions,keys:x.keys,chars:pretty(x.chars),words:pretty(x.words)}])),duplicates:{contextualQuestionSets:dupQuestions.length,groupSets:dupGroups.length,p2PromptSets:dupP2Prompt.length,examples:{questions:dupQuestions.slice(0,6),groups:dupGroups.slice(0,6),p2Prompts:dupP2Prompt.slice(0,8)}},identicalOptions,missingOptions:missing,audio:{...pretty(audio),uniqueFilesProbed:cache.size,unaligned:unaligned.length,unalignedIds:unaligned.slice(0,12),errors:audioErrors.slice(0,12),errorCount:audioErrors.length,correctUniqueLongestBothCharAndAudio:correlated.length,highestGapCandidates:longestGap.sort((a,b)=>b.gapMs-a.gapMs).slice(0,12)},examP2:Object.fromEntries(Object.entries(byExam).map(([id,e])=>[id,{chars:pretty(e.p2Chars),words:pretty(e.p2Words),audio:pretty(e.p2Audio)}]))};
  console.log('AUDIT_SUMMARY '+JSON.stringify({...report,examP2:undefined}));console.log('AUDIT_P2_EXAMS '+JSON.stringify(report.examP2));await fs.writeFile('toeic-realism-audit.json',JSON.stringify(report,null,2));
+ assert.equal(audio.n,1250,'all original P2 clip rows must be probed');assert.equal(unaligned.length+audioErrors.length,0,'no unmatched or errored audio');
  console.log('AUDIT COMPLETE: active bank read only; exact duplicate indicators and length-guess heuristic, not an official exam-validity score. No data changed.');
 })().catch(e=>{console.error(e);process.exit(1)});
