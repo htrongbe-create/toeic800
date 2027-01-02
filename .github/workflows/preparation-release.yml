@@ -1,0 +1,113 @@
+name: Personal reader - verified release
+on:
+  push:
+    branches: [preparation-final-preview, main]
+    paths:
+      - 'v700/preparation*'
+      - 'v700/apply_private_reader.py'
+      - '.github/workflows/preparation-release.yml'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ${{ github.ref == 'refs/heads/main' && 'toeic-mp3-pages' || 'toeic-private-reader-preview' }}
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/preparation-final-preview' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[personal-reader-release]'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: v700
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact deployed baseline, private-reader previews and allowed source changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import subprocess,json,os
+          base='93a61af43a32a42da03198c78eead87e1feca793'
+          assert subprocess.check_output(['git','rev-parse','HEAD^'],text=True).strip()==base
+          expected={"v700/preparation.html":"b53fa3bf437afd96de24269f64c7ff3540d8b7d5","v700/apply_private_reader.py":"77982edd115138f89b61647e06c41315c0721961","v700/preparation_test_overlay.cjs":"3e1b657b615eaab4185988bebfc4afc6302743a3","v700/preparation.js":"19feb190372435c574c96b7d9ca0c74c687e1dff","v700/preparation_make_fixture.py":"b9f4db9ed6928b3521d9bfb24f855fab0ca260c4","v700/preparation_test_pack.cjs":"7161603e316fb1b1cfed5f15fb38b77f56a29136","v700/preparation_test_reader.cjs":"f9656b88fc48f44f0e5086424a476bdb771dc9a7"}
+          allowed=set(expected)|{'.github/workflows/preparation-release.yml'}
+          changed=set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())
+          assert changed==allowed,(changed-allowed,allowed-changed)
+          for name,sha in expected.items():
+              assert subprocess.check_output(['git','rev-parse','HEAD:'+name],text=True).strip()==sha,name
+          repo=os.environ['GITHUB_REPOSITORY']
+          run=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53276959781'],text=True))
+          assert run['conclusion']=='success' and run['head_sha']==base and run['head_branch']=='main'
+          art=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18460872360'],text=True))
+          assert not art['expired'] and art['name']=='github-pages' and art['workflow_run']['head_sha']==base and art['workflow_run']['id']==53276959781
+          assert art['digest']=='sha256:62df26e01193f41e2d641e034e26d3e0a4607c1ac51966ddca4f7d0680c59ecc'
+          preview=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53278842748'],text=True))
+          assert preview['conclusion']=='success' and preview['head_sha']=='547d91e4951128ee3a67f22083f5a5e1d134c0fa'
+          revised=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53282199212'],text=True))
+          assert revised['conclusion']=='success' and revised['head_sha']=='d660458d1326480571843a7a7b914975acaa8b58'
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53276959781
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Add only local-only reader assets and hub link
+        run: |
+          python - <<'PY'
+          import os,tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers(): assert m.isfile() or m.isdir(),m.name
+              t.extractall(site,filter='data')
+          PY
+          python v700/apply_private_reader.py "$RUNNER_TEMP/site"
+          node v700/preparation_test_overlay.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_vocab_flip.cjs "$RUNNER_TEMP/site" --static
+          python v700/test_vocab_topics.py "$RUNNER_TEMP/site"
+          python v700/test_vocab_index.py "$RUNNER_TEMP/site"
+          node v700/test_release_preflight.cjs "$RUNNER_TEMP/site"
+      - name: Browser verify six hub routes, old smoke, and new reader with synthetic fixtures
+        run: |
+          python -m pip install Pillow
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg; fi
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/preparation_test_overlay.cjs "$RUNNER_TEMP/site"
+          node v700/smoke.cjs "$RUNNER_TEMP/site"
+          cd v700
+          python preparation_make_fixture.py
+          node preparation_test_pack.cjs
+          node preparation_test_reader.cjs
+      - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: ${{ runner.temp }}/site
+          retention-days: 30
+  deploy:
+    name: Publish verified local-only reader
+    needs: assemble
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
