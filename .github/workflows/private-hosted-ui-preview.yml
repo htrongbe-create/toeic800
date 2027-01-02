@@ -1,0 +1,37 @@
+name: Private hosted reader UI - synthetic tests
+on:
+  push:
+    branches: [hosted-reader-ui-preview]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v700
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate original synthetic sample and exercise range reader
+        run: |
+          python -m pip install Pillow
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          npm install --prefix "$RUNNER_TEMP/test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/test-deps/node_modules"
+          cd v700
+          python preparation_make_fixture.py
+          python - <<'PY'
+          import zipfile,os
+          with zipfile.ZipFile('fixture2.zip') as src,zipfile.ZipFile('empty-ocr.zip','w',compression=zipfile.ZIP_STORED) as dst:
+              for n in src.namelist():dst.writestr(n,b'' if n=='ocr/001.txt' else src.read(n))
+          os.replace('empty-ocr.zip','fixture2.zip')
+          PY
+          node preparation_hosted_test.cjs
