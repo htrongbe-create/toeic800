@@ -88,14 +88,14 @@ def install(site):
     patch('v450/focus.js',focus,'v450/focus.html',focus_html)
     patch('v700/mini-listening.js',mini,'v700/mini-listening.html')
     patch('v700/grammar-practice.js',grammar,'v700/grammar-practice.html')
-    patch('v700/lr-study.js',guided)
+    patch('v201/v700-app.js',guided)
     patch('v700/timed-practice.js',timed,'v700/timed-practice.html')
     patch('v600/strict.js',strict,'v600/strict.html')
     # Generated V700 practice entry points refer to shared script with varying cache tokens.
     for p in ['v201/v700.html']:
         html=(site/p).read_text()
-        pat=r'(<script\b[^>]*\bsrc=")([^"]*lr-study\.js)(?:\?[^"]*)?(")'
-        new,n=re.subn(pat,lambda m:m[1]+m[2]+'?v='+digest(changed['v700/lr-study.js'].encode())[:12]+m[3],html)
+        pat=r'(<script\b[^>]*\bsrc=")([^"]*v700-app\.js)(?:\?[^"]*)?(")'
+        new,n=re.subn(pat,lambda m:m[1]+m[2]+'?v='+digest(changed['v201/v700-app.js'].encode())[:12]+m[3],html)
         assert n==1,(p,n);changed[p]=new
     before={p.relative_to(site).as_posix():(p.stat().st_size,digest(p.read_bytes())) for p in site.rglob('*') if p.is_file()}
     for k,v in changed.items():(site/k).write_text(v)

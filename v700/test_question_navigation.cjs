@@ -3,7 +3,7 @@ const root=path.resolve(process.argv[2]),types={'.html':'text/html; charset=utf-
 const server=http.createServer(async(req,res)=>{try{const p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(!p.startsWith(root+path.sep))throw Error();const b=await fs.readFile(p);res.writeHead(200,{'Content-Type':types[path.extname(p)]||'application/octet-stream','Content-Length':b.length,'Accept-Ranges':'bytes'});res.end(req.method==='HEAD'?undefined:b)}catch{res.writeHead(404);res.end()}});
 (async()=>{
  if(process.argv.includes('--static')){
- for(const [file,t] of [['v450/focus.js','session=new Map()'],['v700/mini-listening.js','session.get(q.id)'],['v700/grammar-practice.js','finish-round'],['v700/lr-study.js','data-next-question'],['v700/timed-practice.js','questionStep'],['v600/strict.js','questionStep']])assert.ok((await fs.readFile(path.join(root,file),'utf8')).includes(t),file);
+ for(const [file,t] of [['v450/focus.js','session=new Map()'],['v700/mini-listening.js','session.get(q.id)'],['v700/grammar-practice.js','finish-round'],['v201/v700-app.js','data-next-question'],['v700/timed-practice.js','questionStep'],['v600/strict.js','questionStep']])assert.ok((await fs.readFile(path.join(root,file),'utf8')).includes(t),file);
  console.log('PASS all six quiz runners include bidirectional navigation');return}
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port,{chromium}=require('playwright');const browser=await chromium.launch({headless:true,args:['--autoplay-policy=no-user-gesture-required']});
  try{
