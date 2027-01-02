@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "exam": "LR18",
+  "part": 5,
+  "reviewed": 30,
+  "rows": {
+    "v340-lr18-p5-01-q1": {
+      "sha": "c058bd4a64ba1325ac557e5118414bd51dbaa745b04dca8b28ddbfd61e7e0f2b",
+      "why": "Carefully là trạng từ mô tả cách kỹ thuật viên kiểm tra màn hình hỏng trước quyết định thay.",
+      "reasons": [
+        "Care là danh từ sự chăm sóc hoặc động từ quan tâm, không bổ nghĩa examined.",
+        "Carefulness là danh từ sự cẩn thận, không trực tiếp chỉ cách kiểm tra.",
+        "Careful là tính từ cẩn thận, không dùng trực tiếp bổ nghĩa examined.",
+        "Đúng: Carefully là trạng từ mô tả cách kỹ thuật viên kiểm tra màn hình hỏng trước quyết định thay."
+      ]
+    },
+    "v340-lr18-p5-02-q1": {
+      "sha": "bc4aaa495715c118fe371d5a22eeb6e834057ad5a87e3077db3e7104f5c2c583",
+      "why": "By the end of nghĩa chậm nhất lúc kết thúc; hóa đơn phải nộp trước hoặc vào cuối năm tài chính.",
+      "reasons": [
+        "Among chỉ ở giữa nhiều đối tượng, không nêu hạn cuối năm tài chính.",
+        "Đúng: By the end of nghĩa chậm nhất lúc kết thúc; hóa đơn phải nộp trước hoặc vào cuối năm tài chính.",
+        "From chỉ từ một mốc, không diễn đạt hạn nộp cuối.",
+        "Onto chỉ chuyển động lên một bề mặt, không hợp mốc thời gian."
+      ]
+    },
+    "v340-lr18-p5-03-q1": {
+      "sha": "16a2352fc1dbd65fc5d2234a4955be2e336a8144823483d1f56fbd0e8eca3639",
+      "why": "Attached to this message là quan hệ bị động rút gọn, chỉ tài liệu đính kèm thư.",
+      "reasons": [
+        "Attachment là danh từ tệp đính kèm, không làm phân từ sau documents.",
+        "Đúng: Attached to this message là quan hệ bị động rút gọn, chỉ tài liệu đính kèm thư.",
+        "Attaching V-ing chủ động làm tài liệu tự đính kèm thứ gì, sai nghĩa.",
+        "Attach nguyên mẫu, không tạo cụm bổ nghĩa bị động trước explain."
+      ]
+    },
+    "v340-lr18-p5-04-q1": {
+      "sha": "676ed218b9488926d45f8ffd09a17561f1e08410124df8aaf4e7d4badaa58dcc",
+      "why": "Its decision on the proposal nghĩa quyết định của hội đồng về đề xuất; cụm tự nhiên nhất, nhưng deciding còn khả dĩ.",
+      "reasons": [
+        "Deciding là danh động từ, theo sở hữu its có thể chỉ việc quyết định, kém tự nhiên hơn decision nhưng hợp nghĩa.",
+        "Decisive là tính từ dứt khoát, thiếu danh từ sau its.",
+        "Đúng: Its decision on the proposal nghĩa quyết định của hội đồng về đề xuất; cụm tự nhiên nhất, nhưng deciding còn khả dĩ.",
+        "Decisively trạng từ, không làm danh từ sau sở hữu its."
+      ]
+    },
+    "v340-lr18-p5-05-q1": {
+      "sha": "d39d290ade21a1ff87b9cd02fbc816b1f498f7175bab63cb4f7702b32681ca2b",
+      "why": "Their tickets nghĩa vé của họ, their đứng trước danh từ chỉ vật khách đánh mất.",
+      "reasons": [
+        "Them là tân ngữ, không bổ nghĩa tickets.",
+        "Theirs đại từ sở hữu độc lập, không đặt trước danh từ.",
+        "They là chủ ngữ, không chỉ sở hữu trước tickets.",
+        "Đúng: Their tickets nghĩa vé của họ, their đứng trước danh từ chỉ vật khách đánh mất."
+      ]
+    },
+    "v340-lr18-p5-06-q1": {
+      "sha": "99e5e2b9667743cbfb5f7576eb4a263b71f1b28c44aae10e0f52367a4e1136a1",
+      "why": "Although nêu nhượng bộ: dù việc giao chậm, ban tổ chức vẫn mở triển lãm đúng lịch.",
+      "reasons": [
+        "So that chỉ mục đích, không phù hợp hai việc đã xảy ra.",
+        "Đúng: Although nêu nhượng bộ: dù việc giao chậm, ban tổ chức vẫn mở triển lãm đúng lịch.",
+        "Unless chỉ ngoại lệ có điều kiện, không chỉ tương phản quá khứ.",
+        "Because chỉ nguyên nhân, việc chậm giao không khiến triển lãm mở đúng lịch."
+      ]
+    },
+    "v340-lr18-p5-07-q1": {
+      "sha": "c799dcd6e0124fce0ff1186fa61b1700705f8d9636e961ddb4c8e5f9cee4e463",
+      "why": "Allocate a workspace nghĩa bố trí chỗ làm tạm cho nhóm trong khi văn phòng sửa chữa.",
+      "reasons": [
+        "Đúng: Allocate a workspace nghĩa bố trí chỗ làm tạm cho nhóm trong khi văn phòng sửa chữa.",
+        "Rejected nghĩa từ chối, không diễn đạt cấp chỗ cho nhóm.",
+        "Withdrawn nghĩa rút lại, trái nhu cầu chỗ tạm lúc sửa.",
+        "Overlooked nghĩa bỏ sót hoặc nhìn ra, không diễn đạt phân bổ."
+      ]
+    },
+    "v340-lr18-p5-08-q1": {
+      "sha": "6746ce94027777b0d2f58710ae88a7ea0284bbc8d568a30c6621bd5112a81634",
+      "why": "Each of the information packets lấy each làm trung tâm số ít nên contains là cách chuẩn; distractor plural có thể gây tranh luận.",
+      "reasons": [
+        "Containing V-ing không làm vị ngữ hữu hạn duy nhất.",
+        "Contain dạng số nhiều hoặc nguyên mẫu; each of thường dùng số ít trang trọng nhưng số nhiều có gặp do ảnh hưởng packets.",
+        "Đúng: Each of the information packets lấy each làm trung tâm số ít nên contains là cách chuẩn; distractor plural có thể gây tranh luận.",
+        "Have contained hiện tại hoàn thành số nhiều, không theo hòa hợp trang trọng với each."
+      ]
+    },
+    "v340-lr18-p5-09-q1": {
+      "sha": "3b565863ef3c6edc6db9ab63e38f8afecb30be22b49cd7fc26dc2d3c2627acb8",
+      "why": "Considerably longer than so sánh hơn của long, pin thay thế dùng lâu hơn đáng kể.",
+      "reasons": [
+        "Length danh từ chiều dài, không tạo so sánh với than.",
+        "Đúng: Considerably longer than so sánh hơn của long, pin thay thế dùng lâu hơn đáng kể.",
+        "Lengthy là tính từ dài, không có dạng so sánh hơn cần dùng.",
+        "Longest so sánh nhất, không dùng với than."
+      ]
+    },
+    "v340-lr18-p5-10-q1": {
+      "sha": "dc6af54450c2427612581b9af97b939017a2d6b836bbb3ef871f6545e8a3e2f3",
+      "why": "Whose portfolio nghĩa hồ sơ của ứng viên, đại từ quan hệ chỉ sở hữu đứng trước danh từ.",
+      "reasons": [
+        "Where chỉ nơi chốn, không diễn đạt sở hữu portfolio.",
+        "Whom chỉ người làm tân ngữ, không phải từ sở hữu.",
+        "Which chỉ vật hoặc lựa chọn, không thay whose để nối người với portfolio.",
+        "Đúng: Whose portfolio nghĩa hồ sơ của ứng viên, đại từ quan hệ chỉ sở hữu đứng trước danh từ."
+      ]
+    },
+    "v340-lr18-p5-11-q1": {
+      "sha": "d57c1e048a57584ad3aeece25efabf44f1299e97afbe27e34b4ed62291ab8b46",
+      "why": "Will have completed là tương lai hoàn thành, đào tạo sẽ xong trước lúc chi nhánh mở tháng tới.",
+      "reasons": [
+        "Đúng: Will have completed là tương lai hoàn thành, đào tạo sẽ xong trước lúc chi nhánh mở tháng tới.",
+        "Are completing chỉ quá trình diễn ra, không xác định xong trước mốc.",
+        "Would complete hệ quả giả định hoặc tương lai quá khứ, không có điều kiện.",
+        "Have completed hiện tại hoàn thành, không diễn đạt hoàn thành trước mốc tương lai như câu này."
+      ]
+    },
+    "v340-lr18-p5-12-q1": {
+      "sha": "a7835809d28d9e91b6bb6de0aeac34fe23715e195123d53a5b2830594022c12f",
+      "why": "Replace the faulty appliance with a new one nghĩa thay thiết bị lỗi bằng món mới miễn phí.",
+      "reasons": [
+        "Recover nghĩa phục hồi hoặc lấy lại, không theo cụm with a new one để đổi.",
+        "Đúng: Replace the faulty appliance with a new one nghĩa thay thiết bị lỗi bằng món mới miễn phí.",
+        "Reserve nghĩa đặt trước hoặc giữ lại, không chỉ đổi món lỗi.",
+        "Remind nghĩa nhắc nhở, không kết hợp thiết bị lỗi theo nghĩa thay."
+      ]
+    },
+    "v340-lr18-p5-13-q1": {
+      "sha": "672acba8e34384bd50437e1d9a26ce7243684528ac95224b0adca0b89c36c367",
+      "why": "Remain legible nghĩa vẫn dễ đọc dù cầm nhiều lần; legible bổ ngữ tính từ sau remain.",
+      "reasons": [
+        "Illegibility là danh từ sự khó đọc, trái nội dung và không hợp sau remain.",
+        "Legibly là trạng từ một cách dễ đọc, remain cần tính từ chỉ trạng thái nhãn.",
+        "Đúng: Remain legible nghĩa vẫn dễ đọc dù cầm nhiều lần; legible bổ ngữ tính từ sau remain.",
+        "Legibility danh từ độ dễ đọc, không tạo cấu trúc remain legibility."
+      ]
+    },
+    "v340-lr18-p5-14-q1": {
+      "sha": "0f59ada8025a775728a58a13e53f875c10696b240d26e1a5dc6a7bd91c90d50a",
+      "why": "In response to feedback nghĩa để đáp lại góp ý, lịch được chỉnh theo phản hồi.",
+      "reasons": [
+        "Of không đi với in response để nêu nguyên nhân phản hồi.",
+        "On không phải giới từ chuẩn của cụm này.",
+        "Đúng: In response to feedback nghĩa để đáp lại góp ý, lịch được chỉnh theo phản hồi.",
+        "For không thuộc kết cấu in response khi nêu đối tượng phản hồi."
+      ]
+    },
+    "v340-lr18-p5-15-q1": {
+      "sha": "6850c53936e56ef1e64cf43630b932f5efebf0cb1465d145d07c0d429977def4",
+      "why": "More applications than expected nghĩa nhiều hồ sơ hơn dự kiến; more dùng danh từ đếm được số nhiều.",
+      "reasons": [
+        "Most tạo so sánh nhất, không đi cùng than.",
+        "Đúng: More applications than expected nghĩa nhiều hồ sơ hơn dự kiến; more dùng danh từ đếm được số nhiều.",
+        "Much dùng danh từ không đếm được hoặc bổ nghĩa so sánh, không đứng trước applications.",
+        "Any lượng không xác định, không diễn đạt so sánh hơn."
+      ]
+    },
+    "v340-lr18-p5-16-q1": {
+      "sha": "7c95fc64b9331da4d1113ca17e9f2d2def54a7a553516a6ff21c790e6b28b88a",
+      "why": "Should be submitted là bị động với tình thái, đơn phải được nộp điện tử để giảm lãng phí giấy.",
+      "reasons": [
+        "Đúng: Should be submitted là bị động với tình thái, đơn phải được nộp điện tử để giảm lãng phí giấy.",
+        "Have submitting không đúng cấu trúc hoàn thành hay tiếp diễn sau should.",
+        "Submit chủ động khiến đơn tự thực hiện việc nộp.",
+        "Be submitting tạo tiếp diễn chủ động, chủ ngữ forms không thực hiện."
+      ]
+    },
+    "v340-lr18-p5-17-q1": {
+      "sha": "2cef81962561f06fca7f72d2346bba5da67bc90ad5088493d04e449c9bfaa606",
+      "why": "Peak hours là giờ cao điểm; đến ngoài khung này giúp giảm ùn tắc.",
+      "reasons": [
+        "Vacant nghĩa trống, không dùng cho khung giờ đông.",
+        "Rough nghĩa thô hoặc khó, không chỉ giờ đông.",
+        "Đúng: Peak hours là giờ cao điểm; đến ngoài khung này giúp giảm ùn tắc.",
+        "Spare nghĩa dư hoặc rảnh, không diễn đạt giờ đông nhất."
+      ]
+    },
+    "v340-lr18-p5-18-q1": {
+      "sha": "44d4e97e4df5fa9daa5568bed9c4d8f5e4c51b84d4c0684445f145ada847fd7a",
+      "why": "Whether mở nghi vấn gián tiếp có/không về khả năng lắp không làm gián đoạn sản xuất.",
+      "reasons": [
+        "Đúng: Whether mở nghi vấn gián tiếp có/không về khả năng lắp không làm gián đoạn sản xuất.",
+        "Despite chỉ nhượng bộ, cần cụm danh từ, không trực tiếp nối mệnh đề đủ chủ vị.",
+        "Whenever nghĩa bất cứ khi nào, không phải hỏi tính khả thi.",
+        "During chỉ trong thời gian, không nối mệnh đề nghi vấn."
+      ]
+    },
+    "v340-lr18-p5-19-q1": {
+      "sha": "28abf614e035862a4d7b9286495971baa4e95eb18e515ea5b287d4d585b7ca84",
+      "why": "Automatically là trạng từ bổ nghĩa identifies, chức năng tự động nhận diện bản ghi trùng.",
+      "reasons": [
+        "Automatic tính từ, không bổ nghĩa trực tiếp identifies.",
+        "Đúng: Automatically là trạng từ bổ nghĩa identifies, chức năng tự động nhận diện bản ghi trùng.",
+        "Automate động từ, không đứng trước identifies như trạng từ.",
+        "Automation danh từ sự tự động hóa, không mô tả cách nhận diện."
+      ]
+    },
+    "v340-lr18-p5-20-q1": {
+      "sha": "b7eb8e9d0d334d4d58712561790d1457b1643703d4de3b044d7fbc0e8213061d",
+      "why": "Prior experience nghĩa kinh nghiệm trước đó; lớp dành người ít hoặc chưa có kinh nghiệm.",
+      "reasons": [
+        "Prioritize động từ ưu tiên, không làm định ngữ experience.",
+        "Đúng: Prior experience nghĩa kinh nghiệm trước đó; lớp dành người ít hoặc chưa có kinh nghiệm.",
+        "Primarily trạng từ chủ yếu, không trực tiếp bổ nghĩa experience.",
+        "Priority danh từ ưu tiên, không chỉ kinh nghiệm trước."
+      ]
+    },
+    "v340-lr18-p5-21-q1": {
+      "sha": "7b67548bb9901cf6e20158f9b04da100202430d5840c1d7626c88c71b6ca153b",
+      "why": "If hiện tại đơn diễn đạt điều kiện có thật; will order là kết quả tương lai khi phải đặt hãng.",
+      "reasons": [
+        "Would have cần V3 ordered, không đi với order dạng gốc.",
+        "Đúng: If hiện tại đơn diễn đạt điều kiện có thật; will order là kết quả tương lai khi phải đặt hãng.",
+        "Had không kết hợp order nguyên mẫu như tại đây.",
+        "Having V-ing thiếu trợ động từ hữu hạn cho vị ngữ."
+      ]
+    },
+    "v340-lr18-p5-22-q1": {
+      "sha": "a163a1b098367abf0089a8154ef1cf91c9fb792d6faec99d5781a76777c8512f",
+      "why": "Refer an issue to a department nghĩa chuyển vấn đề tới bộ phận có chức năng giải quyết.",
+      "reasons": [
+        "Recall nghĩa thu hồi hoặc nhớ lại, không chuyển vấn đề điều tra.",
+        "Remove nghĩa bỏ đi, không chuyển vấn đề sang bộ phận.",
+        "Retain nghĩa giữ lại, trái chuyển sang billing.",
+        "Đúng: Refer an issue to a department nghĩa chuyển vấn đề tới bộ phận có chức năng giải quyết."
+      ]
+    },
+    "v340-lr18-p5-23-q1": {
+      "sha": "c26d4499139b86dddd71fa029411ae0f68c7227466b9e46cf3e0c29f831e3b14",
+      "why": "According to the renovation plan nghĩa theo kế hoạch cải tạo đã nêu, cụm dẫn nguồn thông tin.",
+      "reasons": [
+        "Đúng: According to the renovation plan nghĩa theo kế hoạch cải tạo đã nêu, cụm dẫn nguồn thông tin.",
+        "Considering không kết hợp to trong mẫu này.",
+        "Depending to sai giới từ, chuẩn là depending on.",
+        "Comparing to không phù hợp vai trò dẫn căn cứ kế hoạch."
+      ]
+    },
+    "v340-lr18-p5-24-q1": {
+      "sha": "4138951cef3eff1ca09e8df4a5b30105a0d4b7b66e816ed8e0f4c91d2b79dccc",
+      "why": "By themselves nghĩa tự mình truy cập các phần đào tạo, dùng đại từ phản thân số nhiều.",
+      "reasons": [
+        "Their từ sở hữu cần danh từ theo sau.",
+        "They đại từ chủ ngữ, không đi sau by ở đây.",
+        "Đúng: By themselves nghĩa tự mình truy cập các phần đào tạo, dùng đại từ phản thân số nhiều.",
+        "Theirs đại từ sở hữu, không chỉ người tự thực hiện."
+      ]
+    },
+    "v340-lr18-p5-25-q1": {
+      "sha": "acb52dac7cf59aec776c85f111206f887a541eafab80c52122a3ccacef3edffb",
+      "why": "Consider + V-ing để cân nhắc việc kéo dài giờ mở cuối tuần trong kỳ nghỉ.",
+      "reasons": [
+        "Extension danh từ gia hạn, không đi trực tiếp trước its weekend opening hours để diễn đạt hành động.",
+        "Extend nguyên mẫu không sau considering khi nói phương án hành động.",
+        "Đúng: Consider + V-ing để cân nhắc việc kéo dài giờ mở cuối tuần trong kỳ nghỉ.",
+        "Extended V3 hoặc quá khứ, không dùng làm danh động từ."
+      ]
+    },
+    "v340-lr18-p5-26-q1": {
+      "sha": "224b738aa20899e91c64b6c8251442485ba9992969f808296eddd53470152648",
+      "why": "On the occasion of nghĩa nhân dịp; bảo tàng miễn phí vào cửa nhân kỷ niệm 20 năm.",
+      "reasons": [
+        "Direction chỉ hướng hoặc chỉ dẫn, không tạo cụm dịp kỷ niệm.",
+        "Condition điều kiện, không phù hợp ngày lễ kỷ niệm.",
+        "Đúng: On the occasion of nghĩa nhân dịp; bảo tàng miễn phí vào cửa nhân kỷ niệm 20 năm.",
+        "Position chỉ vị trí hoặc quan điểm, không nói dịp kỷ niệm."
+      ]
+    },
+    "v340-lr18-p5-27-q1": {
+      "sha": "78897c9142e898803921559034b1042e5b29aef008c37cc56c92d0bcc7a36cc4",
+      "why": "An accurate measurement nghĩa một phép đo chính xác, dùng an vì accurate bắt đầu âm nguyên âm.",
+      "reasons": [
+        "Theirs đại từ sở hữu không bổ nghĩa measurement.",
+        "A không dùng trước nguyên âm đầu accurate.",
+        "Đúng: An accurate measurement nghĩa một phép đo chính xác, dùng an vì accurate bắt đầu âm nguyên âm.",
+        "Many đòi danh từ đếm được số nhiều, measurement ở số ít."
+      ]
+    },
+    "v340-lr18-p5-28-q1": {
+      "sha": "6e658b281fa6cc9dd73049db95f3933d6150032a5047eacb14dc37b1a804da84",
+      "why": "Yet nối hai tính từ đối lập: gọn nhưng đủ chắc để thường xuyên vận chuyển.",
+      "reasons": [
+        "Unless chỉ trừ khi, không nối hai tính từ tương phản.",
+        "Because chỉ nguyên nhân, không hợp nghĩa gọn nhưng chắc.",
+        "Since chỉ vì hoặc kể từ, không diễn đạt tương phản như ở đây.",
+        "Đúng: Yet nối hai tính từ đối lập: gọn nhưng đủ chắc để thường xuyên vận chuyển."
+      ]
+    },
+    "v340-lr18-p5-29-q1": {
+      "sha": "3f04111eabd69fdd1898d4910d6cf60c0f1c81e660aff0a6eeb0d00fff4f3c48",
+      "why": "A detailed breakdown of expenses là bảng phân tích chi tiết khoản chi, cần danh từ breakdown.",
+      "reasons": [
+        "Đúng: A detailed breakdown of expenses là bảng phân tích chi tiết khoản chi, cần danh từ breakdown.",
+        "Break down cụm động từ, không dùng như danh từ hai từ sau a.",
+        "Broken V3 hoặc tính từ hỏng, thiếu danh từ và sai nghĩa.",
+        "Breaking là V-ing phá vỡ, không chỉ bảng phân tích chi phí."
+      ]
+    },
+    "v340-lr18-p5-30-q1": {
+      "sha": "2e70a3c2cb93b264d2b6922d55c84558b119a78bada8c340a7a74af3f94e3749",
+      "why": "On its own merits là cụm cố định đánh giá theo chất lượng thực của hồ sơ; contents cũng khả dĩ về nghĩa.",
+      "reasons": [
+        "Contents nghĩa nội dung; đánh giá hồ sơ dựa trên nội dung thay vì uy tín là khả dĩ, cần chỉnh distractor.",
+        "Đúng: On its own merits là cụm cố định đánh giá theo chất lượng thực của hồ sơ; contents cũng khả dĩ về nghĩa.",
+        "Limits nghĩa giới hạn, không phải căn cứ đánh giá toàn bộ phẩm chất hồ sơ.",
+        "Habits nghĩa thói quen, không dùng mô tả hồ sơ dự thầu."
+      ]
+    }
+  }
+}

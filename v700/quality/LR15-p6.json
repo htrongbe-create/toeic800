@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR15",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v280-lr15-p6-01-q1": {
+      "sha": "0955b31256bac485a04623ba6552d177c5895925999d63937d69e85740cb87e7",
+      "why": "By telephone chỉ phương thức liên lạc, từ trước các lượt đặt được thực hiện qua điện thoại.",
+      "reasons": [
+        "At thường đi với địa điểm hoặc mốc giờ, không chỉ phương tiện liên lạc.",
+        "Toward chỉ hướng về, không tạo cụm phương thức đặt chỗ.",
+        "From chỉ nguồn xuất phát, không nói thực hiện qua điện thoại.",
+        "Đúng: By telephone chỉ phương thức liên lạc, từ trước các lượt đặt được thực hiện qua điện thoại."
+      ],
+      "evidence": "all reservations have been made [1] telephone.",
+      "evidenceVi": "Tất cả lượt đặt được thực hiện [1] điện thoại, điền by: qua điện thoại."
+    },
+    "v280-lr15-p6-01-q2": {
+      "sha": "210b11db427bf879774b7ad09e0f5d83f8c411d86766eab9c650d4a3bafd89ee",
+      "why": "Lượt đặt không dùng chiếm mất thiết bị của người khác; câu sau For that reason yêu cầu hủy nếu đổi kế hoạch.",
+      "reasons": [
+        "Đúng: Lượt đặt không dùng chiếm mất thiết bị của người khác; câu sau For that reason yêu cầu hủy nếu đổi kế hoạch.",
+        "Thông tin danh bạ điện thoại in năm ngoái không giải thích phải hủy lượt đặt.",
+        "Thư viện ảnh trên web không liên quan tới giữ chỗ thiết bị.",
+        "Các loại dây trong bộ đèn không phải lý do hủy đặt."
+      ],
+      "evidence": "The new system will display the available times in real time. [2] For that reason, please cancel your reservation online if your plans change.",
+      "evidenceVi": "Hệ thống mới hiển thị thời gian còn trống theo thời gian thực. [2] Vì lý do đó, hủy qua mạng nếu kế hoạch đổi."
+    },
+    "v280-lr15-p6-01-q3": {
+      "sha": "201a6d454ee9548836d324035fdfb1637562cbfade77858ae23ef74f775e3a50",
+      "why": "Have one's booking privileges suspended là bị đình chỉ quyền đặt, phù hợp người thường xuyên không đến nhận thiết bị.",
+      "reasons": [
+        "Arranged là được sắp xếp, không phù hợp chế tài đối với bỏ lượt.",
+        "Đúng: Have one's booking privileges suspended là bị đình chỉ quyền đặt, phù hợp người thường xuyên không đến nhận thiết bị.",
+        "Expanded nghĩa mở rộng quyền, trái với hậu quả hành vi vi phạm.",
+        "Delivered nghĩa giao tới, không phù hợp quyền đặt chỗ."
+      ],
+      "evidence": "Users who regularly fail to collect reserved equipment may have their booking privileges [3].",
+      "evidenceVi": "Người thường xuyên không nhận thiết bị đã đặt có thể bị [3] quyền đặt; điền suspended, đình chỉ."
+    },
+    "v280-lr15-p6-01-q4": {
+      "sha": "19bb55dc73aab81da280103b0a6038f2b1373bf543e23e1a8a744a98e33c25e3",
+      "why": "Comprehensive là tính từ toàn diện đứng trước guide; hướng dẫn đầy đủ về quy trình đặt sẽ được đăng trên website.",
+      "reasons": [
+        "Comprehensively là trạng từ, không trực tiếp mô tả guide.",
+        "Đúng: Comprehensive là tính từ toàn diện đứng trước guide; hướng dẫn đầy đủ về quy trình đặt sẽ được đăng trên website.",
+        "Comprehend là động từ hiểu, không làm định ngữ của guide.",
+        "Comprehension là danh từ khả năng hiểu, không diễn đạt tính toàn diện của hướng dẫn."
+      ],
+      "evidence": "a [4] guide explaining the booking process will be posted on our website this Friday.",
+      "evidenceVi": "Một hướng dẫn [4] giải thích cách đặt sẽ đăng trên website thứ Sáu, điền comprehensive: đầy đủ."
+    },
+    "v280-lr15-p6-02-q1": {
+      "sha": "51956ca379947cbe157937b8ecca67740575898482bd62ddaa5bc4292a0b4a0e",
+      "why": "Alternative address nghĩa địa chỉ thay thế; khách có thể yêu cầu giao tới chỗ khác miễn phí trong ngày lễ.",
+      "reasons": [
+        "Alternate with là cụm động từ, không đặt giữa mạo từ an và address.",
+        "Alternatively là trạng từ, không trực tiếp bổ nghĩa address.",
+        "Alternation là danh từ sự xen kẽ, không hợp nghĩa địa chỉ nhận thay thế.",
+        "Đúng: Alternative address nghĩa địa chỉ thay thế; khách có thể yêu cầu giao tới chỗ khác miễn phí trong ngày lễ."
+      ],
+      "evidence": "We will be pleased to deliver to an [1] address at no extra charge.",
+      "evidenceVi": "Chúng tôi sẵn lòng giao tới địa chỉ [1] miễn phí; điền alternative, thay thế."
+    },
+    "v280-lr15-p6-02-q2": {
+      "sha": "6fcf7e0266ad77e9b01ade98bbb0c4f5c6cd5c53ba293d69480d8d062f27e455",
+      "why": "Câu hướng dẫn trả lời thông báo để đổi địa điểm giao nối sát đề nghị giao chỗ khác và hạn nộp thay đổi.",
+      "reasons": [
+        "Việc đông lạnh bánh không hướng dẫn yêu cầu đổi địa chỉ.",
+        "Giờ bắt đầu làm của tài xế không chỉ cách đổi nơi nhận.",
+        "Đúng: Câu hướng dẫn trả lời thông báo để đổi địa điểm giao nối sát đề nghị giao chỗ khác và hạn nộp thay đổi.",
+        "Công thức bánh mới không liên quan tuyến giao hàng kỳ lễ."
+      ],
+      "evidence": "We will be pleased to deliver to an [1] address at no extra charge. [2] Please submit any changes by Tuesday",
+      "evidenceVi": "Chúng tôi giao đến địa chỉ thay thế miễn phí. [2] Hãy gửi thay đổi chậm nhất thứ Ba."
+    },
+    "v280-lr15-p6-02-q3": {
+      "sha": "271c162077cb2ee6ad2d54aacdb77589f1dd48d4723aa5f1416fdaf8af23a551",
+      "why": "Your order will be shipped là bị động tương lai, nếu khách không phản hồi đơn sẽ được gửi tới địa chỉ đã lưu.",
+      "reasons": [
+        "Đúng: Your order will be shipped là bị động tương lai, nếu khách không phản hồi đơn sẽ được gửi tới địa chỉ đã lưu.",
+        "Had shipped quá khứ hoàn thành chủ động, không phù hợp điều kiện tương lai.",
+        "Will ship it dùng chủ ngữ order tự gửi một món khác, sai quan hệ nghĩa.",
+        "Is shipping chủ động không phù hợp đơn hàng là vật được giao."
+      ],
+      "evidence": "If we do not hear from you, your order [3] to the address currently on file.",
+      "evidenceVi": "Nếu không nghe phản hồi, đơn của bạn [3] tới địa chỉ đã lưu; điền will be shipped, sẽ được gửi."
+    },
+    "v280-lr15-p6-02-q4": {
+      "sha": "e9a1db5ad51b35bfd6a19e2697b051d5a78d125aa7cc724b43dcd5703f977750",
+      "why": "Sau your cần danh từ; appreciate your flexibility là cảm ơn sự linh động trước thay đổi lịch.",
+      "reasons": [
+        "Đúng: Sau your cần danh từ; appreciate your flexibility là cảm ơn sự linh động trước thay đổi lịch.",
+        "Flexible là tính từ, thiếu danh từ sau từ sở hữu your.",
+        "Flexibly là trạng từ, không làm tân ngữ appreciate.",
+        "Flex là động từ uốn hoặc danh từ nghĩa gập, không phù hợp lời cảm ơn hợp tác."
+      ],
+      "evidence": "We appreciate your [4] during this temporary change.",
+      "evidenceVi": "Chúng tôi trân trọng [4] của bạn trong thay đổi tạm này; flexibility là sự linh động."
+    },
+    "v280-lr15-p6-03-q1": {
+      "sha": "55a4e6ee96c4fd4851f4bad89218f8f79b0ca614b6c1a9e21dbb9434809449d1",
+      "why": "Remarkably là trạng từ chỉ mức độ bổ nghĩa successful, mô tả chương trình thử thành công đáng kể.",
+      "reasons": [
+        "Remarks là danh từ số nhiều hoặc động từ chia ngôi, không bổ nghĩa successful.",
+        "Remarkable là tính từ, không trực tiếp tăng mức độ tính từ successful.",
+        "Remark là danh từ hoặc động từ nhận xét, không dùng vị trí này.",
+        "Đúng: Remarkably là trạng từ chỉ mức độ bổ nghĩa successful, mô tả chương trình thử thành công đáng kể."
+      ],
+      "evidence": "A pilot scheme in June was [1] successful, with more than eighty percent of participants recommending it to colleagues.",
+      "evidenceVi": "Chương trình thử tháng Sáu thành công [1], hơn 80% giới thiệu cho đồng nghiệp; remarkably: đáng kể."
+    },
+    "v280-lr15-p6-03-q2": {
+      "sha": "4030d8189502c84272a7309ae5f54e9b6545e4edf6e4053ee893c733cfc93926",
+      "why": "Yêu cầu điền mẫu đăng ký trước mượn nối trực tiếp với Employees must also read, bổ sung quy định an toàn.",
+      "reasons": [
+        "Việc sơn các tòa nhà không liên quan thủ tục mượn xe.",
+        "Đúng: Yêu cầu điền mẫu đăng ký trước mượn nối trực tiếp với Employees must also read, bổ sung quy định an toàn.",
+        "Tiệc nhân viên tháng Mười không liên quan mượn xe.",
+        "Việc bán xe cũ không giải thích điều phải làm trước chuyến đi."
+      ],
+      "evidence": "[2] Employees must also read the short safety instructions before their first ride.",
+      "evidenceVi": "[2] Nhân viên cũng phải đọc hướng dẫn an toàn ngắn trước lần đi đầu."
+    },
+    "v280-lr15-p6-03-q3": {
+      "sha": "a3e65ed52a86ff2fbd3746277a40b16dc8e51b243d5be6bd5ece29a35e23fd42",
+      "why": "Report any damage là báo bất kỳ hư hỏng nào qua biểu mẫu mạng nội bộ khi trả xe.",
+      "reasons": [
+        "Deserve nghĩa xứng đáng, không phù hợp thông báo hư hỏng thiết bị.",
+        "Predict nghĩa dự đoán, không dùng với mẫu báo hỏng đã xảy ra.",
+        "Acquire nghĩa thu được hoặc mua, không diễn đạt báo lỗi.",
+        "Đúng: Report any damage là báo bất kỳ hư hỏng nào qua biểu mẫu mạng nội bộ khi trả xe."
+      ],
+      "evidence": "please [3] any damage using the form on the company intranet.",
+      "evidenceVi": "Hãy [3] mọi hư hỏng bằng biểu mẫu mạng nội bộ; report là báo cáo."
+    },
+    "v280-lr15-p6-03-q4": {
+      "sha": "93342a6b839c6a156aaa8d76ff821226480e381329be7be62e3bbbb637dc0f11",
+      "why": "Will be provided là tương lai bị động: thông tin thêm sẽ được cung cấp tại họp tuần sau.",
+      "reasons": [
+        "Provide nguyên mẫu không tạo bị động sau will be.",
+        "Đúng: Will be provided là tương lai bị động: thông tin thêm sẽ được cung cấp tại họp tuần sau.",
+        "Provision danh từ việc cung cấp, không dùng sau be theo nghĩa này.",
+        "Providing tạo tiếp diễn chủ động, khiến thông tin tự cung cấp, sai nghĩa."
+      ],
+      "evidence": "Further details, including instructions on reserving a bicycle, will be [4] at next week's staff meeting.",
+      "evidenceVi": "Chi tiết thêm, gồm hướng dẫn đặt xe, sẽ được [4] tại họp tuần sau; provided là cung cấp."
+    },
+    "v280-lr15-p6-04-q1": {
+      "sha": "0ac99ee1cf02ac1cd882eba5655c017a59c76b02e08a892415634d0d308f3cd6",
+      "why": "Subsequently là trạng từ, nêu việc xác định lỗi sản xuất sau khi kiểm tra các món trong lô.",
+      "reasons": [
+        "Subsequent tính từ tiếp theo, không trực tiếp bổ nghĩa identified.",
+        "Đúng: Subsequently là trạng từ, nêu việc xác định lỗi sản xuất sau khi kiểm tra các món trong lô.",
+        "Sequence danh từ trình tự, không dùng giữa and và identified.",
+        "Sequential tính từ tuần tự, không bổ nghĩa động từ identified."
+      ],
+      "evidence": "We have checked the other units in the same production batch and [1] identified a manufacturing error.",
+      "evidenceVi": "Đã kiểm tra các món khác cùng lô và [1] xác định lỗi sản xuất; subsequently là sau đó."
+    },
+    "v280-lr15-p6-04-q2": {
+      "sha": "29b5320888ef788ab3dadc10672816e53d19370d636ae7ed75910bd5deb1600f",
+      "why": "Câu nói bên bán chịu phí gửi phụ kiện nối trực tiếp lời đề nghị gửi bộ thay thế và không cần trả bộ cũ.",
+      "reasons": [
+        "Chuyển địa điểm văn phòng không liên quan sửa hàng.",
+        "Đúng: Câu nói bên bán chịu phí gửi phụ kiện nối trực tiếp lời đề nghị gửi bộ thay thế và không cần trả bộ cũ.",
+        "Có màu đen không xử lý vách ngăn không vừa.",
+        "Đã kiểm tra lô sản xuất, không có dấu hiệu thất lạc hồ sơ mua."
+      ],
+      "evidence": "We would be happy to send a replacement set of dividers. [2] There is no need to return the original parts",
+      "evidenceVi": "Chúng tôi sẵn lòng gửi bộ vách thay thế. [2] Không cần trả bộ cũ."
+    },
+    "v280-lr15-p6-04-q3": {
+      "sha": "ca98295a104dd7eef57bf0148f48598ba2761b9ea20cf9b121b42f3e5e9bc86a",
+      "why": "By replying là phương thức xác nhận địa chỉ, nghĩa là bằng cách trả lời email này.",
+      "reasons": [
+        "Đúng: By replying là phương thức xác nhận địa chỉ, nghĩa là bằng cách trả lời email này.",
+        "Unless nêu ngoại lệ, không tạo hướng dẫn phương thức trực tiếp.",
+        "Although nối ý nhượng bộ, không phù hợp cách xác nhận.",
+        "Beside nghĩa bên cạnh, không chỉ phương thức trả lời."
+      ],
+      "evidence": "Please confirm your mailing address [3] replying to this email",
+      "evidenceVi": "Hãy xác nhận địa chỉ gửi thư [3] trả lời email; by là bằng cách."
+    },
+    "v280-lr15-p6-04-q4": {
+      "sha": "85770f1d8fe93c1958068093abbe826bc80f988e18a53291b55975815d693ee1",
+      "why": "Without delay là cụm cố định nghĩa không chậm trễ, dùng tự nhiên khi hứa sắp gửi ngay; nên chỉnh đề vì without delaying còn có thể hiểu được.",
+      "reasons": [
+        "Delays to cần bổ ngữ đứng sau to, nhưng câu kết thúc ở đây.",
+        "Delaying sau without có thể dùng nghĩa không trì hoãn; without delaying hợp ngữ pháp nếu không cần tân ngữ, nên lựa chọn này cạnh tranh.",
+        "Đúng: Without delay là cụm cố định nghĩa không chậm trễ, dùng tự nhiên khi hứa sắp gửi ngay; nên chỉnh đề vì without delaying còn có thể hiểu được.",
+        "Delayed là phân từ quá khứ hoặc tính từ, không thể đứng trực tiếp sau without trong cấu trúc này."
+      ],
+      "evidence": "we will arrange dispatch without [4].",
+      "evidenceVi": "Chúng tôi sẽ thu xếp gửi hàng không [4]; điền delay nghĩa không chậm trễ."
+    }
+  }
+}

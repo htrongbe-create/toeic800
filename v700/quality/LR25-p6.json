@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "exam": "LR25",
+  "part": 6,
+  "reviewed": 12,
+  "rows": {
+    "v700-lr25-p6-01-q1": {
+      "sha": "556ae45182af34dc8ae675428a1332d2bd52188940c35cd63d401c401738d696",
+      "why": "Before nghĩa trước khi; tồn ở hai lối cần kiểm đếm trước lúc tháo nhãn cũ.",
+      "reasons": [
+        "Rather than nghĩa thay vì, không nối hợp lý việc đếm tồn và tháo nhãn theo thời gian.",
+        "Among chỉ giữa nhiều đối tượng, không nối mệnh đề thời gian.",
+        "As though nghĩa như thể, không diễn đạt thứ tự chuẩn bị.",
+        "Đúng: Before nghĩa trước khi; tồn ở hai lối cần kiểm đếm trước lúc tháo nhãn cũ."
+      ],
+      "evidence": "All stock in these aisles must be counted [131] ------- the old labels are removed.",
+      "evidenceVi": "Mọi hàng trong các lối phải được đếm [131] tháo nhãn cũ; before là trước khi."
+    },
+    "v700-lr25-p6-01-q2": {
+      "sha": "cc9797f3691f3b2d01d0b7c476e4e655826dbba6f66a5f16352a4b92d9f19feb",
+      "why": "They chỉ nhãn thay đã in, chỉ nơi lấy nhãn trong thùng xanh cạnh bàn kiểm kê, phù hợp hướng dẫn tránh tự in.",
+      "reasons": [
+        "Thông tin nghỉ lễ tháng Tám không liên quan nhãn thay thế đã in.",
+        "Bàn lớn cho phòng đào tạo không bổ sung nơi đặt nhãn.",
+        "Đúng: They chỉ nhãn thay đã in, chỉ nơi lấy nhãn trong thùng xanh cạnh bàn kiểm kê, phù hợp hướng dẫn tránh tự in.",
+        "Phụ phí nhiên liệu hãng vận chuyển không liên quan nhãn kệ."
+      ],
+      "evidence": "The replacement labels are already printed and have been sorted by shelf number. [132] ------- Please report any discrepancies to me instead of printing extra labels yourselves.",
+      "evidenceVi": "Nhãn thay đã in, xếp theo số kệ. [132] Chúng ở thùng xanh cạnh bàn kiểm kê. Báo sai khác thay vì tự in nhãn."
+    },
+    "v700-lr25-p6-01-q3": {
+      "sha": "f4acb8962a11806dadbe894ff3e61c48570ee963e9ce0b4cff297bbff882c98f",
+      "why": "If the pilot is successful, ... will switch là điều kiện loại một về khả năng mở rộng hệ thống nếu thử thành công.",
+      "reasons": [
+        "Has been being cực kỳ không tự nhiên và không hợp điều kiện đánh giá thành công sắp tới.",
+        "Were tạo điều kiện giả định, không hợp hệ quả thực tế will switch.",
+        "Would be không dùng thông thường trong if loại một chỉ điều kiện có thật.",
+        "Đúng: If the pilot is successful, ... will switch là điều kiện loại một về khả năng mở rộng hệ thống nếu thử thành công."
+      ],
+      "evidence": "If the pilot [133] ------- successful, the rest of the warehouse will switch to the new system next month.",
+      "evidenceVi": "Nếu thử nghiệm [133] thành công, phần kho còn lại chuyển hệ thống tháng sau; is là hiện tại đơn."
+    },
+    "v700-lr25-p6-01-q4": {
+      "sha": "915c809297c320c9c6ec04d4dd1db45f8de20a7dee975c7ca68fda8b9d4c0cd2",
+      "why": "Thank you for your cooperation nghĩa cảm ơn sự hợp tác trong giai đoạn chuyển đổi.",
+      "reasons": [
+        "Cooperative tính từ hợp tác hoặc danh từ tổ chức, không phù hợp cảm ơn sự hợp tác.",
+        "Cooperatively là trạng từ, không đứng sau your như danh từ.",
+        "Cooperate động từ hợp tác, không làm tân ngữ sau for your.",
+        "Đúng: Thank you for your cooperation nghĩa cảm ơn sự hợp tác trong giai đoạn chuyển đổi."
+      ],
+      "evidence": "Thank you for your [134] ------- during the transition.",
+      "evidenceVi": "Cảm ơn [134] của bạn trong chuyển đổi; cooperation là sự hợp tác."
+    },
+    "v700-lr25-p6-02-q1": {
+      "sha": "511b63058679286915b0d099da2fa5e64c1aa7fd62aece6e11eb4d262d7164d0",
+      "why": "Intended exclusively for nghĩa chỉ dành riêng cho pin gia dụng nhỏ, không dành đồ điện tử hỏng.",
+      "reasons": [
+        "Exclusive là tính từ, không bổ nghĩa intended như trạng từ chỉ mục đích riêng.",
+        "Đúng: Intended exclusively for nghĩa chỉ dành riêng cho pin gia dụng nhỏ, không dành đồ điện tử hỏng.",
+        "Exclude động từ loại trừ, không đứng sau intended để bổ nghĩa for.",
+        "Exclusion danh từ việc loại trừ, không làm trạng từ."
+      ],
+      "evidence": "The box is intended [135] ------- for small household batteries, not damaged electronics.",
+      "evidenceVi": "Thùng được dành [135] cho pin gia dụng nhỏ, không đồ điện tử hỏng; exclusively là riêng."
+    },
+    "v700-lr25-p6-02-q2": {
+      "sha": "da521e8c83b434d3a5b575668c09b6efd000e748cdfa2b1fa769ea992256fe23",
+      "why": "Trung tâm rác có quầy nhận riêng cho pin rò, such items chỉ pin hỏng vừa nhắc.",
+      "reasons": [
+        "Ghế bổ sung gần giá xe đạp không liên quan pin rò.",
+        "Thiết kế sân của kiến trúc sư không giải thích điểm tiếp nhận pin.",
+        "Đúng: Trung tâm rác có quầy nhận riêng cho pin rò, such items chỉ pin hỏng vừa nhắc.",
+        "Hạn hợp đồng căn hộ không liên quan thu gom pin."
+      ],
+      "evidence": "Batteries with visible leaks must be taken directly to the municipal waste center. [136] -------",
+      "evidenceVi": "Pin có rò rỉ phải đưa thẳng tới trung tâm rác thành phố. [136] Trung tâm có quầy nhận riêng cho đồ đó."
+    },
+    "v700-lr25-p6-02-q3": {
+      "sha": "03dbe4cef30216eb89317c808420c153b316438f4b0fd46f5a963b854bdf386a",
+      "why": "Voluntary nghĩa tự nguyện, mệnh đề but ban quản lý hy vọng nhiều cư dân tham gia phù hợp không bắt buộc.",
+      "reasons": [
+        "Đúng: Voluntary nghĩa tự nguyện, mệnh đề but ban quản lý hy vọng nhiều cư dân tham gia phù hợp không bắt buộc.",
+        "Expensive nghĩa đắt đỏ, không nêu tính chất tự nguyện của tham gia.",
+        "Mandatory nghĩa bắt buộc, trái ý hy vọng hầu hết sử dụng thay vì yêu cầu.",
+        "Permanent nghĩa vĩnh viễn, không giải thích quan hệ but hy vọng dùng dịch vụ."
+      ],
+      "evidence": "Participation is [137] -------, but the building management hopes most residents will make use of the service.",
+      "evidenceVi": "Tham gia là [137], nhưng ban quản lý hy vọng đa số dùng dịch vụ; voluntary là tự nguyện."
+    },
+    "v700-lr25-p6-02-q4": {
+      "sha": "4cf32d9968ede9c09f0b9223b25e78c0e9986b5840eaa54ed88164e9b9cc3e01",
+      "why": "Details are available on the portal nghĩa thông tin thêm có sẵn trên cổng cư dân.",
+      "reasons": [
+        "Capable nghĩa có năng lực, không mô tả thông tin được cung cấp trên cổng.",
+        "Favorable nghĩa thuận lợi, không chỉ có thể tìm thấy thông tin.",
+        "Đúng: Details are available on the portal nghĩa thông tin thêm có sẵn trên cổng cư dân.",
+        "Aware nghĩa nhận thức, dùng chủ thể có tri giác, không dùng với details."
+      ],
+      "evidence": "Further details about other recyclable items are [138] ------- on the resident portal.",
+      "evidenceVi": "Thông tin thêm về vật tái chế khác [138] trên cổng cư dân; available là có sẵn."
+    },
+    "v700-lr25-p6-03-q1": {
+      "sha": "7d663fc7f073a43aa29bc84f65fa980110c081ff1f4a237fb743e0bd54ccfa7f",
+      "why": "Set up their displays nghĩa dựng và bố trí phần trưng bày, việc cần làm từ 8 giờ sáng ngày hội chợ.",
+      "reasons": [
+        "Turn down nghĩa từ chối hoặc giảm, không diễn đạt dựng phần trưng bày.",
+        "Look after nghĩa trông coi, không phù hợp mục đích vào hội trường sớm để bố trí.",
+        "Give away nghĩa cho đi, không dựng gian hàng.",
+        "Đúng: Set up their displays nghĩa dựng và bố trí phần trưng bày, việc cần làm từ 8 giờ sáng ngày hội chợ."
+      ],
+      "evidence": "exhibitors will have access to the venue from 8 A.M. to [139] ------- their displays.",
+      "evidenceVi": "Người trưng bày được vào từ 8 giờ sáng để [139] phần trưng bày; set up là dựng."
+    },
+    "v700-lr25-p6-03-q2": {
+      "sha": "4ea785112a25876bb7bc58b0142109faf1c5e45d9aa174feb4a07fa2b609b201",
+      "why": "Nêu bàn ở góc đông bắc tạo tiền ngữ chính xác cho This location và giải thích phần tường rộng.",
+      "reasons": [
+        "Áo mới cho tình nguyện viên không bổ sung vị trí trên sơ đồ.",
+        "Đúng: Nêu bàn ở góc đông bắc tạo tiền ngữ chính xác cho This location và giải thích phần tường rộng.",
+        "Số khách hội chợ trước không xác định vị trí bàn.",
+        "Việc in minh họa tháng tới không nói chỗ trong sơ đồ."
+      ],
+      "evidence": "We have attached a diagram of the hall. [140] ------- This location provides extra wall space",
+      "evidenceVi": "Đã đính sơ đồ hội trường. [140] Bàn ở góc đông bắc. Vị trí này có thêm chỗ tường."
+    },
+    "v700-lr25-p6-03-q3": {
+      "sha": "eee1362fe7e95aaea1511e3b4447c7d0d9ddb7abd145ddff1d1ce757041967d7",
+      "why": "By 10 April nghĩa chậm nhất 10 tháng Tư, hạn gửi lại thỏa thuận để giữ bàn.",
+      "reasons": [
+        "During chỉ trong khoảng, không thể hiện hạn chót ngày 10.",
+        "Since nghĩa từ mốc trước tới nay, không phải hạn trả giấy.",
+        "Đúng: By 10 April nghĩa chậm nhất 10 tháng Tư, hạn gửi lại thỏa thuận để giữ bàn.",
+        "Among dùng trong nhiều đối tượng không nêu hạn một ngày."
+      ],
+      "evidence": "Kindly return the enclosed agreement [141] ------- 10 April so that we can reserve the table.",
+      "evidenceVi": "Vui lòng gửi thỏa thuận kèm theo [141] ngày 10 tháng Tư để giữ bàn; by là chậm nhất."
+    },
+    "v700-lr25-p6-03-q4": {
+      "sha": "ef014a5db9b56bbb85d6e8cdeed74695279af7c0362d8982b4fe8575d55a30bf",
+      "why": "Whether mở câu hỏi gián tiếp hai lựa chọn A or B, thuê giá trưng bày hay tự mang.",
+      "reasons": [
+        "Đúng: Whether mở câu hỏi gián tiếp hai lựa chọn A or B, thuê giá trưng bày hay tự mang.",
+        "Whatever nghĩa bất cứ điều gì, không giới thiệu hai lựa chọn yes/no.",
+        "Unless nghĩa trừ khi, không theo indicate để hỏi chọn phương án.",
+        "Despite là giới từ nhượng bộ, không làm liên từ lựa chọn."
+      ],
+      "evidence": "Please indicate [142] ------- you would prefer to rent a display stand or bring your own.",
+      "evidenceVi": "Hãy cho biết [142] bạn muốn thuê giá trưng bày hay tự mang; whether mở hai lựa chọn."
+    }
+  }
+}

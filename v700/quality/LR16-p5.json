@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "exam": "LR16",
+  "part": 5,
+  "reviewed": 30,
+  "rows": {
+    "v300-lr16-p5-01-q1": {
+      "sha": "2364715f6dc48ebac96b2039d704700053770edb7fb44a391c8608ad746b5774",
+      "why": "Detailed instructions là hướng dẫn chi tiết; tính từ detailed bổ nghĩa instructions về cách lắp bàn.",
+      "reasons": [
+        "Details là danh từ số nhiều, không dùng như tính từ trực tiếp trong cụm này.",
+        "Đúng: Detailed instructions là hướng dẫn chi tiết; tính từ detailed bổ nghĩa instructions về cách lắp bàn.",
+        "Detailing là V-ing diễn tả hoạt động mô tả chi tiết, không phải dạng tính từ thông dụng cho hướng dẫn lắp ráp.",
+        "Detail thường là danh từ hoặc động từ dạng gốc, không diễn đạt tính chất của hướng dẫn ở đây."
+      ]
+    },
+    "v300-lr16-p5-02-q1": {
+      "sha": "516fcb487c43a3c364546a258562f3adea7d33734ad277f0967afc727c7fc696",
+      "why": "Available upon request nghĩa sẵn có khi được yêu cầu, liên hệ với thư ký bộ phận.",
+      "reasons": [
+        "Among chỉ giữa nhiều người/vật, không tạo thành ngữ chỉ khi yêu cầu.",
+        "Đúng: Available upon request nghĩa sẵn có khi được yêu cầu, liên hệ với thư ký bộ phận.",
+        "During chỉ trong một thời kỳ, không hợp cụm request này.",
+        "Towards chỉ hướng tới, không biểu thị điều kiện cung cấp tài liệu."
+      ]
+    },
+    "v300-lr16-p5-03-q1": {
+      "sha": "9c53ee6f3186a0aa1ed540b1122e9b0602f7967d1b3e7981f946b25bdfaa56f0",
+      "why": "Renovated ở quá khứ đơn phù hợp thời điểm mùa xuân trước khi mùa du lịch bắt đầu.",
+      "reasons": [
+        "Has renovated là hiện tại hoàn thành, không kết hợp mốc quá khứ đã xác định last spring.",
+        "Đúng: Renovated ở quá khứ đơn phù hợp thời điểm mùa xuân trước khi mùa du lịch bắt đầu.",
+        "Renovates hiện tại đơn không khớp mốc last spring.",
+        "Will renovate là kế hoạch tương lai, trái mốc đã qua."
+      ]
+    },
+    "v300-lr16-p5-04-q1": {
+      "sha": "28b4ce7ee2ab2ceb90ebfe26431feb3833bdf3d233839c58b44a2f88c5908fc7",
+      "why": "Unless nghĩa trừ khi; giấy phép tự gia hạn nếu thuê bao không bị hủy trước 1 tháng Sáu.",
+      "reasons": [
+        "Because nghĩa bởi vì, khiến hủy gói lại là nguyên nhân gia hạn, không đúng logic.",
+        "Đúng: Unless nghĩa trừ khi; giấy phép tự gia hạn nếu thuê bao không bị hủy trước 1 tháng Sáu.",
+        "So that chỉ mục đích, không phù hợp quan hệ ngoại lệ.",
+        "As soon as nghĩa ngay khi, sẽ biến việc hủy thành tác nhân gia hạn."
+      ]
+    },
+    "v300-lr16-p5-05-q1": {
+      "sha": "4b665e1d7cb3333e31d7c3cb2106d1ede0d679244947c22f0c4410b6e2a10a9c",
+      "why": "Quote the reference number là nêu hoặc trích số tham chiếu trong mọi thư từ về yêu cầu.",
+      "reasons": [
+        "Đúng: Quote the reference number là nêu hoặc trích số tham chiếu trong mọi thư từ về yêu cầu.",
+        "Acquire nghĩa thu được hoặc mua, không phải ghi số tham chiếu.",
+        "Disturb nghĩa gây quấy rầy, không kết hợp với reference number.",
+        "Withdraw nghĩa rút lại hoặc rút tiền, trái yêu cầu ghi số."
+      ]
+    },
+    "v300-lr16-p5-06-q1": {
+      "sha": "b79a8e9890af7b12e918bdc8b720f51d29dab163705b24bdf0c8408d034f6272",
+      "why": "Whose terrace chỉ sân hiên của nhà hàng, whose dùng sở hữu cả vật hoặc tổ chức, không chỉ người.",
+      "reasons": [
+        "Where chỉ nơi chốn, chỗ trống cần quan hệ sở hữu với terrace.",
+        "Đúng: Whose terrace chỉ sân hiên của nhà hàng, whose dùng sở hữu cả vật hoặc tổ chức, không chỉ người.",
+        "Who chỉ người làm chủ ngữ, không biểu thị sân hiên thuộc nhà hàng.",
+        "Which không dùng một mình trước terrace để diễn đạt sở hữu."
+      ]
+    },
+    "v300-lr16-p5-07-q1": {
+      "sha": "ae9957314dbd02e8e2928bd44ccd72a35d6f13098549c2117226960caf8d3c3e",
+      "why": "Their own records nghĩa hồ sơ riêng của họ; their là từ sở hữu đứng trước own records.",
+      "reasons": [
+        "They là chủ ngữ, không bổ nghĩa own records.",
+        "Theirs là đại từ sở hữu độc lập, không đứng trước danh từ.",
+        "Đúng: Their own records nghĩa hồ sơ riêng của họ; their là từ sở hữu đứng trước own records.",
+        "Them là tân ngữ, không dùng chỉ sở hữu trước danh từ."
+      ]
+    },
+    "v300-lr16-p5-08-q1": {
+      "sha": "d2288f33ef0bd640064758ce46527a86c9d7331dbcbbc8d213d098e1dcef6f27",
+      "why": "Efficiently and safely là hai trạng từ song song bổ nghĩa use, nghĩa sử dụng hiệu quả và an toàn.",
+      "reasons": [
+        "Efficient là tính từ, không song song với trạng từ safely.",
+        "Efficiency là danh từ hiệu suất, không diễn đạt cách sử dụng máy.",
+        "Đúng: Efficiently and safely là hai trạng từ song song bổ nghĩa use, nghĩa sử dụng hiệu quả và an toàn.",
+        "Efficiencies là danh từ số nhiều, không làm trạng từ cách thức."
+      ]
+    },
+    "v300-lr16-p5-09-q1": {
+      "sha": "12be1703b9cdf1ad332ae3cacfa9f6c0d86ea7be1a87d5cf67fd5100656f5e0c",
+      "why": "Be forwarded to nghĩa được chuyển tiếp tới bộ phận chăm sóc khách hàng để xử lý.",
+      "reasons": [
+        "Founded nghĩa thành lập, không dùng để chuyển khiếu nại tới nhóm.",
+        "Đúng: Be forwarded to nghĩa được chuyển tiếp tới bộ phận chăm sóc khách hàng để xử lý.",
+        "Forecast là dự báo, không dùng để chuyển phản ánh đã có.",
+        "Furnished to có thể nghĩa cung cấp thông tin, nhưng forward là động từ chuẩn khi chuyển khiếu nại đã nhận tới bộ phận xử lý."
+      ]
+    },
+    "v300-lr16-p5-10-q1": {
+      "sha": "a0cc45fdf34dafed20234227b0c97f48e001ff7e4545ad1a2c260d9486f2fb1e",
+      "why": "Twice as long as nghĩa kéo dài gấp đôi, dùng cấu trúc bội số + as + tính từ + as.",
+      "reasons": [
+        "Longer tạo so sánh hơn, không kết hợp than đã thiếu và as sau chỗ trống.",
+        "Longest là so sánh nhất, không dùng cấu trúc gấp hai lần với as.",
+        "So long hay gặp trong phủ định hoặc cấu trúc khác, không phải mẫu khẳng định twice as ... as hiện đại.",
+        "Đúng: Twice as long as nghĩa kéo dài gấp đôi, dùng cấu trúc bội số + as + tính từ + as."
+      ]
+    },
+    "v300-lr16-p5-11-q1": {
+      "sha": "1e7a4b1915832e2dbcf24f688fcfeae2f2307f73c3e968477888a77fdc1f1338",
+      "why": "Apologise for postponing nghĩa xin lỗi vì đã trì hoãn giao hàng mà không báo tài xế.",
+      "reasons": [
+        "Postponed là quá khứ hoặc V3, không đứng trực tiếp sau giới từ for trong cấu trúc apologize for + V-ing.",
+        "Đúng: Apologise for postponing nghĩa xin lỗi vì đã trì hoãn giao hàng mà không báo tài xế.",
+        "To postpone nguyên mẫu có to không theo sau giới từ for theo mẫu này.",
+        "Postpone nguyên mẫu trần không làm bổ ngữ giới từ for."
+      ]
+    },
+    "v300-lr16-p5-12-q1": {
+      "sha": "5b1d6f09db8622124a6d322a101116866b4045859c28c28e6c0bc0c3fda47962",
+      "why": "Access cards will be issued là tương lai bị động; thẻ được cấp khi nhân viên ký giấy ngày mai.",
+      "reasons": [
+        "Will issue là tương lai chủ động, thẻ không thể tự phát hành.",
+        "Đúng: Access cards will be issued là tương lai bị động; thẻ được cấp khi nhân viên ký giấy ngày mai.",
+        "Issuing là V-ing, chưa có trợ động từ để tạo vị ngữ đầy đủ.",
+        "Have issued là hiện tại hoàn thành chủ động, khiến thẻ thực hiện cấp phát."
+      ]
+    },
+    "v300-lr16-p5-13-q1": {
+      "sha": "a37b766efd1041421019020f890d55f13a3aeb325deebb7c620357526049c0d6",
+      "why": "A room has been designated for nghĩa một phòng được chỉ định làm nơi chứa đồ trả chờ kiểm tra.",
+      "reasons": [
+        "Distributed nghĩa phân phát nhiều món, không diễn đạt chỉ định phòng cho mục đích riêng.",
+        "Đúng: A room has been designated for nghĩa một phòng được chỉ định làm nơi chứa đồ trả chờ kiểm tra.",
+        "Delayed nghĩa bị trì hoãn, không phù hợp phân bổ không gian.",
+        "Declined nghĩa từ chối hoặc giảm, không kết hợp tự nhiên phòng dành cho đồ trả."
+      ]
+    },
+    "v300-lr16-p5-14-q1": {
+      "sha": "95c04b9db5ebd9e35082a43b2b74801ac4cc20e00acae4ed58437202b5179b93",
+      "why": "Since ở đây nghĩa vì; nhu cầu mùa đông thấp là nguyên nhân khách sạn giảm giá tháng Một.",
+      "reasons": [
+        "Đúng: Since ở đây nghĩa vì; nhu cầu mùa đông thấp là nguyên nhân khách sạn giảm giá tháng Một.",
+        "Before chỉ trước mốc hoặc sự kiện, mệnh đề nói nhu cầu thường thấp không phải mốc cụ thể.",
+        "Whereas biểu thị đối lập, nhưng hai ý ở đây hỗ trợ quan hệ nguyên nhân.",
+        "Whether chỉ có hay không, không kết nối lý do đã xác định."
+      ]
+    },
+    "v300-lr16-p5-15-q1": {
+      "sha": "50db54dfefa4d96089ef692a666013a5d01d0beea1836f2dea36300e6b5c36d8",
+      "why": "An interest in là cụm có hứng thú với; interest bắt đầu âm nguyên âm nên dùng an.",
+      "reasons": [
+        "Đúng: An interest in là cụm có hứng thú với; interest bắt đầu âm nguyên âm nên dùng an.",
+        "A không dùng trước âm nguyên âm đầu interest.",
+        "Each không kết hợp danh từ trừu tượng interest theo nghĩa hứng thú ở đây.",
+        "Many cần danh từ đếm được số nhiều, interest ở số ít."
+      ]
+    },
+    "v300-lr16-p5-16-q1": {
+      "sha": "66c6da81f13665fdea232ac581aa8eaf18a62076c89982a56ebc6ed16d72bcbd",
+      "why": "In accordance with nghĩa theo đúng; sửa chữa phải tuân thủ thông số nhà sản xuất.",
+      "reasons": [
+        "Đúng: In accordance with nghĩa theo đúng; sửa chữa phải tuân thủ thông số nhà sản xuất.",
+        "On behalf of nghĩa thay mặt, không hợp đối tượng là thông số.",
+        "In contrast to nghĩa trái ngược với, không phù hợp yêu cầu làm theo thông số.",
+        "In addition to nghĩa ngoài ra, không diễn đạt tiêu chuẩn tuân thủ."
+      ]
+    },
+    "v300-lr16-p5-17-q1": {
+      "sha": "78441fa86494170f869ca65dbea4975c8abaf9c47dc9e7207fece51592a79247",
+      "why": "Have decreased là hiện tại hoàn thành, chỉ thời gian đi lại giảm kể từ khi cầu mới mở tới nay.",
+      "reasons": [
+        "Đúng: Have decreased là hiện tại hoàn thành, chỉ thời gian đi lại giảm kể từ khi cầu mới mở tới nay.",
+        "Will decrease dự báo tương lai, không diễn tả thay đổi đã xảy ra từ lúc cầu mở.",
+        "Decrease hiện tại đơn không làm rõ sự thay đổi tích lũy sau mốc quá khứ.",
+        "Had decreased cần một mốc quá khứ khác làm điểm tham chiếu, không có ở đây."
+      ]
+    },
+    "v300-lr16-p5-18-q1": {
+      "sha": "77a763007c3bfdb73404acd7fd55312620f3c1b85a3dd2d2eef8bedf5df395b5",
+      "why": "Accommodate up to nghĩa chứa hoặc phục vụ tới một số lượng người, phù hợp sức chứa 250 khách.",
+      "reasons": [
+        "Accumulate nghĩa tích lũy, không chỉ sức chứa khách.",
+        "Đúng: Accommodate up to nghĩa chứa hoặc phục vụ tới một số lượng người, phù hợp sức chứa 250 khách.",
+        "Accompany nghĩa đi cùng, không chỉ khả năng chỗ ngồi.",
+        "Accelerate nghĩa tăng tốc, không kết hợp số khách ngồi bàn."
+      ]
+    },
+    "v300-lr16-p5-19-q1": {
+      "sha": "84501a81c8d0e87db8df3c7bf3c3aa9505bc0935469d7dec5e30f766ab4d36aa",
+      "why": "A written authorization là văn bản chấp thuận, cần trước khi bố trí tăng ca.",
+      "reasons": [
+        "Authorizing là V-ing hành động cho phép, không tạo danh từ thông dụng sau a written trong câu này.",
+        "Đúng: A written authorization là văn bản chấp thuận, cần trước khi bố trí tăng ca.",
+        "Authorize là động từ cho phép, không làm danh từ sau mạo từ.",
+        "Authorized là tính từ/phân từ được cấp phép, thiếu danh từ trung tâm."
+      ]
+    },
+    "v300-lr16-p5-20-q1": {
+      "sha": "5b03af79bc8af85d86925e82e91c13f57d9a867d9b2bcf2dcf9db0608779de22",
+      "why": "Only after đứng đầu gây đảo trợ động từ; will the finance team send diễn tả chỉ sau cân đối mới gửi.",
+      "reasons": [
+        "Doesn't tạo dạng phủ định hiện tại không hợp yêu cầu chỉ gửi sau cân đối.",
+        "Is không thể đi với động từ send nguyên mẫu làm vị ngữ chính.",
+        "Has cần V3 sent, không thể theo sau bằng send trong hoàn thành.",
+        "Đúng: Only after đứng đầu gây đảo trợ động từ; will the finance team send diễn tả chỉ sau cân đối mới gửi."
+      ]
+    },
+    "v300-lr16-p5-21-q1": {
+      "sha": "590e30542f25944ce2af0e2bebd4d494193bcd0019a295c550ddd16095e16932",
+      "why": "Look into nghĩa xem xét và điều tra sự cố, là đáp án dự kiến; look after cũng diễn đạt xử lý trong bối cảnh bảo trì nên cần sửa distractor.",
+      "reasons": [
+        "Look forward to nghĩa mong chờ, không phải điều tra hệ thống hỏng.",
+        "Look after nghĩa chăm nom/xử lý việc, có thể dùng để nói đội bảo trì xử lý đèn lỗi, cạnh tranh hợp nghĩa với look into.",
+        "Đúng: Look into nghĩa xem xét và điều tra sự cố, là đáp án dự kiến; look after cũng diễn đạt xử lý trong bối cảnh bảo trì nên cần sửa distractor.",
+        "Look up to nghĩa kính trọng, dùng với người hoặc hình mẫu, không phải việc kiểm tra đèn."
+      ]
+    },
+    "v300-lr16-p5-22-q1": {
+      "sha": "f56819576e6881dd8960bd92b10fc8c1283483f902cab1aef9425ee563502c31",
+      "why": "Whether mở câu hỏi gián tiếp có/không: khách có lịch hẹn ai ở bộ phận pháp lý không.",
+      "reasons": [
+        "Whom hỏi người làm tân ngữ, nhưng câu hỏi gián tiếp đã hoàn chỉnh.",
+        "Đúng: Whether mở câu hỏi gián tiếp có/không: khách có lịch hẹn ai ở bộ phận pháp lý không.",
+        "Which hỏi lựa chọn cụ thể; chỗ trống không cần chọn một danh từ.",
+        "That mở mệnh đề trần thuật, không hợp asked theo nghĩa hỏi xác nhận."
+      ]
+    },
+    "v300-lr16-p5-23-q1": {
+      "sha": "c06662aa1d8092d9b378617d6def0acb6761a7e16b027c5efdb85e0f78f1d0c2",
+      "why": "Cover the additional cost nghĩa chịu hoặc thanh toán chi phí phát sinh thay gạch hỏng.",
+      "reasons": [
+        "Đúng: Cover the additional cost nghĩa chịu hoặc thanh toán chi phí phát sinh thay gạch hỏng.",
+        "Compare nghĩa so sánh, không thể hiện cam kết thanh toán.",
+        "Collect nghĩa thu, không diễn đạt nhà thầu chịu chi phí.",
+        "Confuse nghĩa làm nhầm lẫn, không kết hợp chi phí theo nghĩa này."
+      ]
+    },
+    "v300-lr16-p5-24-q1": {
+      "sha": "8c494fe51ee266ba4aaa3375371e5f1e6877e16595fdaf73ca9b38cfe456327c",
+      "why": "Thoroughly là trạng từ nghĩa kỹ lưỡng, bổ nghĩa inspected để không bỏ sót kết nối nào.",
+      "reasons": [
+        "Đúng: Thoroughly là trạng từ nghĩa kỹ lưỡng, bổ nghĩa inspected để không bỏ sót kết nối nào.",
+        "Though là liên từ/phó từ nhượng bộ, không có nghĩa kỹ lưỡng.",
+        "Thoroughness danh từ sự kỹ lưỡng, không trực tiếp bổ nghĩa động từ.",
+        "Thorough là tính từ, không phải trạng từ chỉ cách kiểm tra."
+      ]
+    },
+    "v300-lr16-p5-25-q1": {
+      "sha": "73cc7934d4dd309572b08f90037d1693ff94879d9e4fe07e0c8d0656cebd183d",
+      "why": "Could have booked là hệ quả có thể đã xảy ra trong quá khứ; would book có thể là điều kiện hỗn hợp với kết quả hiện tại hoặc tương lai, nên cần mốc rõ.",
+      "reasons": [
+        "Will book nói tương lai có thật, không theo giả định had informed quá khứ.",
+        "Đúng: Could have booked là hệ quả có thể đã xảy ra trong quá khứ; would book có thể là điều kiện hỗn hợp với kết quả hiện tại hoặc tương lai, nên cần mốc rõ.",
+        "Can book nói khả năng hiện tại trực tiếp, không thể hiện giả định trái hiện thực quá khứ.",
+        "Would book là dạng điều kiện hiện tại/tương lai, vẫn có thể diễn đạt quyết định bây giờ nếu địa điểm báo sớm hơn; cần làm rõ thời điểm kết quả."
+      ]
+    },
+    "v300-lr16-p5-26-q1": {
+      "sha": "bea8282d224bdf5c8ac55af6b73ff8972573e7883415c40435d72aad02733cb7",
+      "why": "Enough room nghĩa đủ không gian cho toàn bộ ghế thêm, nên không cần kho ngoài.",
+      "reasons": [
+        "Several cần danh từ đếm được số nhiều, room ở nghĩa không gian không đếm được.",
+        "Đúng: Enough room nghĩa đủ không gian cho toàn bộ ghế thêm, nên không cần kho ngoài.",
+        "Few chỉ ít danh từ đếm được số nhiều, không phù hợp nghĩa đủ chỗ.",
+        "Many dùng danh từ đếm được số nhiều, room chỉ không gian ở đây."
+      ]
+    },
+    "v300-lr16-p5-27-q1": {
+      "sha": "2fefea7452901f33e8fed7af8c686fda3e80de2ee99f073c1301d2ec72331d10",
+      "why": "Carry over vacation days nghĩa chuyển số ngày nghỉ phép chưa dùng sang năm tiếp theo.",
+      "reasons": [
+        "Turn down nghĩa từ chối hoặc giảm, không chỉ chuyển ngày nghỉ.",
+        "Đúng: Carry over vacation days nghĩa chuyển số ngày nghỉ phép chưa dùng sang năm tiếp theo.",
+        "Set off nghĩa khởi hành hoặc kích hoạt, không chuyển quyền nghỉ.",
+        "Give away nghĩa cho đi, không diễn đạt ngày phép giữ lại sang năm sau."
+      ]
+    },
+    "v300-lr16-p5-28-q1": {
+      "sha": "4a04f2223d9b5d39e73290db0efe5d326fcab2699bf1adb9127ddb5dca65d7c1",
+      "why": "Respond promptly nghĩa phản hồi nhanh chóng; promptly là trạng từ cách thức sau respond.",
+      "reasons": [
+        "Promptness là danh từ tính nhanh chóng, không trực tiếp bổ nghĩa respond.",
+        "Prompt là tính từ hoặc động từ nhắc, không phải dạng trạng từ chuẩn ở vị trí này.",
+        "Prompted là V3 hoặc quá khứ, không bổ nghĩa respond.",
+        "Đúng: Respond promptly nghĩa phản hồi nhanh chóng; promptly là trạng từ cách thức sau respond."
+      ]
+    },
+    "v300-lr16-p5-29-q1": {
+      "sha": "cd6d9df8a4f76ab3982e8142f4588e11f5ffda0b9cf757f1ddf5383fadce20ae",
+      "why": "Under the supervision of là cụm cố định chỉ làm dưới sự giám sát của người hướng dẫn có chuyên môn.",
+      "reasons": [
+        "Beyond nghĩa vượt quá, không đi với supervision để nói có giám sát.",
+        "Beside nghĩa bên cạnh, không biểu thị phụ thuộc giám sát chuyên môn.",
+        "Between chỉ ở giữa hai đối tượng, không theo với supervision theo nghĩa này.",
+        "Đúng: Under the supervision of là cụm cố định chỉ làm dưới sự giám sát của người hướng dẫn có chuyên môn."
+      ]
+    },
+    "v300-lr16-p5-30-q1": {
+      "sha": "66bd0fc2dbd6c393985b6380f55af23ec8abba2f4117debc369a33c5750e5df1",
+      "why": "Submitted after the deadline là quan hệ bị động rút gọn, chỉ tài liệu được nộp sau hạn.",
+      "reasons": [
+        "Submit là động từ nguyên mẫu, thiếu quan hệ bị động trước động từ chính will be reviewed.",
+        "Đúng: Submitted after the deadline là quan hệ bị động rút gọn, chỉ tài liệu được nộp sau hạn.",
+        "Submitting là phân từ chủ động, làm tài liệu tự thực hiện hành động nộp, sai nghĩa.",
+        "Have submitted là hiện tại hoàn thành chủ động và tạo hai vị ngữ không liên từ."
+      ]
+    }
+  }
+}

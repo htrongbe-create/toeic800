@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "exam": "LR15",
+  "part": 5,
+  "reviewed": 30,
+  "rows": {
+    "v280-lr15-p5-01-q1": {
+      "sha": "a7ff9b89eeccc3a95457ebea34b0f6d77dacb8624837a62dffb96c55db847546",
+      "why": "A diverse range of là cụm tự nhiên, tính từ diverse mô tả phạm vi nhiều loại gói du lịch khác nhau.",
+      "reasons": [
+        "Diversity là danh từ sự đa dạng, không bổ nghĩa trực tiếp cho range trong cấu trúc này.",
+        "Diversify là động từ làm đa dạng hóa, không đi sau mạo từ a để bổ nghĩa range.",
+        "Đúng: A diverse range of là cụm tự nhiên, tính từ diverse mô tả phạm vi nhiều loại gói du lịch khác nhau.",
+        "Diversely là trạng từ, không bổ nghĩa trực tiếp danh từ range."
+      ]
+    },
+    "v280-lr15-p5-02-q1": {
+      "sha": "aa2508faabd4c6c959fe02016f784b3c5bf401ad9b872ef3d0702622952cc7c3",
+      "why": "Provided that nghĩa là với điều kiện; hồ sơ chỉ được chấp nhận khi đủ giấy tờ nộp đúng hạn.",
+      "reasons": [
+        "In case of cần danh từ hoặc V-ing, không nối mệnh đề hoàn chỉnh.",
+        "Đúng: Provided that nghĩa là với điều kiện; hồ sơ chỉ được chấp nhận khi đủ giấy tờ nộp đúng hạn.",
+        "As a result of chỉ nguyên nhân, thường theo sau cụm danh từ.",
+        "Despite biểu thị nhượng bộ và không trực tiếp theo sau mệnh đề hoàn chỉnh."
+      ]
+    },
+    "v280-lr15-p5-03-q1": {
+      "sha": "ba831f91c41b947256422e0d2495477fe57a4854c26ba31f4ecc7f72b63ba231",
+      "why": "Reconcile the difference là đối chiếu giải quyết chênh lệch giữa hai tổng số trước khi phát hành báo cáo.",
+      "reasons": [
+        "Renovate nghĩa cải tạo tài sản hoặc công trình, không đối chiếu số liệu.",
+        "Đúng: Reconcile the difference là đối chiếu giải quyết chênh lệch giữa hai tổng số trước khi phát hành báo cáo.",
+        "Retain nghĩa giữ lại, không giải quyết khoản chênh.",
+        "Recruit nghĩa tuyển người, không dùng cho tổng số."
+      ]
+    },
+    "v280-lr15-p5-04-q1": {
+      "sha": "c8d75e96ddfdf8ae3b925acfefa277fd1d2e2b10ee59a5687c261f9cf8bae0cb",
+      "why": "Meets là dạng số ít theo hòa hợp trang trọng với neither of the two proposals; đề hiện vẫn có lựa chọn meet được chấp nhận trong một số cách dùng.",
+      "reasons": [
+        "To meet là động từ nguyên mẫu có to, không làm vị ngữ hữu hạn duy nhất của chủ ngữ.",
+        "Meet dạng số nhiều có thể gặp trong cách hòa hợp theo nghĩa của neither of, nên lựa chọn này cần sửa đề để tránh cạnh tranh.",
+        "Đúng: Meets là dạng số ít theo hòa hợp trang trọng với neither of the two proposals; đề hiện vẫn có lựa chọn meet được chấp nhận trong một số cách dùng.",
+        "Meeting là phân từ hoặc danh động từ, không làm vị ngữ hữu hạn một mình."
+      ]
+    },
+    "v280-lr15-p5-05-q1": {
+      "sha": "b52f361ecc4ac9f504aef3ddd14780d1841ca3be8a19cf021ebf4ece3f484c17",
+      "why": "Be committed to + V-ing là cam kết làm gì, ở đây công ty cam kết giảm lượng bao bì.",
+      "reasons": [
+        "Committed by không tạo cấu trúc cam kết thực hiện hành động.",
+        "Committed for không dùng trước V-ing để biểu thị cam kết.",
+        "Đúng: Be committed to + V-ing là cam kết làm gì, ở đây công ty cam kết giảm lượng bao bì.",
+        "At chỉ địa điểm hoặc điểm thời gian, không thuộc kết cấu committed."
+      ]
+    },
+    "v280-lr15-p5-06-q1": {
+      "sha": "4c52f6412ed5bcdad2211d13218c26c24a3341599843b82154c5c3ce08765567",
+      "why": "Who là đại từ quan hệ chỉ người làm chủ ngữ cho replaced, bổ sung thông tin về kỹ thuật viên.",
+      "reasons": [
+        "Where là trạng từ quan hệ nơi chốn, không làm chủ ngữ chỉ người của replaced.",
+        "Whom là đại từ quan hệ làm tân ngữ, trong chỗ trống cần chủ ngữ.",
+        "Đúng: Who là đại từ quan hệ chỉ người làm chủ ngữ cho replaced, bổ sung thông tin về kỹ thuật viên.",
+        "Whose chỉ sở hữu và cần danh từ theo sau, không kết hợp trực tiếp replaced."
+      ]
+    },
+    "v280-lr15-p5-07-q1": {
+      "sha": "a5e87bdbff827be3df5b63cdc3cfd01cdf4c608c0ffa7b3fda2c5ecbd5892b29",
+      "why": "Will have finished là tương lai hoàn thành, cho biết nhãn sẽ hoàn tất trước lúc khách đến ngày mai.",
+      "reasons": [
+        "Had finished nói một việc xong trước quá khứ khác, không phù hợp tomorrow.",
+        "Đúng: Will have finished là tương lai hoàn thành, cho biết nhãn sẽ hoàn tất trước lúc khách đến ngày mai.",
+        "Finish là hiện tại đơn, không diễn đạt hoàn thành trước mốc tương lai ở đây.",
+        "Will be finishing nói hành động đang diễn ra tại mốc tới, trái ý không cần dán thêm."
+      ]
+    },
+    "v280-lr15-p5-08-q1": {
+      "sha": "ba9b732ff9221f002b79669c4c373541ce8f783290e71072b8b299b7ba5d0de1",
+      "why": "Proof of purchase là bằng chứng mua hàng, vì vậy cần giữ biên lai gốc.",
+      "reasons": [
+        "Priority nghĩa ưu tiên, không dùng làm chứng từ đã mua hàng.",
+        "Preference chỉ sở thích, không phải xác nhận giao dịch.",
+        "Đúng: Proof of purchase là bằng chứng mua hàng, vì vậy cần giữ biên lai gốc.",
+        "Permission nghĩa sự cho phép, không chứng minh việc mua đã xảy ra."
+      ]
+    },
+    "v280-lr15-p5-09-q1": {
+      "sha": "2cb0034d407f273f912de141a5893a7b80dba57d8ade89165b71bd6fc81908f4",
+      "why": "The least expensive là dạng so sánh nhất theo hướng ít đắt nhất trong năm phương án giao hàng.",
+      "reasons": [
+        "Đúng: The least expensive là dạng so sánh nhất theo hướng ít đắt nhất trong năm phương án giao hàng.",
+        "Little không tạo dạng so sánh nhất với expensive.",
+        "Fewer dùng so sánh số lượng đếm được, không dùng với expensive.",
+        "Less expensive là so sánh hơn, không phù hợp the và phạm vi năm lựa chọn."
+      ]
+    },
+    "v280-lr15-p5-10-q1": {
+      "sha": "506aae07e11d1b2fe59ea3be2519a6b762de229f2ca51348b9f0024b77736ab4",
+      "why": "Suggest + V-ing diễn đạt đề xuất làm gì; converting là đề nghị chuyển phòng trống thành chỗ làm yên tĩnh.",
+      "reasons": [
+        "Convert nguyên mẫu trần không theo sau suggest trong cấu trúc này.",
+        "Đúng: Suggest + V-ing diễn đạt đề xuất làm gì; converting là đề nghị chuyển phòng trống thành chỗ làm yên tĩnh.",
+        "Suggest không dùng to convert trực tiếp trong mẫu ngữ pháp này.",
+        "Converted là quá khứ hoặc phân từ, không tạo bổ ngữ hành động phù hợp."
+      ]
+    },
+    "v280-lr15-p5-11-q1": {
+      "sha": "af6e53f23ce15ffc6d2a49e4674135f521000dab56270ed28ac81620437b64de",
+      "why": "Alternative entrance là lối vào thay thế, thích hợp khi xe tải lớn không dùng lối thông thường; additional cũng có thể mô tả lối vào khác hiện hữu nên cần chỉnh distractor.",
+      "reasons": [
+        "Accurate nghĩa chính xác, không mô tả lối vào thay cho đường hẹp.",
+        "Đúng: Alternative entrance là lối vào thay thế, thích hợp khi xe tải lớn không dùng lối thông thường; additional cũng có thể mô tả lối vào khác hiện hữu nên cần chỉnh distractor.",
+        "Artificial nghĩa nhân tạo, không giải quyết khó khăn lưu thông xe lớn.",
+        "Additional nghĩa bổ sung; lối vào bổ sung phía sau vẫn có thể dùng thay vì đường hẹp, nên đây là lựa chọn cạnh tranh hợp nghĩa."
+      ]
+    },
+    "v280-lr15-p5-12-q1": {
+      "sha": "991d3af4972385c3b23be194f449a10ab70ba760fe019e009f12b087d98664ae",
+      "why": "An electronic copy là một bản điện tử cho mỗi người, an đứng trước âm nguyên âm đầu của electronic.",
+      "reasons": [
+        "Any với danh từ đếm được số ít thường mang nghĩa bất kỳ trong ngữ cảnh phù hợp, không tự nhiên khi phân mỗi người một bản.",
+        "The có thể dùng nếu bản điện tử đã được xác định từ ngữ cảnh, nhưng câu đứng riêng không cung cấp tiền ngữ; nên tránh đưa mạo từ xác định cạnh tranh.",
+        "Đúng: An electronic copy là một bản điện tử cho mỗi người, an đứng trước âm nguyên âm đầu của electronic.",
+        "A chỉ dùng trước phụ âm, electronic bắt đầu bằng âm nguyên âm."
+      ]
+    },
+    "v280-lr15-p5-13-q1": {
+      "sha": "6bd307108448007ec8b9c7dbc758ede4b493aa6616b5217891448a73f4ab739d",
+      "why": "Components are replaced là hiện tại đơn bị động diễn đạt quy trình mọi bộ phận lỗi được thay trước khi đóng gói.",
+      "reasons": [
+        "Are replacing là hiện tại tiếp diễn chủ động, khiến linh kiện thực hiện hành động thay.",
+        "Đúng: Components are replaced là hiện tại đơn bị động diễn đạt quy trình mọi bộ phận lỗi được thay trước khi đóng gói.",
+        "Have replacing không phải cấu trúc hoàn thành hay tiếp diễn đúng.",
+        "Replace dạng chủ động sẽ cần đối tượng bị thay, trong khi linh kiện là đối tượng."
+      ]
+    },
+    "v280-lr15-p5-14-q1": {
+      "sha": "038eb9b3bd6bab3fb4e962b53e29a47484922dc7103d9b46c6875ec49889c720",
+      "why": "Clearly enough bổ nghĩa động từ explained, diễn đạt giải thích đủ rõ để mọi người làm theo.",
+      "reasons": [
+        "Clarify là động từ làm rõ, không bổ nghĩa động từ explained ở vị trí này.",
+        "Clarity là danh từ sự rõ ràng, không trực tiếp bổ nghĩa explained.",
+        "Clear là tính từ, không phải trạng từ chỉ cách giải thích thông thường trong cấu trúc này.",
+        "Đúng: Clearly enough bổ nghĩa động từ explained, diễn đạt giải thích đủ rõ để mọi người làm theo."
+      ]
+    },
+    "v280-lr15-p5-15-q1": {
+      "sha": "1692e9b3b4526e3e341fe8035373826bcfe66c359825f82b672486a53388d3fd",
+      "why": "Their là tính từ sở hữu đứng trước current badges, chỉ thẻ hiện tại của những nhân viên ấy.",
+      "reasons": [
+        "Đúng: Their là tính từ sở hữu đứng trước current badges, chỉ thẻ hiện tại của những nhân viên ấy.",
+        "Themselves là đại từ phản thân, không đứng trước danh từ để chỉ sở hữu.",
+        "Them là đại từ tân ngữ, không bổ nghĩa badges.",
+        "Theirs là đại từ sở hữu dùng độc lập, không đặt trước danh từ."
+      ]
+    },
+    "v280-lr15-p5-16-q1": {
+      "sha": "e7648937f06d2a55d1d9032a4da7f6d122b268f145a4e45d6da5a7fde3e35721",
+      "why": "Within three business days of payment nghĩa trong vòng ba ngày làm việc tính từ lúc thanh toán.",
+      "reasons": [
+        "Until diễn đạt kéo dài tới một mốc, không phù hợp gửi trong giới hạn.",
+        "For chỉ khoảng thời gian kéo dài hoạt động, không nêu hạn gửi kể từ thanh toán.",
+        "Đúng: Within three business days of payment nghĩa trong vòng ba ngày làm việc tính từ lúc thanh toán.",
+        "During thường đi với thời kỳ diễn ra, không tạo giới hạn bắt đầu từ payment như within."
+      ]
+    },
+    "v280-lr15-p5-17-q1": {
+      "sha": "270cc2cf1ff11708682efda13190295341e89d52af76974c7f18559c72c674f2",
+      "why": "The relocation of the branch là việc chuyển chi nhánh; cần danh từ relocation làm tân ngữ considering.",
+      "reasons": [
+        "Relocates là động từ chia ngôi, không đứng sau the làm danh từ.",
+        "Relocate là động từ dời, không có dạng danh từ yêu cầu.",
+        "Đúng: The relocation of the branch là việc chuyển chi nhánh; cần danh từ relocation làm tân ngữ considering.",
+        "Relocated là phân từ hoặc động từ quá khứ, thiếu danh từ trung tâm."
+      ]
+    },
+    "v280-lr15-p5-18-q1": {
+      "sha": "497252422516bd92a25a4e210aac0566d1733702ae3e58ede005e699017e757f",
+      "why": "Exceed the minimum quantity nghĩa vượt lượng tối thiểu, phù hợp điều kiện giảm giá nêu trong câu.",
+      "reasons": [
+        "Exchange nghĩa trao đổi, không chỉ vượt số lượng tối thiểu.",
+        "Extend nghĩa kéo dài hoặc mở rộng, không kết hợp tự nhiên với minimum quantity.",
+        "Expire nghĩa hết hạn, không thể diễn tả lượng đơn đủ điều kiện.",
+        "Đúng: Exceed the minimum quantity nghĩa vượt lượng tối thiểu, phù hợp điều kiện giảm giá nêu trong câu."
+      ]
+    },
+    "v280-lr15-p5-19-q1": {
+      "sha": "899fd86d723bea8ad6e0c1789c44a1f796b090e70a5718f3371ecb4abd91b016",
+      "why": "Nevertheless diễn đạt tương phản nhượng bộ: doanh số thấp hơn dự kiến nhưng nhóm vẫn đạt chỉ tiêu năm.",
+      "reasons": [
+        "Đúng: Nevertheless diễn đạt tương phản nhượng bộ: doanh số thấp hơn dự kiến nhưng nhóm vẫn đạt chỉ tiêu năm.",
+        "Similarly là tương tự, không biểu thị sự tương phản giữa hai ý.",
+        "Otherwise nghĩa nếu không hoặc theo cách khác, không nối tự nhiên hai sự kiện đã xảy ra.",
+        "Therefore nghĩa do đó, không phù hợp quan hệ kết quả khi doanh số thấp nhưng vẫn đạt."
+      ]
+    },
+    "v280-lr15-p5-20-q1": {
+      "sha": "90fb19e682e58ffa2a5b37cd467f1569b0c534bfb74de61963c4659fe8ad2a2c",
+      "why": "Distributed at the entrance là mệnh đề quan hệ bị động rút gọn, chỉ tờ rơi được phát ở lối vào.",
+      "reasons": [
+        "Distribution là danh từ sự phân phát, không làm phân từ bổ nghĩa brochures.",
+        "Distribute là động từ nguyên mẫu, thiếu dấu câu và lẫn với động từ chính contain.",
+        "Distributing chủ động mang nghĩa tờ rơi tự phân phát, không hợp quan hệ nghĩa.",
+        "Đúng: Distributed at the entrance là mệnh đề quan hệ bị động rút gọn, chỉ tờ rơi được phát ở lối vào."
+      ]
+    },
+    "v280-lr15-p5-21-q1": {
+      "sha": "b80777e23ee78e675b052ec76fa619fe8b0a3a8f5c41c34980b7db1ab53e909f",
+      "why": "Give thirty days' notice nghĩa báo trước ba mươi ngày, thường dùng khi hủy đăng ký hoặc chấm dứt hợp đồng.",
+      "reasons": [
+        "Attention nghĩa sự chú ý, không dùng cho thời hạn báo hủy.",
+        "Access nghĩa quyền truy cập, không thuộc cụm báo trước.",
+        "Advice nghĩa lời khuyên, không phải thông báo chấm dứt.",
+        "Đúng: Give thirty days' notice nghĩa báo trước ba mươi ngày, thường dùng khi hủy đăng ký hoặc chấm dứt hợp đồng."
+      ]
+    },
+    "v280-lr15-p5-22-q1": {
+      "sha": "b9e2aa663de1ea8e4bcc472168e10ac25cf0e0b2b82342617aeae797e06d3d81",
+      "why": "Present perfect have declined diễn đạt khiếu nại đã giảm đáng kể kể từ khi hệ thống mới được đưa vào.",
+      "reasons": [
+        "Are declining là đang giảm, không nối rõ khoảng từ mốc quá khứ đến hiện tại với since đã nêu.",
+        "Decline hiện tại đơn không nêu kết quả thay đổi tính từ mốc quá khứ.",
+        "Đúng: Present perfect have declined diễn đạt khiếu nại đã giảm đáng kể kể từ khi hệ thống mới được đưa vào.",
+        "Will decline nói giảm trong tương lai, không phải kết quả tới hiện tại."
+      ]
+    },
+    "v280-lr15-p5-23-q1": {
+      "sha": "065c5ca17a18ca44b739140f357124aaa834b37ad590e1becdd51b54d54bc84f",
+      "why": "Fill out the form là điền biểu mẫu trước khi ký gửi lại.",
+      "reasons": [
+        "Look after nghĩa chăm sóc hoặc trông coi, không điền mẫu.",
+        "Đúng: Fill out the form là điền biểu mẫu trước khi ký gửi lại.",
+        "Give away nghĩa cho đi hoặc tiết lộ, không hoàn thành mẫu.",
+        "Turn down nghĩa từ chối, không phù hợp yêu cầu điền và gửi."
+      ]
+    },
+    "v280-lr15-p5-24-q1": {
+      "sha": "cfeb0631dcc1bddfddf0fb33c7443975eaee9b8df2464c32c694fa9a5dac6e5e",
+      "why": "Automatically là trạng từ chỉ cách phần mềm sẽ được cài đặt tự động vào cuối tuần.",
+      "reasons": [
+        "Automate là động từ tự động hóa, không bổ nghĩa cách cài đặt.",
+        "Đúng: Automatically là trạng từ chỉ cách phần mềm sẽ được cài đặt tự động vào cuối tuần.",
+        "Automation là danh từ sự tự động hóa, không đứng ở vị trí trạng từ.",
+        "Automatic là tính từ, không trực tiếp bổ nghĩa installed."
+      ]
+    },
+    "v280-lr15-p5-25-q1": {
+      "sha": "7db87b004e211d9d7c91771949029edb55f78184dba6c8ee8c445f44e566e3db",
+      "why": "Effective from the beginning of April nghĩa giá sửa đổi có hiệu lực kể từ đầu tháng Tư.",
+      "reasons": [
+        "Among chỉ ở giữa nhiều vật hay người, không chỉ mốc bắt đầu.",
+        "Đúng: Effective from the beginning of April nghĩa giá sửa đổi có hiệu lực kể từ đầu tháng Tư.",
+        "Across diễn đạt xuyên qua phạm vi, không hợp mốc bắt đầu áp dụng giá.",
+        "Throughout diễn đạt suốt thời kỳ, beginning of April là mốc khởi đầu chứ không phải toàn thời kỳ."
+      ]
+    },
+    "v280-lr15-p5-26-q1": {
+      "sha": "7249363702056abbc79a827270d47b7ec8be1e9c2a9898c9b7ad11675ebc9426",
+      "why": "Would have reserved là đáp án điều kiện loại ba về kết quả không xảy ra trong quá khứ; would reserve có thể là điều kiện hỗn hợp nếu việc đặt kho chỉ dự kiến sau mốc hôm qua.",
+      "reasons": [
+        "Đúng: Would have reserved là đáp án điều kiện loại ba về kết quả không xảy ra trong quá khứ; would reserve có thể là điều kiện hỗn hợp nếu việc đặt kho chỉ dự kiến sau mốc hôm qua.",
+        "Would reserve có thể hợp điều kiện hỗn hợp, xác nhận hôm qua ảnh hưởng quyết định đặt kho hiện tại hoặc tương lai; đề cần nêu mốc kết quả quá khứ.",
+        "Will reserve thường thuộc điều kiện có thể xảy ra, không đi với giả định trái thực tế quá khứ này.",
+        "Have reserved là hiện tại hoàn thành không có động từ tình thái, không tạo hệ quả giả định."
+      ]
+    },
+    "v280-lr15-p5-27-q1": {
+      "sha": "df131487b740df5aa58a815a7b4d0ec350e0ccc2b8902d2d6efdcac0be26da7d",
+      "why": "Dietary requirements là yêu cầu ăn uống riêng, nhà cung cấp tiệc đồng ý đáp ứng các nhu cầu ấy.",
+      "reasons": [
+        "References nghĩa tài liệu tham khảo hoặc người giới thiệu, không chỉ nhu cầu ăn uống.",
+        "Receipts là biên lai, không đứng trong cụm nhu cầu thực phẩm.",
+        "Revenues nghĩa doanh thu, không liên quan cách phục vụ người ăn.",
+        "Đúng: Dietary requirements là yêu cầu ăn uống riêng, nhà cung cấp tiệc đồng ý đáp ứng các nhu cầu ấy."
+      ]
+    },
+    "v280-lr15-p5-28-q1": {
+      "sha": "e364886b46711eb4e4c5aa49fad41df6a5acce922f79ffc981018fffdb5c7a4d",
+      "why": "Not until ở đầu câu gây đảo ngữ trợ động từ will trước chủ ngữ; will the bonuses be calculated diễn đạt việc tính thưởng về sau.",
+      "reasons": [
+        "Are không kết hợp be sau chủ ngữ để tạo bị động tương lai.",
+        "Đúng: Not until ở đầu câu gây đảo ngữ trợ động từ will trước chủ ngữ; will the bonuses be calculated diễn đạt việc tính thưởng về sau.",
+        "Do không đi với be calculated ở cấu trúc bị động này.",
+        "Have sẽ cần been calculated nếu tạo hoàn thành bị động, không phải be."
+      ]
+    },
+    "v280-lr15-p5-29-q1": {
+      "sha": "aaaaef7073442590810815ce8695cecb26b9c8b87e7e06cee278ab7b59b81485",
+      "why": "Whether mở câu hỏi gián tiếp có hay không, hỏi kho có mở trong kỳ nghỉ không.",
+      "reasons": [
+        "Which hỏi lựa chọn cụ thể, không mở mệnh đề nghi vấn có/không này.",
+        "What hỏi điều gì, nhưng mệnh đề đã đủ chủ ngữ và bổ ngữ.",
+        "Đúng: Whether mở câu hỏi gián tiếp có hay không, hỏi kho có mở trong kỳ nghỉ không.",
+        "Who hỏi người, không phù hợp mệnh đề kho sẽ mở hay không."
+      ]
+    },
+    "v280-lr15-p5-30-q1": {
+      "sha": "03531dd24ab2b8c1dcfc35e71d0c572156fef0fe11a7d82cf4dba45044a23958",
+      "why": "Assume full responsibility for + V-ing nghĩa nhận toàn bộ trách nhiệm về việc sửa hàng hư.",
+      "reasons": [
+        "Resume nghĩa tiếp tục lại, không tạo cụm chịu trách nhiệm này.",
+        "Presume nghĩa giả định, không phải đảm nhận trách nhiệm.",
+        "Consume nghĩa tiêu thụ, không kết hợp full responsibility.",
+        "Đúng: Assume full responsibility for + V-ing nghĩa nhận toàn bộ trách nhiệm về việc sửa hàng hư."
+      ]
+    }
+  }
+}

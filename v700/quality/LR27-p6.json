@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR27",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v700-lr27-p6-01-q1": {
+      "sha": "01d3fc6eee30d4c754ba15d1320ad63a4b5b943a0cca987ffd4651265e5964e4",
+      "why": "A separate profile for each program là một hồ sơ riêng cho từng chương trình, nay bỏ yêu cầu này.",
+      "reasons": [
+        "Onto chỉ chuyển động lên, không nói hồ sơ dành một chương trình.",
+        "Đúng: A separate profile for each program là một hồ sơ riêng cho từng chương trình, nay bỏ yêu cầu này.",
+        "Above chỉ phía trên, không thể hiện đối tượng hồ sơ.",
+        "Beneath chỉ bên dưới, không theo profile chỉ đối tượng sử dụng."
+      ],
+      "evidence": "Volunteers no longer need to complete a separate profile [131] ------- each program.",
+      "evidenceVi": "Tình nguyện viên không còn cần điền hồ sơ riêng [131] mỗi chương trình; for là cho."
+    },
+    "v700-lr27-p6-01-q2": {
+      "sha": "c11903d7bb1dbd36ab1c262c06e22976cbae1bb1a02fe87d3f1ca724044ab5c9",
+      "why": "Câu mô tả tin nhắn có liên kết bảo mật tới hồ sơ hiện có, tiếp nối việc hợp nhất hồ sơ và xác nhận thông tin.",
+      "reasons": [
+        "Đúng: Câu mô tả tin nhắn có liên kết bảo mật tới hồ sơ hiện có, tiếp nối việc hợp nhất hồ sơ và xác nhận thông tin.",
+        "Tăng phí chương trình không giải thích cách hợp nhất hồ sơ.",
+        "Ngày dã ngoại hè không liên quan tài khoản chung.",
+        "Việc quyên góp nội thất không chỉ loại thông tin trong tin nhắn."
+      ],
+      "evidence": "Those already registered with multiple programs will receive a message inviting them to combine their profiles. [132] ------- Once a volunteer confirms the linked details",
+      "evidenceVi": "Người đăng ký nhiều chương trình nhận tin mời hợp nhất hồ sơ. [132] Tin chứa liên kết bảo mật hiện hồ sơ cũ. Khi xác nhận thông tin liên kết..."
+    },
+    "v700-lr27-p6-01-q3": {
+      "sha": "cab40dfa1278eab788bc69b33e08fbe561f8ca42b9636b3d7d0c1b480debeed5",
+      "why": "Maintained throughout the transition nghĩa hồ sơ đào tạo được giữ suốt giai đoạn chuyển đổi tài khoản.",
+      "reasons": [
+        "Whereas chỉ đối lập giữa mệnh đề, không đứng trước the transition như giới từ.",
+        "Because cần mệnh đề hoặc because of trước danh từ, không hợp vị trí này.",
+        "Đúng: Maintained throughout the transition nghĩa hồ sơ đào tạo được giữ suốt giai đoạn chuyển đổi tài khoản.",
+        "Although liên từ nhượng bộ, không nối trực tiếp cụm the transition."
+      ],
+      "evidence": "Existing training records will be maintained [133] ------- the transition.",
+      "evidenceVi": "Hồ sơ đào tạo hiện tại được giữ [133] giai đoạn chuyển; throughout là suốt."
+    },
+    "v700-lr27-p6-01-q4": {
+      "sha": "c2a679c5577c8259c56c34e871320a427ac3d4626a7c7537ac478db223ce81fb",
+      "why": "Contact our office promptly nghĩa liên hệ văn phòng nhanh chóng để tránh xử lý chậm.",
+      "reasons": [
+        "Promptness là danh từ tính mau chóng, không bổ nghĩa contact.",
+        "Prompted quá khứ/V3, không dùng như trạng từ sau contact our office.",
+        "Prompt tính từ, không trực tiếp chỉ cách liên lạc đúng chuẩn.",
+        "Đúng: Contact our office promptly nghĩa liên hệ văn phòng nhanh chóng để tránh xử lý chậm."
+      ],
+      "evidence": "Volunteers who have questions about the accuracy of their records should contact our office [134] ------- to prevent processing delays.",
+      "evidenceVi": "Ai thắc mắc độ chính xác hồ sơ nên liên hệ văn phòng [134] để tránh chậm; promptly là nhanh chóng."
+    },
+    "v700-lr27-p6-02-q1": {
+      "sha": "7c56035c110a5e39296f93e2e9af5ea7e482fe0effb120ddadadea434002bfac",
+      "why": "Is scheduled to start nghĩa được xếp lịch bắt đầu, bị động nêu công việc phục chế dự kiến 12 tháng Chín.",
+      "reasons": [
+        "Schedules là động từ chia ngôi hoặc danh từ số nhiều, không đứng sau is trong cấu trúc bị động.",
+        "Scheduling V-ing chủ động làm công việc tự lập lịch cho mình, sai quan hệ.",
+        "Đúng: Is scheduled to start nghĩa được xếp lịch bắt đầu, bị động nêu công việc phục chế dự kiến 12 tháng Chín.",
+        "Schedule nguyên mẫu, không tạo vị ngữ bị động sau is."
+      ],
+      "evidence": "Work is [135] ------- to start on 12 September",
+      "evidenceVi": "Công việc được [135] bắt đầu 12 tháng Chín; scheduled là lên lịch."
+    },
+    "v700-lr27-p6-02-q2": {
+      "sha": "6260d774bb8ef0c86d604ac7607c4bbb3544847d734ec3cee34c99881f75362c",
+      "why": "Câu nêu mỗi cửa hàng trưng một thông báo tạm thời tạo tiền ngữ cho These notices cho biết vẫn mở cửa.",
+      "reasons": [
+        "Đúng: Câu nêu mỗi cửa hàng trưng một thông báo tạm thời tạo tiền ngữ cho These notices cho biết vẫn mở cửa.",
+        "Dời văn phòng quản lý không giải thích thông báo ở cửa hàng.",
+        "Mua xe giao hàng năm trước không liên quan phục chế biển.",
+        "Tour tòa thị chính tháng Tám không bổ sung nội dung notices."
+      ],
+      "evidence": "During restoration, each shop's existing signboard will be temporarily removed. [136] ------- These notices will show that businesses remain open as usual.",
+      "evidenceVi": "Trong phục chế, tạm tháo biển cửa hàng. [136] Mỗi cửa kính trưng thông báo tạm. Những thông báo này cho biết vẫn mở bình thường."
+    },
+    "v700-lr27-p6-02-q3": {
+      "sha": "e9eaf2978b6be6551aae891799cf57c4a6bbece994468be187f7d79ba8cd04fc",
+      "why": "Lift the signboards safely nghĩa nhấc biển an toàn, cần lối trống trước cửa tiệm.",
+      "reasons": [
+        "Translate nghĩa dịch ngôn ngữ, không diễn đạt di chuyển biển vật lý.",
+        "Cite nghĩa trích dẫn, không dùng khi cần khoảng trống thao tác biển.",
+        "Refund nghĩa hoàn tiền, không liên quan công nhân tháo biển.",
+        "Đúng: Lift the signboards safely nghĩa nhấc biển an toàn, cần lối trống trước cửa tiệm."
+      ],
+      "evidence": "leave a clear area in front of their premises so that workers can [137] ------- the signboards safely.",
+      "evidenceVi": "Để trống phía trước tiệm để công nhân có thể [137] biển an toàn; lift là nhấc."
+    },
+    "v700-lr27-p6-02-q4": {
+      "sha": "2fbe2f1ac0dfa6ca72eb3e72fb7403a4a9e702e0ff79e4a156f10811c7a4fc6e",
+      "why": "Thank you for your patience nghĩa cảm ơn sự kiên nhẫn trong lúc làm công việc cải thiện.",
+      "reasons": [
+        "Impatient tính từ thiếu kiên nhẫn, không làm danh từ tích cực sau your.",
+        "Patiently trạng từ kiên nhẫn, không làm danh từ.",
+        "Đúng: Thank you for your patience nghĩa cảm ơn sự kiên nhẫn trong lúc làm công việc cải thiện.",
+        "Patient là tính từ hoặc danh từ bệnh nhân, không chỉ sự kiên nhẫn sau your."
+      ],
+      "evidence": "Thank you for your [138] ------- while the improvement work takes place.",
+      "evidenceVi": "Cảm ơn [138] của bạn trong khi làm cải thiện; patience là sự kiên nhẫn."
+    },
+    "v700-lr27-p6-03-q1": {
+      "sha": "8b799394a0efaf469b4b0e381e0c0c1840770da237af70710936d42ea9172ef5",
+      "why": "Reduce waiting times nghĩa giảm thời gian chờ, mục tiêu tổ chức một hàng taxi chung trong cao điểm.",
+      "reasons": [
+        "Enroll nghĩa đăng ký, không chỉ thay đổi thời gian chờ.",
+        "Đúng: Reduce waiting times nghĩa giảm thời gian chờ, mục tiêu tổ chức một hàng taxi chung trong cao điểm.",
+        "Intensify nghĩa tăng cường, trái lợi ích giảm thời gian chờ.",
+        "Supply nghĩa cung cấp, không dùng với waiting times để nêu mục tiêu."
+      ],
+      "evidence": "The system is intended to [139] ------- waiting times during busy periods.",
+      "evidenceVi": "Hệ thống nhằm [139] thời gian chờ trong giờ bận; reduce là giảm."
+    },
+    "v700-lr27-p6-03-q2": {
+      "sha": "e6049fd2d165326e1207d8c7cdd65d22ec36821ff2845be333254e8ebeb56901",
+      "why": "Hướng người xếp hàng tới taxi sẵn tiếp theo bất kể hãng giải thích mạch mới; however sau đó nói giá vẫn do từng hãng.",
+      "reasons": [
+        "Đúng: Hướng người xếp hàng tới taxi sẵn tiếp theo bất kể hãng giải thích mạch mới; however sau đó nói giá vẫn do từng hãng.",
+        "Vé tàu ở ga cạnh không giải thích phân taxi chung.",
+        "Tuổi cải tạo sảnh không liên quan cách chỉ taxi.",
+        "Hoa trang trí bãi đỗ không nói giá chuyến đi."
+      ],
+      "evidence": "[140] ------- The fee for the journey, however, will continue to be determined by each taxi company's standard tariff.",
+      "evidenceVi": "[140] Mỗi khách tới taxi sẵn tiếp dù hãng nào. Tuy nhiên, giá chuyến vẫn theo biểu giá mỗi hãng."
+    },
+    "v700-lr27-p6-03-q3": {
+      "sha": "6908ed23c25742689143c68034a34e551edab037f7dab83e407bfb7c302f7999",
+      "why": "Will be adjusted accordingly là tương lai bị động, hệ thống sẽ được điều chỉnh nếu vấn đề đáng kể được phát hiện.",
+      "reasons": [
+        "Adjust nguyên mẫu không tạo tương lai bị động sau will be.",
+        "Adjusting V-ing sẽ tạo tiếp diễn chủ động, hệ thống là đối tượng được thay đổi.",
+        "Adjustment danh từ điều chỉnh, không làm V3 sau be.",
+        "Đúng: Will be adjusted accordingly là tương lai bị động, hệ thống sẽ được điều chỉnh nếu vấn đề đáng kể được phát hiện."
+      ],
+      "evidence": "If significant problems are detected, the system will be [141] ------- accordingly.",
+      "evidenceVi": "Nếu phát hiện vấn đề đáng kể, hệ thống sẽ được [141] phù hợp; adjusted là điều chỉnh."
+    },
+    "v700-lr27-p6-03-q4": {
+      "sha": "b786314bd3b662b49746edf4f8fc9882a1613da53e7c3c3b484bfe79f4a32203",
+      "why": "Made available to the public nghĩa được cung cấp cho công chúng, dùng tính từ available làm bổ ngữ kết quả.",
+      "reasons": [
+        "Dependent nghĩa phụ thuộc, không tạo cụm làm báo cáo công khai.",
+        "Đúng: Made available to the public nghĩa được cung cấp cho công chúng, dùng tính từ available làm bổ ngữ kết quả.",
+        "Arbitrary nghĩa tùy tiện, không mô tả cung cấp báo cáo.",
+        "Qualified nghĩa đủ năng lực, không dùng báo cáo được công bố."
+      ],
+      "evidence": "A report summarizing the results will be made [142] ------- to the public.",
+      "evidenceVi": "Báo cáo tóm tắt kết quả sẽ được đưa [142] cho công chúng; available là sẵn có."
+    },
+    "v700-lr27-p6-04-q1": {
+      "sha": "ea807b6ff725944580355025bd214bcf09fad52c3a8b40f73ea7475080dbce9d",
+      "why": "Not submit before she has had ... nghĩa không muốn nộp trước khi người trả lời có cơ hội xem lại trích dẫn.",
+      "reasons": [
+        "Đúng: Not submit before she has had ... nghĩa không muốn nộp trước khi người trả lời có cơ hội xem lại trích dẫn.",
+        "Despite chỉ nhượng bộ và cần cụm danh từ, không theo she has had.",
+        "Apart from nghĩa ngoài/trừ, không nói mốc thời gian nộp bài.",
+        "Regarding nghĩa về, không theo mệnh đề này để chỉ trước."
+      ],
+      "evidence": "I would prefer not to submit the article [143] ------- she has had an opportunity to read them.",
+      "evidenceVi": "Tôi không muốn nộp bài [143] khi cô có cơ hội đọc chúng; before là trước."
+    },
+    "v700-lr27-p6-04-q2": {
+      "sha": "9c9521824b2460f8b87ebdc4fba2a344ef659ad9f62a72bae1f7fa7d102117ea",
+      "why": "Người được phỏng vấn đang đi công tác và không phản hồi tới thứ Ba, tạo lý do trực tiếp cho yêu cầu gia hạn.",
+      "reasons": [
+        "Số tủ lạnh không giải thích cần thêm năm ngày.",
+        "Đúng: Người được phỏng vấn đang đi công tác và không phản hồi tới thứ Ba, tạo lý do trực tiếp cho yêu cầu gia hạn.",
+        "Bài có công thức nấu không nêu lý do đáp trễ.",
+        "Nơi sản xuất máy tính không liên quan chờ kiểm chứng trích dẫn."
+      ],
+      "evidence": "[144] ------- I therefore request an additional five days.",
+      "evidenceVi": "[144] Cô đang công tác và không thể hồi âm tới thứ Ba. Vì vậy tôi xin thêm năm ngày."
+    },
+    "v700-lr27-p6-04-q3": {
+      "sha": "136593d0d6822bec6dc9908290adc62672e621e1b657ebe30ddd764a1f122902",
+      "why": "The accuracy of the published material nghĩa độ chính xác của tài liệu xuất bản; gia hạn giúp không làm giảm độ chính xác.",
+      "reasons": [
+        "Inaccurate tính từ thiếu chính xác, không làm danh từ sau the.",
+        "Accurately trạng từ, không đứng làm tân ngữ compromising.",
+        "Accurate tính từ chính xác, thiếu danh từ trung tâm.",
+        "Đúng: The accuracy of the published material nghĩa độ chính xác của tài liệu xuất bản; gia hạn giúp không làm giảm độ chính xác."
+      ],
+      "evidence": "complete the revisions without compromising the [145] ------- of the published material.",
+      "evidenceVi": "Hoàn thành chỉnh sửa mà không giảm [145] của tài liệu xuất bản; accuracy là độ chính xác."
+    },
+    "v700-lr27-p6-04-q4": {
+      "sha": "abbf98abb70370a428aed941d7361593e0eab82f98347f9c64d32324694a0040",
+      "why": "Could be arranged là bị động tình thái, hỏi liệu có thể sắp một gia hạn ngắn hơn không.",
+      "reasons": [
+        "Arrange động từ nguyên mẫu không theo could be trong mẫu bị động.",
+        "Arranging V-ing chủ động, extension không tự sắp xếp.",
+        "Đúng: Could be arranged là bị động tình thái, hỏi liệu có thể sắp một gia hạn ngắn hơn không.",
+        "Arrangement danh từ việc sắp xếp, không làm phân từ bị động."
+      ],
+      "evidence": "please let me know whether a shorter extension could be [146] -------.",
+      "evidenceVi": "Xin cho biết liệu gia hạn ngắn hơn có thể được [146]; arranged là sắp xếp."
+    }
+  }
+}

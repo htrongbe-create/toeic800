@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR16",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v300-lr16-p6-01-q1": {
+      "sha": "73db6d8c564d151590935f48f67947779ddcc9151ca48115d795ca6091609129",
+      "why": "Has been relocated là bị động hoàn thành, buổi học đã được chuyển tới phòng họp thư viện vì studio sửa chữa.",
+      "reasons": [
+        "Đúng: Has been relocated là bị động hoàn thành, buổi học đã được chuyển tới phòng họp thư viện vì studio sửa chữa.",
+        "Recruited nghĩa được tuyển dụng, không dùng cho chuyển địa điểm buổi học.",
+        "Reproduced là được sao chép, không diễn đạt thay chỗ tổ chức.",
+        "Reimbursed nghĩa được hoàn chi phí, không kết hợp to the meeting room."
+      ],
+      "evidence": "Because the usual studio is undergoing repairs, the session has been [1] to the meeting room at East Park Library.",
+      "evidenceVi": "Do studio thường đang sửa, buổi học đã được [1] tới phòng họp thư viện East Park; relocated là chuyển địa điểm."
+    },
+    "v300-lr16-p6-01-q2": {
+      "sha": "91594975f5803172b13e70fe9fb208130321a2068f29d63d926fae486ed6cd3c",
+      "why": "Câu giới thiệu chỉ đường tới địa điểm mới dẫn vào thông tin gần bến xe và có chỗ đỗ phía sau.",
+      "reasons": [
+        "Đúng: Câu giới thiệu chỉ đường tới địa điểm mới dẫn vào thông tin gần bến xe và có chỗ đỗ phía sau.",
+        "Không hủy các lớp tương lai; giờ và giáo viên giữ nguyên.",
+        "Giá cũ không nối với thông tin đường đi tiếp theo.",
+        "Không yêu cầu mua máy mới; chỉ mang máy sạc đầy."
+      ],
+      "evidence": "The time and instructor remain unchanged. [2] The library is within walking distance of the bus terminal, and parking is available behind the building.",
+      "evidenceVi": "Giờ và giáo viên không đổi. [2] Thư viện đi bộ được từ bến xe, có chỗ đỗ phía sau."
+    },
+    "v300-lr16-p6-01-q3": {
+      "sha": "c69c20399ae78614c5db5887a0c80ee6a60ec591f11a0fcab2ad082f04df1762",
+      "why": "Any additional payment là bất kỳ khoản thanh toán bổ sung nào; additional là tính từ bổ nghĩa payment.",
+      "reasons": [
+        "Đúng: Any additional payment là bất kỳ khoản thanh toán bổ sung nào; additional là tính từ bổ nghĩa payment.",
+        "Additionally là trạng từ, không đứng trước payment như tính từ.",
+        "Addition danh từ sự bổ sung, không kết hợp any addition payment.",
+        "Adding V-ing chỉ thêm, không phải tính từ chuẩn để mô tả khoản trả."
+      ],
+      "evidence": "Participants who have already paid for the course do not need to make any [3] payment.",
+      "evidenceVi": "Người đã thanh toán khóa không cần trả khoản [3] nào; additional là bổ sung."
+    },
+    "v300-lr16-p6-01-q4": {
+      "sha": "abd53e8fa284c0a549f07fddcafd360dda8898f97d2ea29d95dc412431b70afc",
+      "why": "Arrange a refund là sắp xếp hoàn tiền cho người không thể tới địa điểm mới và báo trước thứ Năm.",
+      "reasons": [
+        "Receipt là biên lai, không bồi hoàn tiền khi không thể dự.",
+        "Quotation là báo giá, khách đã trả phí.",
+        "Delivery là giao hàng, không giải quyết việc vắng buổi học.",
+        "Đúng: Arrange a refund là sắp xếp hoàn tiền cho người không thể tới địa điểm mới và báo trước thứ Năm."
+      ],
+      "evidence": "If you are unable to attend at the new venue, notify us by Thursday so we can arrange a [4] for the session.",
+      "evidenceVi": "Nếu không dự được nơi mới, báo trước thứ Năm để thu xếp [4] cho buổi; refund là hoàn tiền."
+    },
+    "v300-lr16-p6-02-q1": {
+      "sha": "0382b37f1596777ec3f4ded92f62c72df51a6c1f37fe1bf7fccd287a4369e2b8",
+      "why": "Regardless of where ... nghĩa bất kể mua ở đâu; khách trả pin tại bất kỳ chi nhánh tham gia.",
+      "reasons": [
+        "Inside of nghĩa bên trong, không chỉ không phụ thuộc nơi mua.",
+        "Đúng: Regardless of where ... nghĩa bất kể mua ở đâu; khách trả pin tại bất kỳ chi nhánh tham gia.",
+        "Ahead of nghĩa trước hoặc sớm hơn, không chỉ điều kiện nơi mua.",
+        "Instead of nghĩa thay vì, không nối tự nhiên địa điểm mua ở đây."
+      ],
+      "evidence": "customers can return used rechargeable batteries to any participating branch, [1] of where the batteries were purchased.",
+      "evidenceVi": "Khách trả pin sạc đã dùng ở chi nhánh tham gia bất kể [1] nơi mua; regardless of nghĩa không kể."
+    },
+    "v300-lr16-p6-02-q2": {
+      "sha": "040b180e283da272f627bf52e3d6578adf4b1af75ed815fa83b019fc2ccab678",
+      "why": "Câu về pin hư cần xử lý đặc biệt tạo nguyên nhân cho For this reason và quy định giao trực tiếp.",
+      "reasons": [
+        "Màu thùng không giải thích việc pin hỏng phải đưa nhân viên.",
+        "Đúng: Câu về pin hư cần xử lý đặc biệt tạo nguyên nhân cho For this reason và quy định giao trực tiếp.",
+        "Tăng loại máy ảnh không liên quan xử lý pin hỏng.",
+        "Danh mục mua sắm trên mạng không giải thích quy định an toàn."
+      ],
+      "evidence": "[2] For this reason, customers should hand damaged batteries directly to a staff member rather than put them in the box.",
+      "evidenceVi": "[2] Vì lý do đó, khách nên đưa pin hỏng trực tiếp cho nhân viên thay vì bỏ thùng."
+    },
+    "v300-lr16-p6-02-q3": {
+      "sha": "1b1a0a3d1b99b83792978b96e651581b0108c185556f1029805649ae1b073b8e",
+      "why": "Responsible disposal nghĩa xử lý thải bỏ có trách nhiệm; tính từ responsible mô tả disposal.",
+      "reasons": [
+        "Responsibly là trạng từ, không trực tiếp bổ nghĩa danh từ disposal.",
+        "Đúng: Responsible disposal nghĩa xử lý thải bỏ có trách nhiệm; tính từ responsible mô tả disposal.",
+        "Respond là động từ phản hồi, không làm định ngữ hợp nghĩa.",
+        "Responsibility là danh từ trách nhiệm, không dùng cho cụm the responsible disposal."
+      ],
+      "evidence": "The scheme is intended to encourage the [3] disposal of unwanted batteries.",
+      "evidenceVi": "Chương trình nhằm khuyến khích xử lý pin không cần [3]; responsible là có trách nhiệm."
+    },
+    "v300-lr16-p6-02-q4": {
+      "sha": "d8460de805cc6e7b4d509c6cb7fa19690b3f0e68005cf479b909156ec1f5ae89",
+      "why": "Further information will be posted là tương lai bị động, thông tin cửa hàng sẽ được đăng cuối tuần này.",
+      "reasons": [
+        "Will post chủ động khiến information tự đăng bài.",
+        "Posted V3 đơn lẻ thiếu trợ động từ bị động trong câu.",
+        "Đúng: Further information will be posted là tương lai bị động, thông tin cửa hàng sẽ được đăng cuối tuần này.",
+        "Have posted là hoàn thành chủ động, không phù hợp chủ ngữ information và later."
+      ],
+      "evidence": "Further information, including a list of participating stores, [4] on our website later this week.",
+      "evidenceVi": "Thông tin thêm gồm danh sách cửa hàng [4] trên web cuối tuần này; will be posted là sẽ được đăng."
+    },
+    "v300-lr16-p6-03-q1": {
+      "sha": "b2c90e8cdd76cbaa66ccac9435b691dbfb49edaaeb41e29d9440060a5b23b27d",
+      "why": "Who chỉ các nhân viên từ mọi phòng đã hoàn tất thử việc, làm chủ ngữ của have completed.",
+      "reasons": [
+        "Where chỉ nơi chốn, không làm chủ ngữ người trong mệnh đề have completed.",
+        "Đúng: Who chỉ các nhân viên từ mọi phòng đã hoàn tất thử việc, làm chủ ngữ của have completed.",
+        "Whose chỉ sở hữu và phải có danh từ theo sau.",
+        "Which nếu hướng tới departments thì phòng ban không tự hoàn thành kỳ thử việc; không dùng chỉ người ở đây."
+      ],
+      "evidence": "employees from all departments [1] have completed their probationary period.",
+      "evidenceVi": "Nhân viên mọi phòng [1] đã hoàn tất thử việc; who thay cho employees."
+    },
+    "v300-lr16-p6-03-q2": {
+      "sha": "a2563645a533be87b84782ede0e6708f6ba62bfa9f82eba9e6a88fb087cf3e17",
+      "why": "Câu nêu nhiệm vụ ba tháng tạm thời, kết nối việc trao đổi với quản lý và trở về vai trò ban đầu khi xong.",
+      "reasons": [
+        "Đúng: Câu nêu nhiệm vụ ba tháng tạm thời, kết nối việc trao đổi với quản lý và trở về vai trò ban đầu khi xong.",
+        "Thực đơn căng tin không liên quan điều động nhân sự.",
+        "Việc dịch câu hỏi khảo sát không giải thích chế độ trở lại vị trí.",
+        "Báo cáo của kế toán không liên quan điều động tạm."
+      ],
+      "evidence": "Candidates should discuss the opportunity with their line manager before applying. [2] The selected employee will remain on their current salary and return to their original role after the project ends.",
+      "evidenceVi": "Ứng viên trao đổi quản lý trực tiếp trước khi nộp. [2] Người được chọn giữ lương và trở lại vị trí cũ khi dự án kết thúc."
+    },
+    "v300-lr16-p6-03-q3": {
+      "sha": "9ebb99a89b30d5b5a159d465c876b2323be680d3aa0bbbefb40b789f623d5215",
+      "why": "By Friday, March 14 nghĩa chậm nhất thứ Sáu 14 tháng Ba, chỉ hạn gửi hồ sơ.",
+      "reasons": [
+        "Along chỉ dọc theo, không dùng hạn ngày.",
+        "Among chỉ giữa nhiều đối tượng, không nêu hạn chót.",
+        "Since nghĩa từ mốc quá khứ, không dùng hạn nộp tương lai.",
+        "Đúng: By Friday, March 14 nghĩa chậm nhất thứ Sáu 14 tháng Ba, chỉ hạn gửi hồ sơ."
+      ],
+      "evidence": "Applications must be submitted [3] Friday, March 14.",
+      "evidenceVi": "Hồ sơ phải nộp [3] thứ Sáu 14 tháng Ba; by là chậm nhất."
+    },
+    "v300-lr16-p6-03-q4": {
+      "sha": "d5de57868f3265f1da183a563787baa6f502919ca1dedaeb73bb093aa42a6646",
+      "why": "Familiarity with spreadsheet software là sự quen thuộc với phần mềm bảng tính, danh từ song song organisational skills.",
+      "reasons": [
+        "Familiar tính từ quen thuộc, không song song với danh từ skills.",
+        "Đúng: Familiarity with spreadsheet software là sự quen thuộc với phần mềm bảng tính, danh từ song song organisational skills.",
+        "Familiarize là động từ làm quen, không dùng làm danh từ ở đây.",
+        "Familiarly trạng từ một cách thân thuộc, không hợp bổ ngữ assess."
+      ],
+      "evidence": "assess each applicant's organisational skills and [4] with spreadsheet software.",
+      "evidenceVi": "Đánh giá kỹ năng tổ chức và [4] với phần mềm bảng tính; familiarity là sự quen thuộc."
+    },
+    "v300-lr16-p6-04-q1": {
+      "sha": "5141a8d260a94ae91b2b943b29684521289b4c42f272953b05b4564ed88f3056",
+      "why": "Will be enabled là tương lai bị động: quyền truy cập được kích hoạt sau xác minh email.",
+      "reasons": [
+        "Enable nguyên mẫu, không tạo bị động sau will be.",
+        "Đúng: Will be enabled là tương lai bị động: quyền truy cập được kích hoạt sau xác minh email.",
+        "Enabling V-ing tạo tiến hành chủ động, khiến access thực hiện kích hoạt.",
+        "Enables động từ chia số ít, không theo sau will be."
+      ],
+      "evidence": "Your access will be [1] once you confirm your email address.",
+      "evidenceVi": "Quyền truy cập sẽ được [1] sau xác nhận địa chỉ email; enabled là kích hoạt."
+    },
+    "v300-lr16-p6-04-q2": {
+      "sha": "a942c1ee0597598142c5f96af1edf840c146f8c89d74b521b57a71fed8b824de",
+      "why": "Câu nói gửi liên kết xác nhận tới email đã lưu giải thích tiếp theo vì sao người mất quyền địa chỉ cũ phải gọi hỗ trợ.",
+      "reasons": [
+        "Ảnh công viên trong kho lưu không giải thích mất quyền email.",
+        "Chất liệu báo giấy không liên quan kích hoạt trực tuyến.",
+        "Không đề cập giá thuê bao năm năm sau trong mạch xác nhận.",
+        "Đúng: Câu nói gửi liên kết xác nhận tới email đã lưu giải thích tiếp theo vì sao người mất quyền địa chỉ cũ phải gọi hỗ trợ."
+      ],
+      "evidence": "Your access will be [1] once you confirm your email address. [2] If you no longer have access to the address originally registered, please contact our support team",
+      "evidenceVi": "Quyền truy cập kích hoạt sau xác nhận email. [2] Nếu không còn truy cập địa chỉ cũ, hãy liên hệ hỗ trợ."
+    },
+    "v300-lr16-p6-04-q3": {
+      "sha": "d01de6394eef4a7b05aba78de03c13503e539387a47c139a9871dc7d1216bea5",
+      "why": "Be distributed commercially nghĩa được phân phối vì mục đích thương mại, trái quyền chỉ in để tham khảo cá nhân.",
+      "reasons": [
+        "Discussed nghĩa thảo luận, không phải phổ biến bản in thương mại như điều khoản bản quyền này.",
+        "Đúng: Be distributed commercially nghĩa được phân phối vì mục đích thương mại, trái quyền chỉ in để tham khảo cá nhân.",
+        "Dismissed nghĩa bác bỏ hoặc cho thôi việc, không dùng với bản quyền bài báo.",
+        "Disturbed nghĩa làm phiền hoặc xáo trộn, không chỉ phân phối tài liệu."
+      ],
+      "evidence": "archive articles may be printed for personal reference but may not be [3] commercially.",
+      "evidenceVi": "Bài lưu trữ có thể in tham khảo cá nhân nhưng không được [3] vì mục đích thương mại; distributed là phân phối."
+    },
+    "v300-lr16-p6-04-q4": {
+      "sha": "226d0c976754691df64414291a49012f57154b45b7e01833fbb2acf69bdc6506",
+      "why": "A valuable resource nghĩa nguồn tài nguyên có giá trị; valuable tính từ đứng trước resource.",
+      "reasons": [
+        "Đúng: A valuable resource nghĩa nguồn tài nguyên có giá trị; valuable tính từ đứng trước resource.",
+        "Value là danh từ giá trị hoặc động từ đánh giá; a value resource không tự nhiên với nghĩa nguồn hữu ích.",
+        "Valuably trạng từ, không trực tiếp bổ nghĩa resource.",
+        "Valuation danh từ việc định giá, không hợp lời mong khách thấy kho lưu trữ hữu ích."
+      ],
+      "evidence": "hope you find the archive a [4] resource.",
+      "evidenceVi": "Mong bạn thấy kho lưu trữ là nguồn [4]; valuable là có giá trị."
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "exam": "LR17",
+  "part": 5,
+  "reviewed": 30,
+  "rows": {
+    "v320-lr17-p5-01-q1": {
+      "sha": "c424312f0a6dda65cc92c4a7c0d7c8b14dac4bba5f0cab93b2afbbabdae01b6b",
+      "why": "Clearly enough bổ nghĩa written, diễn đạt hướng dẫn được viết đủ rõ để người mới tự làm theo.",
+      "reasons": [
+        "Clear là tính từ; written clear enough có thể gặp cách nói không trang trọng, nhưng văn viết chuẩn dùng trạng từ chỉ cách viết.",
+        "Clarity là danh từ sự rõ ràng, không trực tiếp bổ nghĩa written.",
+        "Đúng: Clearly enough bổ nghĩa written, diễn đạt hướng dẫn được viết đủ rõ để người mới tự làm theo.",
+        "Clearness là danh từ độ rõ, không dùng làm trạng từ sau written."
+      ]
+    },
+    "v320-lr17-p5-02-q1": {
+      "sha": "fd31fb5fcf77867d3ff28a823c0ef543b53f3e53c069218870ad871881d565f1",
+      "why": "Documentation of the original transaction nghĩa tài liệu chứng minh giao dịch gốc, cần nộp kèm yêu cầu hoàn tiền.",
+      "reasons": [
+        "Documented là V3 hoặc tính từ, thiếu danh từ trung tâm sau include.",
+        "Documentary là tính từ hoặc danh từ phim tài liệu, không phải hồ sơ bằng chứng giao dịch.",
+        "Đúng: Documentation of the original transaction nghĩa tài liệu chứng minh giao dịch gốc, cần nộp kèm yêu cầu hoàn tiền.",
+        "Documenting là V-ing, không kết hợp tự nhiên với of the transaction sau include ở cấu trúc này."
+      ]
+    },
+    "v320-lr17-p5-03-q1": {
+      "sha": "7bfa08be3d0f03e040ad3c114804c4949cc4261d5a13dc865415f348793a5dab",
+      "why": "Although nêu nhượng bộ: dù đơn vị giao hàng bị chậm vì sửa đường, mẫu vẫn tới đúng lúc.",
+      "reasons": [
+        "Unless nêu điều kiện trừ khi, không diễn đạt sự tương phản hai việc đã xảy ra.",
+        "Therefore là trạng từ nối kết quả, không tạo mệnh đề phụ với dấu phẩy đơn như câu này.",
+        "Đúng: Although nêu nhượng bộ: dù đơn vị giao hàng bị chậm vì sửa đường, mẫu vẫn tới đúng lúc.",
+        "Because chỉ nguyên nhân, không hợp logic việc bị trì hoãn lại khiến mẫu tới kịp."
+      ]
+    },
+    "v320-lr17-p5-04-q1": {
+      "sha": "292a757d038e08e7bf1672295f229c71904a8d13119ee698ccefdebe912bc6b9",
+      "why": "Will have installed là tương lai hoàn thành, biểu thị lắp xong toàn bộ đèn trước lúc triển lãm mở tháng tới.",
+      "reasons": [
+        "Installed quá khứ đơn không phù hợp mốc mở triển lãm tháng tới.",
+        "Would install là điều kiện hoặc tương lai trong quá khứ, không có ngữ cảnh giả định.",
+        "Has installed hiện tại hoàn thành không thể hiện rõ hoàn tất trước mốc tương lai này.",
+        "Đúng: Will have installed là tương lai hoàn thành, biểu thị lắp xong toàn bộ đèn trước lúc triển lãm mở tháng tới."
+      ]
+    },
+    "v320-lr17-p5-05-q1": {
+      "sha": "a5604dbce20a56639eadbeb0973a5c7c0ef63b90b5e6dd62f1814b9ae2a64e05",
+      "why": "Between the ticket office and the café nghĩa nằm giữa hai địa điểm xác định.",
+      "reasons": [
+        "Đúng: Between the ticket office and the café nghĩa nằm giữa hai địa điểm xác định.",
+        "During chỉ thời gian trong quá trình, không dùng cho hai nơi.",
+        "Among thường chỉ giữa một nhóm nhiều đối tượng, không thích hợp hai nơi nối bằng and.",
+        "Throughout nghĩa khắp hoặc suốt, không diễn đạt vị trí giữa hai nơi."
+      ]
+    },
+    "v320-lr17-p5-06-q1": {
+      "sha": "2f3f94193a3445d7dd51532d00e7d6a082243fe87740a5f96dd2b2e1fe889d12",
+      "why": "Them là đại từ tân ngữ số nhiều thay cho laptops, đồ nhân viên cần trả lại.",
+      "reasons": [
+        "Đúng: Them là đại từ tân ngữ số nhiều thay cho laptops, đồ nhân viên cần trả lại.",
+        "They là chủ ngữ, không làm tân ngữ return.",
+        "Themselves đại từ phản thân chỉ nhân viên, không thay cho máy tính.",
+        "Their là từ sở hữu cần danh từ theo sau, không đứng một mình làm đối tượng trả."
+      ]
+    },
+    "v320-lr17-p5-07-q1": {
+      "sha": "3f1537cdf617ca5105d4f8ff2eea0538160c531fbcf10b49bb17d0a63850623b",
+      "why": "Postpone the afternoon session until ... là hoãn phiên chiều cho tới khi tìm được diễn giả đủ năng lực.",
+      "reasons": [
+        "Assemble nghĩa tập hợp hoặc lắp ráp, không dùng để dời giờ phiên họp.",
+        "Dismiss nghĩa giải tán hoặc bác bỏ, không phù hợp trì hoãn sự kiện tới khi có diễn giả.",
+        "Withdraw nghĩa rút lại; không tự nhiên với phiên họp được dời tạm đến khi có người thay.",
+        "Đúng: Postpone the afternoon session until ... là hoãn phiên chiều cho tới khi tìm được diễn giả đủ năng lực."
+      ]
+    },
+    "v320-lr17-p5-08-q1": {
+      "sha": "6aaad68bbdb01d73743460b7873dc29e956812f696d3b808bd8122e6b757263e",
+      "why": "Shorter than là so sánh hơn chỉ tuyến sửa đổi ngắn hơn tuyến trước, giảm thời gian di chuyển.",
+      "reasons": [
+        "Đúng: Shorter than là so sánh hơn chỉ tuyến sửa đổi ngắn hơn tuyến trước, giảm thời gian di chuyển.",
+        "Shortest là so sánh nhất, không kết hợp than.",
+        "Shortness là danh từ sự ngắn, không dùng làm tính từ so sánh.",
+        "Short tính từ nguyên dạng, thiếu đuôi -er trước than."
+      ]
+    },
+    "v320-lr17-p5-09-q1": {
+      "sha": "2567d6a6da00d34c413ef285047d3eb84466400682a9c88a18bdba32283b21fc",
+      "why": "Who chỉ tư vấn viên và làm chủ ngữ cho prepared, nối thông tin người thực hiện nghiên cứu.",
+      "reasons": [
+        "Whose biểu thị sở hữu, cần danh từ theo sau.",
+        "Where chỉ nơi, không làm chủ ngữ chỉ người của prepared.",
+        "Whom là đại từ tân ngữ, trong mệnh đề cần chủ ngữ.",
+        "Đúng: Who chỉ tư vấn viên và làm chủ ngữ cho prepared, nối thông tin người thực hiện nghiên cứu."
+      ]
+    },
+    "v320-lr17-p5-10-q1": {
+      "sha": "3ed4f31537d546ff11031cdccbb3c3269a4184a9d791ee955f053f9db871d962",
+      "why": "Was distributed là quá khứ đơn bị động, danh sách cập nhật được gửi cho trưởng bộ phận sáng hôm qua.",
+      "reasons": [
+        "Distributes là hiện tại chủ động, danh sách không tự phân phát.",
+        "Has distributed là hiện tại hoàn thành chủ động, trái mốc yesterday morning.",
+        "Đúng: Was distributed là quá khứ đơn bị động, danh sách cập nhật được gửi cho trưởng bộ phận sáng hôm qua.",
+        "Is distributing hiện tại tiếp diễn chủ động, không phù hợp danh từ và mốc."
+      ]
+    },
+    "v320-lr17-p5-11-q1": {
+      "sha": "ee2a280328fbab0ab3a9adc586121c1a73e697ba22a25288c9db33ad8b1ee976",
+      "why": "Little room nghĩa còn rất ít không gian, giải thích không thể thêm món lớn vào tủ.",
+      "reasons": [
+        "Few dùng danh từ đếm được số nhiều, room chỉ không gian.",
+        "Đúng: Little room nghĩa còn rất ít không gian, giải thích không thể thêm món lớn vào tủ.",
+        "Several cần danh từ số nhiều đếm được, không phải không gian còn lại.",
+        "Many chỉ số lượng nhiều, không diễn đạt không gian hạn chế."
+      ]
+    },
+    "v320-lr17-p5-12-q1": {
+      "sha": "22dd1adc60f47ce172f945d0a2cb73d37458c4ddd5250ab45e18d999d37aac84",
+      "why": "Ask someone to verify là yêu cầu ai kiểm chứng; giám đốc yêu cầu nhóm tài chính xác minh số liệu trước trình bày.",
+      "reasons": [
+        "Verification là danh từ việc xác minh, không tạo mẫu asked the team + hành động.",
+        "Verifies là động từ chia số ít hữu hạn, không theo mẫu ask someone.",
+        "Đúng: Ask someone to verify là yêu cầu ai kiểm chứng; giám đốc yêu cầu nhóm tài chính xác minh số liệu trước trình bày.",
+        "Verified quá khứ/V3, không diễn đạt bổ ngữ sau ask someone."
+      ]
+    },
+    "v320-lr17-p5-13-q1": {
+      "sha": "67233bde770dede173d7eb39d79d4e5cf2f6c3972ff6a8957939273f80167018",
+      "why": "Can repair là khả năng thực tế nếu linh kiện đến trước trưa, hoàn tất sửa trước giờ đóng.",
+      "reasons": [
+        "Had repaired là quá khứ hoàn thành, không thể hiện khả năng sửa tương lai.",
+        "Would have repaired là hệ quả trái thực tế quá khứ, không phù hợp if arrive hiện tại mở.",
+        "Repairing là V-ing, thiếu trợ động từ và không làm vị ngữ chính.",
+        "Đúng: Can repair là khả năng thực tế nếu linh kiện đến trước trưa, hoàn tất sửa trước giờ đóng."
+      ]
+    },
+    "v320-lr17-p5-14-q1": {
+      "sha": "0c652cdb580675631886a3282014fec42caf5a5b047287fa99a1abc9b2e0ea7a",
+      "why": "Discrepancies between A and B nghĩa những điểm sai lệch giữa xác nhận đơn và hàng giao thực tế.",
+      "reasons": [
+        "Incentives là động lực hoặc ưu đãi, không phải chênh lệch đơn và giao.",
+        "Amenities là tiện ích, không phù hợp so sánh xác nhận với giao thực.",
+        "Accomplishments là thành tựu, không phải sai khác cần báo.",
+        "Đúng: Discrepancies between A and B nghĩa những điểm sai lệch giữa xác nhận đơn và hàng giao thực tế."
+      ]
+    },
+    "v320-lr17-p5-15-q1": {
+      "sha": "df06cf352d1bd35a6f7ffa091b767831e2440d5c2130d115d09b9674393c1d1b",
+      "why": "In case nghĩa phòng khi; giữ biên lai để dự phòng trường hợp cần đổi hàng.",
+      "reasons": [
+        "Đúng: In case nghĩa phòng khi; giữ biên lai để dự phòng trường hợp cần đổi hàng.",
+        "Even though nhượng bộ, không diễn đạt tình huống dự phòng này.",
+        "So far nghĩa tới nay, không nối mệnh đề cần đổi hàng theo nghĩa đề phòng.",
+        "As if nghĩa như thể, không phù hợp hướng dẫn giữ biên lai."
+      ]
+    },
+    "v320-lr17-p5-16-q1": {
+      "sha": "3d3f23ffa2c4ced2871beebbdd8d209410eab2b86ea73bcf4cf74e759362f7d5",
+      "why": "A thorough understanding of là sự hiểu biết kỹ, thorough là tính từ bổ nghĩa understanding.",
+      "reasons": [
+        "Thoroughness là danh từ tính kỹ lưỡng, không làm tính từ trước understanding.",
+        "Thoroughly trạng từ, không trực tiếp mô tả danh từ understanding.",
+        "Đúng: A thorough understanding of là sự hiểu biết kỹ, thorough là tính từ bổ nghĩa understanding.",
+        "Through giới từ hoặc trạng từ qua, không có nghĩa hiểu biết sâu."
+      ]
+    },
+    "v320-lr17-p5-17-q1": {
+      "sha": "d2b42a8efcf52f7f919c902e4b57646b102785e7eae5c7a8340bd6845f5ee888",
+      "why": "Not ... until receipt of nghĩa chưa xử lý cho tới khi nhận đủ tài liệu; despite receipt cũng có thể diễn đạt vẫn không xử lý dù nhận đủ, nên cần thêm ngữ cảnh xác thực.",
+      "reasons": [
+        "Within thường chỉ trong khoảng thời gian, không tự nhiên với receipt of để nêu điều kiện bắt đầu.",
+        "Đúng: Not ... until receipt of nghĩa chưa xử lý cho tới khi nhận đủ tài liệu; despite receipt cũng có thể diễn đạt vẫn không xử lý dù nhận đủ, nên cần thêm ngữ cảnh xác thực.",
+        "Despite chỉ nhượng bộ; không xử lý dù nhận giấy tờ là một tình huống khả dĩ, khác ý dự kiến và tạo lựa chọn cạnh tranh.",
+        "Alongside chỉ cùng với, không diễn đạt ngưỡng bắt đầu xử lý."
+      ]
+    },
+    "v320-lr17-p5-18-q1": {
+      "sha": "2eb8a4237ff1a850bb6c18a8207ed68d1a2dd3de68409c45e4a780c945e54268",
+      "why": "Is phù hợp quy tắc hòa hợp số ít trang trọng của neither of; have been số nhiều và were có thể gặp trong cách hòa hợp theo nghĩa và cách hiểu thời gian, cần chỉnh chủ ngữ.",
+      "reasons": [
+        "Đúng: Is phù hợp quy tắc hòa hợp số ít trang trọng của neither of; have been số nhiều và were có thể gặp trong cách hòa hợp theo nghĩa và cách hiểu thời gian, cần chỉnh chủ ngữ.",
+        "Were có thể được chấp nhận theo hòa hợp số nhiều của neither of trong diễn đạt quá khứ; câu thiếu mốc rõ, nên cần làm chính xác hơn.",
+        "Are being suitable không tự nhiên vì suitable thường chỉ trạng thái, không dùng tiếp diễn ở đây.",
+        "Have been suitable có thể gặp hòa hợp số nhiều theo nghĩa và hiện tại hoàn thành; không nên dùng làm distractor tranh đáp án is."
+      ]
+    },
+    "v320-lr17-p5-19-q1": {
+      "sha": "cf5130028ff6a95f5ef363b2703f2509be38e9b43cb9902a22534d0bec4234ee",
+      "why": "Strengthen là động từ tăng cường, theo aim to + nguyên mẫu, nghĩa nâng khả năng xử lý trò chuyện khó.",
+      "reasons": [
+        "Strongly trạng từ, không tạo động từ sau aims to.",
+        "Đúng: Strengthen là động từ tăng cường, theo aim to + nguyên mẫu, nghĩa nâng khả năng xử lý trò chuyện khó.",
+        "Strong tính từ mạnh, không dùng làm nguyên mẫu sau to.",
+        "Strength danh từ sức mạnh, không phù hợp vị trí động từ."
+      ]
+    },
+    "v320-lr17-p5-20-q1": {
+      "sha": "9fd0f64a034bd8b0d07396dbd1a0052ab27bb7ed7bfd3f4fb4221712e300637c",
+      "why": "Out of service là thành ngữ chỉ thiết bị tạm không hoạt động, thang máy chờ kiểm tra xong.",
+      "reasons": [
+        "Đúng: Out of service là thành ngữ chỉ thiết bị tạm không hoạt động, thang máy chờ kiểm tra xong.",
+        "Out of place nghĩa không đúng chỗ, không chỉ trạng thái hoạt động.",
+        "Out of duty không phải cụm chuẩn nhằm nói thang máy tạm ngừng.",
+        "Out of reach nghĩa ngoài tầm với, không liên quan kiểm tra thang máy."
+      ]
+    },
+    "v320-lr17-p5-21-q1": {
+      "sha": "81a59dd176be3920fc713452d2add42f3e3675e1bf62cdc4726ba572975f48bc",
+      "why": "Delivered at the reception desk là mệnh đề quan hệ bị động rút gọn, chỉ kiện hàng được giao sáng nay.",
+      "reasons": [
+        "Delivering chủ động khiến kiện hàng tự giao, không phù hợp.",
+        "Đúng: Delivered at the reception desk là mệnh đề quan hệ bị động rút gọn, chỉ kiện hàng được giao sáng nay.",
+        "Delivers động từ chia số ít, tạo vị ngữ thừa và sai nghĩa.",
+        "Deliver nguyên mẫu trần, không dùng làm định ngữ bị động."
+      ]
+    },
+    "v320-lr17-p5-22-q1": {
+      "sha": "12485226499214d9a4fe469f94f12eba6f267415aab8904fad63082feb22eb35",
+      "why": "As soon as trong mệnh đề thời gian tương lai dùng hiện tại đơn; flight is confirmed là bị động khi chuyến được xác nhận.",
+      "reasons": [
+        "Đúng: As soon as trong mệnh đề thời gian tương lai dùng hiện tại đơn; flight is confirmed là bị động khi chuyến được xác nhận.",
+        "Will be sau as soon as không dùng cho mệnh đề thời gian tương lai thông thường.",
+        "Would be là điều kiện hoặc tương lai quá khứ, không phù hợp yêu cầu hiện tại.",
+        "Was là quá khứ, không phù hợp thông báo khi có xác nhận về sau."
+      ]
+    },
+    "v320-lr17-p5-23-q1": {
+      "sha": "44b9ce7ac02511d69fdd4aaa31b02db30a1e70eaa8bfb8a4aba30c438e7935ee",
+      "why": "Their final concept nghĩa ý tưởng cuối của họ; dùng từ sở hữu trước danh từ.",
+      "reasons": [
+        "Theirs là đại từ sở hữu độc lập, không bổ nghĩa final concept.",
+        "Them là đại từ tân ngữ, không đứng trước danh từ chỉ sở hữu.",
+        "Đúng: Their final concept nghĩa ý tưởng cuối của họ; dùng từ sở hữu trước danh từ.",
+        "They là chủ ngữ, không dùng chỉ sở hữu."
+      ]
+    },
+    "v320-lr17-p5-24-q1": {
+      "sha": "ff9bfd20f25786f69e71e38acb1fcae089deaa965d02f4f3298dd5c15ac0dcb5",
+      "why": "Evaluate the applications nghĩa đánh giá hồ sơ dựa trên tiêu chí tuyển chọn công bố.",
+      "reasons": [
+        "Deliver nghĩa giao, không diễn đạt xét hồ sơ theo tiêu chí.",
+        "Install nghĩa cài đặt hoặc lắp đặt, không áp dụng hồ sơ.",
+        "Đúng: Evaluate the applications nghĩa đánh giá hồ sơ dựa trên tiêu chí tuyển chọn công bố.",
+        "Borrow nghĩa mượn, không phù hợp nhiệm vụ hội đồng."
+      ]
+    },
+    "v320-lr17-p5-25-q1": {
+      "sha": "1dc7cc06540f4059f42a5f070427fd9e2305abf04e647e63ab6b79f5d09517d9",
+      "why": "Responsible for ensuring nghĩa chịu trách nhiệm đảm bảo việc gì, dùng for + V-ing.",
+      "reasons": [
+        "Responsible to thường nghĩa chịu trách nhiệm trước ai, không theo V-ing chỉ nhiệm vụ.",
+        "Đúng: Responsible for ensuring nghĩa chịu trách nhiệm đảm bảo việc gì, dùng for + V-ing.",
+        "With không thuộc kết cấu responsible khi nêu nhiệm vụ.",
+        "Of không phải giới từ đi với responsible trong cấu trúc này."
+      ]
+    },
+    "v320-lr17-p5-26-q1": {
+      "sha": "1e868b7e1d29a22819884040239a86610409affc828c142eb348069a8aa9c209",
+      "why": "A discussion on là một cuộc thảo luận về; danh từ song song a guided tour và a short presentation.",
+      "reasons": [
+        "Discussed là động từ quá khứ/V3, không song song với hai cụm danh từ đã liệt kê.",
+        "Đúng: A discussion on là một cuộc thảo luận về; danh từ song song a guided tour và a short presentation.",
+        "Discussing it on local transport options dùng it không rõ tham chiếu và cấu trúc không hợp vai trò danh từ liệt kê.",
+        "Discuss nguyên mẫu không tạo bổ ngữ danh từ sau includes trong danh sách."
+      ]
+    },
+    "v320-lr17-p5-27-q1": {
+      "sha": "065237972cdbbdc3f6f2e85ee87da533d77c4d7aa75056c38de76e4d800ceef2",
+      "why": "However đánh dấu tương phản: nhiều người đạt tối thiểu nhưng chỉ hai có kinh nghiệm trước đó.",
+      "reasons": [
+        "Moreover nghĩa hơn nữa, không nêu tương phản với số ít có kinh nghiệm.",
+        "Đúng: However đánh dấu tương phản: nhiều người đạt tối thiểu nhưng chỉ hai có kinh nghiệm trước đó.",
+        "Otherwise nghĩa nếu không, không nối tự nhiên hai nhận định đã nêu.",
+        "Similarly nghĩa tương tự, không chỉ hạn chế về số người."
+      ]
+    },
+    "v320-lr17-p5-28-q1": {
+      "sha": "3a5a12b660a0a9e36892517d8bf4b2373ca1b8f1633530d375193c2367d01d5b",
+      "why": "An inventory of all items nghĩa danh mục kiểm kê tất cả các món trong kho.",
+      "reasons": [
+        "Against nghĩa chống lại hoặc đối chiếu, không tạo cụm danh từ chỉ hàng liệt kê.",
+        "Đúng: An inventory of all items nghĩa danh mục kiểm kê tất cả các món trong kho.",
+        "From chỉ nguồn gốc, không tự nhiên để nêu toàn bộ hàng được kiểm kê.",
+        "Without loại trừ các món, trái complete inventory."
+      ]
+    },
+    "v320-lr17-p5-29-q1": {
+      "sha": "f630df6578c9b6ccc8c73b70adea6c54e2f93738ca0e62ed28f836de2ca6d7d6",
+      "why": "Must diễn đạt nghĩa vụ bắt buộc đeo thẻ hợp lệ, vì đây là điều kiện vào khu hạn chế.",
+      "reasons": [
+        "Might chỉ khả năng, không thể hiện điều kiện bắt buộc.",
+        "Could chỉ khả năng hoặc lời yêu cầu nhẹ, không đủ nghĩa bắt buộc.",
+        "Would là điều kiện hoặc thói quen, không thể hiện quy định vào khu.",
+        "Đúng: Must diễn đạt nghĩa vụ bắt buộc đeo thẻ hợp lệ, vì đây là điều kiện vào khu hạn chế."
+      ]
+    },
+    "v320-lr17-p5-30-q1": {
+      "sha": "f84ec2ffbc3b76a3c23e725fc77e99565954529da85a7631b5ba3315ab1a8703",
+      "why": "Well in advance nghĩa từ rất sớm, nộp trước để đủ thời gian xử lý đơn.",
+      "reasons": [
+        "At random nghĩa ngẫu nhiên, không đảm bảo thời gian xử lý.",
+        "In return nghĩa đổi lại, không chỉ thời hạn nộp.",
+        "Đúng: Well in advance nghĩa từ rất sớm, nộp trước để đủ thời gian xử lý đơn.",
+        "By accident nghĩa tình cờ, không phù hợp chỉ dẫn nộp hồ sơ."
+      ]
+    }
+  }
+}

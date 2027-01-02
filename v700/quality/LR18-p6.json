@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR18",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v340-lr18-p6-01-q1": {
+      "sha": "634d1110fdd2b7c3ed3ec9d608d2c9a3a1e79d31fa2713d1ea17d9726a5d2191",
+      "why": "Consist of nghĩa bao gồm, khảo sát có mười câu và thường mất dưới năm phút.",
+      "reasons": [
+        "Đúng: Consist of nghĩa bao gồm, khảo sát có mười câu và thường mất dưới năm phút.",
+        "Consist in nghĩa bản chất nằm ở điều gì, không liệt kê thành phần khảo sát.",
+        "Consist on không phải kết hợp giới từ chuẩn.",
+        "Consist with ít dùng nghĩa tương hợp, không chỉ số thành phần."
+      ],
+      "evidence": "The survey consists [131] ------- ten questions and usually takes less than five minutes.",
+      "evidenceVi": "Khảo sát gồm [131] mười câu, thường mất dưới năm phút; consist of nghĩa bao gồm."
+    },
+    "v340-lr18-p6-01-q2": {
+      "sha": "f34ed9f118d9f1611bf9c38fc2520696f6d944dd92d14be76bc1f42fda9ea035",
+      "why": "Treated confidentially dùng trạng từ bổ nghĩa treated, nghĩa xử lý phản hồi một cách bảo mật.",
+      "reasons": [
+        "Confidentiality danh từ sự bảo mật, không bổ nghĩa treated ở đây.",
+        "Confide động từ tâm sự, không chỉ cách xử lý phản hồi.",
+        "Đúng: Treated confidentially dùng trạng từ bổ nghĩa treated, nghĩa xử lý phản hồi một cách bảo mật.",
+        "Confidential tính từ; cách nói treated confidential có thể gặp không trang trọng nhưng văn viết chuẩn dùng trạng từ."
+      ],
+      "evidence": "All responses will be treated [132] -------.",
+      "evidenceVi": "Mọi câu trả lời sẽ được xử lý [132]; confidentially là một cách bảo mật."
+    },
+    "v340-lr18-p6-01-q3": {
+      "sha": "f96161ba7516958cf83f17ec10a7b46f273737759a09a31b38206eeab9a13035",
+      "why": "Không cần tên hoặc địa chỉ mở rộng cam kết bảo mật trước bước dùng mã hóa đơn để tham gia.",
+      "reasons": [
+        "Đúng: Không cần tên hoặc địa chỉ mở rộng cam kết bảo mật trước bước dùng mã hóa đơn để tham gia.",
+        "Chuyển chi nhánh năm trước không liên quan ẩn danh khảo sát.",
+        "Không có yêu cầu in hóa đơn màu để nhập mã.",
+        "Việc bán ghế văn phòng không liên quan khảo sát."
+      ],
+      "evidence": "All responses will be treated [132] -------. [133] -------. To participate, please enter the code printed at the bottom of your receipt.",
+      "evidenceVi": "Phản hồi được xử lý bảo mật. [133] Không cần tên/địa chỉ. Nhập mã cuối biên lai để tham gia."
+    },
+    "v340-lr18-p6-01-q4": {
+      "sha": "ac1450767032614c3737b164da00b81209cdd6f1cc8df99e1b4cf2cdffe3b4db",
+      "why": "Will analyse the results nghĩa sẽ phân tích kết quả sau khi khảo sát đóng và công bố kế hoạch cải tiến.",
+      "reasons": [
+        "Analysis danh từ phân tích, không đứng sau will như động từ.",
+        "Analytical tính từ phân tích, không dùng sau will.",
+        "Analysed V3/quá khứ, sau will chủ động cần nguyên mẫu.",
+        "Đúng: Will analyse the results nghĩa sẽ phân tích kết quả sau khi khảo sát đóng và công bố kế hoạch cải tiến."
+      ],
+      "evidence": "our team will [134] ------- the results and publish a summary of planned improvements.",
+      "evidenceVi": "Nhóm sẽ [134] kết quả và công bố tóm tắt cải tiến; analyse là phân tích."
+    },
+    "v340-lr18-p6-02-q1": {
+      "sha": "f9034b520fe847fb0baf23c229c7aac869d88b77b9dfdf9d35b46e1cf8dced24",
+      "why": "Are strongly encouraged to enrol là bị động, nhân viên thường lập tiến độ được khuyến khích mạnh mẽ đăng ký.",
+      "reasons": [
+        "Encouragement danh từ khuyến khích, không tạo mẫu are ... to enrol.",
+        "Encourage nguyên mẫu không đứng sau are trong bị động.",
+        "Encouraging V-ing chủ động khiến nhân viên khuyến khích người khác nhưng thiếu tân ngữ.",
+        "Đúng: Are strongly encouraged to enrol là bị động, nhân viên thường lập tiến độ được khuyến khích mạnh mẽ đăng ký."
+      ],
+      "evidence": "employees who regularly prepare project timelines are strongly [135] ------- to enrol.",
+      "evidenceVi": "Nhân viên thường lập tiến độ được [135] mạnh mẽ đăng ký; encouraged là khuyến khích."
+    },
+    "v340-lr18-p6-02-q2": {
+      "sha": "cc8128307927cf52fd315f879cadc7b4c4bac114f39b7702c4e5776aa2657edf",
+      "why": "Each lasting approximately ninety minutes là cụm phân từ bổ sung thời lượng từng buổi.",
+      "reasons": [
+        "Đúng: Each lasting approximately ninety minutes là cụm phân từ bổ sung thời lượng từng buổi.",
+        "Duration danh từ thời lượng, không tạo cụm sau each thiếu động từ.",
+        "Lasts là động từ hữu hạn; sau dấu phẩy thiếu liên từ sẽ thành lỗi nối mệnh đề.",
+        "Lasted là quá khứ hữu hạn, không phù hợp lịch hiện tại."
+      ],
+      "evidence": "The course includes three live online sessions, each [136] ------- approximately ninety minutes.",
+      "evidenceVi": "Khóa có ba buổi trực tuyến, mỗi buổi [136] khoảng 90 phút; lasting là kéo dài."
+    },
+    "v340-lr18-p6-02-q3": {
+      "sha": "0bf9bcab4c15619c94373133e9930ed02ca9ef607b34d0e4dea8c892ed41cd12",
+      "why": "Cho học viên hỏi đáp từng buổi bổ sung mô tả lớp trực tiếp, trước câu ghi hình cho người vắng.",
+      "reasons": [
+        "Trợ cấp đi lại không liên quan tương tác trong lớp online.",
+        "Sơn lối vào không giải thích buổi học trực tuyến.",
+        "Đúng: Cho học viên hỏi đáp từng buổi bổ sung mô tả lớp trực tiếp, trước câu ghi hình cho người vắng.",
+        "Nhà cung cấp bán thiết bị bếp không liên quan cách học."
+      ],
+      "evidence": "The course includes three live online sessions, each [136] ------- approximately ninety minutes. [137] -------. Recordings of the sessions will be uploaded to the training portal",
+      "evidenceVi": "Khóa có ba buổi trực tuyến, mỗi buổi khoảng 90 phút. [137] Học viên được hỏi. Bản ghi sẽ tải lên cổng đào tạo."
+    },
+    "v340-lr18-p6-02-q4": {
+      "sha": "9ea6c789d8c4b2fe9111e6077bf2e1a4bf50a59e63b0982f55275ed88f7dfcee",
+      "why": "By Friday nghĩa chậm nhất thứ Sáu, hạn đăng ký để giảng viên chuẩn bị.",
+      "reasons": [
+        "Đúng: By Friday nghĩa chậm nhất thứ Sáu, hạn đăng ký để giảng viên chuẩn bị.",
+        "Besides nghĩa ngoài ra hoặc bên cạnh, không chỉ hạn cuối.",
+        "Along chỉ dọc theo, không phù hợp mốc thứ Sáu.",
+        "Among chỉ giữa nhiều đối tượng, không dùng hạn một ngày."
+      ],
+      "evidence": "Please complete the registration form [138] ------- Friday so the instructor can prepare the appropriate materials.",
+      "evidenceVi": "Điền mẫu đăng ký [138] thứ Sáu để chuẩn bị tài liệu; by là chậm nhất."
+    },
+    "v340-lr18-p6-03-q1": {
+      "sha": "fd5a040c53bffaeda7d4ba80e4f08d1a6fb98e8bd82442152018a99999277f7a",
+      "why": "At the request of là thành ngữ theo yêu cầu của sinh viên; on the request of cũng có trong văn bản pháp lý nên cần chỉnh distractor.",
+      "reasons": [
+        "Đúng: At the request of là thành ngữ theo yêu cầu của sinh viên; on the request of cũng có trong văn bản pháp lý nên cần chỉnh distractor.",
+        "On the request of ít thông dụng hơn nhưng có thể nghĩa theo yêu cầu, cạnh tranh với at.",
+        "Over the request of không tạo cụm đúng nghĩa theo yêu cầu.",
+        "In the request of không phải kết cấu thông dụng chỉ theo yêu cầu ai."
+      ],
+      "evidence": "The decision was made [139] ------- the request of students who need a quiet place to study before class.",
+      "evidenceVi": "Quyết định được đưa ra [139] yêu cầu của sinh viên cần chỗ yên tĩnh trước lớp; at the request of là theo yêu cầu."
+    },
+    "v340-lr18-p6-03-q2": {
+      "sha": "acf949ecffed574e0c9d9fad6f20dfae917874db7bc00a82864a7af026cac15a",
+      "why": "As usual là thành ngữ như thường lệ, các dịch vụ khác vẫn hoạt động bình thường.",
+      "reasons": [
+        "Despite usual không hoàn chỉnh, despite cần cụm danh từ.",
+        "Đúng: As usual là thành ngữ như thường lệ, các dịch vụ khác vẫn hoạt động bình thường.",
+        "Than usual cần so sánh hơn phía trước, không có ở đây.",
+        "For usual không phải biểu thức chỉ như thường lệ."
+      ],
+      "evidence": "The library's other services will continue to operate [140] ------- usual.",
+      "evidenceVi": "Dịch vụ khác sẽ hoạt động [140] usual; as usual nghĩa như thường lệ."
+    },
+    "v340-lr18-p6-03-q3": {
+      "sha": "660c4cd749c6a921f4982cddece5b47e4bae93d2d07f69e8992319e40398c382",
+      "why": "Nhắc thẻ thư viện vẫn cần để vào phòng đọc bổ sung quy định không đổi trong giờ mở rộng.",
+      "reasons": [
+        "Đúng: Nhắc thẻ thư viện vẫn cần để vào phòng đọc bổ sung quy định không đổi trong giờ mở rộng.",
+        "Buổi hòa nhạc hết vé tháng Sáu không liên quan lịch đọc.",
+        "In sách giấy tái chế không liên quan điều kiện vào phòng.",
+        "Nhà hàng mới không bổ sung chính sách thư viện."
+      ],
+      "evidence": "The library's other services will continue to operate [140] ------- usual. [141] -------. During the trial period, staff will monitor the number of visitors during the additional hour.",
+      "evidenceVi": "Dịch vụ khác vẫn như lệ. [141] Vẫn cần thẻ thư viện. Nhân viên theo dõi khách trong giờ thêm ở thử nghiệm."
+    },
+    "v340-lr18-p6-03-q4": {
+      "sha": "15cca011c2830ce3bf267618f65df22776cc9696a861f27e06c3ffe012f71866",
+      "why": "Proves successful nghĩa tỏ ra thành công; successful là tính từ bổ ngữ sau prove nghĩa cho thấy.",
+      "reasons": [
+        "Đúng: Proves successful nghĩa tỏ ra thành công; successful là tính từ bổ ngữ sau prove nghĩa cho thấy.",
+        "Succeed động từ thành công không bổ ngữ trực tiếp prove.",
+        "Successfully trạng từ, không mô tả trạng thái sau proves.",
+        "Success danh từ, nếu dùng cần a success; không có mạo từ."
+      ],
+      "evidence": "If the change proves [142] -------, the revised opening time will become permanent in January.",
+      "evidenceVi": "Nếu thay đổi tỏ ra [142], giờ sửa sẽ cố định tháng Một; successful là thành công."
+    },
+    "v340-lr18-p6-04-q1": {
+      "sha": "df50135c03750f1d642ef7d1528bdbe3d29a18e88699ff9963024e7970a7c40b",
+      "why": "A quotation based on ... là báo giá dựa trên thông số, quan hệ bị động rút gọn bổ nghĩa quotation.",
+      "reasons": [
+        "Đúng: A quotation based on ... là báo giá dựa trên thông số, quan hệ bị động rút gọn bổ nghĩa quotation.",
+        "Basing V-ing chủ động, báo giá không tự đặt cơ sở theo cấu trúc này.",
+        "Basic tính từ cơ bản, không dùng basic on.",
+        "Base danh từ hoặc động từ gốc không tạo quan hệ bị động sau quotation."
+      ],
+      "evidence": "We have attached a quotation [143] ------- on the specifications you provided.",
+      "evidenceVi": "Đính kèm báo giá [143] trên thông số bạn cung cấp; based là dựa."
+    },
+    "v340-lr18-p6-04-q2": {
+      "sha": "f5713e1272bfccd639e860844c5e8e659a009cfb98723895d012d2c7b48b57e3",
+      "why": "Make any adjustments to nghĩa thực hiện điều chỉnh về số lượng hay loại giấy trước khi nhận báo giá.",
+      "reasons": [
+        "Adjusting là danh động từ, make any adjusting ít tự nhiên hơn adjustments, nhưng có thể danh hóa hoạt động điều chỉnh trong ngữ cảnh khác.",
+        "Adjust động từ hoặc danh từ hiếm, không phù hợp cụm make any ... to.",
+        "Adjustable tính từ có thể điều chỉnh, thiếu danh từ sau any.",
+        "Đúng: Make any adjustments to nghĩa thực hiện điều chỉnh về số lượng hay loại giấy trước khi nhận báo giá."
+      ],
+      "evidence": "If you would like to make any [144] ------- to the quantity or paper type, please let us know before accepting it.",
+      "evidenceVi": "Nếu muốn thực hiện [144] về số lượng hoặc giấy, báo trước khi nhận; adjustments là điều chỉnh."
+    },
+    "v340-lr18-p6-04-q3": {
+      "sha": "8717eada2390e88e7804c4ee55dcd9cf22be0bfe1791162f5fa0c3b23e90165b",
+      "why": "Đề nghị sửa báo giá miễn phí nối việc cho phép thay số lượng/giấy trước khi xác nhận và bước duyệt.",
+      "reasons": [
+        "Giờ mở căng tin không liên quan sửa báo giá.",
+        "Cải tạo hệ thống sưởi không giải thích quy trình báo giá.",
+        "Kiện ở lễ tân không liên quan thông số in.",
+        "Đúng: Đề nghị sửa báo giá miễn phí nối việc cho phép thay số lượng/giấy trước khi xác nhận và bước duyệt."
+      ],
+      "evidence": "If you would like to make any [144] ------- to the quantity or paper type, please let us know before accepting it. [145] -------. Once we receive your written approval, we will reserve a production slot",
+      "evidenceVi": "Nếu muốn điều chỉnh số lượng/giấy, báo trước nhận. [145] Sẵn lòng sửa báo giá miễn phí. Khi có duyệt viết, giữ lịch sản xuất."
+    },
+    "v340-lr18-p6-04-q4": {
+      "sha": "afb37d9d66504c405732e632d77551fa93ae30fe3b2792aabaed0b808d950d85",
+      "why": "Look forward to working with you nghĩa mong làm việc lại; to là giới từ nên dùng V-ing.",
+      "reasons": [
+        "Worked quá khứ/V3, không hợp sau giới từ to.",
+        "Work dạng gốc không dùng sau look forward to khi diễn đạt hành động.",
+        "Worker danh từ người lao động, không diễn đạt mong làm việc với khách.",
+        "Đúng: Look forward to working with you nghĩa mong làm việc lại; to là giới từ nên dùng V-ing."
+      ],
+      "evidence": "We look forward to [146] ------- with you again.",
+      "evidenceVi": "Chúng tôi mong [146] với bạn lần nữa; working là làm việc."
+    }
+  }
+}

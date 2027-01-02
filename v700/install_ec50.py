@@ -376,6 +376,9 @@ def install(site,root=SRC):
     if (root/'install_reading_p7_completion.py').is_file():
         from install_reading_p7_completion import install as install_reading_p7_completion
         install_reading_p7_completion(site,root)
+    if (root/'install_reading_grammar_completion.py').is_file():
+        from install_reading_grammar_completion import install as install_reading_grammar_completion
+        install_reading_grammar_completion(site,root)
     if (root/'install_vocab_search.py').is_file():
         from install_vocab_search import install as install_vocab_lookup
         install_vocab_lookup(site)
@@ -488,6 +491,9 @@ def publication_paths(root=SRC):
     if (root/'install_reading_p7_completion.py').is_file():
         from install_reading_p7_completion import REPORT as p7_completion_report
         result.add(p7_completion_report)
+    if (root/'install_reading_grammar_completion.py').is_file():
+        from install_reading_grammar_completion import REPORT as grammar_completion_report
+        result.add(grammar_completion_report)
     return result
 
 if __name__=='__main__':

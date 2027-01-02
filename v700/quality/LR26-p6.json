@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR26",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v700-lr26-p6-01-q1": {
+      "sha": "acccb5a7337fcd5ce14f813abaa26f9f57a6f9946e2daa250bef3cce45f3330a",
+      "why": "To restrict access nghĩa hạn chế truy cập tài liệu quảng cáo chưa hoàn chỉnh, phù hợp quy tắc chỉ thành viên hiện tại được mở.",
+      "reasons": [
+        "Renovate nghĩa cải tạo cơ sở vật chất, không chỉ hạn chế quyền truy cập.",
+        "Đúng: To restrict access nghĩa hạn chế truy cập tài liệu quảng cáo chưa hoàn chỉnh, phù hợp quy tắc chỉ thành viên hiện tại được mở.",
+        "Translate nghĩa dịch, không diễn đạt giới hạn quyền.",
+        "Reimburse nghĩa hoàn chi phí, không phù hợp quyền thư mục."
+      ],
+      "evidence": "The adjustment is being made to [131] ------- access to unfinished advertising materials.",
+      "evidenceVi": "Điều chỉnh nhằm [131] quyền truy cập tài liệu quảng cáo chưa hoàn thiện; restrict là hạn chế."
+    },
+    "v700-lr26-p6-01-q2": {
+      "sha": "baf3d8309853c3a3c81b080167b96c1fad4dce3ce55a5fff3f8f6f3a85b91842",
+      "why": "Câu nói dùng danh sách cập nhật quyền cuối tuần giải thích ngay mục đích gửi danh sách thứ Sáu và ảnh hưởng thiếu tên.",
+      "reasons": [
+        "Nộp đơn nghỉ phép qua email không nối danh sách quyền thư mục.",
+        "Mua máy pha cà phê không giải thích cập nhật người được cấp quyền.",
+        "Trình diễn in ở căng tin không liên quan danh sách tên.",
+        "Đúng: Câu nói dùng danh sách cập nhật quyền cuối tuần giải thích ngay mục đích gửi danh sách thứ Sáu và ảnh hưởng thiếu tên."
+      ],
+      "evidence": "Please ask your team leader to submit a list of authorized users by Friday. [132] ------- Anyone whose name is missing from the list",
+      "evidenceVi": "Yêu cầu trưởng nhóm nộp danh sách được phép tới thứ Sáu. [132] Đội CNTT dùng danh sách chỉnh quyền cuối tuần. Ai thiếu tên..."
+    },
+    "v700-lr26-p6-01-q3": {
+      "sha": "2a006ae1b8d1956ee901d182ce23db727e2efbcf14e7122bc093fd8a27411834",
+      "why": "A temporary interruption nghĩa sự gián đoạn tạm thời; temporary là tính từ trước interruption.",
+      "reasons": [
+        "Temporariness là danh từ tính tạm thời, không bổ nghĩa interruption tự nhiên.",
+        "Đúng: A temporary interruption nghĩa sự gián đoạn tạm thời; temporary là tính từ trước interruption.",
+        "Temporarily là trạng từ, không trực tiếp mô tả danh từ interruption.",
+        "Temporize nghĩa trì hoãn, động từ không làm tính từ ở đây."
+      ],
+      "evidence": "Anyone whose name is missing from the list may experience a [133] ------- interruption in access.",
+      "evidenceVi": "Người thiếu tên có thể gặp gián đoạn [133] khi truy cập; temporary là tạm thời."
+    },
+    "v700-lr26-p6-01-q4": {
+      "sha": "c6dfb5caee43109641eb808d4f82fbd4da4ec98ebff8d9de8bb387b7929e17a5",
+      "why": "Respond as quickly as possible dùng trạng từ quickly chỉ cách phản hồi, cấu trúc as ... as possible.",
+      "reasons": [
+        "Đúng: Respond as quickly as possible dùng trạng từ quickly chỉ cách phản hồi, cấu trúc as ... as possible.",
+        "Quickness là danh từ sự nhanh, không bổ nghĩa respond trong cấu trúc.",
+        "Quick thường là tính từ; as quick as possible có thể gặp khẩu ngữ, văn viết dịch vụ nên dùng quickly với respond.",
+        "Quickened là V3/quá khứ, không phù hợp làm trạng từ cách thức."
+      ],
+      "evidence": "Our technicians will respond as [134] ------- as possible.",
+      "evidenceVi": "Kỹ thuật viên sẽ phản hồi [134] hết mức có thể; quickly là nhanh chóng."
+    },
+    "v700-lr26-p6-02-q1": {
+      "sha": "b291dea02868cb6e714b8629394e35f94260855257bc893be078c1fa9f8d1f58",
+      "why": "Covered under warranty là được bảo hành theo điều khoản của nhà sản xuất, áp dụng lỗi khóa kéo.",
+      "reasons": [
+        "Opposite chỉ đối diện, không nói phạm vi bảo hành.",
+        "Đúng: Covered under warranty là được bảo hành theo điều khoản của nhà sản xuất, áp dụng lỗi khóa kéo.",
+        "Among chỉ giữa nhiều mục, không thuộc cụm bảo hành.",
+        "Over chỉ phía trên hoặc vượt quá, không diễn đạt được bảo hành."
+      ],
+      "evidence": "the damage is covered [135] ------- our manufacturer's warranty.",
+      "evidenceVi": "Hư hỏng thuộc phạm vi [135] bảo hành nhà sản xuất; under là theo."
+    },
+    "v700-lr26-p6-02-q2": {
+      "sha": "1c8e0083f6ac97adcb3beed2267883c93e4681928c63e9c60a93666766628b12",
+      "why": "Câu mô tả lều thay thế cùng kích thước và sức chứa hỗ trợ đề nghị đổi mẫu tương đương trước yêu cầu khách đồng ý.",
+      "reasons": [
+        "Đúng: Câu mô tả lều thay thế cùng kích thước và sức chứa hỗ trợ đề nghị đổi mẫu tương đương trước yêu cầu khách đồng ý.",
+        "Quảng cáo giày leo núi mùa đông sau không giải quyết lều lỗi.",
+        "Ảnh dã ngoại công ty không liên quan mẫu thay thế.",
+        "Kệ phòng trưng bày mới không giải thích tính tương đương của lều."
+      ],
+      "evidence": "Instead, we would like to offer you a replacement from our current product range. [136] ------- If you agree, please reply with your current delivery address",
+      "evidenceVi": "Chúng tôi muốn cung cấp món thay từ dòng hiện tại. [136] Mẫu đề nghị cùng kích thước và sức chứa lều cũ. Nếu đồng ý, trả lời địa chỉ hiện tại."
+    },
+    "v700-lr26-p6-02-q3": {
+      "sha": "b2fc53e2dcd37ae2bc5f8450b90e10ee70d965a0a378dd12fa106de02891c0c1",
+      "why": "At no additional cost nghĩa không tốn bất kỳ phí bổ sung nào; additional mô tả cost.",
+      "reasons": [
+        "Additionally là trạng từ, không trực tiếp bổ nghĩa cost sau no.",
+        "Addition danh từ sự bổ sung, không tạo no addition cost chuẩn.",
+        "Add động từ thêm, không làm định ngữ ở đây.",
+        "Đúng: At no additional cost nghĩa không tốn bất kỳ phí bổ sung nào; additional mô tả cost."
+      ],
+      "evidence": "The replacement will be sent at no [137] ------- cost to you.",
+      "evidenceVi": "Hàng thay sẽ gửi không khoản phí [137] nào cho bạn; additional là bổ sung."
+    },
+    "v700-lr26-p6-02-q4": {
+      "sha": "54f07bb9644d7cd20ae1435ff2be6ca4607b6a0aa46769ad5f2a3e996cf4f1dd",
+      "why": "Appreciate your patience nghĩa cảm ơn sự kiên nhẫn trong khi xử lý vấn đề bảo hành.",
+      "reasons": [
+        "Đúng: Appreciate your patience nghĩa cảm ơn sự kiên nhẫn trong khi xử lý vấn đề bảo hành.",
+        "Attendance nghĩa sự tham dự, không phù hợp lời cảm ơn chờ xử lý.",
+        "Revenue nghĩa doanh thu, không liên quan khách chịu bất tiện.",
+        "Inventory là hàng tồn kho, không phải phẩm chất của khách."
+      ],
+      "evidence": "We apologize for the inconvenience and appreciate your [138] ------- while we resolve this matter.",
+      "evidenceVi": "Xin lỗi bất tiện và cảm ơn [138] của bạn trong lúc giải quyết; patience là kiên nhẫn."
+    },
+    "v700-lr26-p6-03-q1": {
+      "sha": "59acad91aa6021a7c6b0554fd634e55a5f7414ef4997a2e4bedc4193c724a33c",
+      "why": "Regularly bổ nghĩa travel, nói người thường xuyên đến văn phòng bằng xe buýt hoặc tàu.",
+      "reasons": [
+        "Regular là tính từ, không bổ nghĩa travel trên mệnh đề chủ động.",
+        "Regularity là danh từ tính đều đặn, không làm trạng từ sau who.",
+        "Đúng: Regularly bổ nghĩa travel, nói người thường xuyên đến văn phòng bằng xe buýt hoặc tàu.",
+        "Regularize là động từ hợp thức hóa, không bổ nghĩa travel."
+      ],
+      "evidence": "those who [139] ------- travel to our offices by bus or train.",
+      "evidenceVi": "Những người [139] đến văn phòng bằng buýt hoặc tàu; regularly là thường xuyên."
+    },
+    "v700-lr26-p6-03-q2": {
+      "sha": "a701c5ed23e6f8413e4df1f4fdbdd54ac92eb8a4ffee0e366966e72b1468dddc",
+      "why": "Câu nói không cần gửi thẻ bản gốc cho nhân sự giải thích yêu cầu tải bản sao và giữ bản gốc để xác minh.",
+      "reasons": [
+        "Buổi hòa nhạc từ thiện không liên quan hồ sơ trợ cấp đi làm.",
+        "Ghế văn phòng mới không nối việc giữ bản thẻ.",
+        "Đúng: Câu nói không cần gửi thẻ bản gốc cho nhân sự giải thích yêu cầu tải bản sao và giữ bản gốc để xác minh.",
+        "Giảm giá đồ uống không liên quan thẻ phương tiện."
+      ],
+      "evidence": "Employees must complete the online application and upload a copy of their monthly transit pass. [140] ------- Please keep the original document",
+      "evidenceVi": "Nhân viên điền đơn online và tải bản sao vé tháng. [140] Không gửi bản gốc cho HR. Hãy giữ bản gốc."
+    },
+    "v700-lr26-p6-03-q3": {
+      "sha": "d501bd5fc683de380ad1f229af5f006f559ad20ec60a684938ae529195a906f1",
+      "why": "Eligible for a grant nghĩa đủ điều kiện hưởng trợ cấp; người hoàn toàn làm từ nhà không đi làm nên không đủ.",
+      "reasons": [
+        "Đúng: Eligible for a grant nghĩa đủ điều kiện hưởng trợ cấp; người hoàn toàn làm từ nhà không đi làm nên không đủ.",
+        "Available nghĩa có mặt hoặc sẵn, không diễn đạt điều kiện pháp lý chương trình này.",
+        "Occupied nghĩa bận hoặc đã sử dụng, không chỉ đủ điều kiện.",
+        "Convincing nghĩa thuyết phục, không mô tả tư cách nhận trợ cấp."
+      ],
+      "evidence": "Employees who work entirely from home are not [141] ------- for this grant.",
+      "evidenceVi": "Người làm hoàn toàn từ nhà không [141] nhận trợ cấp; eligible là đủ điều kiện."
+    },
+    "v700-lr26-p6-03-q4": {
+      "sha": "55ad065877f5f68894f2e7271d5e16d75c8c4ddb404c3ac70732a271ec41da06",
+      "why": "Rather than calling the transit provider diễn đạt thay vì gọi nhà cung cấp phương tiện, hãy liên hệ HR.",
+      "reasons": [
+        "Called quá khứ/V3, không phù hợp thay thế hành động contact hiện tại.",
+        "Callers danh từ người gọi, không tạo đối chiếu hai cách hỏi.",
+        "Đúng: Rather than calling the transit provider diễn đạt thay vì gọi nhà cung cấp phương tiện, hãy liên hệ HR.",
+        "Calls động từ chia ngôi hoặc danh từ số nhiều, không tạo cụm hành động có tân ngữ trực tiếp ở đây."
+      ],
+      "evidence": "For questions, contact Human Resources rather than [142] ------- the transit provider.",
+      "evidenceVi": "Có câu hỏi liên hệ nhân sự thay vì [142] nhà cung cấp phương tiện; calling là gọi."
+    },
+    "v700-lr26-p6-04-q1": {
+      "sha": "f2a2eb6387a82b2b28b2c7eb3370303cb5b8b7ee977a72241d1dd124c3f25e19",
+      "why": "Minimally furnished nghĩa được trang bị nội thất tối thiểu, nên họa sĩ tự mang dụng cụ chuyên môn.",
+      "reasons": [
+        "Minimum danh từ/tính từ tối thiểu, không trực tiếp bổ nghĩa furnished.",
+        "Minimize động từ giảm tối đa, không dùng làm phó từ ở đây.",
+        "Minimal tính từ tối thiểu, không trực tiếp bổ nghĩa furnished theo mẫu này.",
+        "Đúng: Minimally furnished nghĩa được trang bị nội thất tối thiểu, nên họa sĩ tự mang dụng cụ chuyên môn."
+      ],
+      "evidence": "The studio is [143] ------- furnished, so participants must bring their own specialized tools.",
+      "evidenceVi": "Studio trang bị [143], nên người dự mang dụng cụ chuyên môn; minimally là tối thiểu."
+    },
+    "v700-lr26-p6-04-q2": {
+      "sha": "c3c05b241d089e9a557700f7867e0c13b57f57493cad5287198eff9aba82ee20",
+      "why": "Câu nói tổ chức triển lãm công cộng cuối mỗi kỳ lưu trú tạo tiền ngữ cho this exhibition và việc gặp nghệ sĩ.",
+      "reasons": [
+        "Việc sơn lối vào không nêu triển lãm cho This exhibition.",
+        "Số cửa sổ không giới thiệu hoạt động triển lãm.",
+        "Đúng: Câu nói tổ chức triển lãm công cộng cuối mỗi kỳ lưu trú tạo tiền ngữ cho this exhibition và việc gặp nghệ sĩ.",
+        "Lịch sử sản xuất dệt của nhà máy không liên quan khách tới triển lãm."
+      ],
+      "evidence": "Work produced during the residency belongs to the artist. [144] ------- Visitors to this exhibition will be able to meet the artists",
+      "evidenceVi": "Tác phẩm thuộc nghệ sĩ. [144] Quỹ mở triển lãm nhỏ cuối kỳ. Khách triển lãm có thể gặp nghệ sĩ."
+    },
+    "v700-lr26-p6-04-q3": {
+      "sha": "054e8b32e4f60e7171c90bd97b2a8516d378b2188cd7ca32d4f02f3c05abe770",
+      "why": "Can be completed là bị động tình thái, ưu tiên dự án có thể hoàn tất trong thời gian lưu trú.",
+      "reasons": [
+        "Completion danh từ sự hoàn thành, không tạo bị động sau can be.",
+        "Completes động từ chia ngôi, không đứng sau be.",
+        "Completing V-ing tạo tiếp diễn chủ động, sai đối tượng dự án.",
+        "Đúng: Can be completed là bị động tình thái, ưu tiên dự án có thể hoàn tất trong thời gian lưu trú."
+      ],
+      "evidence": "projects that can be [145] ------- within the residency period.",
+      "evidenceVi": "Dự án có thể được [145] trong kỳ lưu trú; completed là hoàn thành."
+    },
+    "v700-lr26-p6-04-q4": {
+      "sha": "9b761ec52939c7530e25bb152964c2a66e2ebc2b4573a94d2a4db142e2a7eb20",
+      "why": "Notified by email nghĩa được thông báo qua email, by chỉ phương tiện liên lạc trước hạn 15 tháng Tám.",
+      "reasons": [
+        "Instead of nghĩa thay vì email, trái cách thông báo nêu ra.",
+        "Đúng: Notified by email nghĩa được thông báo qua email, by chỉ phương tiện liên lạc trước hạn 15 tháng Tám.",
+        "Inside email không tạo phương thức thông báo thành ngữ.",
+        "Among dùng giữa nhiều vật/người, không chỉ phương tiện."
+      ],
+      "evidence": "Successful applicants will be notified [146] ------- email by 15 August.",
+      "evidenceVi": "Ứng viên đạt được thông báo [146] email chậm nhất 15/8; by là qua."
+    }
+  }
+}

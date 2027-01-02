@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "exam": "LR24",
+  "part": 5,
+  "reviewed": 29,
+  "rows": {
+    "v600-lr24-p5-01-q1": {
+      "sha": "eca83c6c84903fbad48655c525e11cd7fbf1ee2c022db84d929140e694a0e4ed",
+      "why": "Innovative approach là phương pháp sáng tạo, dùng tính từ innovative mô tả cách nhà thiết kế giải quyết vấn đề bao bì.",
+      "reasons": [
+        "Innovation là danh từ sự đổi mới, không bổ nghĩa trực tiếp approach theo mẫu này.",
+        "Innovatively là trạng từ, không đứng trước danh từ để mô tả tính chất.",
+        "Đúng: Innovative approach là phương pháp sáng tạo, dùng tính từ innovative mô tả cách nhà thiết kế giải quyết vấn đề bao bì.",
+        "Innovate là động từ đổi mới, không đứng sau her để bổ nghĩa approach."
+      ]
+    },
+    "v600-lr24-p5-02-q1": {
+      "sha": "b99d44a6916d3e81eae20a588eadbb64c2818751cb4c1d1fc105625067b0daf0",
+      "why": "Will have prepared là tương lai hoàn thành, các bàn sẽ được chuẩn bị xong trước lúc khách đến.",
+      "reasons": [
+        "Prepare hiện tại đơn không nhấn hành động hoàn tất trước mốc tương lai.",
+        "Đúng: Will have prepared là tương lai hoàn thành, các bàn sẽ được chuẩn bị xong trước lúc khách đến.",
+        "Were preparing diễn tả đang làm ở quá khứ, không khớp mốc tương lai.",
+        "Had prepared quá khứ hoàn thành, không có mốc quá khứ tương ứng."
+      ]
+    },
+    "v600-lr24-p5-03-q1": {
+      "sha": "fec848feecd63985cf6d0d253bc7a3d8625e7b29c37c8f4413695603c6a69b16",
+      "why": "Be signed by both ... nghĩa biểu mẫu phải được ký bởi cả người đi công tác lẫn trưởng bộ phận.",
+      "reasons": [
+        "Among nghĩa ở giữa nhiều đối tượng, không nêu tác nhân bị động signed.",
+        "Along chỉ dọc theo, không biểu thị người thực hiện ký.",
+        "From chỉ nguồn xuất phát, không chỉ tác nhân trong bị động này.",
+        "Đúng: Be signed by both ... nghĩa biểu mẫu phải được ký bởi cả người đi công tác lẫn trưởng bộ phận."
+      ]
+    },
+    "v600-lr24-p5-04-q1": {
+      "sha": "5db409a7a927fcedf9167356d155c32f82e3ce8d5451b63927157a69551d3b8a",
+      "why": "Because nối mệnh đề nguyên nhân nhu cầu lớp tối cao với kết quả mở thêm một lớp.",
+      "reasons": [
+        "Unless chỉ điều kiện ngoại lệ, không phù hợp việc đã có nhu cầu cao.",
+        "Whereas chỉ đối lập, hai ý có quan hệ nguyên nhân kết quả.",
+        "Đúng: Because nối mệnh đề nguyên nhân nhu cầu lớp tối cao với kết quả mở thêm một lớp.",
+        "Despite chỉ nhượng bộ và cần cụm danh từ, không trực tiếp nối mệnh đề demand ... was."
+      ]
+    },
+    "v600-lr24-p5-05-q1": {
+      "sha": "af1c552d20d13f86cbebbca9874fb4a23664ac4413cc32ad8a3a89e2fbcca3e1",
+      "why": "Meets là hòa hợp số ít trang trọng với neither of the two proposals; meet có thể được chấp nhận trong một số cách dùng, nên cần sửa đề.",
+      "reasons": [
+        "Meeting V-ing không làm vị ngữ hữu hạn duy nhất của câu.",
+        "To meet nguyên mẫu có to không làm động từ chính trong mẫu này.",
+        "Meet dạng số nhiều có thể gặp theo hòa hợp ngữ nghĩa của neither of; cần chỉnh chủ ngữ để tránh tranh đáp án.",
+        "Đúng: Meets là hòa hợp số ít trang trọng với neither of the two proposals; meet có thể được chấp nhận trong một số cách dùng, nên cần sửa đề."
+      ]
+    },
+    "v600-lr24-p5-07-q1": {
+      "sha": "fb22a44974fb929f8d2d817b92e1fc2aef50a978a2ff56ce7a239e82ad660261",
+      "why": "Their own locks chỉ khóa của chính nhân viên, their là từ sở hữu trước cụm danh từ.",
+      "reasons": [
+        "They đại từ chủ ngữ, không bổ nghĩa own locks.",
+        "Đúng: Their own locks chỉ khóa của chính nhân viên, their là từ sở hữu trước cụm danh từ.",
+        "Theirs đại từ sở hữu độc lập, không đứng trước locks.",
+        "Them đại từ tân ngữ, không dùng làm từ sở hữu."
+      ]
+    },
+    "v600-lr24-p5-08-q1": {
+      "sha": "f7d09a50b7bcec72a1898fbafe8bc77b1a6ae2fa3376cef0220df029004e20bf",
+      "why": "Come up with a solution nghĩa nghĩ ra giải pháp trước cuộc họp tiếp theo.",
+      "reasons": [
+        "Run out of nghĩa hết, không tạo giải pháp.",
+        "Look down on nghĩa coi thường, không phù hợp đối tượng solution.",
+        "Đúng: Come up with a solution nghĩa nghĩ ra giải pháp trước cuộc họp tiếp theo.",
+        "Get away from nghĩa thoát khỏi, không diễn đạt việc tìm giải pháp."
+      ]
+    },
+    "v600-lr24-p5-09-q1": {
+      "sha": "9bfe59ba876ad75857fb34a707bdea0e2fe5df3a24e7b7a06aa9abbf2a47be10",
+      "why": "Noticeably thinner than nghĩa mỏng hơn rõ rệt, dùng so sánh hơn thinner giữa hai ấn bản.",
+      "reasons": [
+        "Thinly trạng từ, không tạo so sánh hơn với than và tính từ sau is.",
+        "Đúng: Noticeably thinner than nghĩa mỏng hơn rõ rệt, dùng so sánh hơn thinner giữa hai ấn bản.",
+        "Thinnest so sánh nhất, không đi với than.",
+        "Thin nguyên dạng, thiếu -er trong cấu trúc so sánh."
+      ]
+    },
+    "v600-lr24-p5-10-q1": {
+      "sha": "cd4e4e1f54e9f3e0026d7e1d5a0a1f75c46b7832f7f2738e24acd238a4190040",
+      "why": "Enthusiastically là trạng từ chỉ cách thức, bổ nghĩa spoke about, diễn đạt nói đầy nhiệt tình về lợi ích.",
+      "reasons": [
+        "Enthusiastic tính từ chỉ nhiệt tình, không trực tiếp bổ nghĩa spoke.",
+        "Enthusiast danh từ người đam mê, không chỉ cách nói.",
+        "Enthusiasm danh từ nhiệt huyết, cần giới từ with nếu diễn đạt cách nói.",
+        "Đúng: Enthusiastically là trạng từ chỉ cách thức, bổ nghĩa spoke about, diễn đạt nói đầy nhiệt tình về lợi ích."
+      ]
+    },
+    "v600-lr24-p5-11-q1": {
+      "sha": "9c0872d9109044097b9647ad380ee98796dd70151480129f8ac4866a6e2fe4dc",
+      "why": "Be required to present nghĩa được yêu cầu phải xuất trình thẻ nhận dạng hợp lệ để vào kho lưu trữ.",
+      "reasons": [
+        "Present nguyên mẫu không to không theo cấu trúc be required trực tiếp.",
+        "Đúng: Be required to present nghĩa được yêu cầu phải xuất trình thẻ nhận dạng hợp lệ để vào kho lưu trữ.",
+        "Presenting V-ing không theo mẫu be required to + verb.",
+        "Presented là V3 hoặc quá khứ, không biểu thị hành động phải làm."
+      ]
+    },
+    "v600-lr24-p5-12-q1": {
+      "sha": "8a7e5a59303f93aaf9ba60304416af1be6127cca19037cfa23163acad10bf68f",
+      "why": "Complimentary breakfast là bữa sáng tặng miễn phí, cách diễn đạt quen thuộc trong dịch vụ khách sạn.",
+      "reasons": [
+        "Comparative nghĩa mang tính so sánh, không tạo nghĩa dịch vụ bữa sáng.",
+        "Đúng: Complimentary breakfast là bữa sáng tặng miễn phí, cách diễn đạt quen thuộc trong dịch vụ khách sạn.",
+        "Complementary nghĩa bổ trợ cho nhau, không chỉ ưu đãi miễn phí.",
+        "Compulsory nghĩa bắt buộc, nhưng offers a breakfast cho khách ở lâu diễn đạt ưu đãi tự nguyện chứ không quy định bắt ăn."
+      ]
+    },
+    "v600-lr24-p5-13-q1": {
+      "sha": "18783719e4cfedaeb970a1af095fbb591989936becdbeeea11dab42be5db8f21",
+      "why": "Before sunset nghĩa trước lúc mặt trời lặn, nêu hạn trả xe đạp thuê.",
+      "reasons": [
+        "Đúng: Before sunset nghĩa trước lúc mặt trời lặn, nêu hạn trả xe đạp thuê.",
+        "During chỉ trong khoảng thời gian, không nêu hạn trước một mốc.",
+        "Since chỉ kể từ, không diễn đạt hạn trả xe.",
+        "Toward nghĩa về phía hoặc gần một mốc, không chỉ hạn chót rõ ràng."
+      ]
+    },
+    "v600-lr24-p5-14-q1": {
+      "sha": "9e3070a5425858cd7a2b9624a489d6266ea39e15d6f4f2ac411162894b62138d",
+      "why": "Until nêu mốc giấy báo còn đặt tới khi cầu thang hư được sửa xong.",
+      "reasons": [
+        "Đúng: Until nêu mốc giấy báo còn đặt tới khi cầu thang hư được sửa xong.",
+        "Whether mở câu hỏi gián tiếp chứ không chỉ thời điểm kết thúc.",
+        "Although nhượng bộ, không diễn đạt thời gian giữ biển.",
+        "Because of cần cụm danh từ, không trực tiếp nối mệnh đề đủ chủ vị."
+      ]
+    },
+    "v600-lr24-p5-15-q1": {
+      "sha": "d49f3b59901c2c8172f8abb408cdc8a9f65b56ad3c0f84b347c3f3c477c00d4e",
+      "why": "A thorough analysis of là việc phân tích kỹ các ý kiến khách, analysis đứng sau tính từ thorough.",
+      "reasons": [
+        "Analyze động từ phân tích, không đứng sau a thorough như danh từ.",
+        "Đúng: A thorough analysis of là việc phân tích kỹ các ý kiến khách, analysis đứng sau tính từ thorough.",
+        "Analytical tính từ, thiếu danh từ trung tâm.",
+        "Analytically trạng từ, không thực hiện chức năng danh từ."
+      ]
+    },
+    "v600-lr24-p5-16-q1": {
+      "sha": "ba63bb9b46f7ddd1ce00a91e70933022025a8c58b0fa27e411cad3ebc6afd612",
+      "why": "Whose report là báo cáo của tư vấn viên, whose đại từ quan hệ sở hữu đứng trước danh từ.",
+      "reasons": [
+        "Who chỉ người làm chủ ngữ, không trực tiếp biểu thị report thuộc consultant.",
+        "Đúng: Whose report là báo cáo của tư vấn viên, whose đại từ quan hệ sở hữu đứng trước danh từ.",
+        "Which chỉ vật hoặc lựa chọn, không chỉ sở hữu của người.",
+        "Whom dùng làm tân ngữ, không chỉ report thuộc người đó."
+      ]
+    },
+    "v600-lr24-p5-17-q1": {
+      "sha": "514c56a76e4d668b14314109ef72c9fc92f16238fe501eed00c49dd29177115b",
+      "why": "Accommodate visitors nghĩa đáp ứng nhu cầu khách làm toàn thời gian bằng việc kéo dài giờ mở cửa.",
+      "reasons": [
+        "Withdraw nghĩa rút lại, không diễn đạt phục vụ khách có lịch làm việc.",
+        "Đúng: Accommodate visitors nghĩa đáp ứng nhu cầu khách làm toàn thời gian bằng việc kéo dài giờ mở cửa.",
+        "Replace nghĩa thay thế, không phù hợp mục đích đón khách.",
+        "Overlook nghĩa bỏ qua, trái mục đích thay đổi giờ."
+      ]
+    },
+    "v600-lr24-p5-18-q1": {
+      "sha": "ac16367ff3b96d2923b88a84c7779160849899a72edc356c5f616a3ea0885cb8",
+      "why": "Be programmed to switch off nghĩa được lập trình để tự tắt khi văn phòng trống.",
+      "reasons": [
+        "Switched off V3 không theo trực tiếp programmed để nói chỉ dẫn hành động.",
+        "Switching off V-ing không tạo mẫu be programmed to.",
+        "Đúng: Be programmed to switch off nghĩa được lập trình để tự tắt khi văn phòng trống.",
+        "Switch off nguyên mẫu thiếu to sau programmed."
+      ]
+    },
+    "v600-lr24-p5-19-q1": {
+      "sha": "d3d5f854a38635d16338ab906e7288e831329a00ade3045260873650d48262f6",
+      "why": "Waive the extra fee nghĩa miễn khoản phí bổ sung khi chậm trễ do nhân viên của chính hãng.",
+      "reasons": [
+        "Đúng: Waive the extra fee nghĩa miễn khoản phí bổ sung khi chậm trễ do nhân viên của chính hãng.",
+        "Collect nghĩa thu khoản phí, trái ý miễn khi có lỗi.",
+        "Raise nghĩa tăng phí, không phù hợp điều kiện lỗi nội bộ.",
+        "Charge nghĩa tính phí, không phù hợp việc ưu đãi vì lỗi nội bộ."
+      ]
+    },
+    "v600-lr24-p5-20-q1": {
+      "sha": "8b18d1f3c1e00cc1c99bc76cf9d3851dee4659ac1e1585ccc8e482bc03c3d838",
+      "why": "Nevertheless nghĩa tuy vậy, biểu thị bù đắp điểm yếu kinh nghiệm bán hàng bằng hiểu biết thị trường.",
+      "reasons": [
+        "Therefore nghĩa vì vậy, ít kinh nghiệm không dẫn tới hiểu thị trường tốt.",
+        "Đúng: Nevertheless nghĩa tuy vậy, biểu thị bù đắp điểm yếu kinh nghiệm bán hàng bằng hiểu biết thị trường.",
+        "Moreover nghĩa hơn nữa, thường thêm ý cùng hướng lập luận, không thể hiện tương phản hai nhận xét.",
+        "Similarly nghĩa tương tự, hai đặc điểm không phải tương đồng."
+      ]
+    },
+    "v600-lr24-p5-21-q1": {
+      "sha": "c1cacc3d1c661c4adf1168b84b86c4382108539e985361955bdafbf40731ca5d",
+      "why": "Several discrepancies nghĩa một số sai khác; several cần danh từ đếm được số nhiều trong hồ sơ chi tiêu.",
+      "reasons": [
+        "Discrepantly là trạng từ không trực tiếp chỉ sai lệch sau several.",
+        "Discrepancy danh từ số ít, không theo several.",
+        "Đúng: Several discrepancies nghĩa một số sai khác; several cần danh từ đếm được số nhiều trong hồ sơ chi tiêu.",
+        "Discrepant là tính từ không khớp, thiếu danh từ trung tâm."
+      ]
+    },
+    "v600-lr24-p5-22-q1": {
+      "sha": "92da217316d63359ade7edce35835b3c4dbdc04591576b28235b0b5d9df8d17a",
+      "why": "Held in the main courtyard nghĩa được tổ chức trong sân chính nếu thời tiết cho phép.",
+      "reasons": [
+        "Against chỉ chống lại hoặc dựa vào, không nói địa điểm tổ chức tại sân.",
+        "Through chỉ di chuyển xuyên qua, không chỉ diễn ra trong khu vực.",
+        "Onto chỉ chuyển động lên bề mặt; không phù hợp held chỉ vị trí.",
+        "Đúng: Held in the main courtyard nghĩa được tổ chức trong sân chính nếu thời tiết cho phép."
+      ]
+    },
+    "v600-lr24-p5-23-q1": {
+      "sha": "dd542428e557552aedeceace6717330e0ff42237be1f94ddff5a8cc3f94704be",
+      "why": "Suggest + V-ing diễn đạt đề xuất kéo dài ưu đãi thêm một tuần, dùng extending.",
+      "reasons": [
+        "To extend không theo suggest trực tiếp trong cấu trúc này.",
+        "Extend nguyên mẫu trần, không làm bổ ngữ danh động từ.",
+        "Đúng: Suggest + V-ing diễn đạt đề xuất kéo dài ưu đãi thêm một tuần, dùng extending.",
+        "Extended là V3 hoặc động từ quá khứ, không đứng làm bổ ngữ suggest ở đây."
+      ]
+    },
+    "v600-lr24-p5-24-q1": {
+      "sha": "267468062acb065eb3a1e84bc17cef69034382afa18484cd9ace6263de68bc27",
+      "why": "At short notice nghĩa với thời gian báo trước rất ngắn, phù hợp lịch hẹn hủy đột xuất.",
+      "reasons": [
+        "Length chỉ độ dài, không có cụm at short length nghĩa báo trước ngắn.",
+        "Attention nghĩa chú ý, không tạo thành ngữ chỉ ít thời gian báo trước.",
+        "Distance chỉ khoảng cách, không phù hợp xung đột lịch.",
+        "Đúng: At short notice nghĩa với thời gian báo trước rất ngắn, phù hợp lịch hẹn hủy đột xuất."
+      ]
+    },
+    "v600-lr24-p5-25-q1": {
+      "sha": "53e0a53c285d0252c60b71b881ba3d4b226e8eadef32e1ab007f11209b1ef3d8",
+      "why": "Are kept là hiện tại đơn bị động, tài liệu được lưu trong tủ an toàn tới khi cần.",
+      "reasons": [
+        "Đúng: Are kept là hiện tại đơn bị động, tài liệu được lưu trong tủ an toàn tới khi cần.",
+        "Keeping V-ing, không tạo vị ngữ hữu hạn hoàn chỉnh.",
+        "Have keeping không phải cấu trúc hoàn thành hay tiếp diễn đúng.",
+        "Keep chủ động khiến tài liệu tự giữ thứ gì, sai quan hệ chủ thể."
+      ]
+    },
+    "v600-lr24-p5-26-q1": {
+      "sha": "db168c9832fc8b375e716df4b7e695b2042f4597fb6fb68672b74e20a74ae384",
+      "why": "A concise overview nghĩa tổng quan ngắn gọn, phù hợp đối chiếu detailed analysis.",
+      "reasons": [
+        "Lengthy nghĩa dài, trái với overview thay vì phân tích chi tiết.",
+        "Đúng: A concise overview nghĩa tổng quan ngắn gọn, phù hợp đối chiếu detailed analysis.",
+        "Irrelevant nghĩa không liên quan, không hàm nghĩa tổng quan ngắn hữu ích.",
+        "Redundant nghĩa dư thừa, không phù hợp cách mô tả nội dung tổng quan."
+      ]
+    },
+    "v600-lr24-p5-27-q1": {
+      "sha": "d2d41b462ad72dfdbb9ce1fb70aa824d29dfb188fcda9c712dc03cca08b459f5",
+      "why": "The feasibility of relocation nghĩa tính khả thi của việc dời văn phòng, phụ thuộc ký được hợp đồng thuê.",
+      "reasons": [
+        "Facilitate là động từ tạo thuận lợi, không làm danh từ sau the.",
+        "Feasible là tính từ khả thi, không làm chủ ngữ danh từ của depends.",
+        "Feasibly là trạng từ, không đứng sau the làm danh từ.",
+        "Đúng: The feasibility of relocation nghĩa tính khả thi của việc dời văn phòng, phụ thuộc ký được hợp đồng thuê."
+      ]
+    },
+    "v600-lr24-p5-28-q1": {
+      "sha": "0abf9737a70df41d2ec34763eddd5a9367e7c73be9e8dcd6693c382150d9e47b",
+      "why": "Provided that nghĩa với điều kiện; khách được dùng phiếu nếu đặt online.",
+      "reasons": [
+        "In spite of chỉ nhượng bộ và đi với danh từ/V-ing, không nối mệnh đề trong điều kiện này.",
+        "As well as nghĩa cũng như, không chỉ điều kiện sử dụng phiếu.",
+        "So as to chỉ mục đích và theo nguyên mẫu, không nối they place.",
+        "Đúng: Provided that nghĩa với điều kiện; khách được dùng phiếu nếu đặt online."
+      ]
+    },
+    "v600-lr24-p5-29-q1": {
+      "sha": "d45c27342f393dea5d5af38642500d8f6d9065ebfb2e8d676aa29f99fef28db3",
+      "why": "Retrieve documents nghĩa truy xuất tài liệu, từ khóa là phương thức tìm lại trong hệ thống hồ sơ.",
+      "reasons": [
+        "Discard nghĩa bỏ đi, không phù hợp tìm lại tài liệu bằng từ khóa.",
+        "Đúng: Retrieve documents nghĩa truy xuất tài liệu, từ khóa là phương thức tìm lại trong hệ thống hồ sơ.",
+        "Conceal nghĩa che giấu, trái tiện ích tìm hồ sơ.",
+        "Duplicate nghĩa sao chép, không phải thao tác truy tìm tài liệu được mô tả bằng từ khóa."
+      ]
+    },
+    "v600-lr24-p5-30-q1": {
+      "sha": "3bdfe4d4433435a7bb28158c650057dae1ae2e6b376bccbbac9cf309c27db2b4",
+      "why": "All personal purchases are excluded nghĩa toàn bộ giao dịch mua cá nhân bị loại khỏi hoàn chi phí.",
+      "reasons": [
+        "Much dùng với danh từ không đếm được, purchases ở số nhiều.",
+        "Every cần danh từ đếm được số ít, không đi với purchases.",
+        "Each cần danh từ số ít trực tiếp, không dùng với purchases số nhiều.",
+        "Đúng: All personal purchases are excluded nghĩa toàn bộ giao dịch mua cá nhân bị loại khỏi hoàn chi phí."
+      ]
+    }
+  }
+}

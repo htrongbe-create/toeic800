@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR24",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v600-lr24-p6-01-q1": {
+      "sha": "1eb82a2f0b384fd45fa3dbc7758fb8517c26350c2c9d4b38eb7ddf3f59892225",
+      "why": "Temporarily unavailable nghĩa phòng tạm thời không dùng được do thay cửa sổ, nên lớp chuyển phòng 12.",
+      "reasons": [
+        "Unaware nghĩa không biết, không mô tả phòng không thể sử dụng.",
+        "Unnecessary nghĩa không cần thiết, không diễn đạt đóng phòng sửa cửa.",
+        "Unrelated nghĩa không liên quan, không chỉ việc không dùng được phòng.",
+        "Đúng: Temporarily unavailable nghĩa phòng tạm thời không dùng được do thay cửa sổ, nên lớp chuyển phòng 12."
+      ],
+      "evidence": "The original room is temporarily [131] ------- while its windows are being replaced.",
+      "evidenceVi": "Phòng ban đầu tạm [131] trong khi thay cửa sổ; unavailable là không dùng được."
+    },
+    "v600-lr24-p6-01-q2": {
+      "sha": "5bb09fd4f326828bcbb0d2e7fe9f36d660c69c82d8c81755dbb6c840e0774a61",
+      "why": "Nhân viên lễ tân có thể chỉ đường, tiếp nối vị trí phòng 12 cạnh lễ tân.",
+      "reasons": [
+        "Cửa sổ sản xuất ở nước ngoài không hướng dẫn học viên vào phòng mới.",
+        "Việc giáo viên học năm trước không liên quan đổi phòng.",
+        "Đúng: Nhân viên lễ tân có thể chỉ đường, tiếp nối vị trí phòng 12 cạnh lễ tân.",
+        "Quy định phí nộp đơn không liên quan cách đến lớp."
+      ],
+      "evidence": "Room 12 is on the ground floor beside the main reception area. [132] -------.",
+      "evidenceVi": "Phòng 12 ở tầng trệt cạnh lễ tân chính. [132] Nhân viên lễ tân có thể chỉ đường nếu cần."
+    },
+    "v600-lr24-p6-01-q3": {
+      "sha": "908d0cc69b34c6ddca177f20533ba909285271368d0f614755f6cc18843e0609",
+      "why": "Begin promptly nghĩa bắt đầu đúng giờ; promptly là trạng từ, đến sớm giúp tránh chậm giờ.",
+      "reasons": [
+        "Prompted là phân từ/quá khứ, không bổ nghĩa begin chỉ cách thức.",
+        "Promptness danh từ sự đúng giờ, không dùng trực tiếp sau begin ở nghĩa này.",
+        "Đúng: Begin promptly nghĩa bắt đầu đúng giờ; promptly là trạng từ, đến sớm giúp tránh chậm giờ.",
+        "Prompt tính từ hoặc động từ nhắc, không dùng trực tiếp bổ nghĩa begin trong văn viết chuẩn."
+      ],
+      "evidence": "Please arrive five minutes earlier than usual so that we can begin [133] -------.",
+      "evidenceVi": "Hãy đến sớm năm phút hơn bình thường để có thể bắt đầu [133]; promptly là đúng giờ."
+    },
+    "v600-lr24-p6-01-q4": {
+      "sha": "7b1bb5732bb3d42e09175d17c856c5ace75dc99cbfabd8f05d7f5472f5e42a6b",
+      "why": "Cause inconvenience nghĩa gây bất tiện; thư xin lỗi về bất tiện mà đổi phòng có thể gây ra.",
+      "reasons": [
+        "Attend nghĩa tham dự hoặc phục vụ, không kết hợp inconvenience như tân ngữ trực tiếp ở đây.",
+        "Take nghĩa lấy, không dùng take inconvenience diễn đạt gây bất tiện.",
+        "Đúng: Cause inconvenience nghĩa gây bất tiện; thư xin lỗi về bất tiện mà đổi phòng có thể gây ra.",
+        "Bring up nghĩa nêu chủ đề hoặc nuôi dưỡng, không phù hợp gây bất tiện."
+      ],
+      "evidence": "We apologize for any inconvenience this change may [134] -------.",
+      "evidenceVi": "Xin lỗi vì bất tiện mà thay đổi có thể [134]; cause là gây ra."
+    },
+    "v600-lr24-p6-02-q1": {
+      "sha": "db0d591b0bdbd83491f8b3643cc04f0ea73c54acb7064c0a008ee213baa963ac",
+      "why": "Items will be removed by our staff nghĩa đồ để qua đêm sẽ được nhân viên lấy khỏi tủ và giữ tại lễ tân.",
+      "reasons": [
+        "Installed nghĩa được lắp đặt, không làm với đồ khách bỏ lại qua đêm.",
+        "Displayed nghĩa trưng bày, không phù hợp chính sách dọn tủ.",
+        "Đúng: Items will be removed by our staff nghĩa đồ để qua đêm sẽ được nhân viên lấy khỏi tủ và giữ tại lễ tân.",
+        "Borrowed nghĩa mượn, không diễn đạt xử lý đồ bỏ quên."
+      ],
+      "evidence": "Items left overnight will be [135] ------- by our staff and stored at reception for seven days.",
+      "evidenceVi": "Đồ để qua đêm sẽ được [135] bởi nhân viên và giữ lễ tân bảy ngày; removed là dọn khỏi tủ."
+    },
+    "v600-lr24-p6-02-q2": {
+      "sha": "e1931477ca93f8f70b3c2d14fcedfee891731cd0f07a15b5e397ba1a54d1c52e",
+      "why": "Yêu cầu liên hệ lễ tân khi nghi bỏ quên đồ dẫn tới bước mô tả vật trước khi nhận lại.",
+      "reasons": [
+        "Đúng: Yêu cầu liên hệ lễ tân khi nghi bỏ quên đồ dẫn tới bước mô tả vật trước khi nhận lại.",
+        "Tháng giới thiệu tủ không liên quan quy trình tìm đồ.",
+        "Mức hội phí theo tuổi không giải thích cách nhận đồ.",
+        "Giờ hồ bơi không liên quan trả vật bỏ quên."
+      ],
+      "evidence": "[136] -------. You will need to describe the item's appearance before it can be returned to you.",
+      "evidenceVi": "[136] Liên hệ lễ tân nếu nghi bỏ quên. Bạn cần mô tả hình dáng món đồ trước khi nhận lại."
+    },
+    "v600-lr24-p6-02-q3": {
+      "sha": "7513acbfd7e3a50565ed7f6ee305f42ba1fcbed3153d2c4b750ed63f479d7a39",
+      "why": "Make sure that nghĩa đảm bảo rằng; khách cần kiểm tra tủ trống trước rời trung tâm.",
+      "reasons": [
+        "Do sure không phải thành ngữ chuẩn để yêu cầu đảm bảo.",
+        "Đúng: Make sure that nghĩa đảm bảo rằng; khách cần kiểm tra tủ trống trước rời trung tâm.",
+        "Take sure không tạo kết cấu động từ cố định.",
+        "Get sure không phải thành ngữ chuẩn trong hướng dẫn này."
+      ],
+      "evidence": "Please [137] ------- sure that your locker is empty when you leave.",
+      "evidenceVi": "Xin [137] sure tủ trống khi rời đi; make sure là đảm bảo."
+    },
+    "v600-lr24-p6-02-q4": {
+      "sha": "9d71555c626e2dd7af55e0a2f3ed595c9c7ae2e612f129bf461cd08981adc861",
+      "why": "Be held responsible for nghĩa bị quy trách nhiệm về; trung tâm không chịu trách nhiệm đồ quý bị bỏ không trông.",
+      "reasons": [
+        "Responsibly trạng từ chỉ cách thức, không làm bổ ngữ trạng thái held.",
+        "Đúng: Be held responsible for nghĩa bị quy trách nhiệm về; trung tâm không chịu trách nhiệm đồ quý bị bỏ không trông.",
+        "Responsibility danh từ sự trách nhiệm, không dùng sau held theo mẫu này.",
+        "Respond động từ phản hồi, không tạo cụm bị giữ trách nhiệm."
+      ],
+      "evidence": "The center cannot be held [138] ------- for valuables left unattended.",
+      "evidenceVi": "Trung tâm không thể bị [138] về đồ quý không người trông; responsible nghĩa chịu trách nhiệm."
+    },
+    "v600-lr24-p6-03-q1": {
+      "sha": "736380a5046430cd954377dfdbcbc897d2df33364d27d2ef4afcf1a9ee4a508e",
+      "why": "Preparing ... and handling ... là hai V-ing song song sau responsible for, chuẩn bị phòng và xử lý câu hỏi.",
+      "reasons": [
+        "Handled V3/quá khứ không thể song song V-ing preparing sau for.",
+        "Handles là động từ chia ngôi, không làm bổ ngữ giới từ.",
+        "Handle nguyên mẫu không theo responsible for trong mẫu này.",
+        "Đúng: Preparing ... and handling ... là hai V-ing song song sau responsible for, chuẩn bị phòng và xử lý câu hỏi."
+      ],
+      "evidence": "The successful candidate will be responsible for preparing meeting rooms and [139] ------- inquiries from visitors.",
+      "evidenceVi": "Người trúng tuyển chịu trách nhiệm chuẩn bị phòng và [139] câu hỏi khách; handling là xử lý."
+    },
+    "v600-lr24-p6-03-q2": {
+      "sha": "0b8fc122ab3b84c94e6c8d5f2dc8bca1e80eae870878089bbe49ef244fd295aa",
+      "why": "Desirable but not essential nghĩa kinh nghiệm phục vụ khách là lợi thế nhưng không bắt buộc.",
+      "reasons": [
+        "Visible nghĩa nhìn thấy được, không đối chiếu cần kinh nghiệm.",
+        "Đúng: Desirable but not essential nghĩa kinh nghiệm phục vụ khách là lợi thế nhưng không bắt buộc.",
+        "Accurate nghĩa chính xác, không nói mức cần thiết của kinh nghiệm.",
+        "Temporary nghĩa tạm thời, không đối chiếu với desirable trong yêu cầu tuyển."
+      ],
+      "evidence": "Previous experience in customer service is desirable but not [140] -------.",
+      "evidenceVi": "Kinh nghiệm dịch vụ khách được mong muốn nhưng không [140]; essential là thiết yếu."
+    },
+    "v600-lr24-p6-03-q3": {
+      "sha": "e32558c01a7ccf8d5848c8c636aa557e6b450df29fd3305afc1f87c4d764bfd5",
+      "why": "Câu nêu đào tạo tại chỗ giải thích hợp lý vì sao kinh nghiệm trước đây không bắt buộc.",
+      "reasons": [
+        "Đúng: Câu nêu đào tạo tại chỗ giải thích hợp lý vì sao kinh nghiệm trước đây không bắt buộc.",
+        "Việc sửa mặt bãi đỗ xe không liên quan điều kiện tuyển trợ lý sự kiện.",
+        "Báo cáo thường niên không giải thích yêu cầu kinh nghiệm.",
+        "Cuộc họp bị hủy hôm qua không nối hướng dẫn tuyển dụng."
+      ],
+      "evidence": "Previous experience in customer service is desirable but not [140] -------. [141] -------. To apply, send a résumé and a brief cover letter",
+      "evidenceVi": "Kinh nghiệm có lợi nhưng không thiết yếu. [141] Có đào tạo tại chỗ. Để ứng tuyển, gửi CV và thư ngắn."
+    },
+    "v600-lr24-p6-03-q4": {
+      "sha": "8a22f2694b9fbd9044953c4e8eb5c155f9376f65024a431c35cfdea4dd9fb68d",
+      "why": "The following week nghĩa tuần tiếp theo, phỏng vấn được tổ chức sau hạn nộp đơn.",
+      "reasons": [
+        "Followed V3 hoặc quá khứ không trực tiếp mô tả week trong cụm này.",
+        "Follow động từ nguyên mẫu không làm tính từ thời gian.",
+        "Follows động từ chia ngôi, không đứng giữa the và week.",
+        "Đúng: The following week nghĩa tuần tiếp theo, phỏng vấn được tổ chức sau hạn nộp đơn."
+      ],
+      "evidence": "Interviews will be held the [142] ------- week.",
+      "evidenceVi": "Phỏng vấn sẽ diễn ra tuần [142]; following là kế tiếp."
+    },
+    "v600-lr24-p6-04-q1": {
+      "sha": "0f7d72a81ed0f7f85d990a19b707654be78047c37fef92bd9baf59880473bd8d",
+      "why": "Will not be affected là tương lai bị động, đặt chỗ đã có không bị ảnh hưởng bởi bảo trì.",
+      "reasons": [
+        "Effective tính từ có hiệu lực/hiệu quả, không thể nghĩa đặt chỗ bị tác động.",
+        "Affecting V-ing tạo tiếp diễn chủ động, không phù hợp chủ ngữ reservations.",
+        "Đúng: Will not be affected là tương lai bị động, đặt chỗ đã có không bị ảnh hưởng bởi bảo trì.",
+        "Effectively là trạng từ, thiếu phân từ sau be."
+      ],
+      "evidence": "Existing reservations will not be [143] -------.",
+      "evidenceVi": "Các đặt chỗ hiện tại sẽ không bị [143]; affected là ảnh hưởng."
+    },
+    "v600-lr24-p6-04-q2": {
+      "sha": "cdcaf96c1d84b536126afae48ac7fb3d644afbf3e49a4fcc5fedbb581967ac2f",
+      "why": "Đề nghị gọi đường dây 24 giờ nếu cần gấp bổ sung phương án hỗ trợ khi hệ thống offline.",
+      "reasons": [
+        "Màu vải ghế không liên quan gián đoạn đặt chỗ.",
+        "Đúng: Đề nghị gọi đường dây 24 giờ nếu cần gấp bổ sung phương án hỗ trợ khi hệ thống offline.",
+        "Lịch sử mở văn phòng không giải thích cách được hỗ trợ lúc bảo trì.",
+        "Việc thay thẻ nhân viên không liên quan khách đặt ghế."
+      ],
+      "evidence": "However, you will be unable to make new bookings during this period. [144] -------.",
+      "evidenceVi": "Tuy nhiên, không đặt mới trong khoảng này. [144] Cần gấp gọi đường dây 24 giờ."
+    },
+    "v600-lr24-p6-04-q3": {
+      "sha": "679b268b3fa7050767e5f8ec01ea0c60578965534f594e891162881b9520cc54",
+      "why": "More accurately là so sánh hơn trạng từ, mô tả hệ thống hiển thị tình trạng ghế chính xác hơn.",
+      "reasons": [
+        "Accuracies danh từ số nhiều, không trực tiếp bổ nghĩa display.",
+        "Accurate tính từ, không bổ nghĩa cách hiển thị của động từ.",
+        "Đúng: More accurately là so sánh hơn trạng từ, mô tả hệ thống hiển thị tình trạng ghế chính xác hơn.",
+        "Accuracy danh từ độ chính xác, cần giới từ with để chỉ cách hiển thị."
+      ],
+      "evidence": "the website will display seat availability more [145] -------.",
+      "evidenceVi": "Website sẽ hiển thị ghế còn trống [145] hơn; accurately là chính xác."
+    },
+    "v600-lr24-p6-04-q4": {
+      "sha": "9ce6f0937e133c936b61f5d803ee68e8329b5aa1f285e1825e861478864a3773",
+      "why": "Look forward to serving you again nghĩa mong được phục vụ bạn lại; to là giới từ theo V-ing.",
+      "reasons": [
+        "Serve nguyên mẫu không dùng sau giới từ to trong look forward to.",
+        "Served là V3 hoặc quá khứ, không tạo danh động từ sau to.",
+        "Service danh từ dịch vụ hoặc động từ bảo dưỡng, không diễn đạt phục vụ khách trong mẫu này.",
+        "Đúng: Look forward to serving you again nghĩa mong được phục vụ bạn lại; to là giới từ theo V-ing."
+      ],
+      "evidence": "look forward to [146] ------- you again online.",
+      "evidenceVi": "Mong [146] bạn trực tuyến lần nữa; serving là phục vụ."
+    }
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "exam": "LR26",
+  "part": 5,
+  "reviewed": 30,
+  "rows": {
+    "v700-lr26-p5-01-q1": {
+      "sha": "eeda0cfe7f4e36cb278ec38bda96da367cabe13ffbcb0bca65db77fb2964d5ea",
+      "why": "The one with the lower labor charge thay cho một báo giá trong hai, hòa hợp với includes số ít.",
+      "reasons": [
+        "Those đại từ số nhiều, không phù hợp chỉ một trong hai báo giá và includes số ít.",
+        "The ones thay cho nhiều báo giá, nhưng chỉ báo giá mức nhân công thấp hơn và động từ số ít.",
+        "Them đại từ tân ngữ, không làm chủ ngữ của includes.",
+        "Đúng: The one with the lower labor charge thay cho một báo giá trong hai, hòa hợp với includes số ít."
+      ]
+    },
+    "v700-lr26-p5-02-q1": {
+      "sha": "2ea37264c403113845e6f4aa2b7051e879d6e1446a7209711e25bf0e4e5824fa",
+      "why": "Written confirmation of compliance là xác nhận bằng văn bản về việc tòa nhà tuân thủ tiêu chuẩn.",
+      "reasons": [
+        "Confirming V-ing chỉ xác nhận, không tự nhiên làm danh từ sau written trong cụm này.",
+        "Đúng: Written confirmation of compliance là xác nhận bằng văn bản về việc tòa nhà tuân thủ tiêu chuẩn.",
+        "Confirmed quá khứ/V3 hoặc tính từ, thiếu danh từ trung tâm.",
+        "Confirm động từ nguyên mẫu, không làm tân ngữ received written."
+      ]
+    },
+    "v700-lr26-p5-03-q1": {
+      "sha": "28688290282cd4b815b439ef7c235372fa6b8c7d715316fd58383da62c32b7db",
+      "why": "Keep something on record nghĩa giữ chính thức trong hồ sơ; cổng lưu đơn đã nộp năm năm.",
+      "reasons": [
+        "Onto chỉ chuyển động lên bề mặt, không tạo thành ngữ lưu hồ sơ.",
+        "Above chỉ ở phía trên, không thuộc cụm lưu trữ.",
+        "Đúng: Keep something on record nghĩa giữ chính thức trong hồ sơ; cổng lưu đơn đã nộp năm năm.",
+        "Across chỉ xuyên qua phạm vi, không theo record ở nghĩa lưu hồ sơ."
+      ]
+    },
+    "v700-lr26-p5-04-q1": {
+      "sha": "d303f2ff07db1dd12ef16a9e7786a6a72147975e8cac706face76a96793034b5",
+      "why": "Which mở mệnh đề quan hệ không hạn định chỉ phòng đào tạo nhìn ra sân.",
+      "reasons": [
+        "That không dùng trong mệnh đề quan hệ không hạn định có dấu phẩy.",
+        "Who chỉ người, training room là vật hoặc không gian.",
+        "Whose biểu thị sở hữu và cần danh từ theo sau.",
+        "Đúng: Which mở mệnh đề quan hệ không hạn định chỉ phòng đào tạo nhìn ra sân."
+      ]
+    },
+    "v700-lr26-p5-05-q1": {
+      "sha": "cc469b1a753c830f55222fe31d86dcb108cb38a24e7d97d2df87f0e0f9fb4880",
+      "why": "Become mixed up with nghĩa bị trộn lẫn với biểu mẫu của nhân viên khác, nên cần phong bì riêng.",
+      "reasons": [
+        "Đúng: Become mixed up with nghĩa bị trộn lẫn với biểu mẫu của nhân viên khác, nên cần phong bì riêng.",
+        "Taken over nghĩa bị tiếp quản, không diễn đạt lẫn giấy tờ.",
+        "Carried out nghĩa thực hiện, không dùng giấy tờ bị làm lẫn.",
+        "Turned on nghĩa được bật, không chỉ trộn lẫn hồ sơ."
+      ]
+    },
+    "v700-lr26-p5-06-q1": {
+      "sha": "9f61661c9612de68adeb93193de2881169c8e29dd44953d444401429c115f2f5",
+      "why": "Had shortlisted quá khứ hoàn thành, công ty đã sàng lọc ba ứng viên trước thời điểm phỏng vấn hôm qua.",
+      "reasons": [
+        "Will shortlist tương lai, không phù hợp mốc phỏng vấn hôm qua.",
+        "Đúng: Had shortlisted quá khứ hoàn thành, công ty đã sàng lọc ba ứng viên trước thời điểm phỏng vấn hôm qua.",
+        "Shortlists hiện tại đơn không diễn đạt việc đã hoàn tất trước mốc quá khứ.",
+        "Will have shortlisted là tương lai hoàn thành, trái mốc hôm qua."
+      ]
+    },
+    "v700-lr26-p5-07-q1": {
+      "sha": "18a111555a27c5c027ac306b52f2a7aa7f62a87e9b0a4a2f15a184a7443cf71d",
+      "why": "Formal approval là phê duyệt chính thức của ban điều hành; formal bổ nghĩa danh từ approval.",
+      "reasons": [
+        "Formalize là động từ chính thức hóa, không bổ nghĩa approval.",
+        "Formality danh từ thủ tục, không tự nhiên đứng như tính từ trước approval.",
+        "Đúng: Formal approval là phê duyệt chính thức của ban điều hành; formal bổ nghĩa danh từ approval.",
+        "Formally là trạng từ, không trực tiếp bổ nghĩa danh từ."
+      ]
+    },
+    "v700-lr26-p5-08-q1": {
+      "sha": "51bff14f3f254eda7a61b691d4f9e9f80125d5e85b532998f3d0433b2cb7396d",
+      "why": "A duplicate là bản trùng lặp; hóa đơn thứ hai giống hệt cho cùng dịch vụ được ghi là bản trùng.",
+      "reasons": [
+        "Đúng: A duplicate là bản trùng lặp; hóa đơn thứ hai giống hệt cho cùng dịch vụ được ghi là bản trùng.",
+        "Deposit là khoản cọc, không chỉ hóa đơn trùng.",
+        "Discount nghĩa giảm giá, không phù hợp việc nộp hai hóa đơn giống nhau.",
+        "Deficit là thiếu hụt, không chỉ bản sao bị gửi lặp."
+      ]
+    },
+    "v700-lr26-p5-09-q1": {
+      "sha": "c0e442fc8180ecf1495ca3a5e8e3c7c71a0741199b016e2f4b4c4237472509f4",
+      "why": "Must be stored là bị động với tình thái, tranh phải được giữ tránh ánh nắng trực tiếp.",
+      "reasons": [
+        "Have storing không phải cấu trúc với must hợp ngữ pháp.",
+        "Đúng: Must be stored là bị động với tình thái, tranh phải được giữ tránh ánh nắng trực tiếp.",
+        "Stored V3 cần be sau must để tạo bị động.",
+        "Store nguyên mẫu chủ động làm tranh tự lưu trữ vật khác."
+      ]
+    },
+    "v700-lr26-p5-10-q1": {
+      "sha": "0f9c4e4171e652ec9b37d913137a6b14f5ad3025b298f95b66a3cbfb35b3b104",
+      "why": "Until nêu mốc dùng lối tạm cho đến khi thiết bị kiểm soát vào cửa được thử và duyệt.",
+      "reasons": [
+        "In case of dùng trước danh từ dự phòng, không nối mệnh đề đã kiểm tra.",
+        "Throughout chỉ suốt một thời kỳ, không đứng trước mệnh đề thời gian kiểu này.",
+        "Despite là giới từ nhượng bộ, không trực tiếp nối mệnh đề đủ chủ vị.",
+        "Đúng: Until nêu mốc dùng lối tạm cho đến khi thiết bị kiểm soát vào cửa được thử và duyệt."
+      ]
+    },
+    "v700-lr26-p5-11-q1": {
+      "sha": "b42faa9c588331f1dc2f04a50e3155697e83e774518616bfef683f65f74348e9",
+      "why": "Very little information nghĩa rất ít thông tin; information không đếm được, phù hợp giới hạn chia sẻ tài liệu nhạy cảm.",
+      "reasons": [
+        "Đúng: Very little information nghĩa rất ít thông tin; information không đếm được, phù hợp giới hạn chia sẻ tài liệu nhạy cảm.",
+        "A couple of cần danh từ đếm được số nhiều, không đi với information.",
+        "Several dùng danh từ đếm được số nhiều, không phù hợp.",
+        "Very few chỉ rất ít món đếm được, information không đếm được."
+      ]
+    },
+    "v700-lr26-p5-12-q1": {
+      "sha": "fdc6ef8a68692fca14694490f8e950e0e9087d48d95a7a4b4587c6b44d3c8077",
+      "why": "Consulted about the proposed revisions nghĩa được tham vấn về các thay đổi đề xuất của bảng điều khiển.",
+      "reasons": [
+        "Amongst chỉ giữa nhiều người, không nối consulted với chủ đề asked.",
+        "Onto chỉ hướng lên một bề mặt, không đi với consult về chủ đề.",
+        "Đúng: Consulted about the proposed revisions nghĩa được tham vấn về các thay đổi đề xuất của bảng điều khiển.",
+        "Beneath chỉ dưới vị trí, không diễn đạt nội dung tham vấn."
+      ]
+    },
+    "v700-lr26-p5-13-q1": {
+      "sha": "adfa769c0366a286347520b6853b489dfd393e0d5ca1d1bb77a77fe1be043881",
+      "why": "Around the clock là thành ngữ 24 giờ mỗi ngày, kể cả ngày lễ quốc gia.",
+      "reasons": [
+        "Under the clock nghĩa dưới đồng hồ nếu hiểu địa điểm, không chỉ dịch vụ liên tục.",
+        "Đúng: Around the clock là thành ngữ 24 giờ mỗi ngày, kể cả ngày lễ quốc gia.",
+        "Against the clock nghĩa chạy đua với thời gian, không nói luôn sẵn dịch vụ.",
+        "Off the clock nghĩa ngoài giờ làm, không tương đương 24 giờ."
+      ]
+    },
+    "v700-lr26-p5-14-q1": {
+      "sha": "674dd2b5fb86a377ecc9a30556507e59d51522b6500f8a63d1a99eb2f8eb083e",
+      "why": "Rather than contacting each client individually nghĩa thay vì liên hệ từng khách, quản trị viên dùng thông báo chung.",
+      "reasons": [
+        "Contacting to sai vì contact nhận tân ngữ trực tiếp, không thêm to.",
+        "Was contacting là cấu trúc hữu hạn thiếu chủ ngữ sau rather than.",
+        "Contacted V3/quá khứ không tạo cụm hành động thay thế trước dấu phẩy.",
+        "Đúng: Rather than contacting each client individually nghĩa thay vì liên hệ từng khách, quản trị viên dùng thông báo chung."
+      ]
+    },
+    "v700-lr26-p5-15-q1": {
+      "sha": "4e1515df497cbe0d4d6646782e2b47e629c89f4d7c05d306f976476b74ea94be",
+      "why": "So clearly that ... nghĩa giải thích rõ tới mức cả người dùng lần đầu theo được, clearly là trạng từ.",
+      "reasons": [
+        "Clarity là danh từ độ rõ, không bổ nghĩa explained.",
+        "Clarify động từ làm rõ, không theo so ở vị trí chỉ cách.",
+        "Clear là tính từ, không phải trạng từ chuẩn mô tả cách explained.",
+        "Đúng: So clearly that ... nghĩa giải thích rõ tới mức cả người dùng lần đầu theo được, clearly là trạng từ."
+      ]
+    },
+    "v700-lr26-p5-16-q1": {
+      "sha": "bce528b4688a8a64f7c7d45819c65e72d1e4107daf2382496c5f44b8da1b0ae7",
+      "why": "So that nối mệnh đề mục đích, nộp mẫu đổi địa chỉ để hóa đơn sau đi đúng chi nhánh.",
+      "reasons": [
+        "Now that nêu nguyên nhân vì giờ đã xảy ra, không chỉ mục đích việc nộp mẫu.",
+        "Đúng: So that nối mệnh đề mục đích, nộp mẫu đổi địa chỉ để hóa đơn sau đi đúng chi nhánh.",
+        "As if nghĩa như thể, không thể hiện mục đích thực tế.",
+        "Whereas chỉ đối lập, không phù hợp quy trình đổi địa chỉ."
+      ]
+    },
+    "v700-lr26-p5-17-q1": {
+      "sha": "d7c77219319f128ef64103e546a69778427d3ab5db4c3ec8a21954e85c003780",
+      "why": "Simultaneous interpretation nghĩa phiên dịch đồng thời buổi khai mạc sang ba ngôn ngữ.",
+      "reasons": [
+        "Interpreted V3 hoặc quá khứ, không làm danh từ sau simultaneous.",
+        "Interpreter chỉ người phiên dịch, không tự nhiên trong cụm of ceremony khi nói hoạt động đồng thời.",
+        "Interpret động từ phiên dịch, không làm danh từ sau tính từ.",
+        "Đúng: Simultaneous interpretation nghĩa phiên dịch đồng thời buổi khai mạc sang ba ngôn ngữ."
+      ]
+    },
+    "v700-lr26-p5-18-q1": {
+      "sha": "07178d68a988600d36ba77413cd2b9aea96ee259aa02b7f31b7220c1cf1bf6f6",
+      "why": "Every visitor là chủ ngữ số ít, dùng is required to wear để nêu bắt buộc đội mũ.",
+      "reasons": [
+        "Have không tạo bị động với chủ ngữ số ít và required.",
+        "Be dạng nguyên mẫu, không có trợ động từ tình thái hoặc cấu trúc giả định để đứng ở vị ngữ.",
+        "Đúng: Every visitor là chủ ngữ số ít, dùng is required to wear để nêu bắt buộc đội mũ.",
+        "Are động từ be số nhiều, không hợp every visitor số ít."
+      ]
+    },
+    "v700-lr26-p5-19-q1": {
+      "sha": "37fbf9ee2d9ba00f06a8473dda301d30498b98f2bb2a3f25ada904913dc47117",
+      "why": "Fasten something to nghĩa buộc cố định; công nhân dùng thêm dây để gắn biển khỏi đổ.",
+      "reasons": [
+        "Estimated nghĩa ước tính, không diễn đạt gắn biển lên hàng rào.",
+        "Đúng: Fasten something to nghĩa buộc cố định; công nhân dùng thêm dây để gắn biển khỏi đổ.",
+        "Released nghĩa thả ra, trái ý giữ biển cố định.",
+        "Exchanged nghĩa trao đổi, không dùng với dụng cụ cố định như dây đai."
+      ]
+    },
+    "v700-lr26-p5-20-q1": {
+      "sha": "66154b751cf2d55ffbd722f763dadeb62253c86bc2faaec112adac6b36e8be28",
+      "why": "Would not have obtained là hệ quả loại ba, nếu máy được hiệu chuẩn trước thử nghiệm thì đã không thu số đo bất nhất.",
+      "reasons": [
+        "Do not obtain hiện tại đơn, không làm hệ quả giả định quá khứ.",
+        "Had not obtained quá khứ hoàn thành không phải mẫu hệ quả điều kiện loại ba chuẩn.",
+        "Đúng: Would not have obtained là hệ quả loại ba, nếu máy được hiệu chuẩn trước thử nghiệm thì đã không thu số đo bất nhất.",
+        "Will not obtain tương lai có thật, trái điều kiện giả định quá khứ."
+      ]
+    },
+    "v700-lr26-p5-21-q1": {
+      "sha": "8ee673492f3d37168cda3af73272cc015890e72713cf0d5cc1c8cec6787ffbe3",
+      "why": "Signs of tampering nghĩa dấu hiệu bị can thiệp trái phép; niêm phong vỡ khi mở giúp khách phát hiện.",
+      "reasons": [
+        "Đúng: Signs of tampering nghĩa dấu hiệu bị can thiệp trái phép; niêm phong vỡ khi mở giúp khách phát hiện.",
+        "Hospitality nghĩa lòng hiếu khách, không liên quan dấu vết mở bao.",
+        "Enrollment nghĩa ghi danh, không diễn đạt can thiệp bao bì.",
+        "Recruitment nghĩa tuyển dụng, không liên quan kiểm tra niêm phong."
+      ]
+    },
+    "v700-lr26-p5-22-q1": {
+      "sha": "d367b3183f06a4e4308f5a94e18ec4a0d54cc55da0c415ec513f3e25b3715c44",
+      "why": "Much more quickly là so sánh hơn trạng từ có much nhấn mức, danh mục điện tử chỉnh nhanh hơn tờ in.",
+      "reasons": [
+        "Most quickly là so sánh nhất, không kết hợp much và compared with theo so sánh hai phương thức.",
+        "Quickly nguyên dạng trạng từ, thiếu more sau much trong mẫu so sánh.",
+        "Quickness danh từ sự nhanh chóng, không bổ nghĩa revised.",
+        "Đúng: Much more quickly là so sánh hơn trạng từ có much nhấn mức, danh mục điện tử chỉnh nhanh hơn tờ in."
+      ]
+    },
+    "v700-lr26-p5-23-q1": {
+      "sha": "b56d5296d3af0781bd5de89565a62d69ef799c84f27a978debaf39243957bbcc",
+      "why": "In accordance with the lease agreement nghĩa theo đúng hợp đồng thuê, phải xin phép trước sơn.",
+      "reasons": [
+        "Through chỉ xuyên qua, không thuộc thành ngữ tuân thủ.",
+        "By chỉ bằng hoặc bởi, không tạo in accordance by.",
+        "From chỉ nguồn, không tạo in accordance from.",
+        "Đúng: In accordance with the lease agreement nghĩa theo đúng hợp đồng thuê, phải xin phép trước sơn."
+      ]
+    },
+    "v700-lr26-p5-24-q1": {
+      "sha": "8b74ed824691a3ed2ef3571f36c3efe582500996b882863d1edf1db53cf52387",
+      "why": "Delegate tasks to someone nghĩa giao nhiệm vụ cho người khác để giảm tải khi hạn dự án sớm hơn.",
+      "reasons": [
+        "Compensate nghĩa bồi thường, không bàn giao nhiệm vụ cho trợ lý.",
+        "Disclose nghĩa tiết lộ, không diễn đạt giao người khác công việc.",
+        "Đúng: Delegate tasks to someone nghĩa giao nhiệm vụ cho người khác để giảm tải khi hạn dự án sớm hơn.",
+        "Inspect nghĩa kiểm tra, không diễn đạt phân công nhiệm vụ."
+      ]
+    },
+    "v700-lr26-p5-25-q1": {
+      "sha": "6f8bdd3879a1273e63b9718596895c5a9d7e1d5dfcbe26c5a83795f8e82d16db",
+      "why": "An inaccurate address là địa chỉ không chính xác, khiến người giao không tìm được người nhận.",
+      "reasons": [
+        "Inaccurately là trạng từ, không bổ nghĩa danh từ address.",
+        "Inaccuracy là danh từ sự không chính xác, không dùng như tính từ trước address.",
+        "Đúng: An inaccurate address là địa chỉ không chính xác, khiến người giao không tìm được người nhận.",
+        "Accuracy danh từ sự chính xác, trái ý địa chỉ sai."
+      ]
+    },
+    "v700-lr26-p5-26-q1": {
+      "sha": "306bf7802e6523a141f7c596da2daffc13579d000c04a3537757cc56fbaef354",
+      "why": "Has published là hiện tại hoàn thành, diễn đạt việc thành phố xuất bản đều sáu tháng qua tới hiện tại.",
+      "reasons": [
+        "Đúng: Has published là hiện tại hoàn thành, diễn đạt việc thành phố xuất bản đều sáu tháng qua tới hiện tại.",
+        "Will publish nói tương lai, không hợp for the past six months.",
+        "Publishes hiện tại đơn chỉ thói quen chung, không nhấn khoảng kéo dài đã qua.",
+        "Had published quá khứ hoàn thành cần mốc quá khứ tham chiếu khác."
+      ]
+    },
+    "v700-lr26-p5-27-q1": {
+      "sha": "57eee2cc983cdb33500e589c0db6bc7851c6d20403e0d19f089c5ca3f9e36e49",
+      "why": "Therefore nêu suy luận: ông đã trả phí rồi, nên việc gửi nhắc là một sai sót, không phải tiền đã trả gây ra việc gửi.",
+      "reasons": [
+        "Đúng: Therefore nêu suy luận: ông đã trả phí rồi, nên việc gửi nhắc là một sai sót, không phải tiền đã trả gây ra việc gửi.",
+        "Similarly nghĩa tương tự, không nêu suy luận giữa hai nhận định.",
+        "Meanwhile nghĩa trong lúc đó, không diễn đạt kết luận sai sót từ tiền đã thanh toán.",
+        "Otherwise nghĩa nếu không, không hợp hai việc đã được xác nhận."
+      ]
+    },
+    "v700-lr26-p5-28-q1": {
+      "sha": "7081662714de3ccc5b20cc4e4aef42115feca769f83866bf3b5f20f8b3add477",
+      "why": "Unusually high nghĩa cao bất thường; trạng từ unusually bổ nghĩa tính từ high khi mô tả báo giá.",
+      "reasons": [
+        "Annual nghĩa hằng năm, tính từ này không bổ nghĩa high để nói giá quá cao.",
+        "Đúng: Unusually high nghĩa cao bất thường; trạng từ unusually bổ nghĩa tính từ high khi mô tả báo giá.",
+        "Sufficient là tính từ đủ, không trực tiếp bổ nghĩa high trong cấu trúc.",
+        "Rare là tính từ hiếm, không đứng bổ nghĩa high như trạng từ."
+      ]
+    },
+    "v700-lr26-p5-29-q1": {
+      "sha": "1af0c6e6fc262d09b38944a1d71fffc10be93120bd8462291f981d999407d2fb",
+      "why": "Designed by ... là phân từ bị động rút gọn mệnh đề quan hệ, chỉ khảo sát do hãng bên ngoài thiết kế.",
+      "reasons": [
+        "Đúng: Designed by ... là phân từ bị động rút gọn mệnh đề quan hệ, chỉ khảo sát do hãng bên ngoài thiết kế.",
+        "Design nguyên mẫu không tạo cụm bổ nghĩa bị động sau dấu phẩy.",
+        "To designing sai cấu trúc, không chỉ tác nhân by trong bị động.",
+        "Designing V-ing chủ động, khảo sát không tự thiết kế như vị trí này."
+      ]
+    },
+    "v700-lr26-p5-30-q1": {
+      "sha": "e8dea3c44794426a0410b57c389928f8f9725a2c2db4cf91978d0c800438a437",
+      "why": "An alphabetical index là mục chỉ dẫn theo thứ tự chữ cái ở cuối sách giúp tìm thuật ngữ.",
+      "reasons": [
+        "Inventory danh từ danh sách hàng kiểm kê, không chỉ bảng thuật ngữ theo chữ cái ở cuối sách.",
+        "Đúng: An alphabetical index là mục chỉ dẫn theo thứ tự chữ cái ở cuối sách giúp tìm thuật ngữ.",
+        "Itinerary là lịch trình chuyến đi, không dùng tìm thuật ngữ tài liệu.",
+        "Invoice nghĩa hóa đơn, không liên quan tra cứu sách."
+      ]
+    }
+  }
+}

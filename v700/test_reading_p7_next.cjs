@@ -6,7 +6,7 @@ const label=(text,correct)=>String(text).replace(correct?/^\s*Đúng:\s*/i:/^\s*
  const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'),'utf8')).lessons,ctx=vm.createContext({window:{}});
  for(const f of ['v86/exam-v86-core.js','v700/revision-data.js','v700/revision-core.js','v700/quality-reviewed.js','v700/quality-engine.js'])vm.runInContext(await fs.readFile(path.join(root,f),'utf8'),ctx);
  const m=ctx.window.EC700Revisions,v=ctx.ECRevisionBank.build(bank,m),rich=q=>ctx.window.EC700Quality.view(q),report=JSON.parse(await fs.readFile(path.join(root,'v700/quality-report.json'),'utf8'));
- assert.equal(report.questionCount,10000);assert.equal(report.optionReasonsCount,10000);assert.equal(report.newlyReviewedCount,8169);assert.equal(report.historicalReviewedCount,103);assert.equal(report.parts['7'].newlyReviewed,2533);
+ assert.equal(report.questionCount,10000);assert.equal(report.optionReasonsCount,10000);assert.equal(report.newlyReviewedCount,8939);assert.equal(report.historicalReviewedCount,147);assert.equal(report.parts['7'].newlyReviewed,2533);
  const cohort=[];let count=0;
  for(let n=15;n<=20;n++){
   const exam='LR'+n,groups=v.resolve(exam).filter(g=>g.part===7),s=JSON.parse(await fs.readFile(path.join(__dirname,'quality',exam+'-p7.json'),'utf8'));

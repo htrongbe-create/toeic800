@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "exam": "LR25",
+  "part": 5,
+  "reviewed": 29,
+  "rows": {
+    "v700-lr25-p5-02-q1": {
+      "sha": "27c2d08b2f5729ad444cb00f8355de2c970dde3bcdf4ef50d69f23d29a40a608",
+      "why": "Until nối mốc kết thúc yêu cầu tắt đèn; hệ thống phải tắt tới khi thợ xác nhận dây điện an toàn.",
+      "reasons": [
+        "Despite là giới từ chỉ nhượng bộ, không nối trực tiếp mệnh đề installer confirmed.",
+        "During là giới từ chỉ thời kỳ, không theo mệnh đề đủ chủ vị ở đây.",
+        "Đúng: Until nối mốc kết thúc yêu cầu tắt đèn; hệ thống phải tắt tới khi thợ xác nhận dây điện an toàn.",
+        "Because of cần cụm danh từ chỉ nguyên nhân, không nối mệnh đề đầy đủ."
+      ]
+    },
+    "v700-lr25-p5-03-q1": {
+      "sha": "97aea9746fc95672162618470b401dd68c5dad02c8c50f7126e6d5db82930912",
+      "why": "Will have finalized là tương lai hoàn thành, tất cả sơ đồ sẽ được hoàn tất trước cuối tháng tới.",
+      "reasons": [
+        "Had finalized quá khứ hoàn thành, không phù hợp mốc cuối tháng sau.",
+        "Was finalizing quá khứ tiếp diễn, trái mốc tương lai.",
+        "Đúng: Will have finalized là tương lai hoàn thành, tất cả sơ đồ sẽ được hoàn tất trước cuối tháng tới.",
+        "Has finalized hoàn thành hiện tại, không thể hiện hoàn tất trước mốc tương lai này."
+      ]
+    },
+    "v700-lr25-p5-04-q1": {
+      "sha": "dfed4540169311ee8a47b71f10899ff5b76c14e783628c2eef6c457daf671ab5",
+      "why": "Responsible for documenting nghĩa chịu trách nhiệm ghi lại thay đổi; for theo V-ing chỉ nhiệm vụ.",
+      "reasons": [
+        "Đúng: Responsible for documenting nghĩa chịu trách nhiệm ghi lại thay đổi; for theo V-ing chỉ nhiệm vụ.",
+        "By chỉ phương tiện hoặc tác nhân, không tạo cụm responsible nêu nhiệm vụ.",
+        "On không đi với responsible theo nghĩa phụ trách việc.",
+        "To thường nối người có quyền giám sát, không diễn đạt nhiệm vụ V-ing."
+      ]
+    },
+    "v700-lr25-p5-05-q1": {
+      "sha": "2764d586feb9a7f380764f496c0706cbd295418b157dcb092f5da03728d3dc12",
+      "why": "Their portfolio nghĩa hồ sơ năng lực của họ, their là từ sở hữu đứng trước danh từ.",
+      "reasons": [
+        "Them đại từ tân ngữ, không chỉ sở hữu trước portfolio.",
+        "Theirs đại từ sở hữu độc lập, không đứng trước danh từ.",
+        "Đúng: Their portfolio nghĩa hồ sơ năng lực của họ, their là từ sở hữu đứng trước danh từ.",
+        "Themselves đại từ phản thân, không bổ nghĩa portfolio theo sở hữu."
+      ]
+    },
+    "v700-lr25-p5-06-q1": {
+      "sha": "9133639901dbb2e4c076b25d713c297b18a610c14655ab3454fe161ec91e0fb2",
+      "why": "Identify damaged packaging nghĩa nhận diện bao bì hỏng trước khi hàng tới khu bốc xếp.",
+      "reasons": [
+        "Consume nghĩa tiêu thụ, không phù hợp kiện bao bì hỏng.",
+        "Đúng: Identify damaged packaging nghĩa nhận diện bao bì hỏng trước khi hàng tới khu bốc xếp.",
+        "Postpone nghĩa hoãn thời gian, không chỉ nhận biết hư hỏng.",
+        "Endorse nghĩa tán thành, không phù hợp phát hiện bao bì hỏng."
+      ]
+    },
+    "v700-lr25-p5-07-q1": {
+      "sha": "a9eed87097cc2bbb9a44fe270fb869977c4e81179e82b09943054e0ed2e9b3fb",
+      "why": "Considerably more quietly than là so sánh hơn trạng từ, chỉ thang vận hành êm hơn rõ rệt.",
+      "reasons": [
+        "Đúng: Considerably more quietly than là so sánh hơn trạng từ, chỉ thang vận hành êm hơn rõ rệt.",
+        "Quietly trạng từ nguyên dạng, thiếu more trước than.",
+        "Quiet tính từ, không phù hợp chỉ cách operate và so sánh.",
+        "Most quietly là so sánh nhất, không dùng than."
+      ]
+    },
+    "v700-lr25-p5-08-q1": {
+      "sha": "771b2840fb59b9907e10e84947733741436570f4e685af4c84b54b33971e609e",
+      "why": "Were tested là quá khứ đơn bị động, mẫu đã được xét nghiệm dư lượng hóa chất ở phòng độc lập tuần trước.",
+      "reasons": [
+        "Are testing hiện tại tiếp diễn chủ động, mẫu không tự xét nghiệm.",
+        "Have tested hiện tại hoàn thành chủ động, không hợp last week và đối tượng thụ động.",
+        "Đúng: Were tested là quá khứ đơn bị động, mẫu đã được xét nghiệm dư lượng hóa chất ở phòng độc lập tuần trước.",
+        "Tested quá khứ chủ động sẽ khiến mẫu tự thực hiện kiểm tra."
+      ]
+    },
+    "v700-lr25-p5-09-q1": {
+      "sha": "7f5467c0d26d175c7c5b08c94f64f4192b1efe713ac4178edb43e7268d1d99fb",
+      "why": "Whose badge diễn đạt thẻ của nhân viên, whose đứng trước danh từ chỉ sở hữu.",
+      "reasons": [
+        "Whom đại từ quan hệ tân ngữ chỉ người, không thể hiện badge thuộc employee.",
+        "Đúng: Whose badge diễn đạt thẻ của nhân viên, whose đứng trước danh từ chỉ sở hữu.",
+        "Who làm chủ ngữ chỉ người, không trực tiếp biểu thị sở hữu.",
+        "Which chỉ vật/lựa chọn, không làm quan hệ sở hữu ở đây."
+      ]
+    },
+    "v700-lr25-p5-10-q1": {
+      "sha": "fe98355eb8b5ea8400ecda2b1e24a70ad2656edaab32664d6852eb579e56fb45",
+      "why": "Roll out a service nghĩa triển khai rộng dịch vụ sau chương trình thử thành công tại thư viện.",
+      "reasons": [
+        "Đúng: Roll out a service nghĩa triển khai rộng dịch vụ sau chương trình thử thành công tại thư viện.",
+        "Call off nghĩa hủy bỏ, trái mục tiêu mở rộng.",
+        "Look up nghĩa tra cứu, không chỉ triển khai dịch vụ.",
+        "Take apart nghĩa tháo rời, không phù hợp mở rộng chương trình."
+      ]
+    },
+    "v700-lr25-p5-11-q1": {
+      "sha": "62260874079dce10da8485c21feb78625713f4a1b7ad2e304927f74912cf5c36",
+      "why": "Competitively priced nghĩa có giá cạnh tranh; competitively bổ nghĩa priced mô tả các gói họp.",
+      "reasons": [
+        "Competition danh từ cuộc cạnh tranh, không bổ nghĩa priced theo mức giá.",
+        "Compete động từ cạnh tranh, không đứng trước phân từ priced như trạng từ.",
+        "Competitive tính từ cạnh tranh, nhưng priced cần trạng từ chỉ cách định giá.",
+        "Đúng: Competitively priced nghĩa có giá cạnh tranh; competitively bổ nghĩa priced mô tả các gói họp."
+      ]
+    },
+    "v700-lr25-p5-12-q1": {
+      "sha": "0634a78bc783d75038aaf5d941b479591510a7d3a10fee8b9d284157c64c284e",
+      "why": "Additional evidence nghĩa bằng chứng bổ sung, evidence không đếm được nên dùng tính từ additional không mạo từ.",
+      "reasons": [
+        "Đúng: Additional evidence nghĩa bằng chứng bổ sung, evidence không đếm được nên dùng tính từ additional không mạo từ.",
+        "A number of đòi danh từ đếm được số nhiều, evidence không đếm được.",
+        "An additional cần danh từ đếm được số ít, không trực tiếp đi với evidence.",
+        "Several chỉ số lượng đếm được số nhiều, không dùng evidence."
+      ]
+    },
+    "v700-lr25-p5-13-q1": {
+      "sha": "b136d0b214d205dfbabff51e61324d9f258769e0d7610042fbf42ad1e3d1276b",
+      "why": "Proof that you paid nghĩa bằng chứng đã thanh toán; biên lai xác minh phí hành lý thêm.",
+      "reasons": [
+        "Reminder nghĩa điều nhắc nhở, không có chức năng chứng minh đã trả phí như giữ biên lai.",
+        "Forecast dự báo, không chứng thực khoản thanh toán đã xảy ra.",
+        "Đúng: Proof that you paid nghĩa bằng chứng đã thanh toán; biên lai xác minh phí hành lý thêm.",
+        "Permission nghĩa cho phép, không xác nhận thanh toán đã thực hiện."
+      ]
+    },
+    "v700-lr25-p5-14-q1": {
+      "sha": "885c1385ca2b1798c0fadc1f4992734b5b371f002620c12c78dd2d01cb62713f",
+      "why": "Agree to arrange nghĩa đồng ý sắp xếp, theo agree + to-infinitive cho buổi hướng dẫn thêm.",
+      "reasons": [
+        "Arrange nguyên mẫu không to, không hợp agree để nêu hành động cam kết.",
+        "Arranging V-ing không phải mẫu thông dụng agree trực tiếp khi nhận làm.",
+        "Đúng: Agree to arrange nghĩa đồng ý sắp xếp, theo agree + to-infinitive cho buổi hướng dẫn thêm.",
+        "Arranged V3 hoặc quá khứ, không làm bổ ngữ hành động sau agreed."
+      ]
+    },
+    "v700-lr25-p5-15-q1": {
+      "sha": "fda363742db12ed469b3b2a79b0b143d48ada0378c3384b1f917c8f8bd586e8a",
+      "why": "Easily là trạng từ bổ nghĩa accessible, nghĩa dễ tiếp cận bằng phương tiện công cộng ngay cả cuối tuần.",
+      "reasons": [
+        "Easier so sánh hơn tính từ, không trực tiếp bổ nghĩa accessible ở mẫu này.",
+        "Đúng: Easily là trạng từ bổ nghĩa accessible, nghĩa dễ tiếp cận bằng phương tiện công cộng ngay cả cuối tuần.",
+        "Ease là danh từ hoặc động từ, không bổ nghĩa tính từ theo mức độ.",
+        "Easy là tính từ; easy accessible không phải cấu trúc chuẩn văn viết khi accessible cần trạng từ."
+      ]
+    },
+    "v700-lr25-p5-16-q1": {
+      "sha": "f2e5a395834e5c13e9029a32a499b9303b6fe5254e9bc2245f32ea52026cd122",
+      "why": "Only if nghĩa chỉ nếu; máy in thứ hai chỉ được duyệt khi chứng minh máy hiện quá tải.",
+      "reasons": [
+        "Because of cần cụm danh từ và chỉ nguyên nhân, không nối trực tiếp mệnh đề.",
+        "As if nghĩa như thể, không diễn đạt điều kiện phê duyệt.",
+        "Despite là giới từ nhượng bộ, không nối mệnh đề đủ chủ vị.",
+        "Đúng: Only if nghĩa chỉ nếu; máy in thứ hai chỉ được duyệt khi chứng minh máy hiện quá tải."
+      ]
+    },
+    "v700-lr25-p5-17-q1": {
+      "sha": "d513223876359f723a13310b214333939b6ddf20328c1e787d3b6a8476f817ac",
+      "why": "Neither revised quotation là chủ ngữ số ít trực tiếp, nên dùng includes để nêu không báo giá nào gồm phí dỡ sàn.",
+      "reasons": [
+        "To include nguyên mẫu có to không làm vị ngữ hữu hạn duy nhất.",
+        "Include dạng nguyên mẫu hoặc số nhiều không hợp neither revised quotation số ít.",
+        "Đúng: Neither revised quotation là chủ ngữ số ít trực tiếp, nên dùng includes để nêu không báo giá nào gồm phí dỡ sàn.",
+        "Including V-ing, không làm động từ hữu hạn của câu."
+      ]
+    },
+    "v700-lr25-p5-18-q1": {
+      "sha": "7c4e09660fab0ee5034aabbc3df346c6d81c5235c0ee183cd7e097df343f478a",
+      "why": "Its original location nghĩa vị trí ban đầu vẫn giữ nguyên, đối chiếu lối nhân viên đã dời.",
+      "reasons": [
+        "Đúng: Its original location nghĩa vị trí ban đầu vẫn giữ nguyên, đối chiếu lối nhân viên đã dời.",
+        "Occasional nghĩa thỉnh thoảng, không mô tả vị trí cũ cố định.",
+        "Portable nghĩa có thể mang đi, không phù hợp lối cửa chính.",
+        "Generous nghĩa hào phóng hoặc rộng, không chỉ vị trí ban đầu."
+      ]
+    },
+    "v700-lr25-p5-19-q1": {
+      "sha": "cf848a37598dc30872dc336264d344096428b970bc5b6610e96f53bbd2294fb0",
+      "why": "Packed in recyclable cardboard là cụm phân từ bị động, chỉ đèn được đóng carton nên ít hư khi giao.",
+      "reasons": [
+        "Pack nguyên mẫu không tạo cụm phân từ bị động đầu câu.",
+        "Packing là V-ing chủ động, làm đèn tự đóng gói thứ gì đó.",
+        "To pack chỉ mục đích, không tạo nghĩa đèn được bọc bảo vệ.",
+        "Đúng: Packed in recyclable cardboard là cụm phân từ bị động, chỉ đèn được đóng carton nên ít hư khi giao."
+      ]
+    },
+    "v700-lr25-p5-20-q1": {
+      "sha": "fc64f51698e619f68cccffdb0c3ea1254750043d7461672ce520419e7e966f92",
+      "why": "On behalf of nghĩa thay mặt hiệp hội, phương thức thông dụng chỉ người đi công tác đại diện; in behalf also có thể mang nghĩa vì lợi ích hiệp hội nên cần tránh distractor.",
+      "reasons": [
+        "Over behalf không phải thành ngữ diễn đạt đại diện cho tổ chức.",
+        "Đúng: On behalf of nghĩa thay mặt hiệp hội, phương thức thông dụng chỉ người đi công tác đại diện; in behalf also có thể mang nghĩa vì lợi ích hiệp hội nên cần tránh distractor.",
+        "At behalf không phải cụm giới từ chuẩn theo nghĩa đại diện.",
+        "In behalf of có thể dùng theo nghĩa vì lợi ích của ai đó, đặc biệt trong tiếng Anh Mỹ; đi công tác vì hiệp hội là khả dĩ, dù on behalf phổ biến hơn khi đại diện."
+      ]
+    },
+    "v700-lr25-p5-21-q1": {
+      "sha": "7e35d22abc37711adc47674135ea3dd73b5c1d10a93e96af25474d6d4ad0fa40",
+      "why": "Supplier's performance là hiệu quả hoạt động nhà cung cấp, danh từ sau sở hữu để đánh giá trước gia hạn.",
+      "reasons": [
+        "Performing V-ing diễn đạt hành động, không tự nhiên sau supplier’s và over the previous year theo nghĩa đánh giá kết quả.",
+        "Perform động từ thể hiện, không làm danh từ sau sở hữu.",
+        "Performative là tính từ mang tính biểu diễn hoặc ngôn hành, không chỉ kết quả nhà cung cấp.",
+        "Đúng: Supplier's performance là hiệu quả hoạt động nhà cung cấp, danh từ sau sở hữu để đánh giá trước gia hạn."
+      ]
+    },
+    "v700-lr25-p5-22-q1": {
+      "sha": "bb56c3962a37f85592f91bce1f2bd18594b2d0afb982372bdfdd576eb862034f",
+      "why": "A shortage of staff nghĩa thiếu nhân viên; tuyển ba người tạm để tránh thiếu trong cao điểm lễ.",
+      "reasons": [
+        "Mixture nghĩa hỗn hợp, không chỉ thiếu nhân viên.",
+        "Surplus nghĩa dư thừa, trái mục đích tuyển thêm phục vụ.",
+        "Sequence nghĩa trình tự, không chỉ tình trạng thiếu nhân sự.",
+        "Đúng: A shortage of staff nghĩa thiếu nhân viên; tuyển ba người tạm để tránh thiếu trong cao điểm lễ."
+      ]
+    },
+    "v700-lr25-p5-23-q1": {
+      "sha": "a13fd87ecc3674798cd0c73e77d4e6258ee52f7d34490b4fc8639c97f5b9c50a",
+      "why": "Therefore nghĩa do đó, thiếu chỗ đỗ là lý do khuyến khích đi tàu.",
+      "reasons": [
+        "Meanwhile nghĩa trong lúc ấy, không chỉ kết quả của thiếu chỗ đỗ.",
+        "Đúng: Therefore nghĩa do đó, thiếu chỗ đỗ là lý do khuyến khích đi tàu.",
+        "Nevertheless nghĩa tuy vậy, hai ý không đối lập mà quan hệ nguyên nhân kết quả.",
+        "Likewise nghĩa tương tự, không hợp ý thứ hai là khuyến nghị."
+      ]
+    },
+    "v700-lr25-p5-24-q1": {
+      "sha": "1de60fbc942970809e46bf6e56567220b0d8cd2ee67be7052c9f2202a3abb09f",
+      "why": "Suggest + V-ing là đề xuất hành động; paying diễn đạt trả phí năm thay vì từng tháng.",
+      "reasons": [
+        "Paid quá khứ/V3 không làm danh động từ sau suggested.",
+        "Đúng: Suggest + V-ing là đề xuất hành động; paying diễn đạt trả phí năm thay vì từng tháng.",
+        "To pay không theo sau suggest trực tiếp trong kết cấu này.",
+        "Pay nguyên mẫu trần không tạo bổ ngữ hợp ngữ pháp."
+      ]
+    },
+    "v700-lr25-p5-25-q1": {
+      "sha": "2b684018ded14e31722124ce5756de985d7ec15c8875e6aa35b29066fa661cbd",
+      "why": "Shelter visitors from rain nghĩa che chở khách khỏi mưa, phù hợp lối có mái che.",
+      "reasons": [
+        "Đúng: Shelter visitors from rain nghĩa che chở khách khỏi mưa, phù hợp lối có mái che.",
+        "Detach nghĩa tách, không phù hợp bảo vệ khách khỏi mưa.",
+        "Divert nghĩa chuyển hướng, không trực tiếp nói bảo vệ khỏi mưa.",
+        "Withhold nghĩa giữ lại, không diễn đạt che mưa."
+      ]
+    },
+    "v700-lr25-p5-26-q1": {
+      "sha": "baa50a2f398852aa84a94634506a6692d14999e059fc47db2ffea864e456c3b7",
+      "why": "Give priority to nghĩa ưu tiên, dành ưu tiên cho đề xuất thực hiện không cần thêm tài trợ.",
+      "reasons": [
+        "Prior tính từ hoặc trạng từ trước đó, không làm danh từ sau give.",
+        "Primarily trạng từ chủ yếu, không phải tân ngữ give.",
+        "Prioritize động từ ưu tiên, không đứng sau give trong cụm.",
+        "Đúng: Give priority to nghĩa ưu tiên, dành ưu tiên cho đề xuất thực hiện không cần thêm tài trợ."
+      ]
+    },
+    "v700-lr25-p5-27-q1": {
+      "sha": "4f80a97ea3b70957a22652d9c8a7302ad501424ad0186c4c74a03e2c47a47352",
+      "why": "Was checking quá khứ tiếp diễn, Ms. Vela đang kiểm kê khi thông báo tồn kho xuất hiện.",
+      "reasons": [
+        "Will check tương lai, trái sự kiện appeared đã qua.",
+        "Checks hiện tại đơn không diễn đạt hành động đang diễn ra lúc việc khác chen vào.",
+        "Đúng: Was checking quá khứ tiếp diễn, Ms. Vela đang kiểm kê khi thông báo tồn kho xuất hiện.",
+        "Has checked hiện tại hoàn thành không hợp mốc when appeared quá khứ."
+      ]
+    },
+    "v700-lr25-p5-28-q1": {
+      "sha": "4432ebc6f5110ead97c41e678bfb857fd9ed1cc620908c19dbcd1cc901fe63ab",
+      "why": "Divide participants into three groups nghĩa chia người tham gia thành ba nhóm theo kinh nghiệm.",
+      "reasons": [
+        "Above chỉ phía trên, không chỉ phân nhóm.",
+        "Đúng: Divide participants into three groups nghĩa chia người tham gia thành ba nhóm theo kinh nghiệm.",
+        "Against chỉ đối lại, không tạo cụm phân thành nhóm.",
+        "Through nghĩa xuyên qua, không hợp kết cấu divide."
+      ]
+    },
+    "v700-lr25-p5-29-q1": {
+      "sha": "71b214d4033394966c687ab23cbc4f8db44a1547d61af9330dedcdd3e2d29192",
+      "why": "Refrain from photographing nghĩa kiêng hoặc tránh chụp ảnh; khách được yêu cầu không chụp tác phẩm chưa công bố.",
+      "reasons": [
+        "Đúng: Refrain from photographing nghĩa kiêng hoặc tránh chụp ảnh; khách được yêu cầu không chụp tác phẩm chưa công bố.",
+        "Proceed from chỉ xuất phát, không dùng để yêu cầu tránh hành động.",
+        "Recover from nghĩa hồi phục sau, không hợp cấm chụp.",
+        "Differ from nghĩa khác với, không dẫn hướng khách tránh làm việc."
+      ]
+    },
+    "v700-lr25-p5-30-q1": {
+      "sha": "bb33bda54930c21271f3fc542ec98922a7f275bd2d3a11140b299ac45dedb3b5",
+      "why": "Would have placed theo if had arrived và mốc trước khi giá tăng, diễn đạt đặt đơn đã có thể thực hiện trong quá khứ.",
+      "reasons": [
+        "Had placed không phải dạng hệ quả giả định điều kiện loại ba chuẩn.",
+        "Đúng: Would have placed theo if had arrived và mốc trước khi giá tăng, diễn đạt đặt đơn đã có thể thực hiện trong quá khứ.",
+        "Would place là hệ quả giả định hiện tại/tương lai, không phù hợp mốc giá đã tăng trong quá khứ.",
+        "Will place nói tương lai có thật, trái giả định quá khứ."
+      ]
+    }
+  }
+}

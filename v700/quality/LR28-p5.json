@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "exam": "LR28",
+  "part": 5,
+  "reviewed": 30,
+  "rows": {
+    "v700-lr28-p5-01-q1": {
+      "sha": "546749976c6c1894c05e87c90ef1c4da61a3478689b7aafdf5ed5d3e9f0212b6",
+      "why": "Financial solvency là khả năng đáp ứng nghĩa vụ tài chính, danh từ dùng sau financial trong giấy chứng minh.",
+      "reasons": [
+        "Solve động từ giải quyết vấn đề, không tạo danh từ chỉ năng lực tài chính.",
+        "Solvent tính từ có khả năng thanh toán, thiếu danh từ trung tâm sau financial.",
+        "Đúng: Financial solvency là khả năng đáp ứng nghĩa vụ tài chính, danh từ dùng sau financial trong giấy chứng minh.",
+        "Solvable tính từ có thể giải được, dùng cho bài toán/vấn đề chứ không chỉ khả năng trả nợ."
+      ]
+    },
+    "v700-lr28-p5-02-q1": {
+      "sha": "fc99eb404993b4f27c28e6ad652df1c5d6b94825bf625b96b257e932e9377424",
+      "why": "A contingency fund là quỹ dự phòng chi phí bất ngờ như thiết bị hỏng, phù hợp mục đích trong câu.",
+      "reasons": [
+        "Attendance nghĩa sự tham dự, không chỉ quỹ dự phòng sự cố thiết bị.",
+        "Đúng: A contingency fund là quỹ dự phòng chi phí bất ngờ như thiết bị hỏng, phù hợp mục đích trong câu.",
+        "Membership nghĩa tư cách hội viên, không nói sự cố cần dự phòng.",
+        "Publicity nghĩa quảng bá, không phù hợp chi phí hỏng đột xuất."
+      ]
+    },
+    "v700-lr28-p5-03-q1": {
+      "sha": "af4b7475deb4c724abb80543f16c8db1f9d7978ca6e86d3cdca616357b6fecb6",
+      "why": "Which là đại từ quan hệ chỉ software update, làm tân ngữ tested trong mệnh đề không hạn định giữa dấu phẩy.",
+      "reasons": [
+        "Đúng: Which là đại từ quan hệ chỉ software update, làm tân ngữ tested trong mệnh đề không hạn định giữa dấu phẩy.",
+        "That không dùng mở mệnh đề không hạn định có hai dấu phẩy.",
+        "Where chỉ nơi chốn, chỗ trống cần tân ngữ tested.",
+        "Whose chỉ sở hữu, cần danh từ theo sau."
+      ]
+    },
+    "v700-lr28-p5-04-q1": {
+      "sha": "cc694cb1f169e8823dfde69841a0acd55a549a2199e18e7af897c520a7b89d3f",
+      "why": "Currency fluctuations nghĩa biến động tỷ giá tiền tệ, dữ liệu đội mua hàng theo dõi trước khi đặt nước ngoài.",
+      "reasons": [
+        "Fluctuated động từ quá khứ hoặc V3, không tạo danh từ sau currency.",
+        "Đúng: Currency fluctuations nghĩa biến động tỷ giá tiền tệ, dữ liệu đội mua hàng theo dõi trước khi đặt nước ngoài.",
+        "Fluctuate động từ dao động, không đứng như danh từ trong cụm.",
+        "Fluctuant tính từ dao động, không làm danh từ chỉ biến động tỷ giá."
+      ]
+    },
+    "v700-lr28-p5-05-q1": {
+      "sha": "3a64ce0c4203a7a7f73239293684b0fed9006533059dee5d726e12122308151d",
+      "why": "Adhere to the code of conduct nghĩa tuân thủ quy tắc ứng xử để còn đủ tư cách nhà cung cấp.",
+      "reasons": [
+        "With không thuộc kết cấu động từ adhere trong nghĩa tuân thủ.",
+        "Toward chỉ hướng, không phù hợp cam kết tuân theo quy tắc.",
+        "At chỉ điểm hoặc địa điểm, không đi với adhere nêu chuẩn mực.",
+        "Đúng: Adhere to the code of conduct nghĩa tuân thủ quy tắc ứng xử để còn đủ tư cách nhà cung cấp."
+      ]
+    },
+    "v700-lr28-p5-06-q1": {
+      "sha": "189d921ebc3507e31f751421c6c6647f80e22d5b4ef6d4990d5903dea8d4fa51",
+      "why": "Has been collecting là hiện tại hoàn thành tiếp diễn, mô tả quá trình lấy mẫu liên tục từ tháng Một tới nay.",
+      "reasons": [
+        "Đúng: Has been collecting là hiện tại hoàn thành tiếp diễn, mô tả quá trình lấy mẫu liên tục từ tháng Một tới nay.",
+        "Had collected quá khứ hoàn thành, thiếu mốc quá khứ để làm tham chiếu.",
+        "Will collect chỉ lấy mẫu tương lai, trái since January và continuously.",
+        "Was collected bị động khiến trung tâm bị thu thập, sai chủ thể hành động."
+      ]
+    },
+    "v700-lr28-p5-07-q1": {
+      "sha": "300d17216f10f821a9e8655015d92693d5cefdc10e4bdf30c72379d868286190",
+      "why": "Withhold payment nghĩa giữ lại việc thanh toán tới khi phần hàng còn thiếu được giao theo thỏa thuận sửa đổi.",
+      "reasons": [
+        "Đúng: Withhold payment nghĩa giữ lại việc thanh toán tới khi phần hàng còn thiếu được giao theo thỏa thuận sửa đổi.",
+        "Convey nghĩa truyền đạt hoặc chuyên chở, không diễn đạt tạm giữ phí.",
+        "Imply nghĩa hàm ý, không chỉ hành động thanh toán.",
+        "Compile nghĩa tổng hợp, không phù hợp giữ tiền chưa trả."
+      ]
+    },
+    "v700-lr28-p5-08-q1": {
+      "sha": "5a094d10f97df25dba113b8d278312730dbfb47a91fea9018eeb2119c8fc0c46",
+      "why": "Exceptional durability nghĩa độ bền đặc biệt; durability là danh từ mô tả phẩm chất mẫu thử dù vật liệu rẻ.",
+      "reasons": [
+        "Durable tính từ bền, không đứng làm danh từ sau its exceptional.",
+        "Durably trạng từ chỉ cách bền, không hợp vị trí danh từ.",
+        "Đúng: Exceptional durability nghĩa độ bền đặc biệt; durability là danh từ mô tả phẩm chất mẫu thử dù vật liệu rẻ.",
+        "Endure động từ chịu đựng, không làm danh từ sau tính từ."
+      ]
+    },
+    "v700-lr28-p5-09-q1": {
+      "sha": "2112c7f55c3de0fc4ba7156b36e2f12806aa1fdd73e48fe6d08c37fb583c4976",
+      "why": "Provided that nghĩa với điều kiện; phòng khám vẫn mở nếu khách dùng lối tạm phía đông.",
+      "reasons": [
+        "Unlike giới từ chỉ khác với, không nối trực tiếp mệnh đề visitors continue.",
+        "Because of cần cụm danh từ/V-ing để nêu nguyên nhân, không theo mệnh đề đủ.",
+        "Đúng: Provided that nghĩa với điều kiện; phòng khám vẫn mở nếu khách dùng lối tạm phía đông.",
+        "Despite chỉ nhượng bộ, không nối trực tiếp mệnh đề đủ chủ vị."
+      ]
+    },
+    "v700-lr28-p5-10-q1": {
+      "sha": "e0c30327ea7c980c088676bac37e9dd5a74fec02c0467decd1f8ca7e72cf05e8",
+      "why": "Will be disposed of là tương lai bị động của dispose of, tủ cũ sẽ được loại bỏ khi chuyển hết hồ sơ.",
+      "reasons": [
+        "Be disposing of tạo tiếp diễn chủ động, khiến tủ tự vứt vật khác.",
+        "Đúng: Will be disposed of là tương lai bị động của dispose of, tủ cũ sẽ được loại bỏ khi chuyển hết hồ sơ.",
+        "Disposed of là V3, cần be sau will để tạo bị động.",
+        "Dispose of chủ động khiến tủ tự thải bỏ, sai chủ thể."
+      ]
+    },
+    "v700-lr28-p5-11-q1": {
+      "sha": "080bde1cd362c17eb9e100fb412e1fe6b919cf4913fc31c46b6e57f53d9e1c0e",
+      "why": "Postpone indefinitely nghĩa hoãn vô thời hạn, do giấy phép xây dựng chậm khiến chưa thể tổ chức.",
+      "reasons": [
+        "Attend nghĩa tham dự, không diễn đạt dời lễ khai mạc.",
+        "Đúng: Postpone indefinitely nghĩa hoãn vô thời hạn, do giấy phép xây dựng chậm khiến chưa thể tổ chức.",
+        "Accelerate nghĩa tăng tốc, trái hậu quả giấy phép chậm.",
+        "Celebrate nghĩa ăn mừng, không nói sự kiện phải hoãn."
+      ]
+    },
+    "v700-lr28-p5-12-q1": {
+      "sha": "f5e15f658382af89007e28da3b72d48c1d62ecf93fb452a6650a343e975f6ec5",
+      "why": "Remind someone to review nghĩa nhắc ai xem lại, quản lý nhắc trưởng ca kiểm tra danh sách liên hệ khẩn.",
+      "reasons": [
+        "Reviewing V-ing không theo mẫu remind someone khi chỉ việc phải làm.",
+        "Review nguyên mẫu trần thiếu to sau every shift supervisor.",
+        "Reviewed V3/quá khứ không tạo bổ ngữ động từ sau remind someone.",
+        "Đúng: Remind someone to review nghĩa nhắc ai xem lại, quản lý nhắc trưởng ca kiểm tra danh sách liên hệ khẩn."
+      ]
+    },
+    "v700-lr28-p5-13-q1": {
+      "sha": "eb4319f112ef6e70c38449d97c41359c8700654c5db76efebe26b0807dba3f09",
+      "why": "Surprisingly high level nghĩa mức cao đáng ngạc nhiên; high là tính từ chỉ mức độ nhất quán.",
+      "reasons": [
+        "Heighten là động từ nâng cao, không làm tính từ trước level.",
+        "Height danh từ chiều cao, không trực tiếp diễn đạt mức độ cao của consistency.",
+        "Highly trạng từ, đã có surprisingly và cần tính từ bổ nghĩa level.",
+        "Đúng: Surprisingly high level nghĩa mức cao đáng ngạc nhiên; high là tính từ chỉ mức độ nhất quán."
+      ]
+    },
+    "v700-lr28-p5-14-q1": {
+      "sha": "78f664abec8a4b48cb41f80fe0a2844d62b58ee2c804c7c3140ec309ffc7ce33",
+      "why": "Reach a consensus on nghĩa đạt đồng thuận về cách phân bổ tiền bổ sung sau thảo luận.",
+      "reasons": [
+        "Đúng: Reach a consensus on nghĩa đạt đồng thuận về cách phân bổ tiền bổ sung sau thảo luận.",
+        "Contractor danh từ nhà thầu, không chỉ kết quả đồng thuận.",
+        "Revenue nghĩa doanh thu, không dùng reach a revenue on how.",
+        "Forecast nghĩa dự báo, không phải sự thống nhất cách phân tiền."
+      ]
+    },
+    "v700-lr28-p5-15-q1": {
+      "sha": "49821ee51ac865d001f8bddd7d826d66dbdaa55612b99fd412a397c941632cce",
+      "why": "Those on the right thay cho các tờ rơi bên phải, tránh lặp danh từ số nhiều brochures.",
+      "reasons": [
+        "Its từ sở hữu thiếu danh từ theo sau, không thay thế brochures.",
+        "They are tạo thừa động từ are trước are for ở phần sau.",
+        "That đại từ số ít, không hòa hợp với are và brochures số nhiều.",
+        "Đúng: Those on the right thay cho các tờ rơi bên phải, tránh lặp danh từ số nhiều brochures."
+      ]
+    },
+    "v700-lr28-p5-16-q1": {
+      "sha": "43f4de5c2284a0e59eab0c78c83ae6b823066be165e59033546b9db16aab57ed",
+      "why": "In addition nghĩa thêm vào đó; bên cạnh bảo trì đã bao giá, nhà cung cấp còn hỗ trợ điện thoại miễn phí.",
+      "reasons": [
+        "Otherwise nghĩa nếu không, không nối hai lợi ích được cung cấp.",
+        "Instead nghĩa thay cho, bảo trì và hỗ trợ điện thoại đều có chứ không thay nhau.",
+        "In contrast nêu đối lập, hai dịch vụ bổ sung không tương phản.",
+        "Đúng: In addition nghĩa thêm vào đó; bên cạnh bảo trì đã bao giá, nhà cung cấp còn hỗ trợ điện thoại miễn phí."
+      ]
+    },
+    "v700-lr28-p5-17-q1": {
+      "sha": "b0c7638a94063bae3c3c0b4add13b249ced27e83c81224b156f9c6ed9538d03d",
+      "why": "Acquire exclusive streaming rights nghĩa giành/mua quyền phát trực tuyến độc quyền cho thời hạn ba năm.",
+      "reasons": [
+        "Resemble nghĩa giống, không diễn đạt mua quyền phát trực tuyến.",
+        "Đúng: Acquire exclusive streaming rights nghĩa giành/mua quyền phát trực tuyến độc quyền cho thời hạn ba năm.",
+        "Diagnose nghĩa chẩn đoán, không kết hợp rights.",
+        "Dismiss nghĩa bác bỏ, không diễn đạt việc mua quyền sử dụng."
+      ]
+    },
+    "v700-lr28-p5-18-q1": {
+      "sha": "e4abaafdd0b60888202538c13d98e97cfecfa642fbbee96cbab8e1e445d45fd5",
+      "why": "By the last working day nghĩa chậm nhất ngày làm việc cuối cùng mỗi tháng, chỉ hạn cuối cố định.",
+      "reasons": [
+        "Across chỉ qua phạm vi, không chỉ hạn nộp cuối tháng.",
+        "Since nghĩa kể từ một mốc đến nay, không chỉ hạn phải nộp.",
+        "Under nghĩa dưới, không tạo giới hạn thời gian này.",
+        "Đúng: By the last working day nghĩa chậm nhất ngày làm việc cuối cùng mỗi tháng, chỉ hạn cuối cố định."
+      ]
+    },
+    "v700-lr28-p5-19-q1": {
+      "sha": "d4eb0d17eee5d3e79f08d365a07a228dffd2497712cd0ec615f268ea39465849",
+      "why": "The relevance of the information nghĩa mức độ liên quan của thông tin, danh từ làm căn cứ quyết định.",
+      "reasons": [
+        "Relevantly trạng từ có liên quan, không làm danh từ sau the.",
+        "Relate động từ liên quan, không tạo danh từ trong cụm of.",
+        "Đúng: The relevance of the information nghĩa mức độ liên quan của thông tin, danh từ làm căn cứ quyết định.",
+        "Relevant tính từ liên quan, thiếu danh từ trung tâm sau the."
+      ]
+    },
+    "v700-lr28-p5-20-q1": {
+      "sha": "7833f2ab0cdb68a6622bd7fea9643e69463226c93c48942456e8accbe7b677b4",
+      "why": "Asked about renewing dùng giới từ about + V-ing, hỏi việc gia hạn hợp đồng hiện có thêm năm.",
+      "reasons": [
+        "Đúng: Asked about renewing dùng giới từ about + V-ing, hỏi việc gia hạn hợp đồng hiện có thêm năm.",
+        "Renewed quá khứ/V3, không diễn đạt việc gia hạn như danh động từ.",
+        "Renews dạng chia ngôi, không đứng sau giới từ about.",
+        "Renew nguyên mẫu, không dùng trực tiếp sau giới từ."
+      ]
+    },
+    "v700-lr28-p5-21-q1": {
+      "sha": "1e2e9b5bc9ffcc7830febec485232a412c3209543c392d76178198b41a9dec21",
+      "why": "Carry out a comprehensive audit nghĩa tiến hành kiểm toán toàn diện hệ thống trước khi triển khai.",
+      "reasons": [
+        "Run into nghĩa tình cờ gặp hoặc vướng vấn đề, không chỉ tiến hành kiểm toán.",
+        "Đúng: Carry out a comprehensive audit nghĩa tiến hành kiểm toán toàn diện hệ thống trước khi triển khai.",
+        "Turn away nghĩa quay đi hoặc từ chối tiếp, không tiến hành kiểm toán.",
+        "Look after nghĩa trông coi hoặc xử lý, đôi khi nói quản lý một việc; carry out là lựa chọn trực tiếp chuẩn cho thực hiện audit."
+      ]
+    },
+    "v700-lr28-p5-22-q1": {
+      "sha": "fe0eb510551a4e3f701dbb823a752e908338bb2a36e7ce5df809e967ea0deabd",
+      "why": "The number of accounts là số lượng tài khoản, một đại lượng số ít, nên dùng is relatively small.",
+      "reasons": [
+        "Being là V-ing thiếu trợ động từ để tạo vị ngữ đầy đủ.",
+        "Have been số nhiều, chủ ngữ trung tâm The number số ít.",
+        "Đúng: The number of accounts là số lượng tài khoản, một đại lượng số ít, nên dùng is relatively small.",
+        "Are số nhiều không hòa hợp chủ ngữ the number dù accounts số nhiều."
+      ]
+    },
+    "v700-lr28-p5-23-q1": {
+      "sha": "026541079da31143f543d6ef811648ebbf770beba9e3c7caef396ef197510a1a",
+      "why": "An interval of three hours nghĩa khoảng thời gian ba giờ giữa hai chuyến bay, dự phòng chậm.",
+      "reasons": [
+        "Đúng: An interval of three hours nghĩa khoảng thời gian ba giờ giữa hai chuyến bay, dự phòng chậm.",
+        "Inventory danh từ kiểm kê hàng, không chỉ khoảng thời gian.",
+        "Invoice hóa đơn, không liên quan thời gian nối chuyến.",
+        "Installment khoản góp trả, không chỉ khoảng chờ giữa chuyến."
+      ]
+    },
+    "v700-lr28-p5-24-q1": {
+      "sha": "ea69da4d5e13f9c6d1bd9d233e1d7c8054d7f58ef7353c6d6cef35ac72f2bfe5",
+      "why": "Equipped with noise-reducing panels là phân từ bị động đầu câu bổ nghĩa phòng đã lắp tấm cách âm.",
+      "reasons": [
+        "Đúng: Equipped with noise-reducing panels là phân từ bị động đầu câu bổ nghĩa phòng đã lắp tấm cách âm.",
+        "Equipment danh từ thiết bị, không tạo cụm cùng with mô tả phòng như vậy.",
+        "Equip động từ nguyên mẫu, không tạo cụm phân từ rút gọn.",
+        "Equipping chủ động khiến phòng tự trang bị một vật khác, sai quan hệ nghĩa."
+      ]
+    },
+    "v700-lr28-p5-25-q1": {
+      "sha": "3f9c26ba8cdcb7f59119672f56c1b1691806f1e094ddd585e796e340ea843e30",
+      "why": "Would not have been held là điều kiện loại ba bị động, hàng đã không bị giữ ở biên giới thứ Hai trước nếu mã đúng.",
+      "reasons": [
+        "Will not be held nói tương lai có thực, trái giả định quá khứ và last Monday.",
+        "Would not hold chủ động và kết quả giả định hiện tại, không phù hợp hàng bị giữ ngày hôm qua.",
+        "Had not held quá khứ hoàn thành chủ động không diễn đạt hệ quả điều kiện loại ba.",
+        "Đúng: Would not have been held là điều kiện loại ba bị động, hàng đã không bị giữ ở biên giới thứ Hai trước nếu mã đúng."
+      ]
+    },
+    "v700-lr28-p5-26-q1": {
+      "sha": "3a91416c0e65adb2dafde9910065d84cd94b754b0ba232fd4fe4e48705f63d2d",
+      "why": "A detailed justification of savings nghĩa bản giải trình chi tiết khoản tiết kiệm dự kiến trước phê duyệt.",
+      "reasons": [
+        "Justifiable là tính từ có thể biện minh, thiếu danh từ chính sau a detailed.",
+        "Đúng: A detailed justification of savings nghĩa bản giải trình chi tiết khoản tiết kiệm dự kiến trước phê duyệt.",
+        "Justifiably trạng từ hợp lý, không làm danh từ sau mạo từ và tính từ.",
+        "Justify động từ biện minh, không làm danh từ trong cụm of."
+      ]
+    },
+    "v700-lr28-p5-27-q1": {
+      "sha": "7808bb3ebc915fec7fc9e69d7f5d270e2ce5c80fffdd6ca0523a366a405f6e79",
+      "why": "Unannounced visits là chuyến thăm không báo trước để đánh giá thực tế áp dụng chính sách.",
+      "reasons": [
+        "Unrelated nghĩa không liên quan, trái mục đích đánh giá triển khai.",
+        "Unoccupied nghĩa chưa có người dùng, không mô tả chuyến thăm.",
+        "Unavailable nghĩa không có sẵn, không mô tả những lượt đã thực hiện.",
+        "Đúng: Unannounced visits là chuyến thăm không báo trước để đánh giá thực tế áp dụng chính sách."
+      ]
+    },
+    "v700-lr28-p5-28-q1": {
+      "sha": "8a7eecf24eb6afa916cd6bd906883e941636d7df85968a965f246a4016917e83",
+      "why": "Considerably less expensive than nghĩa rẻ hơn đáng kể so với nơi chọn ban đầu, so sánh hơn chi phí thuê.",
+      "reasons": [
+        "Đúng: Considerably less expensive than nghĩa rẻ hơn đáng kể so với nơi chọn ban đầu, so sánh hơn chi phí thuê.",
+        "Expense là danh từ chi phí, không tạo dạng so sánh tính từ sau turned out to be.",
+        "Expensively trạng từ, không mô tả trạng thái chi phí của địa điểm ở đây.",
+        "Least expensive so sánh nhất, không phù hợp than."
+      ]
+    },
+    "v700-lr28-p5-29-q1": {
+      "sha": "1a51210d0780a499f20183f9dee5a67ec9ef5ade069ef9a6ddeab13d6a3dc519",
+      "why": "Fall outside the project's scope nghĩa nằm ngoài phạm vi dự án nên một số đề xuất bị bỏ.",
+      "reasons": [
+        "Deadline chỉ hạn chót, fell outside deadline không mô tả phạm vi nội dung góp ý trong câu.",
+        "Revenue nghĩa doanh thu, không chỉ giới hạn công việc.",
+        "Đúng: Fall outside the project's scope nghĩa nằm ngoài phạm vi dự án nên một số đề xuất bị bỏ.",
+        "Discount nghĩa giảm giá, không diễn đạt giới hạn phạm vi dự án."
+      ]
+    },
+    "v700-lr28-p5-30-q1": {
+      "sha": "1b0f35ad7af7c0fb118713dfcb8630b34d6f8d234cc48d9afe5823ce129b13fa",
+      "why": "Individually là trạng từ chỉ từng món riêng lẻ, đóng riêng để các mẫu không chạm nhau.",
+      "reasons": [
+        "Individuality danh từ bản sắc cá nhân, không bổ nghĩa động từ packed.",
+        "Individualized phân từ/tính từ được cá nhân hóa, không chỉ đóng riêng từng mẫu.",
+        "Đúng: Individually là trạng từ chỉ từng món riêng lẻ, đóng riêng để các mẫu không chạm nhau.",
+        "Individual là tính từ/cá nhân, không dùng trực tiếp mô tả cách packed."
+      ]
+    }
+  }
+}

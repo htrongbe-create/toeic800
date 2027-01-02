@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR28",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v700-lr28-p6-01-q1": {
+      "sha": "bbaebc2f7a5f7afc69fa9d3d10d41250ca4646297c4ff71b555b4a461d4df6c5",
+      "why": "Exactly as it appears nghĩa chính xác như trên giấy tờ nhận dạng, đảm bảo tên nhập đúng.",
+      "reasons": [
+        "Despite nhượng bộ, không trực tiếp theo mệnh đề it appears.",
+        "With giới từ cùng hoặc với, không diễn đạt so khớp cách xuất hiện.",
+        "Regarding giới từ về, không nối mệnh đề so sánh kiểu này.",
+        "Đúng: Exactly as it appears nghĩa chính xác như trên giấy tờ nhận dạng, đảm bảo tên nhập đúng."
+      ],
+      "evidence": "enter the visitor's name exactly [131] ------- it appears on the visitor's identification document.",
+      "evidenceVi": "Nhập tên khách chính xác [131] xuất hiện trên giấy nhận dạng; as là như."
+    },
+    "v700-lr28-p6-01-q2": {
+      "sha": "525a04f78bdcbe1045cf427c5cedc3ec5fc282601b2eae11cb14bb7654f72aa0",
+      "why": "Câu yêu cầu đeo thẻ ở vị trí dễ nhìn suốt chuyến thăm bổ sung cách sử dụng thẻ vừa được in.",
+      "reasons": [
+        "Đúng: Câu yêu cầu đeo thẻ ở vị trí dễ nhìn suốt chuyến thăm bổ sung cách sử dụng thẻ vừa được in.",
+        "Chỗ trống bãi đỗ xe không giải thích sử dụng thẻ truy cập.",
+        "Lịch bữa trưa căng tin không liên quan khách đeo thẻ.",
+        "Mua ghế cho quản lý không chỉ dẫn quy trình thẻ."
+      ],
+      "evidence": "The terminal will automatically add a time stamp and print a temporary access code. [132] ------- The code printed on the card will deactivate when the visitor checks out.",
+      "evidenceVi": "Máy tự thêm mốc giờ và in mã tạm. [132] Khách đeo thẻ ở vị trí dễ nhìn. Mã trên thẻ vô hiệu khi khách làm thủ tục rời tòa."
+    },
+    "v700-lr28-p6-01-q3": {
+      "sha": "a1d6089dbf37d835a99ccfa344553b31dd9a20d882b3b4c1cce58bbde1e403a6",
+      "why": "Should be referred to the duty manager là bị động; khách thiếu giấy nhận dạng được chuyển quản lý trực xem xét.",
+      "reasons": [
+        "Referring V-ing chủ động không tạo bị động sau should be và thiếu đối tượng.",
+        "Đúng: Should be referred to the duty manager là bị động; khách thiếu giấy nhận dạng được chuyển quản lý trực xem xét.",
+        "Referral danh từ việc giới thiệu/chuyển, không tạo V3 sau should be.",
+        "Referred to sẽ lặp to vì sau chỗ trống đã có to the duty manager."
+      ],
+      "evidence": "Visitors who do not have identification should be [133] ------- to the duty manager before being admitted.",
+      "evidenceVi": "Khách không có giấy nhận dạng nên được [133] tới quản lý trực trước khi cho vào; referred là chuyển đến."
+    },
+    "v700-lr28-p6-01-q4": {
+      "sha": "959822bc305b14bcda0eef78663aeef7ecc7e966360a329794979473fd5c2bd3",
+      "why": "Operate the equipment properly nghĩa vận hành thiết bị đúng cách, properly là trạng từ bổ nghĩa operate.",
+      "reasons": [
+        "Proper tính từ thích hợp, không trực tiếp bổ nghĩa operate.",
+        "Đúng: Operate the equipment properly nghĩa vận hành thiết bị đúng cách, properly là trạng từ bổ nghĩa operate.",
+        "Propriety danh từ phép tắc thích hợp, không chỉ cách vận hành.",
+        "Appropriate tính từ phù hợp, không làm trạng từ sau động từ và tân ngữ."
+      ],
+      "evidence": "Please attend one of the brief demonstrations on Friday so that you can operate the equipment [134] -------.",
+      "evidenceVi": "Dự một buổi hướng dẫn thứ Sáu để vận hành thiết bị [134]; properly là đúng cách."
+    },
+    "v700-lr28-p6-02-q1": {
+      "sha": "c72ca48c0a5a5d05505723f72ecdcbaefc908a0e7a7437e908df35a831aae75b",
+      "why": "While nối mệnh đề thời gian the work is taking place, câu nói dùng sân trong lúc thay mặt sân ngoài.",
+      "reasons": [
+        "Đúng: While nối mệnh đề thời gian the work is taking place, câu nói dùng sân trong lúc thay mặt sân ngoài.",
+        "During giới từ phải theo danh từ, không nối directly mệnh đề đủ chủ vị.",
+        "Because of cần cụm danh từ chỉ nguyên nhân, không phù hợp mệnh đề và thời gian đồng thời.",
+        "Despite giới từ nhượng bộ, không nối trực tiếp mệnh đề ở đây."
+      ],
+      "evidence": "the club will be using the indoor arena [135] ------- the resurfacing work is taking place.",
+      "evidenceVi": "Câu lạc bộ dùng sân trong [135] công việc làm mặt sân diễn ra; while là trong khi."
+    },
+    "v700-lr28-p6-02-q2": {
+      "sha": "365fce9960c61c43ebb4691e6be34ec12b7bcb8ace3de20c0d8ed721224bced6",
+      "why": "Huấn luyện viên gửi giờ được phân cho từng người, nối việc chia nhóm hai buổi và quy định không tự đổi.",
+      "reasons": [
+        "Đúng: Huấn luyện viên gửi giờ được phân cho từng người, nối việc chia nhóm hai buổi và quy định không tự đổi.",
+        "Trang trí sân bằng cờ vô địch không xác định lịch từng buổi.",
+        "Mua đồng phục năm ngoái không giải thích assigned session.",
+        "Thời gian chương trình đã tồn tại không bổ sung cách phân giờ."
+      ],
+      "evidence": "The indoor arena is smaller, so each evening group will be divided into two sessions. [136] ------- If you are unable to attend the assigned session",
+      "evidenceVi": "Sân trong nhỏ hơn nên nhóm tối chia hai buổi. [136] Huấn luyện viên gửi giờ chỉ định. Nếu không dự được buổi mình..."
+    },
+    "v700-lr28-p6-02-q3": {
+      "sha": "f8eddd20ff2942636d6e1b517b5d5301d9c4380ff984951bc0074238aedef6d5",
+      "why": "Available for use nghĩa có thể sử dụng lại, dự kiến đầu tháng Tư nếu thời tiết cho phép.",
+      "reasons": [
+        "Capable nghĩa có khả năng, thường đi với of và không nói sân mở lại.",
+        "Affordable nghĩa giá phải chăng, không chỉ khả năng dùng sân.",
+        "Đúng: Available for use nghĩa có thể sử dụng lại, dự kiến đầu tháng Tư nếu thời tiết cho phép.",
+        "Advisable nghĩa nên làm, không mô tả sân sẵn sử dụng."
+      ],
+      "evidence": "We expect the outdoor pitch to be [137] ------- for use again in early April, weather permitting.",
+      "evidenceVi": "Dự kiến sân ngoài [137] để sử dụng lại đầu tháng Tư, nếu thời tiết thuận lợi; available là sẵn."
+    },
+    "v700-lr28-p6-02-q4": {
+      "sha": "98fef01529743a246364ac9ba43043a6dbf8955099b1931901763c4c930bad34",
+      "why": "A period of disruption nghĩa giai đoạn gián đoạn, cấp quản lý cảm ơn sự linh hoạt trong thay đổi lịch.",
+      "reasons": [
+        "Disruptive tính từ gây gián đoạn, không làm bổ ngữ danh từ sau period of.",
+        "Disrupted V3 hoặc tính từ bị gián đoạn, thiếu danh từ trung tâm.",
+        "Đúng: A period of disruption nghĩa giai đoạn gián đoạn, cấp quản lý cảm ơn sự linh hoạt trong thay đổi lịch.",
+        "Disrupt động từ làm gián đoạn, không làm danh từ sau of."
+      ],
+      "evidence": "Thank you for your flexibility during this period of [138] -------.",
+      "evidenceVi": "Cảm ơn sự linh hoạt trong giai đoạn [138]; disruption là gián đoạn."
+    },
+    "v700-lr28-p6-03-q1": {
+      "sha": "e504784967917070a7ea67ddf3bd48c946418ee29674678cfc3330cb770beef9",
+      "why": "Temporarily suspended nghĩa bị tạm dừng, trạng từ temporarily bổ nghĩa suspended trong thời gian 2–6 tháng Năm.",
+      "reasons": [
+        "Đúng: Temporarily suspended nghĩa bị tạm dừng, trạng từ temporarily bổ nghĩa suspended trong thời gian 2–6 tháng Năm.",
+        "Temporariness danh từ tính tạm thời, không làm trạng từ.",
+        "Temporary tính từ, không trực tiếp bổ nghĩa suspended.",
+        "Temporize động từ trì hoãn, không mô tả trạng thái bị dừng."
+      ],
+      "evidence": "certain specialized services will be [139] ------- suspended from May 2 to May 6.",
+      "evidenceVi": "Một số dịch vụ chuyên biệt sẽ bị [139] tạm dừng từ 2–6 tháng Năm; temporarily là tạm thời."
+    },
+    "v700-lr28-p6-03-q2": {
+      "sha": "5d7a1043d40fa71cb580de0387e4f277ee73b5fc8d55a83ce8f134a2f8d8560f",
+      "why": "Câu nêu khách cần xác thực chuyên biệt vẫn để lại đơn, Those applications sau chỉ đơn chờ khi máy hoạt động.",
+      "reasons": [
+        "Kiến trúc sư thiết kế nhà không liên quan việc tiếp nhận đơn.",
+        "Tuyến buýt mùa hè không giải thích đơn được xếp xử lý.",
+        "Thực đơn căng tin không tạo tiền ngữ Those applications.",
+        "Đúng: Câu nêu khách cần xác thực chuyên biệt vẫn để lại đơn, Those applications sau chỉ đơn chờ khi máy hoạt động."
+      ],
+      "evidence": "Staff will continue to receive ordinary applications and answer inquiries. [140] ------- Those applications will be processed in the order in which they were received once the replacement equipment is operational.",
+      "evidenceVi": "Nhân viên vẫn nhận đơn thường và trả lời. [140] Khách xác thực chuyên biệt có thể để đơn tại quầy. Các đơn ấy xử lý theo thứ tự nhận khi máy hoạt động."
+    },
+    "v700-lr28-p6-03-q3": {
+      "sha": "99390333e915a23f2ae8404e3288318273f018bb44c0a9ccb3d995e7d5db94c3",
+      "why": "Has arranged to assign additional staff nghĩa đã sắp xếp phân công thêm nhân viên tuần sau để giảm tồn.",
+      "reasons": [
+        "Assigning V-ing không theo mẫu arrange trực tiếp khi chủ thể thu xếp việc làm.",
+        "Assigned V3 hoặc quá khứ không làm bổ ngữ hành động sau has arranged.",
+        "Assign nguyên mẫu thiếu to trong cấu trúc arrange to do.",
+        "Đúng: Has arranged to assign additional staff nghĩa đã sắp xếp phân công thêm nhân viên tuần sau để giảm tồn."
+      ],
+      "evidence": "The office has arranged [141] ------- additional staff during the following week to reduce the backlog.",
+      "evidenceVi": "Văn phòng đã sắp xếp [141] thêm nhân viên tuần sau; to assign là phân công."
+    },
+    "v700-lr28-p6-03-q4": {
+      "sha": "9b3e62e2ed82561036a86a38e07674a8fc2a5e0b30b8d6f737357dd96526e214",
+      "why": "Cause inconvenience nghĩa gây bất tiện; xin lỗi vì bất tiện do thay đổi gây ra.",
+      "reasons": [
+        "Attend nghĩa tham dự hoặc phục vụ, không kết hợp cause inconvenience.",
+        "Display nghĩa hiển thị, không diễn đạt gây khó khăn.",
+        "Đúng: Cause inconvenience nghĩa gây bất tiện; xin lỗi vì bất tiện do thay đổi gây ra.",
+        "Accept nghĩa chấp nhận, không biểu thị thay đổi gây bất tiện."
+      ],
+      "evidence": "We appreciate your understanding and apologize for any inconvenience the change may [142] -------.",
+      "evidenceVi": "Cảm ơn thông cảm và xin lỗi bất tiện thay đổi có thể [142]; cause là gây ra."
+    },
+    "v700-lr28-p6-04-q1": {
+      "sha": "cea913ab930ca1b831961e2f2643d4cf5d4791a5dbb9cc219545933b859d49a1",
+      "why": "These contributions chỉ hạt người trồng thu và trả cuối mùa, nêu đóng góp giúp duy trì bộ sưu tập hàng năm.",
+      "reasons": [
+        "Việc sơn văn phòng không giải thích vì sao trả hạt giống.",
+        "Đúng: These contributions chỉ hạt người trồng thu và trả cuối mùa, nêu đóng góp giúp duy trì bộ sưu tập hàng năm.",
+        "Việc đặt tạp chí làm vườn không giải thích góp hạt.",
+        "Số sân ga không liên quan chất lượng bộ hạt giống."
+      ],
+      "evidence": "The scheme also encourages participants to return seeds collected from their own plants at the end of the season. [143] -------",
+      "evidenceVi": "Khuyến khích trả hạt thu từ cây tự trồng cuối mùa. [143] Đóng góp giúp bổ sung bộ sưu tập mỗi năm."
+    },
+    "v700-lr28-p6-04-q2": {
+      "sha": "664580e18c9660fca0daaa5da3cca353ec3ed99a669ef49ce155178262d48744",
+      "why": "Thoroughly dried là được làm khô hoàn toàn, trạng từ bổ nghĩa phân từ dried trước khi bỏ phong bì.",
+      "reasons": [
+        "Thorough tính từ kỹ lưỡng, không trực tiếp bổ nghĩa dried.",
+        "Đúng: Thoroughly dried là được làm khô hoàn toàn, trạng từ bổ nghĩa phân từ dried trước khi bỏ phong bì.",
+        "Through giới từ/trạng từ qua, không có nghĩa làm khô kỹ.",
+        "Thoroughness danh từ tính kỹ lưỡng, không mô tả cách làm khô."
+      ],
+      "evidence": "All seeds donated to the library must be [144] ------- dried before being placed in envelopes.",
+      "evidenceVi": "Mọi hạt góp phải được [144] làm khô trước khi cho phong bì; thoroughly là kỹ hoàn toàn."
+    },
+    "v700-lr28-p6-04-q3": {
+      "sha": "85776e631c920fbf09df3e03a376297799c1812a271230411a2142d2fdea9f15",
+      "why": "Equally welcome to join nghĩa người mới cũng được hoan nghênh tham gia như người có kinh nghiệm.",
+      "reasons": [
+        "Welcoming V-ing hoặc tính từ thân thiện, nghĩa khác người mới được hoan nghênh.",
+        "Willingly trạng từ sẵn lòng, không làm bổ ngữ sau are equally ... to join.",
+        "Welcomes chia ngôi động từ, không theo sau are equally.",
+        "Đúng: Equally welcome to join nghĩa người mới cũng được hoan nghênh tham gia như người có kinh nghiệm."
+      ],
+      "evidence": "beginners are equally [145] ------- to join.",
+      "evidenceVi": "Người mới cũng được [145] tham gia; welcome là chào đón."
+    },
+    "v700-lr28-p6-04-q4": {
+      "sha": "a0845b455ca81c4f625fc1415d4861c966688572ffa4cc9b2bd90494c76629ce",
+      "why": "More affordable nghĩa chi phí dễ chịu hơn, giúp người ngân sách hạn chế có thể làm vườn tại nhà.",
+      "reasons": [
+        "Inaccessible nghĩa khó tiếp cận, trái ý tạo cơ hội cho người ngân sách hạn chế.",
+        "Expensive nghĩa đắt tiền, trái cho mượn hạt miễn phí.",
+        "Đúng: More affordable nghĩa chi phí dễ chịu hơn, giúp người ngân sách hạn chế có thể làm vườn tại nhà.",
+        "Compulsory nghĩa bắt buộc, không phù hợp sáng kiến tự nguyện."
+      ],
+      "evidence": "We hope the initiative will make gardening more [146] ------- to residents with limited budgets.",
+      "evidenceVi": "Mong sáng kiến giúp làm vườn [146] hơn cho dân ngân sách hạn chế; affordable là phải chăng."
+    }
+  }
+}

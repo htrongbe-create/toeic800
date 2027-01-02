@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "exam": "LR17",
+  "part": 6,
+  "reviewed": 16,
+  "rows": {
+    "v320-lr17-p6-01-q1": {
+      "sha": "e367099a884be7bf8438330015676eed3dc63cdd3d10c606d7b53bcbe7591724",
+      "why": "Listed separately from nghĩa liệt kê tách riêng khỏi khoản đã thanh toán, dùng trạng từ separately chỉ cách liệt kê.",
+      "reasons": [
+        "Đúng: Listed separately from nghĩa liệt kê tách riêng khỏi khoản đã thanh toán, dùng trạng từ separately chỉ cách liệt kê.",
+        "Separation là danh từ sự tách, không bổ nghĩa động từ listed như trạng từ.",
+        "Separating là V-ing, câu đang bị động liệt kê nên không dùng dạng này.",
+        "Separate có thể dùng như tính từ chỉ trạng thái tách riêng sau listed trong một số cách nói; separately chuẩn nhất nhưng nên tránh distractor hợp nghĩa."
+      ],
+      "evidence": "Please make sure that any outstanding purchase orders are listed [131] ------- from expenses that have already been paid.",
+      "evidenceVi": "Hãy đảm bảo đơn mua còn outstanding được liệt kê [131] riêng khỏi chi phí đã trả; separately nghĩa tách riêng."
+    },
+    "v320-lr17-p6-01-q2": {
+      "sha": "9c7645bca16548f847d22606c9f3b410b469b7e17a4dce0a61fc5740e70fc429",
+      "why": "Tách đơn mua chưa trả khỏi chi phí đã chi giúp phân biệt chi tiêu thực tế và cam kết tương lai, nối trực tiếp câu trước.",
+      "reasons": [
+        "Đúng: Tách đơn mua chưa trả khỏi chi phí đã chi giúp phân biệt chi tiêu thực tế và cam kết tương lai, nối trực tiếp câu trước.",
+        "Việc đổi địa điểm họp không liên quan cách liệt kê chi phí.",
+        "Buổi dã ngoại không giải thích nghĩa vụ tài chính.",
+        "Trả máy chiếu không thuộc nội dung tổng hợp chi phí."
+      ],
+      "evidence": "Please make sure that any outstanding purchase orders are listed [131] ------- from expenses that have already been paid. [132] -------.",
+      "evidenceVi": "Đảm bảo liệt kê riêng đơn mua còn outstanding khỏi chi phí đã trả. [132] Câu bổ sung giải thích phân biệt chi thực tế và cam kết."
+    },
+    "v320-lr17-p6-01-q3": {
+      "sha": "4de751ab2d3654b2b4a0a4c1ff570c753a257a4d98d3cdd49eebc014cc4de525",
+      "why": "Leave the relevant cell blank là để ô trống và thêm ghi chú khi thiếu thông tin.",
+      "reasons": [
+        "Left là quá khứ/V3, câu cần động từ mệnh lệnh.",
+        "Leaves là hiện tại ngôi ba, không dùng ở mệnh lệnh trực tiếp.",
+        "Leaving là V-ing, không thể làm vị ngữ mệnh lệnh một mình.",
+        "Đúng: Leave the relevant cell blank là để ô trống và thêm ghi chú khi thiếu thông tin."
+      ],
+      "evidence": "If the information for a particular item is unavailable, [133] ------- the relevant cell blank and include a note explaining the reason.",
+      "evidenceVi": "Nếu thiếu thông tin một mục, [133] ô tương ứng trống và ghi lý do; leave là để."
+    },
+    "v320-lr17-p6-01-q4": {
+      "sha": "3bd7321ca660918b37e45d46b2f97f5c8a4bf13e7b4f44d95f2f8b31035e31e2",
+      "why": "Have been reviewed là hiện tại hoàn thành bị động, sau khi số liệu đã được rà soát thì liên hệ về sai khác.",
+      "reasons": [
+        "Reviewing là V-ing tạo nghĩa số liệu đang tự xem xét, không phù hợp chủ ngữ.",
+        "Đúng: Have been reviewed là hiện tại hoàn thành bị động, sau khi số liệu đã được rà soát thì liên hệ về sai khác.",
+        "Reviewer danh từ người rà soát, không làm phân từ.",
+        "Review nguyên mẫu không theo have been trong bị động."
+      ],
+      "evidence": "Once the figures have been [134] -------, the finance team will contact supervisors directly about any discrepancies.",
+      "evidenceVi": "Sau khi số liệu đã được [134], đội tài chính sẽ liên hệ trực tiếp về sai khác; reviewed là rà soát."
+    },
+    "v320-lr17-p6-02-q1": {
+      "sha": "0ee6bdf7b11acc5e45348cedd11fc9b1a63d1d6ea0d8f1f715a6f0ff7a04bdb4",
+      "why": "Book a seat in advance nghĩa đặt chỗ trước, yêu cầu với khách dự trình diễn dù vé triển lãm miễn phí.",
+      "reasons": [
+        "By advance không phải cụm chuẩn để nói đặt trước.",
+        "Đúng: Book a seat in advance nghĩa đặt chỗ trước, yêu cầu với khách dự trình diễn dù vé triển lãm miễn phí.",
+        "To advance là tiến lên hoặc mục đích, không phải thành ngữ đặt sớm.",
+        "At advance không tạo thành ngữ chuẩn chỉ thời điểm."
+      ],
+      "evidence": "visitors wishing to attend a demonstration must book a seat [135] ------- advance.",
+      "evidenceVi": "Khách muốn dự trình diễn phải đặt chỗ [135] advance; in advance nghĩa từ trước."
+    },
+    "v320-lr17-p6-02-q2": {
+      "sha": "31659a00cbf198e04511552a8cbc8a468397ea3707643eb19dff2910b6255a20",
+      "why": "Will be led by là tương lai bị động, ba nghệ sĩ địa phương sẽ dẫn các buổi trình diễn.",
+      "reasons": [
+        "Will lead chủ động khiến các buổi trình diễn tự dẫn dắt nghệ sĩ.",
+        "Have led hoàn thành chủ động, trái lịch sự kiện tương lai.",
+        "Đúng: Will be led by là tương lai bị động, ba nghệ sĩ địa phương sẽ dẫn các buổi trình diễn.",
+        "Are leading tiếp diễn chủ động, không dùng trước by chỉ tác nhân."
+      ],
+      "evidence": "The demonstrations [136] ------- by three local artists, each of whom works with different materials.",
+      "evidenceVi": "Các buổi trình diễn [136] do ba nghệ sĩ địa phương hướng dẫn; will be led."
+    },
+    "v320-lr17-p6-02-q3": {
+      "sha": "195ceee46b093e006f6ecf0bdb8dea7ed946f7f9f4167009ba0754e7d13e5864",
+      "why": "Lịch chi tiết các kỹ thuật trình diễn giúp khách chọn buổi, nối tiếp thông tin ba nghệ sĩ dùng chất liệu khác nhau.",
+      "reasons": [
+        "Thông báo dừng bữa sáng nhà hàng không liên quan nghệ thuật.",
+        "Đúng: Lịch chi tiết các kỹ thuật trình diễn giúp khách chọn buổi, nối tiếp thông tin ba nghệ sĩ dùng chất liệu khác nhau.",
+        "Tuổi bãi đỗ không liên quan nội dung trình diễn.",
+        "Hợp đồng lao động không phải yêu cầu khách dự triển lãm."
+      ],
+      "evidence": "The demonstrations [136] ------- by three local artists, each of whom works with different materials. [137] -------.",
+      "evidenceVi": "Buổi trình diễn do ba nghệ sĩ địa phương, mỗi người làm với vật liệu khác nhau. [137] Thêm thông tin lịch kỹ thuật trình diễn."
+    },
+    "v320-lr17-p6-02-q4": {
+      "sha": "9d9150cba831790bdf332e3be12ae4f171e484fc3735caab9700de13504e9a77",
+      "why": "So that chỉ mục đích: giữ món đã bán đến hết triển lãm để tác phẩm vẫn trưng bày xuyên suốt.",
+      "reasons": [
+        "Đúng: So that chỉ mục đích: giữ món đã bán đến hết triển lãm để tác phẩm vẫn trưng bày xuyên suốt.",
+        "Unless nghĩa trừ khi, sẽ tạo điều kiện loại trừ không phù hợp.",
+        "As if nghĩa như thể, không nối mục đích thực tế giữ hiện vật.",
+        "Although nhượng bộ, hai ý không mâu thuẫn mà có quan hệ mục đích."
+      ],
+      "evidence": "Visitors who purchase items during the exhibition may collect them only after it closes, [138] ------- the pieces can remain on display throughout the event.",
+      "evidenceVi": "Khách mua chỉ nhận sau khi đóng triển lãm, [138] các món vẫn trưng bày suốt sự kiện; so that nghĩa để."
+    },
+    "v320-lr17-p6-03-q1": {
+      "sha": "4ba90183a488e76d678cc786638b9fa7ae1cb48ab6da72d0668e8e24fc5b9e53",
+      "why": "To minimise disruption nghĩa để giảm thiểu gián đoạn, dùng động từ minimise sau to.",
+      "reasons": [
+        "Minimum là danh từ/tính từ tối thiểu, không làm động từ sau to chỉ mục đích.",
+        "Đúng: To minimise disruption nghĩa để giảm thiểu gián đoạn, dùng động từ minimise sau to.",
+        "Minimal là tính từ tối thiểu, không diễn đạt hành động giảm.",
+        "Minimisation là danh từ sự giảm thiểu, không đi trực tiếp sau to mục đích."
+      ],
+      "evidence": "Work is scheduled between 10 A.M. and 4 P.M. to [139] ------- disruption to our guests.",
+      "evidenceVi": "Xếp làm từ 10 giờ sáng tới 4 giờ chiều để [139] sự gián đoạn khách; minimise là giảm thiểu."
+    },
+    "v320-lr17-p6-03-q2": {
+      "sha": "e5cdcfe7feda443b4f8b34f2a6e14f3219bf31148a3f6f756f6d472b8b0d6be9",
+      "why": "Temporarily là trạng từ mô tả mức thời gian cho inaccessible; hành lang có thể tạm thời không đi vào được.",
+      "reasons": [
+        "Đúng: Temporarily là trạng từ mô tả mức thời gian cho inaccessible; hành lang có thể tạm thời không đi vào được.",
+        "Temporaries là danh từ số nhiều nhân viên tạm, không bổ nghĩa inaccessible.",
+        "Temporariness là danh từ tính tạm thời, không làm trạng từ.",
+        "Temporary là tính từ, không trực tiếp bổ nghĩa tính từ inaccessible."
+      ],
+      "evidence": "the corridor may be [140] ------- inaccessible while the installers move furniture.",
+      "evidenceVi": "Hành lang có thể [140] không tiếp cận được khi thợ di chuyển đồ; temporarily là tạm thời."
+    },
+    "v320-lr17-p6-03-q3": {
+      "sha": "817235e2dbe46530d951c79969c4f6ef4eb9fb292a43bbb6853fa81017e5912a",
+      "why": "Hướng dẫn theo biển tới cầu thang thay thế xử lý tình trạng hành lang tạm đóng và liên hệ hỗ trợ hành lý.",
+      "reasons": [
+        "Thông tin hồ bơi mở năm 1998 không chỉ đường thay thế.",
+        "Không đề cập quy định thanh toán bữa ăn trong mạch sửa hành lang.",
+        "Vườn hoa hồng không giải quyết cản trở lối đi.",
+        "Đúng: Hướng dẫn theo biển tới cầu thang thay thế xử lý tình trạng hành lang tạm đóng và liên hệ hỗ trợ hành lý."
+      ],
+      "evidence": "During this period, the corridor may be [140] ------- inaccessible while the installers move furniture. [141] -------. Our reception staff will be available to assist anyone requiring help with luggage.",
+      "evidenceVi": "Hành lang có thể tạm đóng khi di chuyển đồ. [141] Hướng dẫn cầu thang thay thế. Lễ tân hỗ trợ ai cần giúp hành lý."
+    },
+    "v320-lr17-p6-03-q4": {
+      "sha": "b3c4426e51491ff11b0489b55317edf7ab5ef0410be917c16d6d3218f0256497",
+      "why": "Appreciate your patience nghĩa cảm ơn sự kiên nhẫn trước bất tiện do sửa chữa khách sạn.",
+      "reasons": [
+        "Patient là tính từ kiên nhẫn hoặc danh từ bệnh nhân, không làm danh từ trừu tượng sau your theo nghĩa cần.",
+        "Đúng: Appreciate your patience nghĩa cảm ơn sự kiên nhẫn trước bất tiện do sửa chữa khách sạn.",
+        "Patients là bệnh nhân số nhiều, không phù hợp lời cảm ơn khách.",
+        "Patiently là trạng từ, không làm danh từ sở hữu."
+      ],
+      "evidence": "We apologise for any inconvenience and appreciate your [142] ------- as we improve the hotel facilities.",
+      "evidenceVi": "Xin lỗi bất tiện và cảm ơn [142] của quý khách khi cải thiện cơ sở; patience là sự kiên nhẫn."
+    },
+    "v320-lr17-p6-04-q1": {
+      "sha": "4d5e50d6dff49b2d70e1ff7144d16a3a8724291663561689fc86ad8e84be6109",
+      "why": "Be matched with the correct application là mẫu được ghép với đúng hồ sơ bằng mã nhà cung cấp.",
+      "reasons": [
+        "During chỉ trong khoảng thời gian, không phù hợp nối samples với application.",
+        "Đúng: Be matched with the correct application là mẫu được ghép với đúng hồ sơ bằng mã nhà cung cấp.",
+        "Across chỉ qua phạm vi, không diễn đạt ghép đúng hồ sơ.",
+        "Under nghĩa dưới hoặc theo quy định, không kết hợp match trong nghĩa này."
+      ],
+      "evidence": "This ensures that samples are matched [143] ------- the correct application.",
+      "evidenceVi": "Điều này bảo đảm mẫu được đối chiếu [143] hồ sơ đúng; with là với."
+    },
+    "v320-lr17-p6-04-q2": {
+      "sha": "4acc73ab22664f413da28363b8576f432ac874245b0b2b1301bbd0721bf63311",
+      "why": "A packing list specifying ... là phiếu đóng gói nêu nội dung và số lượng, dùng V-ing rút gọn quan hệ chủ động.",
+      "reasons": [
+        "Specification là danh từ thông số, không dùng làm mệnh đề rút gọn chủ động sau packing list.",
+        "Specifies là động từ chia số ít, thiếu đại từ quan hệ nếu theo sau packing list.",
+        "Đúng: A packing list specifying ... là phiếu đóng gói nêu nội dung và số lượng, dùng V-ing rút gọn quan hệ chủ động.",
+        "Specified là V3, không tạo nghĩa danh sách tự nêu nội dung theo cấu trúc này."
+      ],
+      "evidence": "Every shipment must include a packing list [144] ------- the contents and quantities.",
+      "evidenceVi": "Mọi lô phải kèm phiếu đóng gói [144] nội dung và số lượng; specifying là nêu rõ."
+    },
+    "v320-lr17-p6-04-q3": {
+      "sha": "cc3cf450e8e947ab76f2003041a5dfaf70dd27a7749b118458dc753bf605077c",
+      "why": "Câu yêu cầu gửi thêm bản sao bảng kê cho nhóm mua hàng tiếp nối quy định về packing list và thông tin đầy đủ.",
+      "reasons": [
+        "Giờ ăn trưa căng tin không liên quan giấy tờ lô hàng.",
+        "Lịch nghỉ tháng Mười Hai không giải thích bảng kê.",
+        "Đúng: Câu yêu cầu gửi thêm bản sao bảng kê cho nhóm mua hàng tiếp nối quy định về packing list và thông tin đầy đủ.",
+        "Việc sơn tòa nhà không liên quan xử lý mẫu."
+      ],
+      "evidence": "Every shipment must include a packing list [144] ------- the contents and quantities. [145] -------. Any samples that arrive without sufficient information will be held in our reception area",
+      "evidenceVi": "Mỗi lô kèm phiếu ghi nội dung và số lượng. [145] Gửi bản sao cho đội mua. Mẫu thiếu thông tin sẽ giữ lễ tân."
+    },
+    "v320-lr17-p6-04-q4": {
+      "sha": "80f25e0175ab155d6bd4678c2c87a84997569970b71ec6d89f28d2b47b4c7903",
+      "why": "Can be identified là bị động với động từ tình thái, mẫu thiếu thông tin được giữ tới khi xác định người gửi.",
+      "reasons": [
+        "Đúng: Can be identified là bị động với động từ tình thái, mẫu thiếu thông tin được giữ tới khi xác định người gửi.",
+        "Identification là danh từ việc xác định, không theo be trong mẫu bị động này.",
+        "Identify nguyên mẫu, thiếu V3 sau can be.",
+        "Identifying V-ing tạo tiếp diễn chủ động, không đúng đối tượng cần xác định."
+      ],
+      "evidence": "until the sender can be [146] -------.",
+      "evidenceVi": "Cho tới khi người gửi có thể được [146]; identified là xác định."
+    }
+  }
+}
