@@ -13,3 +13,15 @@ for idx in (1,2):
    subprocess.run(['ffmpeg','-v','error','-y','-f','lavfi','-i','sine=frequency=400:duration=4','-codec:a','libmp3lame',f.name],check=True)
    z.write(f.name,'tracks/01-01.mp3')
   z.writestr('manifest.json',json.dumps(m))
+
+# Same pack ID, corrected key on a newly added proof page. Synthetic only.
+with zipfile.ZipFile('fixture2.zip') as src, zipfile.ZipFile('fixture2-revised.zip','w',compression=zipfile.ZIP_STORED) as dst:
+ m=json.loads(src.read('manifest.json'))
+ for name in src.namelist():
+  if name!='manifest.json': dst.writestr(name,src.read(name))
+ p={'num':4,'image':'pages/004.jpg','ocr':'ocr/004.txt','label':'4','tracks':[]}
+ m['pages'].append(p);m['pageCount']=4;m['keyPages'].append(4)
+ m['chapters'].append({'title':'Revised answer proof','start':4,'end':4,'kind':'answers','unit':0})
+ m['questionSets'][0]['items'][1].update(key='C',keyPage=4)
+ dst.writestr(p['image'],src.read('pages/003.jpg'));dst.writestr(p['ocr'],'Synthetic revised key C')
+ dst.writestr('manifest.json',json.dumps(m))

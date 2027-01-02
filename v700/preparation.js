@@ -136,7 +136,7 @@ async function switchPack(id){
  zoom=100;$('hits').replaceChildren();$('search').value='';await showPage(isInt(n,1,a.m.pageCount)?n:1);if(active===a){await initQuestions(a);await initWords(a)}
 }
 $('open').onclick=async()=>{let list=[...$('pack').files];if(!list.length){status('Hãy chọn gói trước.');return}$('open').disabled=true;let results=[];
- for(const f of list){try{let a=await loadPack(f);packs.set(a.m.id,a);let msg=a.m.title+': '+a.m.pageCount+' trang, '+a.m.tracks.length+' track';if($('remember').checked){try{let e=await navigator.storage?.estimate?.();if(e&&Number.isFinite(e.quota)&&Number.isFinite(e.usage)&&e.quota-e.usage<f.size+64*1024*1024)throw Error('Không đủ dung lượng an toàn');await idb('packs','readwrite',st=>st.put({id:a.m.id,file:f}));msg+=' (đã lưu trên thiết bị)'}catch{msg+=' (chỉ mở phiên này; bộ nhớ không đủ hoặc bị chặn)'}}results.push(msg);if(!active)await switchPack(a.m.id)}catch(e){results.push(f.name+': '+e.message)}}
+ for(const f of list){try{let a=await loadPack(f);packs.set(a.m.id,a);let msg=a.m.title+': '+a.m.pageCount+' trang, '+a.m.tracks.length+' track';if($('remember').checked){try{let e=await navigator.storage?.estimate?.();if(e&&Number.isFinite(e.quota)&&Number.isFinite(e.usage)&&e.quota-e.usage<f.size+64*1024*1024)throw Error('Không đủ dung lượng an toàn');await idb('packs','readwrite',st=>st.put({id:a.m.id,file:f}));msg+=' (đã lưu trên thiết bị)'}catch{msg+=' (chỉ mở phiên này; bộ nhớ không đủ hoặc bị chặn)'}}results.push(msg);if(!active||active.m.id===a.m.id)await switchPack(a.m.id)}catch(e){results.push(f.name+': '+e.message)}}
  refreshVolumes();status(results.join(' • '));$('open').disabled=false;$('pack').value='';
 };
 $('volume').onchange=()=>switchPack($('volume').value);
@@ -157,7 +157,7 @@ async function initWords(a){
 }
 async function chooseWordLesson(id){
  let a=active,l=a?.m.wordSets?.find(x=>x.id===id);if(!l)return;const seq=++wordSerial;wordLesson=l;wordIndex=0;wordBack=false;wordLearned={};
- try{let row=await idb('work','readonly',s=>s.get(a.m.id+':word:'+l.id));if(seq!==wordSerial||a!==active)return;if(row?.learned)for(let i=0;i<l.words.length;i++)if(row.learned[i]===true)wordLearned[i]=true}catch{}
+ try{let id=a.m.id+':word:'+l.id,row=work.get(id)||await idb('work','readonly',s=>s.get(id));if(seq!==wordSerial||a!==active)return;if(row?.learned)for(let i=0;i<l.words.length;i++)if(row.learned[i]===true)wordLearned[i]=true}catch{}
  if(seq===wordSerial&&a===active)paintWord()
 }
 function paintWord(){
@@ -172,7 +172,7 @@ $('word-card').onclick=()=>{if(!wordLesson||$('word-mode').value==='type')return
 $('wprev').onclick=()=>{if(wordIndex>0){wordIndex--;wordBack=false;paintWord()}};$('wnext').onclick=()=>{if(wordLesson&&wordIndex<wordLesson.words.length-1){wordIndex++;wordBack=false;paintWord()}};
 $('word-source').onclick=()=>{let w=currentWord();if(w)showPage(w.page)};
 $('word-audio').onclick=()=>{if(wordLesson?.track)selectTrack(wordLesson.track)};
-$('word-check').onclick=()=>{let w=currentWord();if(!w)return;let ok=normWord($('word-type').value)===normWord(w.term);$('word-result').textContent=ok?'Đúng!':'Chưa đúng. Đáp án: '+w.term;if(ok){wordLearned[wordIndex]=true;$('wprogress').textContent=(wordIndex+1)+' / '+wordLesson.words.length+' từ • '+Object.keys(wordLearned).length+' đã luyện gõ đúng';let a=active,l=wordLesson;idb('work','readwrite',s=>s.put({id:a.m.id+':word:'+l.id,learned:{...wordLearned}})).catch(()=>{$('word-result').textContent+=' Bài làm chỉ lưu phiên này.'})}};
+$('word-check').onclick=()=>{let w=currentWord();if(!w)return;let ok=normWord($('word-type').value)===normWord(w.term);$('word-result').textContent=ok?'Đúng!':'Chưa đúng. Đáp án: '+w.term;if(ok){wordLearned[wordIndex]=true;$('wprogress').textContent=(wordIndex+1)+' / '+wordLesson.words.length+' từ • '+Object.keys(wordLearned).length+' đã luyện gõ đúng';let a=active,l=wordLesson,record={id:a.m.id+':word:'+l.id,learned:{...wordLearned}};work.set(record.id,record);idb('work','readwrite',s=>s.put(record)).catch(()=>{$('word-result').textContent+=' Bài làm chỉ lưu phiên này.'})}};
 $('word-type').onkeydown=e=>{if(e.key==='Enter'){$('word-check').click();e.preventDefault()}};
 
 let quizSet=null,quizItems=[],quizIndex=0,quizState={},quizSerial=0;
@@ -189,7 +189,7 @@ function paintQuizFilters(){
 async function chooseQuiz(id){
  let a=active,t=a?.m.questionSets?.find(t=>t.id===id);if(!t)return;let seq=++quizSerial;
  quizSet=t;quizState={};$('part-select').replaceChildren(opt('Toàn bộ đề','all'),...[...new Set(t.items.map(q=>q.part))].map(p=>opt('Part '+p,p)));
- let data;try{data=await idb('work','readonly',s=>s.get(quizId(a,t)))}catch{}
+ let data=work.get(quizId(a,t));if(!data)try{data=await idb('work','readonly',s=>s.get(quizId(a,t)))}catch{}
  if(seq!==quizSerial||a!==active)return;
  if(data&&data.choices&&typeof data.choices==='object')for(const q of t.items){let v=data.choices[q.q];if(['A','B','C','D'].slice(0,q.choices).includes(v))quizState[q.q]=v}
  $('test-select').value=t.id;await choosePart('all');
@@ -197,7 +197,7 @@ async function chooseQuiz(id){
 async function choosePart(part){if(!quizSet)return;quizItems=quizSet.items.filter(q=>part==='all'||q.part===+part);quizIndex=0;paintQuizFilters();$('qselect').replaceChildren(...quizItems.map(q=>opt(q.q,q.q)));await showQuestion(0)}
 function paintQuestion(){
  let q=quizItems[quizIndex];if(!q)return;$('qselect').value=String(q.q);$('qprev').disabled=quizIndex===0;$('qnext').disabled=quizIndex===quizItems.length-1;
- $('qanswer').replaceChildren();for(const v of ['A','B','C','D'].slice(0,q.choices)){let b=document.createElement('button');b.textContent=v;b.setAttribute('aria-label','Chọn '+v+' cho câu '+q.q);b.setAttribute('aria-pressed',String(quizState[q.q]===v));b.onclick=()=>{if(quizState[q.q]===v)delete quizState[q.q];else quizState[q.q]=v;paintQuestion();$('qresult').textContent='';let a=active,t=quizSet;idb('work','readwrite',s=>s.put({id:quizId(a,t),choices:{...quizState}})).catch(()=>{$('qprogress').textContent+=' • Chỉ lưu phiên này.'})};$('qanswer').append(b)}
+ $('qanswer').replaceChildren();for(const v of ['A','B','C','D'].slice(0,q.choices)){let b=document.createElement('button');b.textContent=v;b.setAttribute('aria-label','Chọn '+v+' cho câu '+q.q);b.setAttribute('aria-pressed',String(quizState[q.q]===v));b.onclick=()=>{if(quizState[q.q]===v)delete quizState[q.q];else quizState[q.q]=v;paintQuestion();$('qresult').textContent='';let a=active,t=quizSet,record={id:quizId(a,t),choices:{...quizState}};work.set(record.id,record);idb('work','readwrite',s=>s.put(record)).catch(()=>{$('qprogress').textContent+=' • Chỉ lưu phiên này.'})};$('qanswer').append(b)}
  const done=quizItems.filter(x=>quizState[x.q]).length;$('qprogress-bar').style.width=(100*done/quizItems.length)+'%';$('qplay').disabled=!q.track;$('qrewind').disabled=!q.track;$('qprogress').textContent=done+'/'+quizItems.length+' câu đã chọn • Part '+q.part;$('check-question').disabled=!quizState[q.q]||!q.key;$('show-question-source').hidden=!q.keyPage;$('show-context').hidden=!q.contextPage;$('show-qpage').hidden=!q.contextPage;
 }
 async function showQuestion(i){
@@ -214,4 +214,4 @@ $('show-question-source').onclick=()=>{let q=quizItems[quizIndex];if(q?.keyPage)
 
 $('find').onclick=async()=>{const a=active,q=$('search').value.trim().toLowerCase(),seq=++searchSerial;let hits=$('hits');hits.replaceChildren();if(!q||!a)return;hits.textContent='Đang tìm…';let matches=[];for(const p of a.m.pages){if(seq!==searchSerial||a!==active)return;try{let t=encoder.decode(await a.z.read(p.ocr));if(t.toLowerCase().includes(q))matches.push(p.num)}catch{}}if(seq!==searchSerial||a!==active)return;hits.replaceChildren();let label=document.createElement('p');label.textContent=matches.length+' trang có kết quả OCR';hits.append(label);for(let n of matches){let b=document.createElement('button');b.textContent='Trang '+n;b.onclick=()=>showPage(n);hits.append(b)}};
 renderShelf();
-(async()=>{try{let rows=await idb('packs','readonly',st=>st.getAll());for(let row of rows){try{const a=await loadPack(row.file);packs.set(a.m.id,a)}catch{}}refreshVolumes();if(packs.size&&!active){await switchPack(packs.keys().next().value);status('Đã mở '+packs.size+' tài liệu lưu trên thiết bị.')}}catch{status('Trình duyệt không cho lưu tự động. Anh vẫn có thể mở gói trong phiên này.')}})();
+(async()=>{try{let rows=await idb('packs','readonly',st=>st.getAll());for(let row of rows){try{const a=await loadPack(row.file);if(!packs.has(a.m.id))packs.set(a.m.id,a)}catch{}}refreshVolumes();if(packs.size&&!active){await switchPack(packs.keys().next().value);status('Đã mở '+packs.size+' tài liệu lưu trên thiết bị.')}}catch{status('Trình duyệt không cho lưu tự động. Anh vẫn có thể mở gói trong phiên này.')}})();

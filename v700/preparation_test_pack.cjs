@@ -2,7 +2,7 @@ const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/st
 const code=fs.readFileSync('preparation.js','utf8').split("const DB=")[0];let c=vm.createContext({TextDecoder,Uint32Array,Uint8Array,DataView,Map,Set,Blob,console});
 vm.runInContext(code+'\nthis.loadPack=loadPack;this.openZip=openZip;',c);
 (async()=>{
- for(const f of process.argv.slice(2).length?process.argv.slice(2):['fixture1.zip','fixture2.zip']){
+ for(const f of process.argv.slice(2).length?process.argv.slice(2):['fixture1.zip','fixture2.zip','fixture2-revised.zip']){
   let bytes=fs.readFileSync(f),blob=new Blob([bytes]); let {m,z}=await c.loadPack(blob);assert(m.pages.length===m.pageCount);
   for(const p of m.pages){let im=await z.read(p.image);assert(im[0]===255&&im[1]===216);await z.read(p.ocr)}
   for(const t of m.tracks)assert((await z.read(t.path)).length>100);

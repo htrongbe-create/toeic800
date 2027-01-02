@@ -1,0 +1,33 @@
+name: Private preparation reader
+on:
+  push:
+    branches: [preparation-revision-preview]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-private-reader:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install test dependencies
+        run: |
+          python -m pip install Pillow
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          cd v700
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Test exclusively synthetic local materials
+        working-directory: v700
+        run: |
+          python preparation_make_fixture.py
+          node --check preparation.js
+          node preparation_test_pack.cjs
+          node preparation_test_reader.cjs
