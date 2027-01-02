@@ -45,16 +45,55 @@ $('play').onclick=()=>{
  next()
 };
 $('start').onclick=()=>{if(!verified||started)return;active={...verified,deadline:Date.now()+verified.seconds*1000};answers=new Map();played=new Set();badAudio=new Set();position=0;started=true;$('setup').hidden=true;$('result').hidden=true;$('run').hidden=false;render();updateClock();timer=setInterval(updateClock,250)};
-function review(wrongOnly){const rows=[];let n=0;for(const g of active.groups){for(const raw of g.questions){n++;const q=window.EC700Quality?.view(raw)||raw,chosen=answers.get(q.id);if(wrongOnly&&chosen===q.correct)continue;const d=node('article','','review-question');d.append(node('h3',n+'. '+q.en),node('p',chosen===q.correct?'Đúng':'Sai/chưa làm',chosen===q.correct?'good':'bad'));if(q.vi)d.append(node('p',q.vi));
+let reviewAudio=null,reviewOwner=null;
+function stopReviewAudio(){if(reviewAudio){reviewAudio.pause();reviewAudio.removeAttribute('src');reviewAudio.load()}reviewAudio=null;reviewOwner=null}
+function clean(s){return String(s||'').normalize('NFKC').replace(/\s+/g,' ').trim()}
+function recommend(g,body){
+ const rows=(Array.isArray(g.vocab)?g.vocab:[]).map(v=>({term:clean(v.en||v.term),vi:clean(v.vi),pos:clean(v.pos),en:clean(v.example),exampleVi:clean(v.exampleVi),collocations:clean(v.collocations)})).filter(v=>v.term&&v.vi);
+ if(!rows.length)return;
+ const block=node('section','','review-vocab');block.append(node('h4','Từ vựng nên học theo bài'));
+ const status=node('p');status.setAttribute('role','status');
+ const key='ec-v700-dict-words-v1',norm=v=>clean(v).toLowerCase();
+ const save=items=>{
+  let bag;try{bag=JSON.parse(localStorage.getItem(key)||'{}');if(!bag||typeof bag!=='object'||Array.isArray(bag))throw Error('bag')}catch{status.textContent='Giỏ từ không đọc được; không ghi đè.';return}
+  let n=0,existing=0;for(const v of items){const k=norm(v.term);if(Object.entries(bag).some(([id,x])=>norm(id)===k||norm(x?.term)===k)){existing++;continue}
+   const {collocations,...row}=v;bag[k]={...row,exam:active.exam,part:g.part,lineId:'goi-y-luyen-bam-gio'};n++;
+  }
+  try{if(n)localStorage.setItem(key,JSON.stringify(bag));status.textContent=(n?'Đã thêm '+n+' từ. ':'')+(existing?existing+' từ đã có; giữ nguyên dữ liệu cũ.':'')}catch{status.textContent='Chưa lưu được; không ghi đè.'}
+ };
+ const all=node('button','Thêm tất cả vào giỏ ('+rows.length+')');all.type='button';all.onclick=()=>save(rows);block.append(all);
+ const go=node('a',' Ôn giỏ từ');go.href='vocab-study.html?scope=basket';block.append(go,status);
+ for(const v of rows){const row=node('article','','review-vocab-row');row.append(node('b',v.term),node('p',[v.pos,v.vi].filter(Boolean).join(' · ')));
+ if(v.en)row.append(node('p',v.en,'note'));if(v.exampleVi)row.append(node('p',v.exampleVi,'note'));if(v.collocations)row.append(node('p',v.collocations,'note'));
+ const b=node('button','＋ Giỏ từ');b.type='button';b.dataset.timedBasketTerm=norm(v.term);b.onclick=()=>save([v]);row.append(b);block.append(row)}
+ body.append(block)
+}
+function reviewSource(g){
+ const d=node('details','','review-source');d.append(node('summary',g.part<5?'Nghe lại và xem lời thoại gốc':g.part===5?'Xem từ vựng nên học':'Xem bài đọc gốc và từ vựng'));
+ d.addEventListener('toggle',()=>{
+  if(!d.open){if(reviewOwner===d)stopReviewAudio();return}
+  if(d.dataset.loaded)return;d.dataset.loaded='1';const content=node('div','','review-source-body');
+  if(g.image){const im=node('img');im.src=media(g.image);im.alt='Hình ảnh gốc của đề';content.append(im)}
+  const chart=graphic(g);if(chart)content.append(chart);
+  if(g.part<5){
+   const a=node('audio');a.controls=true;a.preload='none';const actions=node('div','','actions'),urls=clips(g);
+   urls.forEach((url,i)=>{const b=node('button','🔊 Nghe clip '+(i+1));b.type='button';b.dataset.reviewClip=String(i);b.onclick=()=>{stopReviewAudio();reviewOwner=d;reviewAudio=a;a.src=url;a.play().catch(()=>{a.setAttribute('aria-label','Không phát được MP3 gốc; dùng nút phát để thử lại')})};actions.append(b)});
+   content.append(actions,a);
+  }
+  for(const source of g.source){const p=node('div','','passage');const en=node('p',source.en||'');en.lang='en';p.append(en);if(source.vi){const vi=node('p',source.vi,'review-translation');vi.lang='vi';p.append(vi)}content.append(p)}
+  recommend(g,content);d.append(content)
+ });return d
+}
+function review(wrongOnly){stopReviewAudio();const rows=[];let n=0;for(const g of active.groups){const group=node('section','','review-group');group.dataset.reviewGroup=g.id;const items=[];for(const raw of g.questions){n++;const q=window.EC700Quality?.view(raw)||raw,chosen=answers.get(q.id);if(wrongOnly&&chosen===q.correct)continue;const d=node('article','','review-question');d.append(node('h3',n+'. '+q.en),node('p',chosen===q.correct?'Đúng':'Sai/chưa làm',chosen===q.correct?'good':'bad'));if(q.vi)d.append(node('p',q.vi));
  q.options.forEach((o,i)=>{const mark=(i===q.correct?'✓ Đúng · ':'')+(i===chosen?'Anh chọn · ':'');const line=node('p',mark+String.fromCharCode(65+i)+'. '+o.en+(o.vi?' — '+o.vi:''),i===q.correct?'good':'');d.append(line);if(o.why)d.append(node('p',o.why,'note'))});
  if(q.why)d.append(node('p',q.why));if(q.evidence)d.append(node('p','Dẫn chứng: '+q.evidence));if(q.evidenceVi)d.append(node('p',q.evidenceVi));
- const a=node('a','Mở đúng nhóm bài để luyện lại');const same=resolver.resolve(active.exam,active.revision).filter(z=>z.part===g.part);a.href='../v201/v700.html?'+new URLSearchParams({skill:g.part<=4?'listening':'reading',exam:active.exam,part:g.part,mode:'questions',group:same.findIndex(z=>z.id===g.id)+1});d.append(a);rows.push(d)}}
+ const a=node('a',g.part<5?'Mở đúng nhóm để luyện nghe, chép và tra từ':'Mở đúng nhóm để luyện lại và tra từ');const same=resolver.resolve(active.exam,active.revision).filter(z=>z.part===g.part);a.href='../v201/v700.html?'+new URLSearchParams({skill:g.part<=4?'listening':'reading',exam:active.exam,part:g.part,mode:'questions',group:same.findIndex(z=>z.id===g.id)+1});d.append(a);items.push(d)}if(items.length){group.append(node('h3','Part '+g.part+' · '+(g.title||labels[g.part])),reviewSource(g),...items);rows.push(group)}}
  $('review').replaceChildren(...rows);if(!rows.length)$('review').append(node('p','Không có câu sai trong lượt này.'))}
 function finish(timeout=false){if(!started||!active)return;if(!timeout&&!confirm('Nộp bài ngay và mở lời giải?'))return;started=false;clearInterval(timer);stopMedia();$('run').hidden=true;$('result').hidden=false;
  const correct=active.groups.reduce((n,g)=>n+g.questions.filter(q=>answers.get(q.id)===q.correct).length,0),listening=active.groups.filter(g=>g.part<5),unplayed=listening.filter(g=>!played.has(g.id)).length;
  $('summary').textContent=(timeout?'Hết giờ · ':'')+active.exam+' · '+correct+'/'+active.n+' câu đúng · '+answers.size+' đã trả lời.'+(unplayed||badAudio.size?' Có '+unplayed+' nhóm nghe chưa phát xong và '+badAudio.size+' nhóm lỗi; kết quả nghe chỉ tham khảo.':'');
  review(false);$('result').scrollIntoView({block:'start'})}
-$('submit').onclick=()=>finish();$('wrong').onclick=()=>review(true);$('show-all').onclick=()=>review(false);$('restart').onclick=()=>{active=null;verified=null;$('result').hidden=true;$('setup').hidden=false;invalidate()};
+$('submit').onclick=()=>finish();$('wrong').onclick=()=>review(true);$('show-all').onclick=()=>review(false);$('restart').onclick=()=>{stopReviewAudio();active=null;verified=null;$('result').hidden=true;$('setup').hidden=false;invalidate()};
 window.addEventListener('beforeunload',e=>{if(started){e.preventDefault();e.returnValue=''}});
 (async()=>{try{const r=await fetch('../v86/v86-toeic.json');if(!r.ok)throw Error('Không tải được đề');const bank=await r.json();resolver=window.ECRevisionBank.build(bank.lessons,window.EC700Revisions);exams=[...new Set(bank.lessons.filter(g=>g.exam_type==='LR').map(g=>g.exam))].sort();if(exams.length!==50)throw Error('Kho đề chưa đủ 50');for(const e of exams)$('exam').append(new Option(e,e));const asked=new URLSearchParams(location.search).get('exam');if(exams.includes(asked))$('exam').value=asked;const mode=new URLSearchParams(location.search).get('mode');choose(mode==='listening'?[1,2,3,4]:mode==='reading'?[5,6,7]:[1,2,3,4,5,6,7])}
 catch(e){$('setup-status').textContent='Không mở được dữ liệu đề: '+e.message;$('preflight').disabled=true;$('start').disabled=true}})();

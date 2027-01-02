@@ -40,7 +40,27 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  await p.locator('#parts input[value="'+g.part+'"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled,{},{timeout:45000});await p.locator('#start').click();
  const gs=bank.lessons.filter(z=>z.exam==='LR50'&&z.part===g.part),which=gs.findIndex(z=>z.id===g.id);
  await p.locator('#run details summary').click();await p.locator('#nav button').nth(which).click();await p.locator('.graphic-wrap caption').waitFor();assert.equal(await p.locator('.graphic-wrap caption').innerText(),g.graphic.title);assert.deepEqual(await p.locator('.graphic-wrap tbody tr').allTextContents(),g.graphic.rows.map(row=>row.join('')));assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ assert.equal(await p.locator('#group .review-source').count(),0);assert.equal(await p.locator('#group .passage').count(),0);
  await p.locator('#submit').click();assert.ok(await p.locator('#result').isVisible());
- assert.deepEqual(await snapshot(p),initial);assert.deepEqual(errors,[]);console.log('PASS actual timed Reading/Listening/Part selection, exact answer grade, MP3 once, early-submit warning, no old history writes');
+ await p.locator('#wrong').click();const result=p.locator('[data-review-group="'+g.id+'"]');await result.locator('summary').click();
+ assert.equal(await result.locator('.graphic-wrap caption').textContent(),g.graphic.title);
+ assert.equal(await result.locator('.review-source p[lang=en]').first().textContent(),g.source[0].en);
+ if(g.source[0].vi)assert.equal(await result.locator('.review-source p[lang=vi]').first().textContent(),g.source[0].vi);
+ await result.locator('[data-review-clip="0"]').click();
+ await result.locator('audio').waitFor();await p.waitForFunction(id=>document.querySelector('[data-review-group="'+id+'"] audio')?.currentTime>0.05,g.id,{timeout:15000});
+ await result.locator('summary').click();await p.waitForFunction(id=>document.querySelector('[data-review-group="'+id+'"] audio')?.paused,g.id);
+ assert.deepEqual(await snapshot(p),initial);
+ await p.locator('#restart').click();await p.locator('#clear').click();await p.locator('#parts input[value="7"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled);
+ await p.locator('#start').click();const triple=bank.lessons.filter(x=>x.exam==='LR50'&&x.part===7)[12];assert.equal(triple.documentCount,3);
+ await p.locator('#run details summary').click();await p.locator('#nav button').nth(12).click();assert.equal(await p.locator('#group').getAttribute('data-group-id'),triple.id);assert.equal(await p.locator('#group .passage').count(),3);
+ assert.equal(await p.locator('#group [lang=vi],#group .review-source').count(),0);
+ await p.locator('#submit').click();await p.locator('#wrong').click();const tri=p.locator('[data-review-group="'+triple.id+'"]');await tri.locator('summary').click();assert.equal(await tri.locator('.review-source .passage').count(),3);
+ assert.deepEqual(await tri.locator('.review-source p[lang=en]').allTextContents(),triple.source.map(x=>x.en));assert.deepEqual(await tri.locator('.review-source p[lang=vi]').allTextContents(),triple.source.filter(x=>x.vi).map(x=>x.vi));
+ if(triple.vocab?.length){const v=triple.vocab.find(x=>x.en&&x.vi);assert.ok(v);const b=tri.locator('[data-timed-basket-term]').first();const term=await b.getAttribute('data-timed-basket-term');await b.click();
+  const saved=await p.evaluate(term=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1'))[term],term);assert.ok(saved.vi&&saved.exam==='LR50'&&saved.part===7);
+  const before=await snapshot(p);await b.click();assert.deepEqual(await snapshot(p),before);
+  const after=await snapshot(p);delete after['ec-v700-dict-words-v1'];assert.deepEqual(after,initial);
+ }else assert.deepEqual(await snapshot(p),initial);
+ assert.deepEqual(errors,[]);console.log('PASS actual timed Reading/Listening/Part selection, exact answer grade, MP3 once, post-submit original transcript/chart/triple passage replay and basket, no old history writes');
  }finally{await browser.close();server.close()}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1});
