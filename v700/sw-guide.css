@@ -13,3 +13,7 @@ html[data-theme=dark] .ec700-guide .ec700-sub,body.dark .ec700-guide .ec700-sub,
 html[data-theme=dark] .ec700-details,body.dark .ec700-details{background:#1b2e29;color:#e5f4eb;border-color:#46685b}
 html[data-theme=dark] .ec700-phrases span,body.dark .ec700-phrases span{background:#2e4b40;color:#e5f4eb}
 @media(max-width:600px){.ec700-guide{padding:10px}.ec700-details>summary{padding:10px}.ec700-details>div{padding:0 10px 10px}}
+
+.ec700-mini{border-top:1px solid #adbfba;padding:10px 0}.ec700-mini label{display:grid;gap:7px}.ec700-mini label span{overflow-wrap:break-word}.ec700-mini input{min-width:0;width:100%;box-sizing:border-box;min-height:44px;padding:9px;font:inherit;color:inherit;background:transparent;border:1px solid #9aa9a2;border-radius:8px}.ec700-mini-actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.ec700-mini-actions button{min-height:44px;max-width:100%;white-space:normal}.ec700-mini-feedback:empty{display:none}.ec700-mini-feedback{font-weight:650}.ec700-mini small{display:block;opacity:.9}
+
+.ec700-sw-basket{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ec700-sw-basket button,.ec700-sw-basket a,.v25-actions [data-ec700-sw-basket-term],.v25-actions [data-ec700-sw-detail]{min-height:44px;white-space:normal}.ec700-sw-basket-status{flex-basis:100%;margin:0}.ec700-sw-basket-status:empty{display:none}

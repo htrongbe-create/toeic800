@@ -52,6 +52,8 @@ jobs:
               t.extractall(site,filter='data')
           PY
           python v700/apply_vocab_quick_upgrade.py "$RUNNER_TEMP/site"
+          python v700/apply_sw_drills.py "$RUNNER_TEMP/site"
+          node v700/test_sw_drills.cjs "$RUNNER_TEMP/site" --static
           node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site" --static
           node v700/test_adaptive_fresh_retest.cjs "$RUNNER_TEMP/site" --static
       - name: Chromium desktop and phone viewport tests
@@ -60,6 +62,7 @@ jobs:
           "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
           export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
           node v700/test_vocab_quick_upgrade.cjs "$RUNNER_TEMP/site"
+          node v700/test_sw_drills.cjs "$RUNNER_TEMP/site"
           node v700/test_adaptive_fresh_retest.cjs "$RUNNER_TEMP/site"
           node v700/test_vocab_search.cjs "$RUNNER_TEMP/site"
           node v700/vocab-topics-test.cjs "$RUNNER_TEMP/site"
