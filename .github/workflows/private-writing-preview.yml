@@ -1,0 +1,26 @@
+name: Private writing bridge - synthetic regression
+on:
+  push:
+    branches: [private-hosted-writing-preview]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate three listening modes and MCQ on a synthetic mobile fixture
+        working-directory: v700/writing-preview
+        run: |
+          pip install pillow
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg unzip
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python make_exam_fixture.py
+          node test.cjs
