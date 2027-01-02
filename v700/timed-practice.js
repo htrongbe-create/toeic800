@@ -22,8 +22,10 @@ function options(g,q,number){const el=node('div','','question');el.dataset.quest
  q.options.forEach((o,i)=>{const l=node('label'),r=node('input');r.type='radio';r.name='q-'+q.id;r.value=String(i);r.checked=answers.get(q.id)===i;r.addEventListener('change',()=>{answers.set(q.id,i);updateCount();updateNav()});l.append(r,node('span',String.fromCharCode(65+i)+'. '+(showText?o.en:'')));el.append(l)});return el}
 function updateCount(){$('count').textContent=answers.size+'/'+active.n+' câu đã chọn'}
 function updateNav(){const buttons=active.groups.map((g,i)=>{const b=node('button',String(i+1)+(g.questions.every(q=>answers.has(q.id))?' ✓':''));b.type='button';b.disabled=playing;b.setAttribute('aria-current',i===position?'true':'false');b.onclick=()=>go(i);return b});$('nav').replaceChildren(...buttons)}
+function graphic(g){const ch=g.graphic;if(!ch||!Array.isArray(ch.columns)||!Array.isArray(ch.rows))return null;const wrap=node('div','','graphic-wrap'),table=node('table');if(ch.title)table.append(node('caption',String(ch.title)));const head=node('thead'),tr=node('tr');for(const col of ch.columns){const th=node('th',String(col));th.scope='col';tr.append(th)}head.append(tr);table.append(head);const body=node('tbody');for(const row of ch.rows){if(!Array.isArray(row))continue;const tr=node('tr');for(const cell of row)tr.append(node('td',String(cell??'')));body.append(tr)}table.append(body);wrap.append(table);return wrap}
 function render(){const g=active.groups[position],number=active.groups.slice(0,position).reduce((n,x)=>n+x.questions.length,0),host=$('group');host.replaceChildren(node('h2','Part '+g.part+' · '+labels[g.part]+' · Nhóm '+(position+1)+'/'+active.groups.length));host.dataset.groupId=g.id;
  if(g.image){const im=node('img');im.src=media(g.image);im.alt='Hình ảnh của đề';host.append(im)}
+ const chart=graphic(g);if(chart)host.append(chart);
  if(g.part>=6)for(const d of g.source)host.append(node('div',d.en,'passage'));
  g.questions.forEach((q,i)=>host.append(options(g,q,number+i+1)));
  $('previous').disabled=position===0||playing;$('next').disabled=position===active.groups.length-1||playing;

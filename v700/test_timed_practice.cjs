@@ -7,14 +7,14 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  const html=await fs.readFile(path.join(root,'v700/timed-practice.html'),'utf8');for(const f of ['timed-practice.css','timed-practice.js','revision-core.js','revision-data.js','part2-option-reasons.js','quality-reviewed.js','quality-engine.js'])assert.ok(html.includes(f+'?v='+sha(await fs.readFile(path.join(root,'v700',f)))));
  const vm=require('node:vm'),ctx={};ctx.window=ctx;vm.createContext(ctx);for(const f of ['revision-core.js','revision-data.js'])vm.runInContext(await fs.readFile(path.join(root,'v700',f),'utf8'),ctx);
  const bankData=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'))),resolved=ctx.ECRevisionBank.build(bankData.lessons,ctx.EC700Revisions);
- let fileCount=0;
+ let fileCount=0,charts=0;
  for(let i=1;i<=50;i++){const exam='LR'+String(i).padStart(2,'0'),gs=resolved.resolve(exam);assert.equal(gs.reduce((n,g)=>n+g.questions.length,0),200);
-  for(const g of gs){const refs=[...(g.part<5?g.source.map(x=>x.plannedAudio):[]),...(g.part===3||g.part===4?g.questions.filter(q=>q.plannedAudio).map(q=>q.plannedAudio):[]),...(g.image?[g.image]:[])];
+  for(const g of gs){if(g.graphic){assert.ok(Array.isArray(g.graphic.columns)&&Array.isArray(g.graphic.rows));charts++}const refs=[...(g.part<5?g.source.map(x=>x.plannedAudio):[]),...(g.part===3||g.part===4?g.questions.filter(q=>q.plannedAudio).map(q=>q.plannedAudio):[]),...(g.image?[g.image]:[])];
    if(g.part<5)assert.ok(refs.length);
    for(const ref of refs){assert.ok(typeof ref==='string'&&ref&&!/[:?#\\]/.test(ref),g.id);const file=path.resolve(root,'v86',ref);assert.ok(file.startsWith(root+path.sep));const stat=await fs.stat(file);assert.ok(stat.isFile()&&stat.size>0,file);fileCount++}
   }
  }
- console.log('PASS revision and quality pins, all current 50 exams and '+fileCount+' referenced audio/image files');
+ assert.equal(charts,215);console.log('PASS revision and quality pins, all current 50 exams and '+fileCount+' referenced audio/image files, 215 exact charts');
  if(process.argv.includes('--static'))return
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port,{chromium}=require('playwright'),browser=await chromium.launch({headless:true});
  try{
@@ -36,6 +36,11 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  assert.match(await p.locator('#group').innerText(),/Chọn đáp án nghe được/);assert.ok(!(await p.locator('#group').innerText()).includes('Some tables are being stacked'));assert.equal(await p.locator('#group input[type="radio"]').count(),4);
  const clip=p.waitForResponse(r=>r.url().endsWith('.mp3')&&r.request().method()==='GET'&&r.ok(),{timeout:15000});await p.locator('#play').click();await clip;await p.waitForFunction(()=>document.querySelector('#player').currentTime>0.05,{},{timeout:15000});
  assert.ok(await p.locator('#play').isDisabled());assert.ok(await p.locator('#next').isDisabled());await p.locator('#submit').click();assert.ok(await p.locator('#result').isVisible());assert.match(await p.locator('#summary').innerText(),/nhóm nghe chưa phát xong/);assert.ok(await p.locator('#player').evaluate(a=>a.paused));
+ await p.locator('#restart').click();await p.locator('#clear').click();const g=bank.lessons.find(g=>g.exam==='LR50'&&g.graphic);assert.ok(g);
+ await p.locator('#parts input[value="'+g.part+'"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled,{},{timeout:45000});await p.locator('#start').click();
+ const gs=bank.lessons.filter(z=>z.exam==='LR50'&&z.part===g.part),which=gs.findIndex(z=>z.id===g.id);
+ await p.locator('#run details summary').click();await p.locator('#nav button').nth(which).click();await p.locator('.graphic-wrap caption').waitFor();assert.equal(await p.locator('.graphic-wrap caption').innerText(),g.graphic.title);assert.deepEqual(await p.locator('.graphic-wrap tbody tr').allTextContents(),g.graphic.rows.map(row=>row.join('')));assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ await p.locator('#submit').click();assert.ok(await p.locator('#result').isVisible());
  assert.deepEqual(await snapshot(p),initial);assert.deepEqual(errors,[]);console.log('PASS actual timed Reading/Listening/Part selection, exact answer grade, MP3 once, early-submit warning, no old history writes');
  }finally{await browser.close();server.close()}
 })().catch(e=>{console.error(e);server.close();process.exitCode=1});
