@@ -83,10 +83,17 @@ const snapshot=page=>page.evaluate(ks=>Object.fromEntries(ks.map(k=>[k,localStor
   assert.match(await gr.locator('.ec700-rec-status').innerText(),/Đã thêm/);
   await extra.goto(base+'/v201/v700.html?skill=listening&exam=LR50&part=4&mode=full&group=1');
   await extra.locator('main [data-ec240-word="contractors"]').first().waitFor({timeout:45000});
-  await extra.locator('.ec700-recommend').first().waitFor({timeout:45000});
-  await extra.locator('.ec700-recommend [data-ec700-add]:not([disabled])').first().click();
-  assert.match(await extra.locator('.ec700-rec-status').first().innerText(),/Đã thêm/);
-  console.log('PASS grammar recommendations unlock after answer and full-listening recommendations save');
+  assert.equal(await extra.locator('.ec700-focus-tools').count(),0);
+  await extra.getByRole('button',{name:'Đánh dấu đã nghe'}).click();
+  await extra.locator('.ec700-focus-tools').waitFor({timeout:45000});
+  const focus=extra.locator('#focus-vocab');const count=await focus.locator('.focus-word').count();assert.ok(count>=2);
+  await focus.getByRole('button',{name:/Thêm tất cả/}).click();
+  await extra.waitForFunction(()=>document.querySelectorAll('#focus-vocab [data-focus-save][aria-pressed="false"]').length===0);
+  const bag=await extra.evaluate(()=>JSON.parse(localStorage.getItem('ec-v700-dict-words-v1')));
+  assert.match(bag.contractor.vi,/nhà thầu/);assert.match(bag.exhibitor.vi,/triển lãm/);
+  await focus.getByRole('button',{name:'Chi tiết',exact:true}).first().click();await extra.locator('#ec700-quick:not([hidden])').waitFor({timeout:45000});
+  await extra.locator('#ec700q-close').click();
+  console.log('PASS grammar recommendations unlock after answer and listening full unlock, native bulk saves and detail');
   await extra.close();
   // Explicit noun/verb choice, conflict without overwriting a due card, and
   // saved-sense audio dispatch into basket study (synthetic path, never fetched).

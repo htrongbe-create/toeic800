@@ -177,8 +177,27 @@ RECOMMEND=r'''
   if(table){const link=button('Xem ví dụ, cụm từ và họ từ trong bảng',()=>table.scrollIntoView({block:'start',behavior:'smooth'}));panel.append(link)}
   host.insertBefore(panel,anchor);refresh();
  }
+ function focusTools(){
+  const list=document.querySelector('main #focus-vocab');
+  if(!list||!list.querySelector('.focus-word'))return;
+  const previous=list.querySelector('.ec700-focus-tools');if(previous){previous.querySelector('button').disabled=!list.querySelector('[data-focus-save][aria-pressed="false"]');return}
+  const actions=node('div','','ec700-rec-actions ec700-focus-tools');
+  const pending=()=>[...list.querySelectorAll('[data-focus-save][aria-pressed="false"]')];
+  const all=button('Thêm tất cả ('+list.querySelectorAll('.focus-word').length+')',()=>{
+   const ids=pending().map(b=>b.dataset.focusSave);
+   for(const id of ids){const b=[...document.querySelectorAll('#focus-vocab [data-focus-save]')].find(x=>x.dataset.focusSave===id&&x.getAttribute('aria-pressed')==='false');b?.click()}
+  });
+  all.disabled=pending().length===0;
+  const go=node('a','Ôn giỏ từ');go.href='../v700/vocab-study.html?scope=basket';actions.append(all,go);list.prepend(actions);
+  for(const card of list.querySelectorAll('.focus-word')){
+   const head=card.querySelector('.focus-word-head b'),toolbar=card.querySelector('.toolbar');
+   if(!head||!toolbar||toolbar.querySelector('[data-ec700-focus-detail]'))continue;
+   const b=button('Chi tiết',ev=>{const r=ev.currentTarget.getBoundingClientRect();window.EC260Assist?.quick?.(clean(head.textContent),{left:r.left,right:r.right,top:r.top,bottom:r.bottom})});b.dataset.ec700FocusDetail='1';toolbar.append(b);
+  }
+ }
  function scan(){
   if(rel==='v201/v700.html'){
+   focusTools();
    for(const table of document.querySelectorAll('main .ec-glossary table[data-v700-vocab-enhanced="1"]')){
     const host=table.closest('.ec-glossary');if(!host?.isConnected||!table.getClientRects().length||host.querySelector(':scope > .ec700-recommend'))continue;
     const anchor=table.closest('.glossary-wrap')||table;if(anchor.parentNode!==host)continue;mount(host,anchor,tableRows(table),table);
@@ -189,9 +208,9 @@ RECOMMEND=r'''
    if(heading)mount(heading.parentElement,heading,grammarRows(heading),null);
   }
  }
- const style=node('style');style.textContent='.ec700-recommend{background:var(--surface,transparent);color:inherit;border:1px solid #8b9cae;border-radius:14px;padding:12px;margin:12px 0;max-width:100%;box-sizing:border-box}.ec700-recommend h3{margin:0 0 10px}.ec700-rec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:9px}.ec700-rec-card{border:1px solid #9aa9b8;border-radius:10px;padding:10px;min-width:0;overflow-wrap:break-word}.ec700-rec-card b,.ec700-rec-card small{display:block}.ec700-rec-card small{opacity:.8;margin:3px 0}.ec700-rec-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}.ec700-recommend button,.ec700-recommend a{min-height:44px;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}.ec700-rec-status{min-height:1em}.ec700-rec-status:empty{display:none}';document.head.append(style);
+ const style=node('style');style.textContent='.ec700-recommend{background:var(--surface,transparent);color:inherit;border:1px solid #8b9cae;border-radius:14px;padding:12px;margin:12px 0;max-width:100%;box-sizing:border-box}.ec700-recommend h3{margin:0 0 10px}.ec700-rec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:9px}.ec700-rec-card{border:1px solid #9aa9b8;border-radius:10px;padding:10px;min-width:0;overflow-wrap:break-word}.ec700-rec-card b,.ec700-rec-card small{display:block}.ec700-rec-card small{opacity:.8;margin:3px 0}.ec700-rec-actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}.ec700-recommend button,.ec700-recommend a,.ec700-focus-tools button,.ec700-focus-tools a{min-height:44px;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}.ec700-rec-status{min-height:1em}.ec700-rec-status:empty{display:none}';document.head.append(style);
  let timer;const queue=()=>{clearTimeout(timer);timer=setTimeout(scan,80)};
- new MutationObserver(queue).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-v700-vocab-enhanced','hidden']});queue();
+ new MutationObserver(queue).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-v700-vocab-enhanced','hidden','aria-pressed']});queue();
 })();
 '''
 def patch_assist(s,js,dic):
