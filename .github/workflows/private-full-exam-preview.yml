@@ -1,0 +1,31 @@
+name: Private full timed exam - synthetic regression
+on:
+  push:
+    branches: [private-hosted-strict-preview]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: v700
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test original synthetic sample, 45/75 timer, answer lock and raw score
+        run: |
+          python -m pip install Pillow
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
+          npm install --prefix "$RUNNER_TEMP/test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/test-deps/node_modules"
+          cd v700/strict-preview
+          python make_exam_fixture.py
+          node test.cjs
