@@ -25,7 +25,7 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  await p.locator('#clear').click();assert.ok(await p.locator('#preflight').isDisabled());
  await p.locator('#exam').selectOption('LR50');await p.locator('#parts input[value="5"]').check();assert.match(await p.locator('#selection').innerText(),/30 câu · 12 phút/);
  const initial=await snapshot(p);await p.locator('#preflight').click();await p.locator('#start').waitFor();await p.waitForFunction(()=>!document.querySelector('#start').disabled);
- const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'))),first=bank.lessons.find(g=>g.exam==='LR50'&&g.part===5);assert.ok(first);
+ const bank=JSON.parse(await fs.readFile(path.join(root,'v86/v86-toeic.json'))),first=resolved.resolve('LR50').find(g=>g.part===5);assert.ok(first);
  await p.locator('#start').click();assert.equal(await p.locator('#group').getAttribute('data-group-id'),first.id);assert.equal(await p.locator('#result').isVisible(),false);
  await p.locator('#group input[type="radio"]').nth(first.questions[0].correct).check();assert.match(await p.locator('#count').innerText(),/1\/30/);await p.locator('#next').click();await p.locator('#previous').click();assert.ok(await p.locator('#group input[type="radio"]').nth(first.questions[0].correct).isChecked());
  await p.locator('#submit').click();assert.match(await p.locator('#summary').innerText(),/1\/30 câu đúng/);assert.ok(await p.locator('#result').isVisible());await p.locator('#wrong').click();assert.equal(await p.locator('.review-question').count(),29);
@@ -36,9 +36,9 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  assert.match(await p.locator('#group').innerText(),/Chọn đáp án nghe được/);assert.ok(!(await p.locator('#group').innerText()).includes('Some tables are being stacked'));assert.equal(await p.locator('#group input[type="radio"]').count(),4);
  const clip=p.waitForResponse(r=>r.url().endsWith('.mp3')&&r.request().method()==='GET'&&r.ok(),{timeout:15000});await p.locator('#play').click();await clip;await p.waitForFunction(()=>document.querySelector('#player').currentTime>0.05,{},{timeout:15000});
  assert.ok(await p.locator('#play').isDisabled());assert.ok(await p.locator('#next').isDisabled());await p.locator('#submit').click();assert.ok(await p.locator('#result').isVisible());assert.match(await p.locator('#summary').innerText(),/nhóm nghe chưa phát xong/);assert.ok(await p.locator('#player').evaluate(a=>a.paused));
- await p.locator('#restart').click();await p.locator('#clear').click();const g=bank.lessons.find(g=>g.exam==='LR50'&&g.graphic);assert.ok(g);
+ await p.locator('#restart').click();await p.locator('#clear').click();const g=resolved.resolve('LR50').find(g=>g.graphic);assert.ok(g);
  await p.locator('#parts input[value="'+g.part+'"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled,{},{timeout:45000});await p.locator('#start').click();
- const gs=bank.lessons.filter(z=>z.exam==='LR50'&&z.part===g.part),which=gs.findIndex(z=>z.id===g.id);
+ const gs=resolved.resolve('LR50').filter(z=>z.part===g.part),which=gs.findIndex(z=>z.id===g.id);
  if(!await p.locator('#run details').evaluate(e=>e.open))await p.locator('#run details summary').click();await p.locator('#nav button').nth(which).click();await p.locator('.graphic-wrap caption').waitFor();assert.equal(await p.locator('.graphic-wrap caption').innerText(),g.graphic.title);assert.deepEqual(await p.locator('.graphic-wrap tbody tr').allTextContents(),g.graphic.rows.map(row=>row.join('')));assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.equal(await p.locator('#group .review-source').count(),0);assert.equal(await p.locator('#group .passage').count(),0);
  await p.locator('#submit').click();assert.ok(await p.locator('#result').isVisible());
@@ -51,7 +51,7 @@ const snapshot=p=>p.evaluate(()=>Object.fromEntries(Object.keys(localStorage).so
  await result.locator('summary').click();await p.waitForFunction(id=>document.querySelector('[data-review-group="'+id+'"] audio')?.paused,g.id);
  assert.deepEqual(await snapshot(p),initial);
  await p.locator('#restart').click();await p.locator('#clear').click();await p.locator('#parts input[value="7"]').check();await p.locator('#preflight').click();await p.waitForFunction(()=>!document.querySelector('#start').disabled);
- await p.locator('#start').click();const triple=bank.lessons.filter(x=>x.exam==='LR50'&&x.part===7)[12];assert.equal(triple.documentCount,3);
+ await p.locator('#start').click();const triple=resolved.resolve('LR50').filter(x=>x.part===7)[12];assert.equal(triple.documentCount,3);
  if(!await p.locator('#run details').evaluate(e=>e.open))await p.locator('#run details summary').click();await p.locator('#nav button').nth(12).click();assert.equal(await p.locator('#group').getAttribute('data-group-id'),triple.id);assert.equal(await p.locator('#group .passage').count(),3);
  assert.equal(await p.locator('#group [lang=vi],#group .review-source').count(),0);
  await p.locator('#submit').click();await p.locator('#wrong').click();const tri=p.locator('[data-review-group="'+triple.id+'"]');await tri.locator('summary').click();assert.equal(await tri.locator('.review-source .passage').count(),3);
