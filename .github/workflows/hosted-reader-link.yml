@@ -1,0 +1,99 @@
+name: Owner-private study link - verified release
+on:
+  push:
+    branches: [hosted-reader-link-preview, main]
+    paths:
+      - v700/apply_hosted_reader_link.py
+      - v700/test_hosted_reader_link.cjs
+      - .github/workflows/hosted-reader-link.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: ${{ github.ref == 'refs/heads/main' && 'toeic-mp3-pages' || 'hosted-reader-link-preview' }}
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.ref == 'refs/heads/hosted-reader-link-preview' || (github.ref == 'refs/heads/main' && contains(github.event.head_commit.message, '[hosted-reader-link-release]'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          sparse-checkout: v700
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify predecessor and allowed link-only changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os,subprocess,json
+          base='4f5c63e9ee67c259f92910c7d80f135bdfdd6b00'
+          assert subprocess.check_output(['git','rev-parse','HEAD^'],text=True).strip()==base
+          files={"v700/apply_hosted_reader_link.py":"60b2dd90781a38d5cb6022950967814660bc1a4a","v700/test_hosted_reader_link.cjs":"a7dd7ae99edc7c32b575382ffe50cad571637d17"}
+          assert set(subprocess.check_output(['git','diff','--name-only',base,'HEAD'],text=True).splitlines())==set(files)|{'.github/workflows/hosted-reader-link.yml'}
+          for p,sha in files.items():assert subprocess.check_output(['git','rev-parse','HEAD:'+p],text=True).strip()==sha
+          repo=os.environ['GITHUB_REPOSITORY']
+          r=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/runs/53288297889'],text=True))
+          assert r['conclusion']=='success' and r['head_sha']==base and r['head_branch']=='main'
+          a=json.loads(subprocess.check_output(['gh','api',f'repos/{repo}/actions/artifacts/18461592782'],text=True))
+          assert a['digest']=='sha256:421aa287776df7c2d521b23dd6b126d38c1a07e59f481fbc39c429a604cdc6cc' and a['workflow_run']['head_sha']==base and a['workflow_run']['id']==53288297889 and not a['expired']
+          PY
+      - uses: actions/download-artifact@v4
+        with:
+          name: github-pages
+          run-id: 53288297889
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base-pages
+      - name: Preserve every existing exam, audio, dictionary and work store
+        run: |
+          python - <<'PY'
+          import os,tarfile
+          from pathlib import Path
+          tmp=Path(os.environ['RUNNER_TEMP']);site=tmp/'site';site.mkdir()
+          with tarfile.open(tmp/'base-pages/artifact.tar') as t:
+              for m in t.getmembers():assert m.isfile() or m.isdir()
+              t.extractall(site,filter='data')
+          PY
+          python v700/apply_hosted_reader_link.py "$RUNNER_TEMP/site"
+          node v700/test_hosted_reader_link.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_question_navigation.cjs "$RUNNER_TEMP/site" --static
+          node v700/test_vocab_flip.cjs "$RUNNER_TEMP/site" --static
+          python v700/test_vocab_topics.py "$RUNNER_TEMP/site"
+          python v700/test_vocab_index.py "$RUNNER_TEMP/site"
+          node v700/test_release_preflight.cjs "$RUNNER_TEMP/site"
+      - name: Test mobile hub links and pre-existing study
+        run: |
+          npm install --prefix "$RUNNER_TEMP/v700-test-deps" --no-audit --no-fund playwright@1.57.0
+          "$RUNNER_TEMP/v700-test-deps/node_modules/.bin/playwright" install --with-deps chromium
+          export NODE_PATH="$RUNNER_TEMP/v700-test-deps/node_modules"
+          node v700/test_hosted_reader_link.cjs "$RUNNER_TEMP/site"
+          node v700/smoke.cjs "$RUNNER_TEMP/site"
+      - uses: actions/configure-pages@v5
+        if: github.ref == 'refs/heads/main'
+      - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: ${{ runner.temp }}/site
+          retention-days: 30
+  deploy:
+    name: Publish verified private-course link
+    needs: assemble
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
